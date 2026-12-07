@@ -64,7 +64,21 @@
     .headline{color:#183345;text-decoration:none;font-size:4.7vw;line-height:1.13;flex:1}
     .news-source{font-size:19px}
     @media(orientation:portrait){.story{flex-direction:column;text-align:center}.article-photo{width:auto;max-width:84%;max-height:30vh;margin:0 0 20px}.headline{font-size:6vw}}
-    </style>
+      .slide.photo{background-color:#1b2b36;background-size:cover;background-position:center}
+    #wordSlide{background-image:url("https://images.unsplash.com/photo-1455390582262-044cdead277a?fit=crop&w=1200&fm=jpg&q=75")}
+    #wordSlide:before{background:rgba(13,23,32,.78)}
+    #wordSlide .grammar,#wordSlide .translation{opacity:1}
+    .slide.news-slide{align-items:flex-start;justify-content:flex-end;text-align:left;padding-bottom:90px}
+    .news-slide:before{background:linear-gradient(180deg,rgba(8,16,24,.15),rgba(8,16,24,.48) 40%,rgba(8,16,24,.94))}
+    .news-slide .story{display:block;text-align:left}
+    .news-slide .headline{color:white;display:block;font-size:4.7vw;line-height:1.15;text-shadow:0 2px 6px #15212b}
+    .news-slide .news-source,.news-slide .eyebrow{color:white;opacity:1}
+    #topbar{color:white;text-shadow:0 1px 5px #000}
+    #volumeBox{color:white;background:#1a2934;border-radius:22px;padding:2px 9px}
+    #radioButton{color:white;background:transparent;border:0;padding:9px;font-size:16px}
+    .control{background:#e5e9ec}.dot{background:#aaa}.dot.on{background:white}
+    @media(max-width:620px){#volume{width:55px}#volumeBox{bottom:62px}#dots{display:none}.news-slide .headline{font-size:7vw}}
+  </style>
 </head>
 <body>
 <div id="app">
@@ -75,9 +89,9 @@
     <div class="hero-temp" id="currentTemp">--°</div>
     <div class="condition" id="currentCondition">Wetter wird geladen…</div>
   </section>
-  <section class="slide news-slide" style="background-color:#f6dfd0">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
@@ -87,9 +101,9 @@
     <div class="eyebrow">Die nächsten Stunden · Essen</div>
     <div class="hours" id="hourly"><div class="empty">Vorhersage wird geladen…</div></div>
   </section>
-  <section class="slide news-slide" style="background-color:#e8e1f4">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
@@ -98,9 +112,9 @@
     <h1 class="title">Kalender</h1>
     <div class="calendar-list" id="calendarList"></div>
   </section>
-  <section class="slide news-slide" style="background-color:#deede4">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
@@ -112,9 +126,9 @@
     <div class="route-window" id="edaWindow"></div>
     <a class="maps-link" id="edaMaps" target="_blank">Route in Google Maps öffnen</a>
   </section>
-  <section class="slide news-slide" style="background-color:#f2e7cb">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
@@ -126,9 +140,9 @@
     <div class="route-window" id="muratWindow"></div>
     <a class="maps-link" id="muratMaps" target="_blank">Route in Google Maps öffnen</a>
   </section>
-  <section class="slide news-slide" style="background-color:#daeaf1">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
@@ -140,15 +154,15 @@
     <div class="eyebrow">Die nächsten Tage · Essen</div>
     <div class="days" id="daily"><div class="empty">Vorhersage wird geladen…</div></div>
   </section>
-  <section class="slide news-slide" style="background-color:#f2dde3">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
   
 
-  <section class="slide butter" id="wordSlide">
+  <section class="slide photo" id="wordSlide">
     <div class="eyebrow">Deutsch · Wort des Tages</div>
     <div class="word" id="wordText"></div>
     <div class="grammar" id="wordGrammar"></div>
@@ -156,17 +170,16 @@
     <div class="translation" id="wordTranslation"></div>
     <div class="example" id="wordExample"></div>
   </section>
-  <section class="slide news-slide" style="background-color:#dfeded">
+  <section class="slide photo news-slide">
     <div class="eyebrow">ZEIT ONLINE</div>
-    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="story"><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
     <div class="news-source"></div>
   </section>
 
   <div id="topbar"><div class="brand">MCM INFO 2.0</div><div id="miniClock">--:--</div></div>
   <div id="controls"><button class="control" id="prev" aria-label="Zurück">‹</button><div id="dots"></div><button class="control" id="pause" aria-label="Pause">Ⅱ</button><button class="control" id="next" aria-label="Weiter">›</button></div>
-  <div id="volumeBox"><span id="speaker">♫</span><input id="volume" type="range" min="0" max="100" value="12"></div>
-  <div id="radioPanel"><div class="radio-card"><div class="radio-title">Whisperings Solo Piano Radio</div><div class="radio-note">Tarayıcı güvenliği nedeniyle müziği ilk açılışta bir kez başlatmanız gerekir. Ses düşük seviyede açılır ve ekranlar dönerken devam eder.</div><button class="start-radio" id="startRadio">Radyoyu düşük sesle başlat</button><br><button class="start-radio" id="skipRadio" style="margin-top:14px;background:rgba(255,255,255,.2);color:white">Şimdilik sessiz devam et</button></div></div>
-  <audio id="radio" preload="none"><source src="https://pianosolo.streamguys1.com/live" type="audio/mpeg"></audio>
+  <div id="volumeBox"><button id="radioButton" aria-live="polite">▶ Radio</button><input id="volume" type="range" min="0" max="100" value="12"></div>
+  <audio id="radio" preload="none"></audio>
 </div>
 
 <script>
@@ -270,17 +283,13 @@
   var articles = [], nextStory = 0;
   function paintStory(screen, article) {
     var headline = screen.querySelector(".headline");
-    var picture = screen.querySelector(".article-photo");
-    picture.style.display = "none";
-    picture.removeAttribute("src");
+    screen.style.backgroundImage = "";
     headline.removeAttribute("href");
     headline.textContent = article ? article.title : "Zurzeit keine passende Meldung verfügbar.";
     screen.querySelector(".news-source").textContent = article ? article.published_display || "" : "";
     if (!article) return;
     if (/^https:\/\/(?:www\.)?zeit\.de\//i.test(article.link)) headline.href = article.link;
-    picture.onload = function(){picture.style.display = "block";};
-    picture.onerror = function(){picture.style.display = "none";};
-    picture.src = article.image;
+    screen.style.backgroundImage = "url(" + JSON.stringify(article.image) + ")";
   }
   function loadNews() {
     var request = new XMLHttpRequest();
@@ -308,12 +317,56 @@
   loadNews();
   setInterval(loadNews,1800000);
 
-  var radio=document.getElementById("radio"),volume=document.getElementById("volume"),panel=document.getElementById("radioPanel");
-  function setVol(){radio.volume=parseInt(volume.value,10)/100;document.getElementById("speaker").innerHTML=parseInt(volume.value,10)===0?"♩":"♫";try{localStorage.setItem("mcmVolume",volume.value);}catch(e){}}
-  try{var saved=localStorage.getItem("mcmVolume");if(saved!==null)volume.value=saved;}catch(e){}setVol();volume.oninput=setVol;volume.onchange=setVol;
-  document.getElementById("startRadio").onclick=function(){setVol();var result=radio.play();panel.className="hidden";try{localStorage.setItem("mcmRadio","yes");}catch(e){}};
-  document.getElementById("skipRadio").onclick=function(){panel.className="hidden";};
-  try{if(localStorage.getItem("mcmRadio")==="yes"){panel.className="hidden";radio.play();}}catch(e){}
+  var radio = document.getElementById("radio");
+  var button = document.getElementById("radioButton");
+  var volume = document.getElementById("volume");
+  var status = "off", attempt = 0, timeout;
+  function showRadio(state, label) {
+    status = state;
+    button.textContent = label;
+    button.setAttribute("aria-pressed", state === "playing" ? "true" : "false");
+  }
+  function failed(id) {
+    if (attempt !== id) return;
+    clearTimeout(timeout);
+    attempt++;
+    showRadio("error", "↻ Radio erneut starten");
+    radio.pause();
+  }
+  function setVolume() {
+    try { radio.volume = Number(volume.value) / 100; } catch (error) {}
+    try { localStorage.setItem("mcmVolume",volume.value); } catch (error) {}
+  }
+  try {
+    var saved = localStorage.getItem("mcmVolume");
+    if (saved !== null && Number(saved) > 0 && Number(saved) <= 100) volume.value = saved;
+  } catch (error) {}
+  setVolume();
+  volume.oninput = volume.onchange = setVolume;
+  button.onclick = function() {
+    var id = ++attempt;
+    clearTimeout(timeout);
+    if (status === "playing" || status === "loading") {
+      showRadio("off","▶ Radio");
+      radio.pause();
+      return;
+    }
+    showRadio("loading","Verbindet …");
+    radio.onplaying = function() {
+      if (attempt !== id) return;
+      clearTimeout(timeout);
+      showRadio("playing","Ⅱ Piano");
+    };
+    radio.onerror = radio.onended = function(){failed(id);};
+    timeout = setTimeout(function(){failed(id);},20000);
+    try {
+      radio.src = "https://pianosolo.streamguys1.com/live";
+      radio.load();
+      var playback = radio.play();
+      if (playback && playback.catch) playback.catch(function(){failed(id);});
+    } catch (error) { failed(id); }
+  };
+
 })();
 </script>
 </body>
