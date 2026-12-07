@@ -54,7 +54,17 @@
     #radioPanel.hidden{display:none}.radio-card{max-width:660px}.radio-title{font-size:44px;font-weight:800}.radio-note{font-size:24px;line-height:1.4;margin:20px 0 28px}.start-radio{font-size:25px;padding:18px 30px;border:0;border-radius:30px;background:#d9ecdf;color:#193e35;font-weight:800}
     #volumeBox{position:absolute;z-index:35;right:17px;bottom:16px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:8px;font-size:18px}#volume{width:90px}
     @media(max-width:700px){.slide{padding:34px 28px 55px}.clock{font-size:105px}.title{font-size:48px}.headline{font-size:44px}.pattern{font-size:47px}.word{font-size:66px}.hour,.day{padding:15px 5px}.weather-icon{font-size:54px}.hour-time,.day-name{font-size:23px}.hour-temp,.day-temp{font-size:29px}}
-  </style>
+  
+    .slide.photo{background-color:#35505b}
+    .slide.photo:before{background:rgba(12,28,40,.64)}
+    .photo .maps-link,.photo .event{color:#163442;background:#edf3f4}
+    .photo .empty,.photo .eyebrow{opacity:1}
+    .story{display:flex;align-items:center;width:100%;max-width:1080px;text-align:left}
+    .article-photo{display:none;width:39%;max-height:48vh;object-fit:contain;margin-right:4%;border-radius:16px}
+    .headline{color:#183345;text-decoration:none;font-size:4.7vw;line-height:1.13;flex:1}
+    .news-source{font-size:19px}
+    @media(orientation:portrait){.story{flex-direction:column;text-align:center}.article-photo{width:auto;max-width:84%;max-height:30vh;margin:0 0 20px}.headline{font-size:6vw}}
+    </style>
 </head>
 <body>
 <div id="app">
@@ -65,73 +75,78 @@
     <div class="hero-temp" id="currentTemp">--°</div>
     <div class="condition" id="currentCondition">Wetter wird geladen…</div>
   </section>
-
-  <section class="slide peach news-slide">
-    <div class="eyebrow">Kurz informiert</div>
-    <div class="headline">Aktuelle, politikfreie Nachricht wird geladen…</div>
-    <div class="news-source">MCM INFO</div>
+  <section class="slide news-slide" style="background-color:#f6dfd0">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
   </section>
 
-  <section class="slide sky" id="hourlySlide">
+  
+
+  <section class="slide photo" id="hourlySlide">
     <div class="eyebrow">Die nächsten Stunden · Essen</div>
     <div class="hours" id="hourly"><div class="empty">Vorhersage wird geladen…</div></div>
   </section>
+  <section class="slide news-slide" style="background-color:#e8e1f4">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
+  </section>
 
-  <section class="slide mint" id="calendarSlide">
+  <section class="slide photo" id="calendarSlide">
     <div class="eyebrow">Heute</div>
     <h1 class="title">Kalender</h1>
     <div class="calendar-list" id="calendarList"></div>
   </section>
-
-  <section class="slide lavender news-slide">
-    <div class="eyebrow">Wissen · Gesundheit · Kultur</div>
-    <div class="headline">Weitere Nachricht wird geladen…</div>
-    <div class="news-source">MCM INFO</div>
+  <section class="slide news-slide" style="background-color:#deede4">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
   </section>
 
-  <section class="slide lavender" id="edaTraffic">
+  
+
+  <section class="slide photo" id="edaTraffic">
     <div class="eyebrow">Eda · nächste Fahrt</div>
     <div class="route" id="edaRoute"></div>
     <div class="route-window" id="edaWindow"></div>
     <a class="maps-link" id="edaMaps" target="_blank">Route in Google Maps öffnen</a>
   </section>
-
-  <section class="slide photo news-slide">
-    <div class="eyebrow">Aktuell, aber nicht politisch</div>
-    <div class="headline">Weitere Nachricht wird geladen…</div>
-    <div class="news-source">MCM INFO</div>
+  <section class="slide news-slide" style="background-color:#f2e7cb">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
   </section>
 
-  <section class="slide aqua" id="muratTraffic">
+  
+
+  <section class="slide photo" id="muratTraffic">
     <div class="eyebrow">Murat · nächste Fahrt</div>
     <div class="route" id="muratRoute"></div>
     <div class="route-window" id="muratWindow"></div>
     <a class="maps-link" id="muratMaps" target="_blank">Route in Google Maps öffnen</a>
   </section>
-
-  <section class="slide sand news-slide">
-    <div class="eyebrow">Kurz informiert</div>
-    <div class="headline">Weitere Nachricht wird geladen…</div>
-    <div class="news-source">MCM INFO</div>
+  <section class="slide news-slide" style="background-color:#daeaf1">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
   </section>
 
-  <section class="slide rose" id="patternSlide">
-    <div class="eyebrow">C1 · Ausdruck des Tages</div>
-    <div class="pattern" id="patternText"></div>
-    <div class="translation" id="patternTranslation"></div>
-    <div class="example" id="patternExample"></div>
-  </section>
+  
+
+  
 
   <section class="slide photo" id="dailySlide">
     <div class="eyebrow">Die nächsten Tage · Essen</div>
     <div class="days" id="daily"><div class="empty">Vorhersage wird geladen…</div></div>
   </section>
-
-  <section class="slide peach news-slide">
-    <div class="eyebrow">Zum Weiterlesen</div>
-    <div class="headline">Weitere Nachricht wird geladen…</div>
-    <div class="news-source">MCM INFO</div>
+  <section class="slide news-slide" style="background-color:#f2dde3">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
   </section>
+
+  
 
   <section class="slide butter" id="wordSlide">
     <div class="eyebrow">Deutsch · Wort des Tages</div>
@@ -140,6 +155,11 @@
     <div class="definition" id="wordDefinition"></div>
     <div class="translation" id="wordTranslation"></div>
     <div class="example" id="wordExample"></div>
+  </section>
+  <section class="slide news-slide" style="background-color:#dfeded">
+    <div class="eyebrow">ZEIT ONLINE</div>
+    <div class="story"><img class="article-photo" alt=""><a class="headline" target="_blank" rel="noopener noreferrer">Nachrichten werden geladen …</a></div>
+    <div class="news-source"></div>
   </section>
 
   <div id="topbar"><div class="brand">MCM INFO 2.0</div><div id="miniClock">--:--</div></div>
@@ -173,11 +193,21 @@
     "https://images.unsplash.com/photo-1558873397-1a83c62f6ac0?auto=format&fit=crop&w=1400&q=75"
   ];
   function randomPhoto(el){el.style.backgroundImage="url('"+weatherPhotos[Math.floor(Math.random()*weatherPhotos.length)]+"')";}
-  randomPhoto(document.getElementById("nowSlide"));randomPhoto(document.getElementById("dailySlide"));
-  var photoNews=document.querySelectorAll(".news-slide.photo");for(var pn=0;pn<photoNews.length;pn++)randomPhoto(photoNews[pn]);
+  function setPhoto(id, photo) {
+    document.getElementById(id).style.backgroundImage = "url('https://images.unsplash.com/" + photo + "?fit=crop&w=1200&q=70&fm=jpg')";
+  }
+  setPhoto("calendarSlide","photo-1455390582262-044cdead277a");
+  ["edaTraffic","muratTraffic"].forEach(function(id){
+    document.getElementById(id).style.backgroundImage = "url('https://images.pexels.com/photos/56832/road-asphalt-space-sky-56832.jpeg?auto=compress&w=1200')";
+  });
+  function refreshSky(){
+    ["nowSlide","hourlySlide","dailySlide"].forEach(function(id){randomPhoto(document.getElementById(id));});
+  }
+  refreshSky();
+  setInterval(refreshSky,600000);
 
   for(var d=0;d<slides.length;d++){var dot=document.createElement("span");dot.className="dot";dots.appendChild(dot);}
-  function show(n){slides[index].classList.remove("active");index=(n+slides.length)%slides.length;slides[index].classList.add("active");var allDots=dots.children;for(var i=0;i<allDots.length;i++)allDots[i].className=i===index?"dot on":"dot";}
+  function show(n){slides[index].classList.remove("active");index=(n+slides.length)%slides.length;slides[index].classList.add("active");if(articles && articles.length && slides[index].classList.contains("news-slide")) paintStory(slides[index],articles[nextStory++ % articles.length]);var allDots=dots.children;for(var i=0;i<allDots.length;i++)allDots[i].className=i===index?"dot on":"dot";}
   function restart(){if(timer)clearInterval(timer);if(!paused)timer=setInterval(function(){show(index+1);},CONFIG.slideSeconds*1000);}
   document.getElementById("prev").onclick=function(){show(index-1);restart();};
   document.getElementById("next").onclick=function(){show(index+1);restart();};
@@ -223,16 +253,6 @@
   function renderCalendar(){var list=document.getElementById("calendarList"),e=CONFIG.calendarEvents;if(!e.length){list.innerHTML='<div class="empty">Google Takvim bağlantısı eklendiğinde bugünkü randevular burada otomatik görünecek.</div>';return;}var o="";for(var i=0;i<e.length;i++)o+='<div class="event"><div class="event-time">'+e[i].time+'</div><div class="event-name">'+e[i].title+'</div></div>';list.innerHTML=o;}
   renderCalendar();
 
-  var patterns=[
-    ["Dem würde ich insofern zustimmen, als …","Şu açıdan buna katılabilirim: …","Dem würde ich insofern zustimmen, als eine flexible Arbeitszeit die Vereinbarkeit von Beruf und Familie erleichtert."],
-    ["Dagegen spricht allerdings, dass …","Buna karşı şu gerekçe var: …","Dagegen spricht allerdings, dass nicht alle Beschäftigten dieselben Voraussetzungen haben."],
-    ["Ob das gelingt, zeigt sich daran, ob …","Bunun başarıya ulaşıp ulaşmadığı, … olup olmadığına bakılarak anlaşılır.","Ob das gelingt, zeigt sich daran, ob die Maßnahmen langfristig Wirkung entfalten."],
-    ["Nicht zu unterschätzen ist dabei, dass …","Bu bağlamda … gerçeği küçümsenmemelidir.","Nicht zu unterschätzen ist dabei, dass Veränderungen zunächst Unsicherheit auslösen können."],
-    ["Es stellt sich die Frage, inwiefern …","… ne ölçüde olduğu sorusu ortaya çıkmaktadır.","Es stellt sich die Frage, inwiefern digitale Angebote persönliche Beratung ersetzen können."],
-    ["Unter der Voraussetzung, dass …","… koşuluyla.","Unter der Voraussetzung, dass der Datenschutz gewährleistet ist, bietet die Digitalisierung erhebliche Vorteile."],
-    ["Aus meiner Sicht überwiegen …","Bana göre … daha ağır basmaktadır.","Aus meiner Sicht überwiegen die langfristigen Vorteile dieser Lösung."],
-    ["Dabei darf nicht außer Acht gelassen werden, dass …","Bu sırada … göz ardı edilmemelidir.","Dabei darf nicht außer Acht gelassen werden, dass soziale Faktoren eine wesentliche Rolle spielen."]
-  ];
   var words=[
     ["die Zuversicht","Substantiv · Plural selten","Vertrauen darauf, dass sich etwas positiv entwickeln wird.","güven, iyimser beklenti","Trotz aller Schwierigkeiten blickt sie mit Zuversicht auf die kommenden Monate."],
     ["abwägen","Verb · wog ab · abgewogen","Verschiedene Möglichkeiten sorgfältig prüfen, bevor man entscheidet.","ölçüp biçmek, değerlendirmek","Vor einer Entscheidung sollte man Chancen und Risiken sorgfältig abwägen."],
@@ -244,21 +264,49 @@
     ["der Mehrwert","Substantiv · die Mehrwerte","Ein zusätzlicher Nutzen, der über die Grundfunktion hinausgeht.","katma değer","Der persönliche Austausch bietet einen Mehrwert, den digitale Formate nicht immer ersetzen können."]
   ];
   function dayIndex(max){var n=new Date(),start=new Date(n.getFullYear(),0,0),diff=n-start;return Math.floor(diff/86400000)%max;}
-  var p=patterns[dayIndex(patterns.length)];document.getElementById("patternText").innerHTML=p[0];document.getElementById("patternTranslation").innerHTML=p[1];document.getElementById("patternExample").innerHTML=p[2];
   var w=words[dayIndex(words.length)];document.getElementById("wordText").innerHTML=w[0];document.getElementById("wordGrammar").innerHTML=w[1];document.getElementById("wordDefinition").innerHTML=w[2];document.getElementById("wordTranslation").innerHTML="Türkçe: "+w[3];document.getElementById("wordExample").innerHTML=w[4];
 
-  var fallbackNews=[
-    ["Warum regelmäßige Pausen die Konzentration stärker verbessern können als längeres Durcharbeiten","Wissen"],
-    ["Neue Ansätze sollen Städte im Sommer spürbar kühler und lebenswerter machen","Umwelt"],
-    ["Wie Musik, Schlaf und Bewegung das Gedächtnis im Alltag unterstützen","Gesundheit"],
-    ["Digitale Angebote verändern, wie Museen Wissen und Kultur vermitteln","Kultur"],
-    ["Reparieren statt Wegwerfen: Warum langlebige Produkte wieder wichtiger werden","Verbraucher"]
-  ];
-  function renderNews(items){var els=document.querySelectorAll(".news-slide");for(var i=0;i<els.length;i++){var item=items[i%items.length];els[i].querySelector(".headline").innerHTML=item[0];els[i].querySelector(".news-source").innerHTML=item[1];}}
-  renderNews(fallbackNews);
-  /* Tagesschau liefert aktuelle Überschriften. Politik-/Konfliktbegriffe werden ausgefiltert. */
-  function loadNews(){var x=new XMLHttpRequest();x.onreadystatechange=function(){if(x.readyState===4&&x.status>=200&&x.status<300){try{var j=JSON.parse(x.responseText),raw=j.news||[],clean=[],ban=/Bundestag|Bundesregierung|Minister|Partei|Wahl|Krieg|Trump|Merz|Ukraine|Russland|Israel|Gaza|AfD|SPD|CDU|CSU|Grüne|Koalition/i;for(var i=0;i<raw.length;i++){var t=raw[i].title||"",top=(raw[i].topline||"");if(t&&!ban.test(t+" "+top)){clean.push([t,top||"Aktuell"]);if(clean.length===5)break;}}if(clean.length>=3)renderNews(clean);}catch(e){}}};x.open("GET","https://www.tagesschau.de/api2u/homepage/",true);x.send();}
-  loadNews();setInterval(loadNews,30*60*1000);
+  var newsScreens = document.querySelectorAll(".news-slide");
+  var articles = [], nextStory = 0;
+  function paintStory(screen, article) {
+    var headline = screen.querySelector(".headline");
+    var picture = screen.querySelector(".article-photo");
+    picture.style.display = "none";
+    picture.removeAttribute("src");
+    headline.removeAttribute("href");
+    headline.textContent = article ? article.title : "Zurzeit keine passende Meldung verfügbar.";
+    screen.querySelector(".news-source").textContent = article ? article.published_display || "" : "";
+    if (!article) return;
+    if (/^https:\/\/(?:www\.)?zeit\.de\//i.test(article.link)) headline.href = article.link;
+    picture.onload = function(){picture.style.display = "block";};
+    picture.onerror = function(){picture.style.display = "none";};
+    picture.src = article.image;
+  }
+  function loadNews() {
+    var request = new XMLHttpRequest();
+    request.open("GET","news.json?t=" + Math.floor(Date.now()/1800000), true);
+    request.timeout = 15000;
+    function emptyIfNeeded(){
+      if (!articles.length) for(var j=0;j<newsScreens.length;j++) paintStory(newsScreens[j],null);
+    }
+    request.onerror = request.ontimeout = emptyIfNeeded;
+    request.onload = function(){
+      if(request.status !== 200){emptyIfNeeded();return;}
+      try {
+        var items = JSON.parse(request.responseText).items;
+        var politics = /politik|bundestag|bundesrat|regierung|minister|kanzler|partei|wahlen?|krieg|konflikt|trump|merz|ukraine|russland|israel|gaza|\b(afd|spd|cdu|csu|fdp|koalition)\b/i;
+        articles = items.filter(function(item){
+          return item.title && /^https:\/\//i.test(item.image || "") &&
+            !politics.test([item.title,item.summary,item.link].join(" "));
+        });
+        nextStory = 0;
+        for(var j=0;j<newsScreens.length;j++) paintStory(newsScreens[j],articles.length ? articles[j%articles.length] : null);
+      } catch(error){emptyIfNeeded();}
+    };
+    request.send();
+  }
+  loadNews();
+  setInterval(loadNews,1800000);
 
   var radio=document.getElementById("radio"),volume=document.getElementById("volume"),panel=document.getElementById("radioPanel");
   function setVol(){radio.volume=parseInt(volume.value,10)/100;document.getElementById("speaker").innerHTML=parseInt(volume.value,10)===0?"♩":"♫";try{localStorage.setItem("mcmVolume",volume.value);}catch(e){}}
