@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-import json, re, html as htmlmod
+import json
+import re
+import html as htmlmod
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -7,90 +9,157 @@ from email.utils import parsedate_to_datetime
 
 FEED = "https://newsfeed.zeit.de/news/index"
 
+
 def clean_html(value):
     value = value or ""
+    value = re.sub(r"<br\s*/?>", ". ", value, flags=re.I)
     value = re.sub(r"<[^>]+>", " ", value)
     value = htmlmod.unescape(value)
     return re.sub(r"\s+", " ", value).strip()
 
 
-def page_image(url):
-    """Read the article's Open Graph image. Failure must never stop news updates."""
-    if not url or not url.startswith("http"):
+def short_summary(value):
+    """Keep at most three complete sentences and fit the iPad news card."""
+    text = clean_html(value)
+    if not text:
         return ""
+    sentences = re.findall(r"[^.!?]+[.!?]+|[^.!?]+$", text)
+    chosen = []
+    length = 0
+    for sentence in sentences:
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        if len(chosen) >= 2 and length + len(sentence) > 430:
+            break
+        chosen.append(sentence)
+        length += len(sentence) + 1
+        if len(chosen) == 3:
+            break
+    result = " ".join(chosen)
+    if len(result) > 460:
+        result = result[:457].rsplit(" ", 1)[0] + "…"
+    return result
+
+
+def meta_attributes(tag):
+    return {
+        key.lower(): htmlmod.unescape(value)
+        for key, _, value in re.findall(
+            r"([:\w-]+)\s*=\s*([\"'])(.*?)\2", tag, re.S
+        )
+    }
+
+
+def page_metadata(url):
+    """Read image and description from ZEIT's public article metadata."""
+    if not url or not url.startswith("http"):
+        return "", ""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent":"Mozilla/5.0 MCM-Info/2.1"})
-        with urllib.request.urlopen(req, timeout=12) as r:
-            page = r.read(700000).decode("utf-8", "ignore")
-        patterns = [
-            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
-            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
-            r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)'
-        ]
-        for pat in patterns:
-            m = re.search(pat, page, re.I)
-            if m:
-                return htmlmod.unescape(m.group(1))
+        request = urllib.request.Request(
+            url, headers={"User-Agent": "Mozilla/5.0 MCM-Info/2.2"}
+        )
+        with urllib.request.urlopen(request, timeout=12) as response:
+            page = response.read(900000).decode("utf-8", "ignore")
     except Exception:
-        pass
-    return ""
+        return "", ""
+
+    image = ""
+    descriptions = []
+    for tag in re.findall(r"<meta\b[^>]*>", page, re.I | re.S):
+        attributes = meta_attributes(tag)
+        key = (attributes.get("property") or attributes.get("name") or "").lower()
+        content = attributes.get("content", "")
+        if key in ("og:image", "twitter:image", "twitter:image:src") and not image:
+            if content.startswith("http"):
+                image = content
+        if key in ("og:description", "description", "twitter:description"):
+            cleaned = clean_html(content)
+            if cleaned and cleaned not in descriptions:
+                descriptions.append(cleaned)
+
+    description = max(descriptions, key=len, default="")
+    return image, short_summary(description)
+
 
 def first_image(item):
-    # RSS media/enclosure if ZEIT supplies one.
     for child in list(item):
         tag = child.tag.lower()
         if tag.endswith("content") or tag.endswith("thumbnail") or tag.endswith("enclosure"):
             url = child.attrib.get("url", "")
-            typ = child.attrib.get("type", "")
-            if url and (("image" in typ) or tag.endswith("content") or tag.endswith("thumbnail")):
+            media_type = child.attrib.get("type", "")
+            if url and (
+                "image" in media_type or tag.endswith("content") or tag.endswith("thumbnail")
+            ):
                 if url.startswith("http"):
                     return url
-    # Fallback: image embedded in RSS description/content.
     for child in list(item):
-        txt = child.text or ""
-        m = re.search(r'<img[^>]+src=["\']([^"\']+)', txt, re.I)
-        if m and m.group(1).startswith("http"):
-            return m.group(1)
+        match = re.search(r'<img[^>]+src=["\']([^"\']+)', child.text or "", re.I)
+        if match and match.group(1).startswith("http"):
+            return match.group(1)
     return ""
 
-req = urllib.request.Request(FEED, headers={"User-Agent":"Mozilla/5.0 MCM-Info/2.0"})
-with urllib.request.urlopen(req, timeout=30) as r:
-    raw = r.read()
 
-root = ET.fromstring(raw)
+request = urllib.request.Request(
+    FEED, headers={"User-Agent": "Mozilla/5.0 MCM-Info/2.2"}
+)
+with urllib.request.urlopen(request, timeout=30) as response:
+    root = ET.fromstring(response.read())
+
 items = []
 for item in root.findall(".//item")[:20]:
     title = clean_html(item.findtext("title"))
     link = (item.findtext("link") or "").strip()
-    pub = (item.findtext("pubDate") or "").strip()
-    desc = clean_html(item.findtext("description"))
-    if len(desc) > 280:
-        desc = desc[:277].rsplit(" ",1)[0] + "…"
+    published = (item.findtext("pubDate") or "").strip()
+    summary = short_summary(item.findtext("description"))
+    image = first_image(item)
+
+    # Most ZEIT RSS entries contain only a title. The public page metadata usually
+    # supplies the short editorial description used by search and social cards.
+    if not image or len(summary) < 100:
+        page_image, page_summary = page_metadata(link)
+        image = image or page_image
+        if len(page_summary) > len(summary):
+            summary = page_summary
+
     display = ""
-    if pub:
+    if published:
         try:
-            dt = parsedate_to_datetime(pub)
-            display = dt.astimezone().strftime("%d.%m.%Y · %H:%M Uhr")
+            date = parsedate_to_datetime(published)
+            display = date.astimezone().strftime("%d.%m.%Y · %H:%M Uhr")
         except Exception:
-            display = pub
+            display = published
+
     if title:
-        image = first_image(item)
-        if not image:
-            image = page_image(link)
-        items.append({
-            "title": title,
-            "summary": desc,
-            "image": image,
-            "link": link,
-            "published": pub,
-            "published_display": display
-        })
+        items.append(
+            {
+                "title": title,
+                "summary": summary,
+                "image": image,
+                "link": link,
+                "published": published,
+                "published_display": display,
+            }
+        )
 
 if not items:
     raise RuntimeError("ZEIT RSS returned no news items")
 
-data={"source":"ZEIT ONLINE","updated":datetime.now(timezone.utc).isoformat(),"items":items}
-with open("news.json","w",encoding="utf-8") as f:
-    json.dump(data,f,ensure_ascii=False,indent=2)
-    f.write("\n")
-print("Saved",len(items),"ZEIT items;",sum(1 for x in items if x["image"]),"with RSS images")
+data = {
+    "source": "ZEIT ONLINE",
+    "updated": datetime.now(timezone.utc).isoformat(),
+    "items": items,
+}
+with open("news.json", "w", encoding="utf-8") as output:
+    json.dump(data, output, ensure_ascii=False, indent=2)
+    output.write("\n")
+
+print(
+    "Saved",
+    len(items),
+    "ZEIT items;",
+    sum(1 for item in items if item["image"]),
+    "with images;",
+    sum(1 for item in items if item["summary"]),
+    "with summaries",
+)
