@@ -1,22 +1,30 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-12T08:34:32.053274+00:00",
+  "updated": "2026-12-12T08:47:38.863561+00:00",
   "items": [
+    {
+      "title": "Mpox-Infektionen: Zahl der nachgewiesenen Fälle von Mpox nimmt zu",
+      "summary": "Das RKI hat in diesem Jahr deutlich mehr Mpox-Infektionen registriert. Warum die Zahlen steigen, ist unklar. Vor allem junge, ungeimpfte Menschen sind betroffen.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/mpox-infektionen-virus-robert-koch-institut-baby-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/mpox-infektionen-virus-robert-koch-institut-baby-gxe",
+      "published": "Sat, 12 Dec 2026 08:44:22 -0000",
+      "published_display": "12.12.2026 · 09:44 Uhr"
+    },
     {
       "title": "SPD-Vorsitz: Bekannte SPD-Politiker plädieren für Hubertus Heil als Co-Chef",
       "summary": "In der SPD läuft die Suche nach einer neuen Parteiführung. Mehrere Sozialdemokraten wünschen sich Hubertus Heil als zweiten Teil einer Doppelspitze mit Manuela Schwesig.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-hubertus-heil-bild/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-vorsitz-unterstuetzung-hubertus-heil-doppelspitze-mit-manuela-schwesig-gxe",
-      "published": "Sat, 12 Dec 2026 08:19:50 -0000",
-      "published_display": "12.12.2026 · 09:19 Uhr"
+      "published": "Sat, 12 Dec 2026 08:39:50 -0000",
+      "published_display": "12.12.2026 · 09:39 Uhr"
     },
     {
       "title": "Serbien: Tote und Hunderte Verletzte durch Explosionen in Sprengstofffabrik",
-      "summary": "Tote, Verletzte, zerstörte Straßen: Nahe Belgrad hat es schwere Explosionen in einer Sprengstofffabrik gegeben. Die Ursache ist unklar, für die Region gilt der Notstand.",
+      "summary": "Tote, Verletzte, zerstörte Straßen: Nahe Belgrad hat es schwere Explosionen in einer Rüstungsfabrik gegeben. Die Ursache ist unklar, für die Region gilt der Notstand.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe",
-      "published": "Sat, 12 Dec 2026 08:09:00 -0000",
-      "published_display": "12.12.2026 · 09:09 Uhr"
+      "published": "Sat, 12 Dec 2026 08:39:03 -0000",
+      "published_display": "12.12.2026 · 09:39 Uhr"
     },
     {
       "title": "Geflüchtete in Sachsen-Anhalt: Der Worst Case ist eingetreten",
@@ -41,14 +49,6 @@
       "link": "https://www.zeit.de/bildung/2026-12/analphabetismus-deutschland-lesen-schreiben-hilfe",
       "published": "Sat, 12 Dec 2026 07:53:51 -0000",
       "published_display": "12.12.2026 · 08:53 Uhr"
-    },
-    {
-      "title": "USA und Kuba: USA legen Kubas Führung offenbar Exil nahe – und drohen mit Invasion",
-      "summary": "Die USA haben Kubas Regierung Berichten zufolge aufgefordert, das Land zu verlassen. Sollten sie ablehnen, drohe ein Militäreinsatz ähnlich wie in Venezuela.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-kuba-exil-tuerkei-machtwechsel-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-exil-tuerkei-machtwechsel-gxe",
-      "published": "Sat, 12 Dec 2026 07:35:26 -0000",
-      "published_display": "12.12.2026 · 08:35 Uhr"
     }
   ]
 }
