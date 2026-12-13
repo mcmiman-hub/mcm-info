@@ -1,70 +1,206 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-13T07:22:43.319740+00:00",
+  "updated": "2026-12-13T13:49:49.609556+00:00",
   "items": [
     {
-      "title": "Fußball: Magdeburg bleibt Mannschaft der Stunde in Liga zwei",
+      "title": "Israel: Außenminister Jair Lapid will Israels Isolation überwinden",
+      "summary": "Der neue israelische Außenminister schickt Botschafter zurück nach Madrid und Dublin. »Das Israel, an das ihr euch erinnert, ist nicht verschwunden«, sagt Jair Lapid.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/jair-lapid-aussenminister-israel-neue-regierung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/jair-lapid-aussenminister-israel-neue-regierung-gxe",
+      "published": "Sun, 13 Dec 2026 13:38:19 -0000",
+      "published_display": "13.12.2026 · 13:38 Uhr"
+    },
+    {
+      "title": "Unfall auf Autobahn: Zwei Tote bei Busunglück - schwangere Frau schwer verletzt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/magdeburg-bleibt-mannschaft-der-stunde-in-liga-zwei-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/magdeburg-bleibt-mannschaft-der-stunde-in-liga-zwei",
-      "published": "Sun, 13 Dec 2026 07:11:38 -0000",
-      "published_display": "13.12.2026 · 07:11 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/13/mehrere-verletzte-bei-unfall-mit-reisebus-auf-a24-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/mehrere-verletzte-bei-unfall-mit-reisebus-auf-a24",
+      "published": "Sun, 13 Dec 2026 13:36:46 -0000",
+      "published_display": "13.12.2026 · 13:36 Uhr"
+    },
+    {
+      "title": "Sieg am Matterhorn: Tränen der Freude: Snowboardcrosser Nörl gewinnt Weltcup",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/traenen-der-freude-snowboardcrosser-noerl-gewinnt-weltcup-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/traenen-der-freude-snowboardcrosser-noerl-gewinnt-weltcup",
+      "published": "Sun, 13 Dec 2026 13:29:18 -0000",
+      "published_display": "13.12.2026 · 13:29 Uhr"
+    },
+    {
+      "title": "Tödlicher Unfall: 24-Jähriger stirbt bei Unfall – Mann war nicht angeschnallt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/24-jaehriger-stirbt-bei-unfall-mann-war-nicht-angeschnallt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/24-jaehriger-stirbt-bei-unfall-mann-war-nicht-angeschnallt",
+      "published": "Sun, 13 Dec 2026 13:28:18 -0000",
+      "published_display": "13.12.2026 · 13:28 Uhr"
+    },
+    {
+      "title": "Fußball-Bundesliga: Klare Comeback-Pläne von Kane: «Level wieder erreichen»",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/klare-comeback-plaene-von-kane-level-wieder-erreichen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/klare-comeback-plaene-von-kane-level-wieder-erreichen",
+      "published": "Sun, 13 Dec 2026 13:28:16 -0000",
+      "published_display": "13.12.2026 · 13:28 Uhr"
+    },
+    {
+      "title": "Kriminalität: Zwei tote Kinder in Wohnung - Verdächtige Mutter tot",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/zwei-tote-kinder-in-wohnung-bei-heilbronn-gefunden-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/zwei-tote-kinder-in-wohnung-bei-heilbronn-gefunden",
+      "published": "Sun, 13 Dec 2026 13:25:39 -0000",
+      "published_display": "13.12.2026 · 13:25 Uhr"
+    },
+    {
+      "title": "Geschlagen und getreten: 22-Jähriger mit Messer lebensgefährlich verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/22-jaehriger-mit-messer-lebensgefaehrlich-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/22-jaehriger-mit-messer-lebensgefaehrlich-verletzt",
+      "published": "Sun, 13 Dec 2026 13:22:53 -0000",
+      "published_display": "13.12.2026 · 13:22 Uhr"
+    },
+    {
+      "title": "Israel: Gadi Eisenkot will Untersuchungskommission zum 7. Oktober einsetzen",
+      "summary": "Benjamin Netanjahu wollte das Versagen israelischer Dienste vor dem Hamas-Massaker nicht untersuchen. Sein Nachfolger richtet dazu eine staatliche Kommission ein.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-ministerpraesident-untersuchung-hamas-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-ministerpraesident-untersuchung-hamas-gxe",
+      "published": "Sun, 13 Dec 2026 13:20:26 -0000",
+      "published_display": "13.12.2026 · 13:20 Uhr"
+    },
+    {
+      "title": "Unfall auf Autobahn: Zwei Tote bei Busunglück - schwangere Frau schwer verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/zwei-tote-und-mehrere-verletzte-bei-busunglueck-auf-a24-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/zwei-tote-und-mehrere-verletzte-bei-busunglueck-auf-a24",
+      "published": "Sun, 13 Dec 2026 13:18:09 -0000",
+      "published_display": "13.12.2026 · 13:18 Uhr"
+    },
+    {
+      "title": "Drei mutmaßliche Täter: Mit Waffe bedroht: Unbekannte erbeuten Tausende Euro Bargeld",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/mit-waffe-bedroht-unbekannte-erbeuten-tausende-euro-bargeld-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/mit-waffe-bedroht-unbekannte-erbeuten-tausende-euro-bargeld",
+      "published": "Sun, 13 Dec 2026 13:14:12 -0000",
+      "published_display": "13.12.2026 · 13:14 Uhr"
+    },
+    {
+      "title": "Elektroflugzeug in China: Bald kommen auch die E-Flugzeuge aus China",
+      "summary": "Nach den E-Autos sind E-Flugzeuge und Flugtaxis das nächste große Ding. China hat das längst verstanden. Doch Deutschland sitzt tief in der Anti-Öko-Falle.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/china-elektromobilitaet-elektroflugzeug-comac-ce25-a-luftfahrt-bild/original__640x360",
+      "link": "https://www.zeit.de/2026-12/elektroflugzeug-china-deutsche-wirtschaft",
+      "published": "Sun, 13 Dec 2026 12:30:31 -0000",
+      "published_display": "13.12.2026 · 12:30 Uhr"
+    },
+    {
+      "title": "Glatteis: Deutscher Wetterdienst warnt vor Glättegefahr im Osten und Nordosten",
+      "summary": "Im Osten und Nordosten kann Anfang der kommenden Woche Glatteis auftreten. In Teilen Deutschlands soll es schneien, während es im Westen und Südwesten milder bleibt.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/glaette-gefahr-nordosten-wetter-frost-regen-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/glaette-gefahr-nordosten-wetter-frost-regen-gxe",
+      "published": "Sun, 13 Dec 2026 12:27:34 -0000",
+      "published_display": "13.12.2026 · 12:27 Uhr"
+    },
+    {
+      "title": "Katholische Kirche: Papst Leo XIV. kündigt sieben neue Kardinäle an",
+      "summary": "Papst Leo hat die Ernennung von sieben neuen Kardinälen aus Afrika, Europa und den USA mitgeteilt. Die Kandidaten sollen am 22. Februar ernannt werden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/papst-leo-xiv-kardinaele-ernennung-vatikan-filippo-iannone-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/papst-leo-xiv-kardinaele-ernennung-vatikan-filippo-iannone-gxe",
+      "published": "Sun, 13 Dec 2026 12:21:05 -0000",
+      "published_display": "13.12.2026 · 12:21 Uhr"
+    },
+    {
+      "title": "Savannah: Die Geister, die sie rufen",
+      "summary": "Savannah, Georgia, ist die Spukhauptstadt der USA und lockt Millionen Touristen an. Der wahre Horror der Vergangenheit wird dabei oft ignoriert.",
+      "image": "https://img.zeit.de/2026/54/die-geister-die-sie-rufen-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/54/savannah-geister-ghost-tours-sklaverei-tourismus",
+      "published": "Sun, 13 Dec 2026 12:04:12 -0000",
+      "published_display": "13.12.2026 · 12:04 Uhr"
+    },
+    {
+      "title": "Angekündigter Stellenabbau: Siegmund will Unternehmer Müller von Werksschließung abbringen",
+      "summary": "Sachsen-Anhalts Ministerpräsident Ulrich Siegmund will sich mit Theo Müller treffen. Der AfD-Politiker will den Unternehmer überzeugen, das Homann-Saucenwerk zu erhalten.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/homann-saucenwerk-rogatz-schliessung-theo-mueller-ulrich-siegmund-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/homann-saucenwerk-rogatz-schliessung-theo-mueller-ulrich-siegmund-gxe",
+      "published": "Sun, 13 Dec 2026 11:31:28 -0000",
+      "published_display": "13.12.2026 · 11:31 Uhr"
+    },
+    {
+      "title": "Mecklenburg-Vorpommern: Mehrere Verletzte und zwei Tote bei Unfall mit Flixbus auf A24",
+      "summary": "Südlich von Schwerin ist ein Flixbus laut Polizei umgekippt. Es gibt zwei Tote und mehrere Schwer- und Leichtverletzte. Die A24 ist in beide Richtungen gesperrt.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/flixbus-unfall-a24-mecklenburg-vorpommern-hagenow-gxe-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/flixbus-unfall-a24-mecklenburg-vorpommern-hagenow-gxe",
+      "published": "Sun, 13 Dec 2026 11:16:04 -0000",
+      "published_display": "13.12.2026 · 11:16 Uhr"
+    },
+    {
+      "title": "Explosion in Rüstungsfabrik: Was über die Explosionen in Serbien bekannt ist",
+      "summary": "Explosionen haben eine Rüstungsfabrik nahe Belgrad erschüttert. Die Gegend gleicht einem Trümmerfeld, es gibt Tote und fast 1. 800 Verletzte.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-baric-belgrad-gxe-bild-9/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-baric-belgrad-gxe",
+      "published": "Sun, 13 Dec 2026 10:46:28 -0000",
+      "published_display": "13.12.2026 · 10:46 Uhr"
+    },
+    {
+      "title": "Ministerpräsidentenkonferenz Ost: Siegmund fordert neues Format für Ministerpräsidentenkonferenz",
+      "summary": "Ulrich Siegmund will eine neue Konferenz mit Bundesländern, die seine Teilnahme akzeptieren. Er reagierte auf Kritik aus Mecklenburg-Vorpommern und Brandenburg.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-ost-ulrich-siegmund-afd-sachsen-anhalt-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-ost-ulrich-siegmund-afd-sachsen-anhalt-gxe",
+      "published": "Sun, 13 Dec 2026 10:33:52 -0000",
+      "published_display": "13.12.2026 · 10:33 Uhr"
+    },
+    {
+      "title": "Benedict Wells: Sogar Proust wacht hier kurz mal auf",
+      "summary": "Feiern Bücher Weihnachten? Benedict Wells schreibt darüber, wie Literatur lebendig wird.",
+      "image": "https://img.zeit.de/2026/50/sogar-proust-wacht-hier-kurz-mal-auf-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/50/benedict-wells-die-nacht-der-buecher-weihnachten",
+      "published": "Sun, 13 Dec 2026 10:26:37 -0000",
+      "published_display": "13.12.2026 · 10:26 Uhr"
+    },
+    {
+      "title": "G20-Gipfel in Miami: Wladimir Putin nimmt virtuell am G20-Gipfel teil",
+      "summary": "US-Präsident Trump hatte seinen russischen Amtskollegen in die USA eingeladen, nun soll Wladimir Putin zugeschaltet werden. Wolodymyr Selenskyj zeigt sich frustriert.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-sergej-lawrow-selenskyj-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-wolodymyr-selenskyj-donald-trump",
+      "published": "Sun, 13 Dec 2026 09:41:59 -0000",
+      "published_display": "13.12.2026 · 09:41 Uhr"
+    },
+    {
+      "title": "Friedensnobelpreis: Hallo, Oslo!",
+      "summary": "Das ukrainische Volk sollte den nächsten Friedensnobelpreis bekommen. Damit auch hier die Menschen verstehen, was die Ukrainer wirklich durchmachen.",
+      "image": "https://img.zeit.de/2026/54/friedensnobelpreis-ukraine-russland-krieg-vorschlag-bild/original__640x360",
+      "link": "https://www.zeit.de/2026/54/friedensnobelpreis-ukraine-russland-krieg-vorschlag",
+      "published": "Sun, 13 Dec 2026 08:03:25 -0000",
+      "published_display": "13.12.2026 · 08:03 Uhr"
+    },
+    {
+      "title": "Backen und Care-Arbeit: Backen ist Liebe! Oder unbezahlte Care-Arbeit?",
+      "summary": "Kuchen, Kekse, Plätzchen – wer hat sie gebacken? Meistens Mütter. Backen ist eine der letzten Bastionen ungleich verteilter Hausarbeit – und das völlig unhinterfragt.",
+      "image": "https://img.zeit.de/familie/2026-11/geschlechter-ungerechtigkeit-eltern-backen-schule-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/backen-mutter-care-arbeit-geschlechterungerechtigkeit",
+      "published": "Sun, 13 Dec 2026 07:58:34 -0000",
+      "published_display": "13.12.2026 · 07:58 Uhr"
+    },
+    {
+      "title": "Cyberkriminalität: Was hinter dem massiven Anstieg von Cyberangriffen steckt",
+      "summary": "Nestlé, SAP oder jüngst Ryanair: Quasi täglich werden Konzerne und Behörden weltweit gehackt. Wie groß das Problem ist und welche Rolle KI-Tools dabei spielen.",
+      "image": "https://img.zeit.de/digital/datenschutz/2026-12/cyberkriminalitaet-angriffe-hacker-ki-artex-bsi-warnung-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/cyberkriminalitaet-angriffe-hacker-ki-artex-bsi-warnung",
+      "published": "Sun, 13 Dec 2026 07:29:13 -0000",
+      "published_display": "13.12.2026 · 07:29 Uhr"
+    },
+    {
+      "title": "Cyberangriffe: Kommt jetzt die Cyberkalypse?",
+      "summary": "KI-gestützte Hackerangriffe legen Behörden und Firmen lahm, erste Bankkonten wurden geleert. Die Welle führt zu einer Strategie, die man nur von Naturkatastrophen kannte.",
+      "image": "https://img.zeit.de/2026/54/kommt-jetzt-die-cyberkalypse-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/54/cyberangriffe-ki-bka-bsi-unternehmen",
+      "published": "Sun, 13 Dec 2026 07:28:47 -0000",
+      "published_display": "13.12.2026 · 07:28 Uhr"
     },
     {
       "title": "US-Midterms: Republikaner gewinnen letzte Stichwahlen in Louisiana",
       "summary": "Die republikanische Partei hat die letzten beiden Stichwahlen der Midterm-Wahlen in den USA für sich entschieden. Sie gewann zwei Sitze im Bundesstaat Louisiana.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/stichwahlen-louisiana-us-repraesentantenhaus-gabe-firment-blake-miguez-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/stichwahlen-louisiana-us-repraesentantenhaus-gabe-firment-blake-miguez-gxe",
-      "published": "Sun, 13 Dec 2026 07:03:58 -0000",
-      "published_display": "13.12.2026 · 07:03 Uhr"
-    },
-    {
-      "title": "Junge Leute greifen zu: Der Zweireiher ist zurück - aber bleibt er auch?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/der-zweireiher-ist-zurueck-aber-bleibt-er-auch-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/der-zweireiher-ist-zurueck-aber-bleibt-er-auch",
-      "published": "Sun, 13 Dec 2026 07:00:09 -0000",
-      "published_display": "13.12.2026 · 07:00 Uhr"
-    },
-    {
-      "title": "Wetterbericht: Wetter in Bayern: Regen, Schnee und Sturm zum dritten Advent",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/wetter-in-bayern-regen-schnee-und-sturm-zum-dritten-advent-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/wetter-in-bayern-regen-schnee-und-sturm-zum-dritten-advent",
-      "published": "Sun, 13 Dec 2026 06:27:07 -0000",
-      "published_display": "13.12.2026 · 06:27 Uhr"
-    },
-    {
-      "title": "Fußball: Müller erreicht mit Whitecaps erneut MLS-Finale",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/mueller-erreicht-mit-whitecaps-erneut-mls-finale-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/mueller-erreicht-mit-whitecaps-erneut-mls-finale",
-      "published": "Sun, 13 Dec 2026 06:22:17 -0000",
-      "published_display": "13.12.2026 · 06:22 Uhr"
-    },
-    {
-      "title": "Basketball: Orlando bangt nach Sieg in Philadelphia um verletzten Wagner",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/orlando-bangt-nach-sieg-in-philadelphia-um-verletzten-wagner-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/orlando-bangt-nach-sieg-in-philadelphia-um-verletzten-wagner",
-      "published": "Sun, 13 Dec 2026 06:18:31 -0000",
-      "published_display": "13.12.2026 · 06:18 Uhr"
-    },
-    {
-      "title": "Wetterbericht: Glatteis-Gefahr: Wo es im Südwesten rutschig werden könnte",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/glatteis-gefahr-wo-es-im-suedwesten-rutschig-werden-koennte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/glatteis-gefahr-wo-es-im-suedwesten-rutschig-werden-koennte",
-      "published": "Sun, 13 Dec 2026 06:15:20 -0000",
-      "published_display": "13.12.2026 · 06:15 Uhr"
-    },
-    {
-      "title": "Kreis Gütersloh: Auto prallt gegen Baum - Fahrer stirbt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/auto-prallt-gegen-baum-fahrer-stirbt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/auto-prallt-gegen-baum-fahrer-stirbt",
-      "published": "Sun, 13 Dec 2026 06:15:17 -0000",
-      "published_display": "13.12.2026 · 06:15 Uhr"
+      "published": "Sun, 13 Dec 2026 07:19:06 -0000",
+      "published_display": "13.12.2026 · 07:19 Uhr"
     },
     {
       "title": "Bahnverkehr: Deutsche Bahn und Flixtrain weiten Angebot mit Fahrplanwechsel aus",
@@ -75,52 +211,12 @@
       "published_display": "13.12.2026 · 06:07 Uhr"
     },
     {
-      "title": "Regierungsbildung: Berliner SPD vor Zerreißprobe: Was wird aus Rot-Grün-Rot?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/13/berliner-spd-vor-zerreissprobe-was-wird-aus-rot-gruen-rot-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/13/berliner-spd-vor-zerreissprobe-was-wird-aus-rot-gruen-rot",
-      "published": "Sun, 13 Dec 2026 06:00:06 -0000",
-      "published_display": "13.12.2026 · 06:00 Uhr"
-    },
-    {
       "title": "Sophie-Marie Schulz: Warum eine Journalistin Regierungssprecherin der AfD wird",
       "summary": "Sophie-Marie Schulz wird Regierungssprecherin in Sachsen-Anhalt. Was ist über sie bekannt? Und: Was bleibt von António Guterres’ zehn Jahren an der UN-Spitze?",
       "image": "https://img.zeit.de/politik/2026-12/sophie-marie-schulz-sachsen-anhalt/original__640x360",
       "link": "https://www.zeit.de/politik/2026-12/sophie-marie-schulz-sachsen-anhalt-regierungssprecherin-nachrichtenpodcast",
       "published": "Sun, 13 Dec 2026 05:14:12 -0000",
       "published_display": "13.12.2026 · 05:14 Uhr"
-    },
-    {
-      "title": "Ingenieur: »Die AfD-Regierung wird meiner Branche massiv schaden«",
-      "summary": "Timo, 38, ist Ingenieur in Sachsen-Anhalt und verdient netto knapp 2. 800 Euro. Er hat Angst vor Altersarmut und investiert deshalb jeden Monat 1.",
-      "image": "https://img.zeit.de/arbeit/2026-12/ingenieur-sachsen-anhalt-anlage-etf-kontoauszug-bild/original__640x360",
-      "link": "https://www.zeit.de/arbeit/2026-12/ingenieur-sachsen-anhalt-anlage-etf-kontoauszug",
-      "published": "Sun, 13 Dec 2026 05:09:12 -0000",
-      "published_display": "13.12.2026 · 05:09 Uhr"
-    },
-    {
-      "title": "Brunch: Brunch? Bitte nicht",
-      "summary": "Zu Hause frühstücken? Herrlich! Frühstücken gehen?",
-      "image": "https://img.zeit.de/zeit-magazin/2026/54/brunch-bitte-nicht-bild-1/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026/54/brunch-fruehstueck-essen-trend-ernaehrung",
-      "published": "Sun, 13 Dec 2026 05:08:47 -0000",
-      "published_display": "13.12.2026 · 05:08 Uhr"
-    },
-    {
-      "title": "Unser Personal Trainer: Das Boxen mit Ball",
-      "summary": "Mit dieser Übung kommen Sie sich vor wie ein echter Boxer – und haben ein perfektes Warm-up vor dem Krafttraining. Oder Sie steigern damit Ihre Reaktionsfähigkeit.",
-      "image": "https://img.zeit.de/sport/2026-12/boxen-mit-ball-fitnessuebung-personal-trainer-teaserfoto/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/boxen-mit-ball-fitnessuebung-personal-trainer",
-      "published": "Sun, 13 Dec 2026 05:08:06 -0000",
-      "published_display": "13.12.2026 · 05:08 Uhr"
-    },
-    {
-      "title": "Koalition: Die politische Macht verlagert sich nach München und Schwerin",
-      "summary": "Lars Klingbeil zieht sich als Parteichef zurück, Friedrich Merz verliert in der Union an Rückhalt. Die Statik der Koalition ändert sich rasant.",
-      "image": "https://img.zeit.de/politik/2026-12/spd-spitze-parteivorsitz/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-spitze-parteivorsitz-manuela-schwesig-lars-klingbeil",
-      "published": "Sun, 13 Dec 2026 05:04:35 -0000",
-      "published_display": "13.12.2026 · 05:04 Uhr"
     },
     {
       "title": "Linkspartei: Linke fordert in Anti-AfD-Plan »antifaschistische Wirtschaftspolitik«",
@@ -139,76 +235,12 @@
       "published_display": "13.12.2026 · 03:54 Uhr"
     },
     {
-      "title": "G20-Gipfel in Miami: Wladimir Putin nimmt laut Donald Trump virtuell am G20-Gipfel teil",
-      "summary": "US-Präsident Trump hatte seinen russischen Amtskollegen in die USA eingeladen, nun soll Wladimir Putin zugeschaltet werden. Wolodymyr Selenskyj zeigt sich frustriert.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-sergej-lawrow-selenskyj-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-wolodymyr-selenskyj-donald-trump",
-      "published": "Sun, 13 Dec 2026 03:02:01 -0000",
-      "published_display": "13.12.2026 · 03:02 Uhr"
-    },
-    {
       "title": "Explosionen nahe Belgrad: Serbien ruft Staatstrauer nach Explosionen in Munitionsfabrik aus",
       "summary": "In Serbien gilt nach dem Unglück mit elf Toten und 1. 800 Verletzten eine dreitägige Staatstrauer. Die Staatsanwaltschaft für organisiertes Verbrechen ermittelt.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-explosionen-munitionsfabrik-belgrad-staatstrauer-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-explosionen-munitionsfabrik-belgrad-staatstrauer",
       "published": "Sun, 13 Dec 2026 02:28:36 -0000",
       "published_display": "13.12.2026 · 02:28 Uhr"
-    },
-    {
-      "title": "Vor G20 in Miami: JD Vance ruft »Ende des Globalismus« aus",
-      "summary": "Vor Wirtschaftsvertretern in Florida fordert der US-Vizepräsident unternehmerische Verantwortung. Der Kapitalismus müsse verteidigt und der Sozialismus abgewehrt werden.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/jd-vance-globalismus-g20-usa-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/jd-vance-globalismus-g20-usa",
-      "published": "Sun, 13 Dec 2026 01:53:51 -0000",
-      "published_display": "13.12.2026 · 01:53 Uhr"
-    },
-    {
-      "title": "Vor G20-Gipfel: Kanada und Indien schließen Freihandelsabkommen",
-      "summary": "Mark Carney und Narendra Modi einigen sich auf das bisher »umfassendste Abkommen«. Sie wollen über 95 Prozent der Zölle im bilateralen Handel abschaffen oder senken.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/freihandelsabkommen-kanada-indien-mark-carney-zoelle-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/freihandelsabkommen-kanada-indien-mark-carney-zoelle",
-      "published": "Sun, 13 Dec 2026 00:15:46 -0000",
-      "published_display": "13.12.2026 · 00:15 Uhr"
-    },
-    {
-      "title": "Israel: Ron Prosor wird neuer israelischer Botschafter in den USA",
-      "summary": "Der derzeitige Botschafter Israels in Deutschland, Ron Prosor, wird in die USA wechseln. Die Beziehungen zu dem Land seien zentral, sagt der neue Regierungschef Eisenkot.",
-      "image": "https://img.zeit.de/politik/2026-12/prosor-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/ron-prosor-israel-botschafter-usa-gadi-eisenkot",
-      "published": "Sat, 12 Dec 2026 22:13:45 -0000",
-      "published_display": "12.12.2026 · 22:13 Uhr"
-    },
-    {
-      "title": "Proteste in Tel Aviv: Tausende protestieren für und gegen neue Regierung in Israel",
-      "summary": "In Tel Aviv demonstrieren Anhänger des neuen israelischen Ministerpräsidenten Eisenkot und des Ex-Regierungschefs Netanjahu. Es gab rechte Störaktionen und Festnahmen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe",
-      "published": "Sat, 12 Dec 2026 21:36:32 -0000",
-      "published_display": "12.12.2026 · 21:36 Uhr"
-    },
-    {
-      "title": "US-Haushalt: Donald Trump bewilligt Übergangshaushalt des Kongresses",
-      "summary": "Der US-Präsident hat das im letzten Moment beschlossene Gesetz für den Übergangshaushalt unterzeichnet. Damit sind die Regierungsgeschäfte bis zum 19. März finanziert.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/us-haushalt-shutdown-donald-trump-zustimmung-kongress-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/us-haushalt-shutdown-donald-trump-zustimmung-kongress",
-      "published": "Sat, 12 Dec 2026 21:24:36 -0000",
-      "published_display": "12.12.2026 · 21:24 Uhr"
-    },
-    {
-      "title": "SPD-Vorsitz: Oberbürgermeister werben für Burkhard Jung als SPD-Co-Chef",
-      "summary": "Mehrere SPD-Kommunalpolitiker werben für Leipzigs Oberbürgermeister in einer Doppelspitze neben Manuela Schwesig. In der NRW-SPD gibt es Widerstand gegen Hubertus Heil.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-burkhard-jung-leipzig-oberbuergermeister-manuela-schwesig-foto/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-burkhard-jung-leipzig-oberbuergermeister-manuela-schwesig",
-      "published": "Sat, 12 Dec 2026 20:00:05 -0000",
-      "published_display": "12.12.2026 · 20:00 Uhr"
-    },
-    {
-      "title": "Bundesliga, 13. Spieltag – Samstag: Gladbach und Frankfurt spielen remis – Dortmund schlägt Augsburg",
-      "summary": "Der Tabellenletzte kann sich gegen Frankfurt ein Unentschieden erarbeiten. Dortmund bleibt Tabellenerster. Köln, Elversberg und Stuttgart gewinnen.",
-      "image": "https://img.zeit.de/sport/deutschland/2026-12/borussia-moenchengladbach-v-eintracht-frankfurt-bundesliga-foto/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/borussia-dortmund-fc-augsburg-1-fc-koeln-rb-leipzig-vfb-stuttgart-union-berlin-gxe",
-      "published": "Sat, 12 Dec 2026 19:33:40 -0000",
-      "published_display": "12.12.2026 · 19:33 Uhr"
     },
     {
       "title": "Große Schriftsteller: 100 Jahre Grass – 150 Jahre Hesse",
@@ -225,14 +257,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/usa-todesstrafe-militaer-hinrichtung-fort-hood-pete-hegseth",
       "published": "Sat, 12 Dec 2026 18:58:09 -0000",
       "published_display": "12.12.2026 · 18:58 Uhr"
-    },
-    {
-      "title": "Explosion in Rüstungsfabrik: Was über die Explosionen in Serbien bekannt ist",
-      "summary": "Explosionen haben eine Rüstungsfabrik nahe Belgrad erschüttert. Die Gegend gleicht einem Trümmerfeld, es gibt Tote und fast 1. 800 Verletzte.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-01-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-baric-belgrad-gxe",
-      "published": "Sat, 12 Dec 2026 18:36:51 -0000",
-      "published_display": "12.12.2026 · 18:36 Uhr"
     },
     {
       "title": "Fusion in Hollywood: Ist Hollywood am Ende?",
@@ -387,22 +411,6 @@
       "published_display": "12.12.2026 · 08:44 Uhr"
     },
     {
-      "title": "Schüsse in Milwaukee: Angreifer tötet mindestens einen Menschen vor Moschee in Milwaukee",
-      "summary": "In Milwaukee hat ein Bewaffneter vor einer Moschee mindestens einen Menschen getötet. Die Polizei spricht von einem »gezielten Angriff auf die muslimische Gemeinschaft«.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/milwaukee-schusswaffe-islamic-dawah-center-usa-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/milwaukee-schusswaffe-islamic-dawah-center-usa",
-      "published": "Fri, 11 Dec 2026 23:26:35 -0000",
-      "published_display": "11.12.2026 · 23:26 Uhr"
-    },
-    {
-      "title": "Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
-      "summary": "Die Britin Ethel Caterham ist im Alter von 117 Jahren in einem Pflegeheim in England gestorben. Sie galt als ältester lebender Mensch der Welt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/ethel-caterham-aeltester-mensch-der-welt-grossbritannien-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/ethel-caterham-aeltester-mensch-der-welt-grossbritannien",
-      "published": "Fri, 11 Dec 2026 23:10:58 -0000",
-      "published_display": "11.12.2026 · 23:10 Uhr"
-    },
-    {
       "title": "Brandmauer zur AfD: Wann es klug ist, mit Mauern die Freiheit zu schützen",
       "summary": "Wo braucht es Trennlinien? Zwischen Parteien? Gar in der Verwandtschaft?",
       "image": "https://img.zeit.de/feuilleton/2026-12/grenzen-gemeinschaft-mauern-freiheit-politik-bild/original__640x360",
@@ -435,14 +443,6 @@
       "published_display": "11.12.2026 · 15:08 Uhr"
     },
     {
-      "title": "Wort des Jahres 2026: Das ganze Leben ist eine",
-      "summary": "»Anpassungskrise« hat es zum Wort des Jahres 2026 geschafft. Der Stichwortgeber Friedrich Merz dürfte begeistert sein.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/wort-des-jahres-2026-bild-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/wort-des-jahres-2026",
-      "published": "Fri, 11 Dec 2026 14:18:07 -0000",
-      "published_display": "11.12.2026 · 14:18 Uhr"
-    },
-    {
       "title": "Pflegereform: Damit stopft die Regierung nur Löcher",
       "summary": "Diese Reform ist ein Spargesetz zulasten der Pflegebedürftigen. Und sie hilft nur ein paar Monate. Drängende Entscheidungen schiebt die Regierung vor sich her.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten-bild/original__640x360",
@@ -465,22 +465,6 @@
       "link": "https://www.zeit.de/digital/2026-12/entwicklung-kuenstliche-intelligenz-gefahr-silicon-valley-kevin-roose",
       "published": "Fri, 11 Dec 2026 13:10:16 -0000",
       "published_display": "11.12.2026 · 13:10 Uhr"
-    },
-    {
-      "title": "Badehaus in Kopenhagen: Wir schwimmen uns frei!",
-      "summary": "Selbst Planschen und Blubbern ist hier politisch: Mit einem neuen, spektakulär verrückten Schwimmbad bringt Kopenhagen die Gegenwart zum Schweben.",
-      "image": "https://img.zeit.de/2026/54/beobachtungen-vom-beckenrand-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/54/badehaus-kai-kopenhagen-eroeffnung",
-      "published": "Fri, 11 Dec 2026 12:56:42 -0000",
-      "published_display": "11.12.2026 · 12:56 Uhr"
-    },
-    {
-      "title": "»Der Marktplatz in Berchtesgaden«: Bund gibt Raubkunst aus NS-Zeit an Erben zurück",
-      "summary": "1940 wurde das Kunstwerk »Der Marktplatz in Berchtesgaden« unrechtmäßig veräußert. Die Erben der Eigentümer bekommen die Zeichnung aus dem Bundeskunstbestand zurück.",
-      "image": "https://img.zeit.de/feuilleton/kunst/2026-12/adolph-menzel-zeichnung-restitution-ns-raubkunst-adele-paechter-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/kunst/2026-12/adolph-menzel-zeichnung-restitution-ns-raubkunst-adele-paechter-gxe",
-      "published": "Fri, 11 Dec 2026 11:12:31 -0000",
-      "published_display": "11.12.2026 · 11:12 Uhr"
     },
     {
       "title": "Deindustrialisierung in Deutschland: Jede vierte deutsche Region verliert Industrie",
@@ -641,14 +625,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/vorzeitige-wechseljahre-menopause-diagnose-praemature-ovarialinsuffizienz",
       "published": "Mon, 07 Dec 2026 19:24:51 -0000",
       "published_display": "07.12.2026 · 19:24 Uhr"
-    },
-    {
-      "title": "Meta Muse: Urlaub buchen und Klamotten shoppen? Macht jetzt mein KI-Agent",
-      "summary": "Metas KI-Agent Muse startet in Deutschland. In den USA ist er ein Erfolg. Und beim ersten Test ist selbst unser eigentlich KI-skeptischer Autor angetan.",
-      "image": "https://img.zeit.de/digital/ausland/2026-12/meta-muse-ki-agent-deutschland-usa-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/internet/2026-12/meta-muse-ki-agent-deutschland-usa",
-      "published": "Mon, 07 Dec 2026 14:49:12 -0000",
-      "published_display": "07.12.2026 · 14:49 Uhr"
     }
   ]
 }
