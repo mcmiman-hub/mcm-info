@@ -4,10 +4,19 @@ import re
 import html as htmlmod
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-FEED = "https://newsfeed.zeit.de/news/index"
+FEEDS = [
+    "https://newsfeed.zeit.de/index",
+    "https://newsfeed.zeit.de/all",
+    "https://newsfeed.zeit.de/gesundheit/index",
+    "https://newsfeed.zeit.de/digital/index",
+    "https://newsfeed.zeit.de/feuilleton/index",
+    "https://newsfeed.zeit.de/gesellschaft/index",
+    "https://newsfeed.zeit.de/wirtschaft/index",
+]
 
 
 def clean_html(value):
@@ -18,66 +27,28 @@ def clean_html(value):
     return re.sub(r"\s+", " ", value).strip()
 
 
-from pathlib import Path
-from zoneinfo import ZoneInfo
-from collections import Counter
-
-
-def sentences(text):
-    text = clean_html(text)
-    text = re.sub(r'\b(?:Dr|Prof|Nr|bzw|ca|Mio|Mrd|inkl|ggf|z|B|u|a)\.|\b\d+\.(?=\s+[A-ZÄÖÜ])',
-                  lambda m: m[0].replace('.', '∎'), text)
-    for part in re.split(r'(?<=[.!?])\s+(?=[„»"A-ZÄÖÜ0-9])', text):
-        part = part.replace('∎', '.').strip()
-        if 24 <= len(part) <= 235 and part.endswith(('.', '?', '!')):
-            if not re.search(r'Newsletter|ZEIT ONLINE|Cookies|Abonnieren|Datenschutz|Hier lesen|Anzeige schalten|JavaScript', part, re.I):
-                yield part
-
-
-def keywords(text):
-    return set(re.findall(r'\b[a-zäöüß]{5,}\b', text.lower())) - {
-        'einer', 'einen', 'einem', 'werden', 'wurde', 'wurden', 'nicht', 'haben', 'diese', 'seine', 'durch'}
-
-
-def summarize(title, lead, paragraphs):
-    candidates = []
-    for block in [lead] + paragraphs:
-        for sentence in sentences(block):
-            tokens = keywords(sentence)
-            if not tokens or sentence.rstrip('.!?') == title.rstrip('.!?'):
-                continue
-            if any(len(tokens & other) / len(tokens | other) > .65 for _, other in candidates):
-                continue
-            candidates.append((sentence, tokens))
-    if len(candidates) < 2:
-        return ''
-    counts = Counter(w for _, tokens in candidates for w in tokens)
-    topic = keywords(title)
-
-    def score(i):
-        tokens = candidates[i][1]
-        relevance = sum(min(counts[w], 4) for w in tokens) / len(tokens)
-        return relevance + len(tokens & topic) + 3 / (i + 1)
-
-    # Keep the lead and select complementary facts in reading order.
-    selected = [0]
-    for i in sorted(range(1, len(candidates)), key=score, reverse=True):
-        trial = sorted(selected + [i])
-        result = ' '.join(candidates[j][0] for j in trial)
-        if len(result) <= 340 or (len(selected) == 1 and len(result) <= 435):
-            selected = trial
-        if len(selected) == 3:
+def short_summary(value):
+    """Keep at most three complete sentences and fit the iPad news card."""
+    text = clean_html(value)
+    if not text:
+        return ""
+    sentences = re.findall(r"[^.!?]+[.!?]+|[^.!?]+$", text)
+    chosen = []
+    length = 0
+    for sentence in sentences:
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        if len(chosen) >= 2 and length + len(sentence) > 430:
             break
-    return ' '.join(candidates[i][0] for i in selected) if len(selected) >= 2 else ''
-
-
-def public_paragraphs(page):
-    page = re.sub(r'<(script|style|aside|nav|footer|figure|form)\b[^>]*>.*?</\1>', ' ', page, flags=re.I | re.S)
-    article = re.search(r'<article\b[^>]*>(.*?)</article>', page, re.I | re.S)
-    blocks = re.findall(r'<p\b([^>]*)>(.*?)</p>', article[1] if article else page, re.I | re.S)
-    return [clean_html(body) for attrs, body in blocks
-            if (article or re.search('article__item|article-body|article__paragraph|article__text', attrs))
-            and not re.search('caption|credit|copyright|promo|adslot|comment|teaser|author', attrs, re.I)][:10]
+        chosen.append(sentence)
+        length += len(sentence) + 1
+        if len(chosen) == 3:
+            break
+    result = " ".join(chosen)
+    if len(result) > 460:
+        result = result[:457].rsplit(" ", 1)[0] + "…"
+    return result
 
 
 def meta_attributes(tag):
@@ -89,10 +60,10 @@ def meta_attributes(tag):
     }
 
 
-def page_metadata(url, title, lead):
+def page_metadata(url):
     """Read image and description from ZEIT's public article metadata."""
-    if not re.match(r"^https://(?:www\.)?zeit\.de/", url):
-        return "", summarize(title, lead, [])
+    if not url or not url.startswith("http"):
+        return "", ""
     try:
         request = urllib.request.Request(
             url, headers={"User-Agent": "Mozilla/5.0 MCM-Info/2.2"}
@@ -100,7 +71,7 @@ def page_metadata(url, title, lead):
         with urllib.request.urlopen(request, timeout=12) as response:
             page = response.read(900000).decode("utf-8", "ignore")
     except Exception:
-        return "", summarize(title, lead, [])
+        return "", ""
 
     image = ""
     descriptions = []
@@ -117,7 +88,7 @@ def page_metadata(url, title, lead):
                 descriptions.append(cleaned)
 
     description = max(descriptions, key=len, default="")
-    return image, summarize(title, lead or description, [description] + public_paragraphs(page))
+    return image, short_summary(description)
 
 
 def first_image(item):
@@ -138,68 +109,77 @@ def first_image(item):
     return ""
 
 
-request = urllib.request.Request(
-    FEED, headers={"User-Agent": "Mozilla/5.0 MCM-Info/2.2"}
-)
-with urllib.request.urlopen(request, timeout=30) as response:
-    root = ET.fromstring(response.read())
+def read_feed(feed):
+    request = urllib.request.Request(
+        feed, headers={"User-Agent": "Mozilla/5.0 MCM-Info/2.3"}
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        root = ET.fromstring(response.read())
+    return root.findall(".//item")[:60]
 
-try:
-    previous = json.loads(Path("news.json").read_text(encoding="utf-8"))["items"]
-except (OSError, ValueError, KeyError):
-    previous = []
+
+feed_items = []
+feed_errors = []
+with ThreadPoolExecutor(max_workers=len(FEEDS)) as executor:
+    futures = {executor.submit(read_feed, feed): feed for feed in FEEDS}
+    for future in as_completed(futures):
+        feed = futures[future]
+        try:
+            feed_items.extend(future.result())
+        except Exception as error:
+            feed_errors.append(f"{feed}: {error}")
+
 items = []
-for item in root.findall(".//item")[:20]:
+known_links = set()
+for item in feed_items:
     title = clean_html(item.findtext("title"))
     link = (item.findtext("link") or "").strip()
     published = (item.findtext("pubDate") or "").strip()
-    lead = clean_html(item.findtext("description"))
+    summary = short_summary(item.findtext("description"))
     image = first_image(item)
-    summary = summarize(title, lead, [])
-    if not image or not summary:
-        page_image, summary = page_metadata(link, title, lead)
-        image = image or page_image
-    if not summary or not image:
+
+    if not title or not link or link in known_links:
         continue
+    known_links.add(link)
+
+    # Most ZEIT RSS entries contain only a title. The public page metadata usually
+    # supplies the short editorial description used by search and social cards.
+    if not image or len(summary) < 100:
+        page_image, page_summary = page_metadata(link)
+        image = image or page_image
+        if len(page_summary) > len(summary):
+            summary = page_summary
 
     display = ""
     if published:
         try:
             date = parsedate_to_datetime(published)
-            display = date.astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y · %H:%M Uhr")
+            display = date.astimezone().strftime("%d.%m.%Y · %H:%M Uhr")
         except Exception:
             display = published
 
-    if title:
-        items.append(
-            {
-                "title": title,
-                "summary": summary,
-                "image": image,
-                "link": link,
-                "published": published,
-                "published_display": display,
-            }
-        )
+    items.append(
+        {
+            "title": title,
+            "summary": summary,
+            "image": image,
+            "link": link,
+            "published": published,
+            "published_display": display,
+        }
+    )
 
-# A short feed can reuse recent, complete cards during a temporary outage.
-now = datetime.now(timezone.utc)
-links = {row["link"] for row in items}
-for row in previous:
-    if len(items) >= 20 or row.get("link") in links or not row.get("image"):
-        continue
+if not items:
+    raise RuntimeError("ZEIT RSS returned no news items")
+
+def published_time(item):
     try:
-        age = (now - parsedate_to_datetime(row["published"])).total_seconds()
-    except (TypeError, ValueError, KeyError, OverflowError):
-        continue
-    if 0 <= age < 86400 and len(list(sentences(row.get("summary")))) >= 2:
-        items.append(row)
-        links.add(row["link"])
+        return parsedate_to_datetime(item["published"]).timestamp()
+    except Exception:
+        return 0
 
-if not any(re.match(r"https://", row["image"]) and not re.search(
-        r"politik|bundestag|bundesrat|regierung|minister|kanzler|partei|wahlen?|krieg|konflikt|trump|merz|ukraine|russland|israel|gaza|\b(afd|spd|cdu|csu|fdp|koalition)\b",
-        " ".join([row["title"], row["summary"], row["link"]]), re.I) for row in items):
-    raise RuntimeError("No displayable summaries. Previous news.json retained.")
+
+items.sort(key=published_time, reverse=True)
 
 data = {
     "source": "ZEIT ONLINE",
@@ -217,5 +197,7 @@ print(
     sum(1 for item in items if item["image"]),
     "with images;",
     sum(1 for item in items if item["summary"]),
-    "with summaries",
+    "with summaries;",
+    len(feed_errors),
+    "feed errors",
 )
