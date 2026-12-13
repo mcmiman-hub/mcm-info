@@ -1,54 +1,654 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-12T08:47:38.863561+00:00",
+  "updated": "2026-12-13T07:22:29.504984+00:00",
   "items": [
+    {
+      "title": "Fußball: Magdeburg bleibt Mannschaft der Stunde in Liga zwei",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/magdeburg-bleibt-mannschaft-der-stunde-in-liga-zwei-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/magdeburg-bleibt-mannschaft-der-stunde-in-liga-zwei",
+      "published": "Sun, 13 Dec 2026 07:11:38 -0000",
+      "published_display": "13.12.2026 · 07:11 Uhr"
+    },
+    {
+      "title": "US-Midterms: Republikaner gewinnen letzte Stichwahlen in Louisiana",
+      "summary": "Die republikanische Partei hat die letzten beiden Stichwahlen der Midterm-Wahlen in den USA für sich entschieden. Sie gewann zwei Sitze im Bundesstaat Louisiana.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/stichwahlen-louisiana-us-repraesentantenhaus-gabe-firment-blake-miguez-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/stichwahlen-louisiana-us-repraesentantenhaus-gabe-firment-blake-miguez-gxe",
+      "published": "Sun, 13 Dec 2026 07:03:58 -0000",
+      "published_display": "13.12.2026 · 07:03 Uhr"
+    },
+    {
+      "title": "Junge Leute greifen zu: Der Zweireiher ist zurück - aber bleibt er auch?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/der-zweireiher-ist-zurueck-aber-bleibt-er-auch-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/der-zweireiher-ist-zurueck-aber-bleibt-er-auch",
+      "published": "Sun, 13 Dec 2026 07:00:09 -0000",
+      "published_display": "13.12.2026 · 07:00 Uhr"
+    },
+    {
+      "title": "Wetterbericht: Wetter in Bayern: Regen, Schnee und Sturm zum dritten Advent",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/wetter-in-bayern-regen-schnee-und-sturm-zum-dritten-advent-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/wetter-in-bayern-regen-schnee-und-sturm-zum-dritten-advent",
+      "published": "Sun, 13 Dec 2026 06:27:07 -0000",
+      "published_display": "13.12.2026 · 06:27 Uhr"
+    },
+    {
+      "title": "Fußball: Müller erreicht mit Whitecaps erneut MLS-Finale",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/mueller-erreicht-mit-whitecaps-erneut-mls-finale-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/mueller-erreicht-mit-whitecaps-erneut-mls-finale",
+      "published": "Sun, 13 Dec 2026 06:22:17 -0000",
+      "published_display": "13.12.2026 · 06:22 Uhr"
+    },
+    {
+      "title": "Basketball: Orlando bangt nach Sieg in Philadelphia um verletzten Wagner",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/orlando-bangt-nach-sieg-in-philadelphia-um-verletzten-wagner-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/orlando-bangt-nach-sieg-in-philadelphia-um-verletzten-wagner",
+      "published": "Sun, 13 Dec 2026 06:18:31 -0000",
+      "published_display": "13.12.2026 · 06:18 Uhr"
+    },
+    {
+      "title": "Wetterbericht: Glatteis-Gefahr: Wo es im Südwesten rutschig werden könnte",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/glatteis-gefahr-wo-es-im-suedwesten-rutschig-werden-koennte-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/glatteis-gefahr-wo-es-im-suedwesten-rutschig-werden-koennte",
+      "published": "Sun, 13 Dec 2026 06:15:20 -0000",
+      "published_display": "13.12.2026 · 06:15 Uhr"
+    },
+    {
+      "title": "Kreis Gütersloh: Auto prallt gegen Baum - Fahrer stirbt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/auto-prallt-gegen-baum-fahrer-stirbt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/auto-prallt-gegen-baum-fahrer-stirbt",
+      "published": "Sun, 13 Dec 2026 06:15:17 -0000",
+      "published_display": "13.12.2026 · 06:15 Uhr"
+    },
+    {
+      "title": "Bahnverkehr: Deutsche Bahn und Flixtrain weiten Angebot mit Fahrplanwechsel aus",
+      "summary": "In ihrem neuen Fahrplan bietet die Bahn weitere Sprinter sowie mehr Züge ins Ausland an. Brandenburgs Verkehrsminister kritisiert fehlende Ausweichpläne für Baustellen.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/fahrplanwechsel-deutsche-bahn-fernverkehr-ticketpreise-bauarbeiten-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/fahrplanwechsel-deutsche-bahn-fernverkehr-ticketpreise-bauarbeiten",
+      "published": "Sun, 13 Dec 2026 06:07:22 -0000",
+      "published_display": "13.12.2026 · 06:07 Uhr"
+    },
+    {
+      "title": "Regierungsbildung: Berliner SPD vor Zerreißprobe: Was wird aus Rot-Grün-Rot?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/13/berliner-spd-vor-zerreissprobe-was-wird-aus-rot-gruen-rot-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/13/berliner-spd-vor-zerreissprobe-was-wird-aus-rot-gruen-rot",
+      "published": "Sun, 13 Dec 2026 06:00:06 -0000",
+      "published_display": "13.12.2026 · 06:00 Uhr"
+    },
+    {
+      "title": "Sophie-Marie Schulz: Warum eine Journalistin Regierungssprecherin der AfD wird",
+      "summary": "Sophie-Marie Schulz wird Regierungssprecherin in Sachsen-Anhalt. Was ist über sie bekannt? Und: Was bleibt von António Guterres’ zehn Jahren an der UN-Spitze?",
+      "image": "https://img.zeit.de/politik/2026-12/sophie-marie-schulz-sachsen-anhalt/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/sophie-marie-schulz-sachsen-anhalt-regierungssprecherin-nachrichtenpodcast",
+      "published": "Sun, 13 Dec 2026 05:14:12 -0000",
+      "published_display": "13.12.2026 · 05:14 Uhr"
+    },
+    {
+      "title": "Ingenieur: »Die AfD-Regierung wird meiner Branche massiv schaden«",
+      "summary": "Timo, 38, ist Ingenieur in Sachsen-Anhalt und verdient netto knapp 2. 800 Euro. Er hat Angst vor Altersarmut und investiert deshalb jeden Monat 1.",
+      "image": "https://img.zeit.de/arbeit/2026-12/ingenieur-sachsen-anhalt-anlage-etf-kontoauszug-bild/original__640x360",
+      "link": "https://www.zeit.de/arbeit/2026-12/ingenieur-sachsen-anhalt-anlage-etf-kontoauszug",
+      "published": "Sun, 13 Dec 2026 05:09:12 -0000",
+      "published_display": "13.12.2026 · 05:09 Uhr"
+    },
+    {
+      "title": "Brunch: Brunch? Bitte nicht",
+      "summary": "Zu Hause frühstücken? Herrlich! Frühstücken gehen?",
+      "image": "https://img.zeit.de/zeit-magazin/2026/54/brunch-bitte-nicht-bild-1/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026/54/brunch-fruehstueck-essen-trend-ernaehrung",
+      "published": "Sun, 13 Dec 2026 05:08:47 -0000",
+      "published_display": "13.12.2026 · 05:08 Uhr"
+    },
+    {
+      "title": "Unser Personal Trainer: Das Boxen mit Ball",
+      "summary": "Mit dieser Übung kommen Sie sich vor wie ein echter Boxer – und haben ein perfektes Warm-up vor dem Krafttraining. Oder Sie steigern damit Ihre Reaktionsfähigkeit.",
+      "image": "https://img.zeit.de/sport/2026-12/boxen-mit-ball-fitnessuebung-personal-trainer-teaserfoto/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/boxen-mit-ball-fitnessuebung-personal-trainer",
+      "published": "Sun, 13 Dec 2026 05:08:06 -0000",
+      "published_display": "13.12.2026 · 05:08 Uhr"
+    },
+    {
+      "title": "Koalition: Die politische Macht verlagert sich nach München und Schwerin",
+      "summary": "Lars Klingbeil zieht sich als Parteichef zurück, Friedrich Merz verliert in der Union an Rückhalt. Die Statik der Koalition ändert sich rasant.",
+      "image": "https://img.zeit.de/politik/2026-12/spd-spitze-parteivorsitz/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-spitze-parteivorsitz-manuela-schwesig-lars-klingbeil",
+      "published": "Sun, 13 Dec 2026 05:04:35 -0000",
+      "published_display": "13.12.2026 · 05:04 Uhr"
+    },
+    {
+      "title": "Linkspartei: Linke fordert in Anti-AfD-Plan »antifaschistische Wirtschaftspolitik«",
+      "summary": "Nach dem Erfolg der AfD in Sachsen-Anhalt fordert die Linke ein Umdenken im Umgang mit der Partei – und mit der CDU. Man müsse die Menschen von Solidarität überzeugen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-landesregierung-linke-antifaschistische-wirtschaftspolitik-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-landesregierung-linke-antifaschistische-wirtschaftspolitik",
+      "published": "Sun, 13 Dec 2026 05:00:18 -0000",
+      "published_display": "13.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Biowaffen: UN machen Weg für Kontrollen von Biowaffen frei",
+      "summary": "Eine Gruppe der Vereinten Nationen soll rechtsverbindliche Kontrollen zum Biowaffenverbot erarbeiten. Bisher hatten sich vor allem die USA einer Überprüfung widersetzt.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/biowaffenuebereinkommen-kontrollmechanismus-uno-genf-usa-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/biowaffenuebereinkommen-kontrollmechanismus-uno-genf-usa",
+      "published": "Sun, 13 Dec 2026 03:54:17 -0000",
+      "published_display": "13.12.2026 · 03:54 Uhr"
+    },
+    {
+      "title": "G20-Gipfel in Miami: Wladimir Putin nimmt laut Donald Trump virtuell am G20-Gipfel teil",
+      "summary": "US-Präsident Trump hatte seinen russischen Amtskollegen in die USA eingeladen, nun soll Wladimir Putin zugeschaltet werden. Wolodymyr Selenskyj zeigt sich frustriert.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-sergej-lawrow-selenskyj-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-wolodymyr-selenskyj-donald-trump",
+      "published": "Sun, 13 Dec 2026 03:02:01 -0000",
+      "published_display": "13.12.2026 · 03:02 Uhr"
+    },
+    {
+      "title": "Explosionen nahe Belgrad: Serbien ruft Staatstrauer nach Explosionen in Munitionsfabrik aus",
+      "summary": "In Serbien gilt nach dem Unglück mit elf Toten und 1. 800 Verletzten eine dreitägige Staatstrauer. Die Staatsanwaltschaft für organisiertes Verbrechen ermittelt.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-explosionen-munitionsfabrik-belgrad-staatstrauer-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-explosionen-munitionsfabrik-belgrad-staatstrauer",
+      "published": "Sun, 13 Dec 2026 02:28:36 -0000",
+      "published_display": "13.12.2026 · 02:28 Uhr"
+    },
+    {
+      "title": "Vor G20 in Miami: JD Vance ruft »Ende des Globalismus« aus",
+      "summary": "Vor Wirtschaftsvertretern in Florida fordert der US-Vizepräsident unternehmerische Verantwortung. Der Kapitalismus müsse verteidigt und der Sozialismus abgewehrt werden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/jd-vance-globalismus-g20-usa-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/jd-vance-globalismus-g20-usa",
+      "published": "Sun, 13 Dec 2026 01:53:51 -0000",
+      "published_display": "13.12.2026 · 01:53 Uhr"
+    },
+    {
+      "title": "Vor G20-Gipfel: Kanada und Indien schließen Freihandelsabkommen",
+      "summary": "Mark Carney und Narendra Modi einigen sich auf das bisher »umfassendste Abkommen«. Sie wollen über 95 Prozent der Zölle im bilateralen Handel abschaffen oder senken.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/freihandelsabkommen-kanada-indien-mark-carney-zoelle-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/freihandelsabkommen-kanada-indien-mark-carney-zoelle",
+      "published": "Sun, 13 Dec 2026 00:15:46 -0000",
+      "published_display": "13.12.2026 · 00:15 Uhr"
+    },
+    {
+      "title": "Israel: Ron Prosor wird neuer israelischer Botschafter in den USA",
+      "summary": "Der derzeitige Botschafter Israels in Deutschland, Ron Prosor, wird in die USA wechseln. Die Beziehungen zu dem Land seien zentral, sagt der neue Regierungschef Eisenkot.",
+      "image": "https://img.zeit.de/politik/2026-12/prosor-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/ron-prosor-israel-botschafter-usa-gadi-eisenkot",
+      "published": "Sat, 12 Dec 2026 22:13:45 -0000",
+      "published_display": "12.12.2026 · 22:13 Uhr"
+    },
+    {
+      "title": "Proteste in Tel Aviv: Tausende protestieren für und gegen neue Regierung in Israel",
+      "summary": "In Tel Aviv demonstrieren Anhänger des neuen israelischen Ministerpräsidenten Eisenkot und des Ex-Regierungschefs Netanjahu. Es gab rechte Störaktionen und Festnahmen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe",
+      "published": "Sat, 12 Dec 2026 21:36:32 -0000",
+      "published_display": "12.12.2026 · 21:36 Uhr"
+    },
+    {
+      "title": "US-Haushalt: Donald Trump bewilligt Übergangshaushalt des Kongresses",
+      "summary": "Der US-Präsident hat das im letzten Moment beschlossene Gesetz für den Übergangshaushalt unterzeichnet. Damit sind die Regierungsgeschäfte bis zum 19. März finanziert.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-haushalt-shutdown-donald-trump-zustimmung-kongress-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-haushalt-shutdown-donald-trump-zustimmung-kongress",
+      "published": "Sat, 12 Dec 2026 21:24:36 -0000",
+      "published_display": "12.12.2026 · 21:24 Uhr"
+    },
+    {
+      "title": "SPD-Vorsitz: Oberbürgermeister werben für Burkhard Jung als SPD-Co-Chef",
+      "summary": "Mehrere SPD-Kommunalpolitiker werben für Leipzigs Oberbürgermeister in einer Doppelspitze neben Manuela Schwesig. In der NRW-SPD gibt es Widerstand gegen Hubertus Heil.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-burkhard-jung-leipzig-oberbuergermeister-manuela-schwesig-foto/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-burkhard-jung-leipzig-oberbuergermeister-manuela-schwesig",
+      "published": "Sat, 12 Dec 2026 20:00:05 -0000",
+      "published_display": "12.12.2026 · 20:00 Uhr"
+    },
+    {
+      "title": "Bundesliga, 13. Spieltag – Samstag: Gladbach und Frankfurt spielen remis – Dortmund schlägt Augsburg",
+      "summary": "Der Tabellenletzte kann sich gegen Frankfurt ein Unentschieden erarbeiten. Dortmund bleibt Tabellenerster. Köln, Elversberg und Stuttgart gewinnen.",
+      "image": "https://img.zeit.de/sport/deutschland/2026-12/borussia-moenchengladbach-v-eintracht-frankfurt-bundesliga-foto/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/borussia-dortmund-fc-augsburg-1-fc-koeln-rb-leipzig-vfb-stuttgart-union-berlin-gxe",
+      "published": "Sat, 12 Dec 2026 19:33:40 -0000",
+      "published_display": "12.12.2026 · 19:33 Uhr"
+    },
+    {
+      "title": "Große Schriftsteller: 100 Jahre Grass – 150 Jahre Hesse",
+      "summary": "Drei große runde Geburtstage stehen 2027 an: Günter Grass und Martin Walser wären 100 Jahre alt geworden, Hermann Hesse 150. Was haben Sie uns heute zu sagen?",
+      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/grosse-schriftsteller-literatur-werke-buecherpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/grosse-schriftsteller-literatur-werke-buecherpodcast",
+      "published": "Sat, 12 Dec 2026 19:05:31 -0000",
+      "published_display": "12.12.2026 · 19:05 Uhr"
+    },
+    {
+      "title": "US-Todesstrafe: Ihr Gott soll ein Henker sein",
+      "summary": "In den USA wurde jüngst die erste Militärhinrichtung seit 65 Jahren vollzogen. Für christliche Nationalisten wie Pete Hegseth ist die Todesstrafe der Kern ihres Denkens.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/usa-todesstrafe-militaer-hinrichtung-fort-hood-pete-hegseth-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/usa-todesstrafe-militaer-hinrichtung-fort-hood-pete-hegseth",
+      "published": "Sat, 12 Dec 2026 18:58:09 -0000",
+      "published_display": "12.12.2026 · 18:58 Uhr"
+    },
+    {
+      "title": "Explosion in Rüstungsfabrik: Was über die Explosionen in Serbien bekannt ist",
+      "summary": "Explosionen haben eine Rüstungsfabrik nahe Belgrad erschüttert. Die Gegend gleicht einem Trümmerfeld, es gibt Tote und fast 1. 800 Verletzte.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-01-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-baric-belgrad-gxe",
+      "published": "Sat, 12 Dec 2026 18:36:51 -0000",
+      "published_display": "12.12.2026 · 18:36 Uhr"
+    },
+    {
+      "title": "Fusion in Hollywood: Ist Hollywood am Ende?",
+      "summary": "Der Silicon-Valley-Familie Ellison gehören mit Paramount und Warner nun gleich zwei altehrwürdige Filmstudios. Das hat gewaltige Konsequenzen für die Zukunft des Kinos.",
+      "image": "https://img.zeit.de/2026/54/ist-hollywood-am-ende-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/54/paramount-warner-bros-hollywood-fusion-david-ellison-larry-ellison",
+      "published": "Sat, 12 Dec 2026 17:34:50 -0000",
+      "published_display": "12.12.2026 · 17:34 Uhr"
+    },
+    {
+      "title": "Entbürokratisierung: Warum sich Trump und die Demokraten bei diesem Gesetz einig sind",
+      "summary": "Jahrzehnte gab es Streit, nun soll ein neues US-Gesetz Genehmigungen erleichtern. Die Gasindustrie versucht schon, es zu nutzen – solange Trump noch da ist.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/entbuerokratisierung-usa-washington-umweltverschmutzung-erneuerbare-energien-bild-2/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/entbuerokratisierung-usa-washington-umweltverschmutzung-erneuerbare-energien",
+      "published": "Sat, 12 Dec 2026 17:18:59 -0000",
+      "published_display": "12.12.2026 · 17:18 Uhr"
+    },
+    {
+      "title": "Schusswaffengewalt: »Wir haben Methoden aus dem Militär eingeführt«",
+      "summary": "Das SEK riegelt die Notaufnahme ab. Angehörige zerlegen den Warteraum. Tobias Lindner, leitender Oberarzt an der Charité, sieht täglich, wie Gewalt die Medizin verändert.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/schusswaffengewalt-berlin-schussverletzungen-krankenhaus-bild-2/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/schusswaffengewalt-berlin-schussverletzungen-krankenhaus",
+      "published": "Sat, 12 Dec 2026 17:15:39 -0000",
+      "published_display": "12.12.2026 · 17:15 Uhr"
+    },
+    {
+      "title": "Weihnachten mit getrennten Eltern: Meine Kinder feiern Weihnachten besser ohne mich",
+      "summary": "Wie verschafft man Kindern ein harmonisches Weihnachtsfest, auch wenn die Eltern getrennt sind? Am besten, wenn die Eltern verstehen, dass sie auch verzichten müssen.",
+      "image": "https://img.zeit.de/familie/2026-12/weihnachten-feiern-getrennte-eltern-kinder-organisation-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/weihnachten-feiern-getrennte-eltern-kinder-organisation",
+      "published": "Sat, 12 Dec 2026 16:23:24 -0000",
+      "published_display": "12.12.2026 · 16:23 Uhr"
+    },
+    {
+      "title": "Erkältung: Hausmittel gegen Erkältung? Das bringen sie wirklich",
+      "summary": "Milch mit Knoblauch, Senfwickel, Quittenschleim und heißer Pflaumenschnaps: In anderen Ländern bekämpfen Menschen damit ihre Erkältung. Was hilft – und vor allem warum?",
+      "image": "https://img.zeit.de/gesundheit/2026-12/erkaeltung-hausmittel-laender-suppe-getraenke-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/erkaeltung-hausmittel-laender-suppe-getraenke",
+      "published": "Sat, 12 Dec 2026 16:21:03 -0000",
+      "published_display": "12.12.2026 · 16:21 Uhr"
+    },
+    {
+      "title": "Luftangriff im Jemen: Huthi-Miliz meldet mehr als 50 Tote nach Luftangriff auf Gefängnis",
+      "summary": "In der Stadt Sa'da wurde ein Gefängnis angegriffen, die Huthis sprechen von etwa 50 Toten. Die Miliz macht Saudi-Arabien verantwortlich, das Land äußert sich aber nicht.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/luftangriff-jemen-gefaengnis-huthi-rebellen-saada-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/luftangriff-jemen-gefaengnis-huthi-rebellen-saada-gxe",
+      "published": "Sat, 12 Dec 2026 16:19:19 -0000",
+      "published_display": "12.12.2026 · 16:19 Uhr"
+    },
+    {
+      "title": "Aldi in der Schweiz: Hauptsache billig funktioniert eben nicht überall",
+      "summary": "Aldi wollte die Schweiz erobern. Doch nun schließt der deutsche Discounter erstmals Filialen. Das liegt vor allem an einer Fehlentscheidung.",
+      "image": "https://img.zeit.de/2026/54/auch-billig-hat-seinen-preis-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/54/aldi-schweiz-filialen-discounter-schliessungen",
+      "published": "Sat, 12 Dec 2026 15:28:24 -0000",
+      "published_display": "12.12.2026 · 15:28 Uhr"
+    },
+    {
+      "title": "Ulrike Sterblich: »Tausendmal irrer als die Fiktion«",
+      "summary": "Ist das die Urszene von Berlins kaputtem Umgang mit Immobilien? Ulrike Sterblichs neuer Roman erzählt von einem Skandal um das Jahr 2000. Ein Treffen in Prenzlauer Berg",
+      "image": "https://img.zeit.de/2026/54/tausendmal-irrer-als-die-fiktion-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/54/ulrike-sterblich-museum-der-indizien-berlin-roman-bankenskandal",
+      "published": "Sat, 12 Dec 2026 15:27:48 -0000",
+      "published_display": "12.12.2026 · 15:27 Uhr"
+    },
+    {
+      "title": "Johann Wadephul: Der Rizz-Minister",
+      "summary": "Johann Wadephul spricht bei TikTok die Sprache der Generation Z. Unsere Kolumnistin findet: Das wirkt cringe, könnte aber genau deshalb funktionieren.",
+      "image": "https://img.zeit.de/digital/internet/2026-12/tiktok-politiker-johann-wadephul-generation-z-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/johann-wadephul-soziale-medien-generation-z-internetkolumne",
+      "published": "Sat, 12 Dec 2026 14:00:36 -0000",
+      "published_display": "12.12.2026 · 14:00 Uhr"
+    },
+    {
+      "title": "»Goldener Retriever« von Manuel Bittorf: Glotzt nicht so traurig aus den Zugfenstern!",
+      "summary": "Der Held ist ein scheiternder, quengelnder Jura-Erstsemestler mit Fernbeziehung und Städtehass: Wie Manuel Bittorf den Berlin-Roman neu erfinden will.",
+      "image": "https://img.zeit.de/2026/54/glotzt-nicht-so-traurig-aus-den-zugfenstern-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/54/goldener-retriever-manuel-bittorf-betterov-roman",
+      "published": "Sat, 12 Dec 2026 13:58:53 -0000",
+      "published_display": "12.12.2026 · 13:58 Uhr"
+    },
+    {
+      "title": "Explosion in Munitionsfabrik: Elf Tote und mehr als 1.600 Verletzte durch Explosionen in Serbien",
+      "summary": "Nach den Explosionen in einer serbischen Munitionsfabrik steigt die Zahl der Toten und Verletzten. Der Verteidigungsminister schließt Sabotage als Ursache nicht aus.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/serbien-zahl-der-verletzten-1000-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-zahl-der-verletzten-durch-explosionen-steigt-auf-ueber-1-000",
+      "published": "Sat, 12 Dec 2026 13:45:35 -0000",
+      "published_display": "12.12.2026 · 13:45 Uhr"
+    },
+    {
+      "title": "Plastiktanne: Es kann gar nicht künstlich genug sein",
+      "summary": "Die meisten schwören auf echte Weihnachtsbäume. Dabei sind Plastiktannen weit überlegen. Und erst recht für Christen die erste Wahl.",
+      "image": "https://img.zeit.de/2026-12/drazen-nesic-ktczvprr4zy-unsplash-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/tannenbaum-fichte-weihnachten-kunststofftanne-plastikbaum-tanne-jesus-geburt",
+      "published": "Sat, 12 Dec 2026 12:03:56 -0000",
+      "published_display": "12.12.2026 · 12:03 Uhr"
+    },
+    {
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt",
+      "summary": "In Deutschland erhalten deutlich mehr Patienten ADHS-Medikamente als früher. Jungen im Schulalter werden besonders oft behandelt. Es gibt aber neue Entwicklungen.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/adhs-medikamente-techniker-krankenkasse-verschreibungen-frauen-kinder-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/adhs-medikamente-techniker-krankenkasse-verschreibungen-frauen-kinder-gxe",
+      "published": "Sat, 12 Dec 2026 11:48:55 -0000",
+      "published_display": "12.12.2026 · 11:48 Uhr"
+    },
+    {
+      "title": "Serbien: Tote und Hunderte Verletzte durch Explosionen in Sprengstofffabrik",
+      "summary": "Explosionen in einer Rüstungsfabrik nahe Belgrad haben verheerenden Schaden angerichtet. Die Ermittlungen zur Ursache laufen, die Regierung schließt Sabotage nicht aus.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe",
+      "published": "Sat, 12 Dec 2026 11:17:30 -0000",
+      "published_display": "12.12.2026 · 11:17 Uhr"
+    },
+    {
+      "title": "AfD-Proteste: »Wir sind mehr!« ist vorbei",
+      "summary": "Wut gegen Wut – unsere Autorin ist erschöpft von diesen Reflexen. Ihr schwant, dass die AfD aus Protest wieder Kapital schlägt. Wie Widerstand klüger funktionieren kann.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/afd-proteste-rechtsextremismus-sachsen-anhalt-ulrich/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/afd-proteste-rechtsextremismus-sachsen-anhalt-ulrich-siegmund",
+      "published": "Sat, 12 Dec 2026 11:04:04 -0000",
+      "published_display": "12.12.2026 · 11:04 Uhr"
+    },
+    {
+      "title": "Sascha Lobo: Da platzt mir der Krückstock",
+      "summary": "Sascha Lobo hat im »Spiegel« ein Denkstück zum Leben als Vater mit ADHS veröffentlicht. Dazu ein paar Überlegungen.",
+      "image": "https://img.zeit.de/2026/54/da-platzt-mir-der-krueckstock-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/54/sascha-lobo-adhs-spiegel-essay",
+      "published": "Sat, 12 Dec 2026 09:41:44 -0000",
+      "published_display": "12.12.2026 · 09:41 Uhr"
+    },
+    {
+      "title": "»Das Steilufer« von Iwan Gontscharow: Alte Männer, neue Frauen",
+      "summary": "Alle haben schon mal von dem Klassiker »Oblomow« des russischen Schriftstellers Gontscharow gehört. Aber die wenigsten kennen seinen grandiosen Roman »Das Steilufer«.",
+      "image": "https://img.zeit.de/2026/50/alte-maenner-neue-frauen-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/50/das-steilufer-iwan-gontscharow-roman-uebersetzung-vera-bischitzky",
+      "published": "Sat, 12 Dec 2026 09:37:41 -0000",
+      "published_display": "12.12.2026 · 09:37 Uhr"
+    },
+    {
+      "title": "Fitnessarmbänder: Welches Fitnessarmband soll ich kaufen?",
+      "summary": "Ein Trend des Jahres 2026: bildschirmlose Fitnessarmbänder. Wir haben aktuelle Modelle getestet und empfehlen für jeden Nutzer das richtige Band.",
+      "image": "https://img.zeit.de/digital/mobil/2026-12/fitnessarmbaende-test-modelle-garmin-fitbit-whoop-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/mobil/2026-12/fitnessarmbaende-test-modelle-garmin-fitbit-whoop",
+      "published": "Sat, 12 Dec 2026 09:36:14 -0000",
+      "published_display": "12.12.2026 · 09:36 Uhr"
+    },
     {
       "title": "Mpox-Infektionen: Zahl der nachgewiesenen Fälle von Mpox nimmt zu",
       "summary": "Das RKI hat in diesem Jahr deutlich mehr Mpox-Infektionen registriert. Warum die Zahlen steigen, ist unklar. Vor allem junge, ungeimpfte Menschen sind betroffen.",
       "image": "https://img.zeit.de/gesundheit/2026-12/mpox-infektionen-virus-robert-koch-institut-baby-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesundheit/2026-12/mpox-infektionen-virus-robert-koch-institut-baby-gxe",
       "published": "Sat, 12 Dec 2026 08:44:22 -0000",
-      "published_display": "12.12.2026 · 09:44 Uhr"
+      "published_display": "12.12.2026 · 08:44 Uhr"
     },
     {
-      "title": "SPD-Vorsitz: Bekannte SPD-Politiker plädieren für Hubertus Heil als Co-Chef",
-      "summary": "In der SPD läuft die Suche nach einer neuen Parteiführung. Mehrere Sozialdemokraten wünschen sich Hubertus Heil als zweiten Teil einer Doppelspitze mit Manuela Schwesig.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-hubertus-heil-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-vorsitz-unterstuetzung-hubertus-heil-doppelspitze-mit-manuela-schwesig-gxe",
-      "published": "Sat, 12 Dec 2026 08:39:50 -0000",
-      "published_display": "12.12.2026 · 09:39 Uhr"
+      "title": "Schüsse in Milwaukee: Angreifer tötet mindestens einen Menschen vor Moschee in Milwaukee",
+      "summary": "In Milwaukee hat ein Bewaffneter vor einer Moschee mindestens einen Menschen getötet. Die Polizei spricht von einem »gezielten Angriff auf die muslimische Gemeinschaft«.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/milwaukee-schusswaffe-islamic-dawah-center-usa-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/milwaukee-schusswaffe-islamic-dawah-center-usa",
+      "published": "Fri, 11 Dec 2026 23:26:35 -0000",
+      "published_display": "11.12.2026 · 23:26 Uhr"
     },
     {
-      "title": "Serbien: Tote und Hunderte Verletzte durch Explosionen in Sprengstofffabrik",
-      "summary": "Tote, Verletzte, zerstörte Straßen: Nahe Belgrad hat es schwere Explosionen in einer Rüstungsfabrik gegeben. Die Ursache ist unklar, für die Region gilt der Notstand.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe",
-      "published": "Sat, 12 Dec 2026 08:39:03 -0000",
-      "published_display": "12.12.2026 · 09:39 Uhr"
+      "title": "Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
+      "summary": "Die Britin Ethel Caterham ist im Alter von 117 Jahren in einem Pflegeheim in England gestorben. Sie galt als ältester lebender Mensch der Welt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/ethel-caterham-aeltester-mensch-der-welt-grossbritannien-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/ethel-caterham-aeltester-mensch-der-welt-grossbritannien",
+      "published": "Fri, 11 Dec 2026 23:10:58 -0000",
+      "published_display": "11.12.2026 · 23:10 Uhr"
     },
     {
-      "title": "Geflüchtete in Sachsen-Anhalt: Der Worst Case ist eingetreten",
-      "summary": "Die AfD-Regierung in Sachsen-Anhalt will »ab Minute eins« abschieben und das Kirchenasyl abschaffen. Doch die Zivilgesellschaft bereitet sich vor.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/gefluechtete-sachsen-anhalt-abschiebungen-angst-ulrich-siegmund-bild-01/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/gefluechtete-sachsen-anhalt-abschiebungen-angst-ulrich-siegmund",
-      "published": "Sat, 12 Dec 2026 08:03:58 -0000",
-      "published_display": "12.12.2026 · 09:03 Uhr"
+      "title": "Brandmauer zur AfD: Wann es klug ist, mit Mauern die Freiheit zu schützen",
+      "summary": "Wo braucht es Trennlinien? Zwischen Parteien? Gar in der Verwandtschaft?",
+      "image": "https://img.zeit.de/feuilleton/2026-12/grenzen-gemeinschaft-mauern-freiheit-politik-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/brandmauer-afd-ministerpraesidentwahl-sachsen-anhalt-tobias-bringmann",
+      "published": "Fri, 11 Dec 2026 17:39:52 -0000",
+      "published_display": "11.12.2026 · 17:39 Uhr"
     },
     {
-      "title": "Weihnachtsmarkt in Kirchheim: Keinachtsmarkt",
-      "summary": "Die Gemeinde Kirchheim bei München ist so pleite, dass sie sich dieses Jahr keinen Weihnachtsmarkt leisten kann. Was passiert, wenn der Staat als Geldgeber ausfällt?",
-      "image": "https://img.zeit.de/2026/54/keinachtsmarkt-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/54/weihnachtsmarkt-kirchheim-muenchen-finanznot-haushaltssperre-gemeinde",
-      "published": "Sat, 12 Dec 2026 07:58:59 -0000",
-      "published_display": "12.12.2026 · 08:58 Uhr"
+      "title": "Frankreich: Dieses Atomprojekt sprengt alle Maßstäbe",
+      "summary": "Ausgerechnet das hoch verschuldete Frankreich will 14 neue Atomkraftwerke bauen. Die Kosten sind gigantisch – zumal die Risiken durch den Klimawandel zunehmen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/atomenergie-akw-ausbau-frankreich-risiko-kosten-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/atomenergie-akw-ausbau-frankreich-risiko-kosten",
+      "published": "Fri, 11 Dec 2026 17:18:33 -0000",
+      "published_display": "11.12.2026 · 17:18 Uhr"
     },
     {
-      "title": "Analphabetismus in Deutschland: Herr Prange lernt lesen",
-      "summary": "Mehr als sechs Millionen Menschen in Deutschland können nicht richtig lesen und schreiben. Gerhard Prange war 53 Jahre lang einer von ihnen – bis er seine Scham überwand.",
-      "image": "https://img.zeit.de/bildung/deutschland/2026-12/analphabetismus-deutschland-lesen-schreiben-hilfe-bild-14/original__640x360",
-      "link": "https://www.zeit.de/bildung/2026-12/analphabetismus-deutschland-lesen-schreiben-hilfe",
-      "published": "Sat, 12 Dec 2026 07:53:51 -0000",
-      "published_display": "12.12.2026 · 08:53 Uhr"
+      "title": "Kunst und Kultur: Change by Desaster",
+      "summary": "Seit vergangener Woche steht fest, wie marode Deutschlands Theater sind. Doch genau darin liegt eine Riesenchance. Zwischenruf eines Betroffenen",
+      "image": "https://img.zeit.de/feuilleton/2026-12/kunst-kultur-krise-sanierungsstau-theater-opern-konzerthaeuser-steven-walter-bild-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/kunst-kultur-krise-sanierungsstau-theater-opern-konzerthaeuser-steven-walter",
+      "published": "Fri, 11 Dec 2026 15:49:37 -0000",
+      "published_display": "11.12.2026 · 15:49 Uhr"
+    },
+    {
+      "title": "Bahnsperrung Berlin–Hannover: Mehr innerdeutsche Flüge durch Korridorsanierung der Deutschen Bahn",
+      "summary": "Die Sperrung der Bahnstrecke zwischen Berlin und Hannover führt zu einer höheren Nachfrage nach Inlandsflügen. Eurowings reagiert mit zusätzlichen Flügen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/bahnsperrung-berlin-hannover-deutsche-bahn-eurowings-fluege-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/bahnsperrung-berlin-hannover-deutsche-bahn-eurowings-fluege",
+      "published": "Fri, 11 Dec 2026 15:08:34 -0000",
+      "published_display": "11.12.2026 · 15:08 Uhr"
+    },
+    {
+      "title": "Wort des Jahres 2026: Das ganze Leben ist eine",
+      "summary": "»Anpassungskrise« hat es zum Wort des Jahres 2026 geschafft. Der Stichwortgeber Friedrich Merz dürfte begeistert sein.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/wort-des-jahres-2026-bild-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/wort-des-jahres-2026",
+      "published": "Fri, 11 Dec 2026 14:18:07 -0000",
+      "published_display": "11.12.2026 · 14:18 Uhr"
+    },
+    {
+      "title": "Pflegereform: Damit stopft die Regierung nur Löcher",
+      "summary": "Diese Reform ist ein Spargesetz zulasten der Pflegebedürftigen. Und sie hilft nur ein paar Monate. Drängende Entscheidungen schiebt die Regierung vor sich her.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten",
+      "published": "Fri, 11 Dec 2026 14:08:49 -0000",
+      "published_display": "11.12.2026 · 14:08 Uhr"
+    },
+    {
+      "title": "AfD in Sachsen-Anhalt: Wie die AfD Sachsen-Anhalt wirtschaftlich schaden wird",
+      "summary": "Neue Sozialleistungen, Steuersenkungen, keine neuen Schulden: All dies verspricht die erste AfD-Landesregierung. Der Schaden wird groß sein – vor allem für AfD-Wähler.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-ministerpraesidentenwahl-verteilungsgerechtigkeit-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/afd-sachsen-anhalt-ministerpraesidentenwahl-verteilungsgerechtigkeit",
+      "published": "Fri, 11 Dec 2026 13:22:43 -0000",
+      "published_display": "11.12.2026 · 13:22 Uhr"
+    },
+    {
+      "title": "Entwicklung von KI: »Nichts davon ist normal«",
+      "summary": "Wieso bauen die Leute im Silicon Valley hektisch eine Technologie, von der sie glauben, dass sie alle Menschen töten könnte? Der Journalist Kevin Roose hat eine Theorie.",
+      "image": "https://img.zeit.de/digital/2026-12/kevin-roose-superintelligenz-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/entwicklung-kuenstliche-intelligenz-gefahr-silicon-valley-kevin-roose",
+      "published": "Fri, 11 Dec 2026 13:10:16 -0000",
+      "published_display": "11.12.2026 · 13:10 Uhr"
+    },
+    {
+      "title": "Badehaus in Kopenhagen: Wir schwimmen uns frei!",
+      "summary": "Selbst Planschen und Blubbern ist hier politisch: Mit einem neuen, spektakulär verrückten Schwimmbad bringt Kopenhagen die Gegenwart zum Schweben.",
+      "image": "https://img.zeit.de/2026/54/beobachtungen-vom-beckenrand-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/54/badehaus-kai-kopenhagen-eroeffnung",
+      "published": "Fri, 11 Dec 2026 12:56:42 -0000",
+      "published_display": "11.12.2026 · 12:56 Uhr"
+    },
+    {
+      "title": "»Der Marktplatz in Berchtesgaden«: Bund gibt Raubkunst aus NS-Zeit an Erben zurück",
+      "summary": "1940 wurde das Kunstwerk »Der Marktplatz in Berchtesgaden« unrechtmäßig veräußert. Die Erben der Eigentümer bekommen die Zeichnung aus dem Bundeskunstbestand zurück.",
+      "image": "https://img.zeit.de/feuilleton/kunst/2026-12/adolph-menzel-zeichnung-restitution-ns-raubkunst-adele-paechter-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/kunst/2026-12/adolph-menzel-zeichnung-restitution-ns-raubkunst-adele-paechter-gxe",
+      "published": "Fri, 11 Dec 2026 11:12:31 -0000",
+      "published_display": "11.12.2026 · 11:12 Uhr"
+    },
+    {
+      "title": "Deindustrialisierung in Deutschland: Jede vierte deutsche Region verliert Industrie",
+      "summary": "Die Deindustrialisierung trifft einzelne Regionen besonders hart. Anderswo in Deutschland wächst sie hingegen, wie eine neue Studie des Ifo-Instituts zeigt.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/deindustrialisierung-industrie-deutschland-ifo-studie-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/deindustrialisierung-industrie-deutschland-ifo-studie-gxe",
+      "published": "Fri, 11 Dec 2026 10:10:44 -0000",
+      "published_display": "11.12.2026 · 10:10 Uhr"
+    },
+    {
+      "title": "Sophie-Marie Schulz: Diese 27-jährige Journalistin ist jetzt Regierungssprecherin der AfD",
+      "summary": "Sie versteht sich selbst als unideologisch, ihre gedankliche Nähe zur AfD war aber schon länger sichtbar. Wer ist die Frau, die nun Sprachrohr von Ulrich Siegmund wird?",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/sophie-marie-schulz-berliner-zeitung-regierungssprecherin-sachsen-anhalt-bild-2/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/sophie-marie-schulz-berliner-zeitung-regierungssprecherin-sachsen-anhalt",
+      "published": "Fri, 11 Dec 2026 08:35:39 -0000",
+      "published_display": "11.12.2026 · 08:35 Uhr"
+    },
+    {
+      "title": "Organspende: Mediziner fordern weitere Schritte für mehr Organspenden",
+      "summary": "Transplantationsmediziner plädieren dafür, Organspenden auch nach einem Herz-Kreislauf-Stillstand zu ermöglichen. Sie hoffen zudem auf eine höhere Spendenbereitschaft.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-widerspruchsregelung-bundestag-kirchen-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/organspende-widerspruchsregelung-bundestag-kirchen",
+      "published": "Fri, 11 Dec 2026 06:47:08 -0000",
+      "published_display": "11.12.2026 · 06:47 Uhr"
+    },
+    {
+      "title": "Impfquoten in Deutschland: Kinder erhalten Standardimpfungen laut RKI häufig zu spät",
+      "summary": "Nur 77 Prozent der Zweijährigen sind vollständig gegen Masern, Mumps und Röteln geimpft. Das Robert Koch-Institut warnt vor unzureichendem Impfschutz.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/impfquoten-deutschland-kinder-erwachsene-masern-diphtherie-rsv-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/impfquoten-deutschland-kinder-erwachsene-masern-diphtherie-rsv",
+      "published": "Fri, 11 Dec 2026 05:08:41 -0000",
+      "published_display": "11.12.2026 · 05:08 Uhr"
+    },
+    {
+      "title": "KI-Entwicklung: Einigen sich China und die USA auf einen KI-Stopp?",
+      "summary": "Dass die KI-Entwicklung gebremst wird, wirkt nicht mehr unmöglich. In Europa sollen Hunderte Datenzentren entstehen. Und: Metas KI-Agent für alle.",
+      "image": "https://img.zeit.de/digital/internet/2026-12/ki-stopp-datenzentren-europa-newsletter-kuenstliche-intelligenz-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/ki-stopp-datenzentren-europa-newsletter-kuenstliche-intelligenz",
+      "published": "Thu, 10 Dec 2026 15:47:59 -0000",
+      "published_display": "10.12.2026 · 15:47 Uhr"
+    },
+    {
+      "title": "Medizinnobelpreis: »Mittlerweile können wir wieder ganz gut miteinander reden«",
+      "summary": "Peter Hegemann und Georg Nagel erhalten heute den Medizinnobelpreis. Hier erzählen sie in ihrem ersten gemeinsamen Interview über ihr Leben in der Wissenschaft.",
+      "image": "https://img.zeit.de/2026/54/mittlerweile-koennen-wir-wieder-ganz-gut-miteinander-reden-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/54/medizinnobelpreis-peter-hegemann-georg-nagel-optogenetik",
+      "published": "Thu, 10 Dec 2026 11:32:50 -0000",
+      "published_display": "10.12.2026 · 11:32 Uhr"
+    },
+    {
+      "title": "Masern: Kinderärzte in den USA empfehlen frühere Masernimpfung für Babys",
+      "summary": "In den USA sind in diesem Jahr mindestens neun Kinder an Masern gestorben. Kinderärzte raten dazu, Kinder schon im Alter von sechs bis elf Monaten impfen zu lassen.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/masern-usa-impfung-saeuglinge-american-academy-of-pediatrics-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/masern-usa-impfung-saeuglinge-american-academy-of-pediatrics-gxe",
+      "published": "Thu, 10 Dec 2026 08:00:04 -0000",
+      "published_display": "10.12.2026 · 08:00 Uhr"
+    },
+    {
+      "title": "Organspende: Sie hoffen auf ein neues Organ. Und dass sie die Warteliste überleben",
+      "summary": "Tausende Menschen warten in Deutschland auf eine neue Niere, Lunge oder Herz. Doch die Spenderorgane sind knapp. Exklusive Daten zeigen, welche Auswirkungen das hat.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesun-teaserbild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesung",
+      "published": "Thu, 10 Dec 2026 07:31:21 -0000",
+      "published_display": "10.12.2026 · 07:31 Uhr"
+    },
+    {
+      "title": "OpenAI: Stromverbrauch für ChatGPT-Anfragen deutlich über Medianwert",
+      "summary": "OpenAI hat erstmals eine Studie zum Wasser- und Stromverbrauch von ChatGPT veröffentlicht. Eine Anfrage verbraucht demnach etwa so viel Strom wie zwei Minuten Fernsehen.",
+      "image": "https://img.zeit.de/digital/2026-12/openai-energieverbrauch-chatgpt-ki-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/openai-energieverbrauch-chatgpt-ki-gxe",
+      "published": "Thu, 10 Dec 2026 07:27:45 -0000",
+      "published_display": "10.12.2026 · 07:27 Uhr"
+    },
+    {
+      "title": "Organspende: Patientenschützer kritisieren Einführung von Widerspruchslösung",
+      "summary": "Künftig soll jeder Organspender sein, der dem zu Lebzeiten nicht widersprochen hat. Patientenschützer sehen darin einen Angriff auf »lang erkämpfte Patientenrechte«.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-widerspruchsloesung-bundestag-eugen-brysch-deutsche-stiftung-patientenschutz-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/organspende-widerspruchsloesung-bundestag-eugen-brysch-deutsche-stiftung-patientenschutz-gxe",
+      "published": "Thu, 10 Dec 2026 06:40:48 -0000",
+      "published_display": "10.12.2026 · 06:40 Uhr"
+    },
+    {
+      "title": "Apple: Er kam, sah und machte Selfies",
+      "summary": "Apple eröffnet ein Zentrum für App-Entwickler in Berlin. Konzernchef John Ternus kommt höchstselbst zur Eröffnung. Aber die wichtigen Themen in Europa liegen woanders.",
+      "image": "https://img.zeit.de/digital/2026-12/apple-entwicklerzentrum-berlin-app-john-ternus-bild-2/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/apple-entwicklerzentrum-berlin-app-john-ternus",
+      "published": "Wed, 09 Dec 2026 18:32:23 -0000",
+      "published_display": "09.12.2026 · 18:32 Uhr"
+    },
+    {
+      "title": "Silvesterfeuerwerk: Augenärzte fordern Verbot von privatem Feuerwerk auch zu Silvester",
+      "summary": "Durch Feuerwerk erleiden jedes Silvester mehr als 800 Menschen Augenverletzungen, darunter sind viele Minderjährige. Augenärzte plädieren deshalb für ein Verbot.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/augenverletzungen-silvesterfeuerwerk-deutsche-ophthalmologische-gesellschaft-verbot-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/augenverletzungen-silvesterfeuerwerk-deutsche-ophthalmologische-gesellschaft-verbot-gxe",
+      "published": "Wed, 09 Dec 2026 14:51:03 -0000",
+      "published_display": "09.12.2026 · 14:51 Uhr"
+    },
+    {
+      "title": "Widerspruchslösung bei der Organspende: Verehrte Abgeordnete, stimmen Sie für dieses Gesetz",
+      "summary": "Zu viele Menschen sterben, während sie auf ein Organ warten. Heute muss der Bundestag das System dahinter grundsätzlich umstellen. Alles andere wäre verantwortungslos.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag",
+      "published": "Wed, 09 Dec 2026 09:00:47 -0000",
+      "published_display": "09.12.2026 · 09:00 Uhr"
+    },
+    {
+      "title": "Deutscher Entwicklerpreis: »Anno 117: Pax Romana« als Bestes Deutsches Spiel ausgezeichnet",
+      "summary": "Beim Deutschen Entwicklerpreis gewinnt das Aufbauspiel »Anno 117« von Ubisoft Mainz den Hauptpreis. Drei Preise gehen an das Indie-Spiel eines Berliner Solo-Entwicklers.",
+      "image": "https://img.zeit.de/digital/games/2026-12/anno-117-hippo-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/games/2026-12/deutscher-entwicklerpreis-anno-117-pax-romana",
+      "published": "Wed, 09 Dec 2026 08:06:46 -0000",
+      "published_display": "09.12.2026 · 08:06 Uhr"
+    },
+    {
+      "title": "Abstimmung zur Organspende: Was sich bei der Organspende ändern könnte",
+      "summary": "Darf ein Organ entnommen werden, wenn Verstorbene dem nicht ausdrücklich widersprochen haben? Darüber muss der Bundestag entscheiden. Die wichtigsten Fragen und Antworten",
+      "image": "https://img.zeit.de/gesundheit/deutschland/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq",
+      "published": "Wed, 09 Dec 2026 07:10:09 -0000",
+      "published_display": "09.12.2026 · 07:10 Uhr"
+    },
+    {
+      "title": "Schusswaffenangriff in Kanada: ChatGPT soll bei Amoklauf an kanadischer Schule geholfen haben",
+      "summary": "Der Chatbot von OpenAI gab der Täterin laut einer Klageschrift Ratschläge zum Einsatz von Schusswaffen. Das Unternehmen soll sich geweigert haben, die Polizei zu warnen.",
+      "image": "https://img.zeit.de/digital/2026-12/amoklauf-tumbler-ridge-kanada-chatgpt-openai-18-jaehrige-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/amoklauf-tumbler-ridge-kanada-chatgpt-openai-18-jaehrige",
+      "published": "Wed, 09 Dec 2026 00:18:44 -0000",
+      "published_display": "09.12.2026 · 00:18 Uhr"
+    },
+    {
+      "title": "Facharzttermine: Kassen sollen Facharztbehandlungen nur noch bei Überweisung zahlen",
+      "summary": "Wer zum Facharzt will, soll dafür künftig eine Überweisung vom Hausarzt brauchen. Laut Plänen der Regierung müssen Patienten andernfalls selbst für die Kosten aufkommen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/facharzt-ueberweisung-hausarztmodell-e-ueberweisung-gesetzliche-krankenversicherung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/facharzt-ueberweisung-hausarztmodell-e-ueberweisung-gesetzliche-krankenversicherung-gxe",
+      "published": "Tue, 08 Dec 2026 12:15:43 -0000",
+      "published_display": "08.12.2026 · 12:15 Uhr"
+    },
+    {
+      "title": "KI-Regulierung: China fordert weltweite Regulierung von Künstlicher Intelligenz",
+      "summary": "China stellt sich hinter einen Anthropic-Vorstoß für ein globales Regelwerk für KI. Im internationalen Wettstreit um KI hinkt die Volksrepublik noch hinterher.",
+      "image": "https://img.zeit.de/digital/2026-12/ki-regulierung-china-anthropic-dario-amodei-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/ki-regulierung-china-anthropic-dario-amodei-gxe",
+      "published": "Tue, 08 Dec 2026 10:51:15 -0000",
+      "published_display": "08.12.2026 · 10:51 Uhr"
+    },
+    {
+      "title": "KI-Chatbot Grok: »New York Times« verklagt Musk-Konzern wegen KI-Training",
+      "summary": "Die »New York Times« zieht wegen möglicher Urheberrechtsverstöße beim KI-Chatbot Grok vor Gericht. Der Chatbot sei ohne Erlaubnis mit Zeitungsartikeln gefüttert worden.",
+      "image": "https://img.zeit.de/digital/ausland/2026-12/imago0787975415h-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/new-york-times-grok-ki-elon-musk-klage",
+      "published": "Tue, 08 Dec 2026 07:59:52 -0000",
+      "published_display": "08.12.2026 · 07:59 Uhr"
+    },
+    {
+      "title": "Vorzeitige Wechseljahre: »Ich musste erst googeln, was Menopause ist«",
+      "summary": "Hitzewallungen, Haarausfall, Hormone wie eine 50-Jährige: Sie ist gerade 18 geworden, da bekommt Marie Kümer eine überraschende und einschneidende Diagnose: Wechseljahre.",
+      "image": "https://img.zeit.de/gesundheit/2026-11/vorzeitige-wechseljahre-menopause-diagnose-praemature-ovarialinsuffizienz-bild-4/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/vorzeitige-wechseljahre-menopause-diagnose-praemature-ovarialinsuffizienz",
+      "published": "Mon, 07 Dec 2026 19:24:51 -0000",
+      "published_display": "07.12.2026 · 19:24 Uhr"
+    },
+    {
+      "title": "Meta Muse: Urlaub buchen und Klamotten shoppen? Macht jetzt mein KI-Agent",
+      "summary": "Metas KI-Agent Muse startet in Deutschland. In den USA ist er ein Erfolg. Und beim ersten Test ist selbst unser eigentlich KI-skeptischer Autor angetan.",
+      "image": "https://img.zeit.de/digital/ausland/2026-12/meta-muse-ki-agent-deutschland-usa-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/meta-muse-ki-agent-deutschland-usa",
+      "published": "Mon, 07 Dec 2026 14:49:12 -0000",
+      "published_display": "07.12.2026 · 14:49 Uhr"
     }
   ]
 }
