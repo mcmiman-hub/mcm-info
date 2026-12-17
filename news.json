@@ -1,70 +1,198 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-17T00:14:43.912762+00:00",
+  "updated": "2026-12-17T06:01:03.311071+00:00",
   "items": [
     {
-      "title": "Unfälle: Kleinkind und Eltern bei Autounfall auf B109 verletzt",
+      "title": "Vorhersage: Graues Dezemberwetter in Rheinland-Pfalz und im Saarland",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/16/kleinkind-bei-frontalzusammenstoss-auf-b109-schwer-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/16/kleinkind-bei-frontalzusammenstoss-auf-b109-schwer-verletzt",
-      "published": "Thu, 17 Dec 2026 00:04:35 -0000",
-      "published_display": "17.12.2026 · 00:04 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/17/graues-dezemberwetter-in-rheinland-pfalz-und-im-saarland-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/graues-dezemberwetter-in-rheinland-pfalz-und-im-saarland",
+      "published": "Thu, 17 Dec 2026 05:51:19 -0000",
+      "published_display": "17.12.2026 · 05:51 Uhr"
     },
     {
-      "title": "Täter flüchtig: Mann bei Streit in Bauch gestochen",
+      "title": "Andreas Scheuer: Urteil im Prozess gegen Ex-Minister Scheuer erwartet",
+      "summary": "Das Berliner Landgericht verkündet am Morgen sein Urteil zur Pkw-Maut. Dem früheren Bundesverkehrsminister Andreas Scheuer wird vorgeworfen, über Kosten gelogen zu haben.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/andreas-scheuer-csu-pkw-maut-prozess-urteil-gerhard-schulz-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/andreas-scheuer-csu-pkw-maut-prozess-urteil-gerhard-schulz",
+      "published": "Thu, 17 Dec 2026 05:48:58 -0000",
+      "published_display": "17.12.2026 · 05:48 Uhr"
+    },
+    {
+      "title": "Vorhersage: Graues Dezemberwetter in Hessen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/mann-bei-streit-in-bauch-gestochen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/mann-bei-streit-in-bauch-gestochen",
-      "published": "Thu, 17 Dec 2026 00:03:22 -0000",
-      "published_display": "17.12.2026 · 00:03 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/17/graues-dezemberwetter-in-hessen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/graues-dezemberwetter-in-hessen",
+      "published": "Thu, 17 Dec 2026 05:44:13 -0000",
+      "published_display": "17.12.2026 · 05:44 Uhr"
+    },
+    {
+      "title": "A3 Richtung Nürnberg: Lkw kippt um - A3-Überleitung gesperrt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/lkw-kippt-um-a3-ueberleitung-gesperrt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/lkw-kippt-um-a3-ueberleitung-gesperrt",
+      "published": "Thu, 17 Dec 2026 05:40:06 -0000",
+      "published_display": "17.12.2026 · 05:40 Uhr"
+    },
+    {
+      "title": "Wetter: Überwiegend bedeckte und trübe Tage - wo es auflockern kann",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/ueberwiegend-bedeckte-und-truebe-tage-wo-es-auflockern-kann-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/ueberwiegend-bedeckte-und-truebe-tage-wo-es-auflockern-kann",
+      "published": "Thu, 17 Dec 2026 05:36:12 -0000",
+      "published_display": "17.12.2026 · 05:36 Uhr"
+    },
+    {
+      "title": "Wetter: Alpenföhn bringt Südbayern bis zu 12 Grad",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/alpenfoehn-bringt-suedbayern-bis-zu-12-grad-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/alpenfoehn-bringt-suedbayern-bis-zu-12-grad",
+      "published": "Thu, 17 Dec 2026 05:31:41 -0000",
+      "published_display": "17.12.2026 · 05:31 Uhr"
+    },
+    {
+      "title": "Sexualstraftäter Jeffrey Epstein: Donald Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+      "summary": "Der US-Präsident verhindert ein Gesetz zur Freigabe weiterer Ermittlungsakten im Fall Jeffrey Epstein. Doch die Abgeordneten könnten Trumps Veto überstimmen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-veto-gesetz-jeffrey-epstein-aufarbeitung-bild-2/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-veto-gesetz-jeffrey-epstein-aufarbeitung",
+      "published": "Thu, 17 Dec 2026 05:31:40 -0000",
+      "published_display": "17.12.2026 · 05:31 Uhr"
+    },
+    {
+      "title": "Wettervorhersage: Milde Temperaturen bis zum letzten Adventswochenende",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/milde-temperaturen-bis-zum-letzten-adventswochenende-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/milde-temperaturen-bis-zum-letzten-adventswochenende",
+      "published": "Thu, 17 Dec 2026 05:27:52 -0000",
+      "published_display": "17.12.2026 · 05:27 Uhr"
+    },
+    {
+      "title": "Wettervorhersage: Bis zu 14 Grad im Südwesten - Regen am Wochenende",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/bis-zu-14-grad-im-suedwesten-regen-am-wochenende-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/bis-zu-14-grad-im-suedwesten-regen-am-wochenende",
+      "published": "Thu, 17 Dec 2026 05:23:58 -0000",
+      "published_display": "17.12.2026 · 05:23 Uhr"
+    },
+    {
+      "title": "SPD-Führung: SPD mit Heil und Schwesig. Zurück? Oder in die Zukunft?",
+      "summary": "Manuela Schwesig will die SPD gemeinsam mit Hubertus Heil führen. Ist er der richtige Mann für einen Neuanfang? Und: Steht Kuba ein US-Militäreinsatz bevor?",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-fuehrung-manuela-schwesig-hubertus-heil-doppelspitze-nachrichtenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/spd-fuehrung-manuela-schwesig-hubertus-heil-doppelspitze-nachrichtenpodcast",
+      "published": "Thu, 17 Dec 2026 05:14:24 -0000",
+      "published_display": "17.12.2026 · 05:14 Uhr"
+    },
+    {
+      "title": "Unfall: Straßenbahn entgleist nach Zusammenstoß mit Auto",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/strassenbahn-entgleist-nach-zusammenstoss-mit-auto-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/strassenbahn-entgleist-nach-zusammenstoss-mit-auto",
+      "published": "Thu, 17 Dec 2026 05:09:28 -0000",
+      "published_display": "17.12.2026 · 05:09 Uhr"
+    },
+    {
+      "title": "G20-Gipfel in Miami: Donald Trump und wie er die Welt ordnet",
+      "summary": "Welche Erkenntnisse hat Donald Trumps G20-Gipfel in Miami gebracht? Ein Thema im US-Podcast. Und: Warum der Präsidentschaftswahlkampf 2028 schon jetzt historisch ist.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-donald-trump-wahlkampf-praesidentschaft-2028-ok-america-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-donald-trump-wahlkampf-praesidentschaft-2028-ok-america",
+      "published": "Thu, 17 Dec 2026 05:05:05 -0000",
+      "published_display": "17.12.2026 · 05:05 Uhr"
+    },
+    {
+      "title": "Weihnachten in Russland: Wenn Weihnachten politisch wird",
+      "summary": "In Russland wird die Weihnachtsgeschichte anders erzählt als in Ostmitteleuropa und in der Ukraine: Darin hält Jesus ein Schwert, und Soldaten gelten als Erlöser.",
+      "image": "https://img.zeit.de/politik/2026-12/ostcast-weihnachten-ukraine-russland-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/weihnachten-ostmitteleuropa-soldaten-jesus-russland-podcast",
+      "published": "Thu, 17 Dec 2026 05:00:34 -0000",
+      "published_display": "17.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Elbvertiefung: Der tägliche Newsletter aus Hamburg: Der Geist der gegenwärtigen Weihnacht ist fast da",
+      "summary": "Die Elbvertiefung am Donnerstag – mit den Erlebnissen eines muslimischen Seelsorgers in der Jugendvollzugsanstalt Billwerder und einem ersten Durchbruch bei Supraleitern",
+      "image": "https://img.zeit.de/2026-12/foto-17-12-2026/original__640x360",
+      "link": "https://www.zeit.de/hamburg/2026-12/elbvertiefung-17-12-2026",
+      "published": "Thu, 17 Dec 2026 05:00:31 -0000",
+      "published_display": "17.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Monika Schnitzer: Wirtschaftsweise glaubt nicht an Rentenreform nach SPD-Führungswechsel",
+      "summary": "Mit dem Wechsel im SPD-Vorsitz wird eine große Rentenreform laut der Wirtschaftsweisen Monika Schnitzer unwahrscheinlicher. Sie warnt vor einem Scheitern der Koalition.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/monika-schnitzer-wirtschaftsweise-rentenreform-spd-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/monika-schnitzer-wirtschaftsweise-rentenreform-spd-manuela-schwesig",
+      "published": "Thu, 17 Dec 2026 04:34:57 -0000",
+      "published_display": "17.12.2026 · 04:34 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Selenskyj wirft Trump Parteinahme zugunsten Russlands vor",
+      "summary": "Donald Trump hat sich laut Wolodymyr Selenskyj mit jüngsten Aussagen auf die Seite Wladimir Putins geschlagen. Rumänien schießt ein verdächtiges Objekt ab. Das Liveblog",
+      "image": "https://img.zeit.de/politik/2026-12/wolodymyr-selenskyj-ukraine-krieg/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Thu, 17 Dec 2026 04:10:19 -0000",
+      "published_display": "17.12.2026 · 04:10 Uhr"
+    },
+    {
+      "title": "Alleinerziehend und Weihnachten: Schokolade? Gibt’s nur im Adventskalender",
+      "summary": "Der Dezember ist für viele Alleinerziehende der schwerste Monat des Jahres. Eine Mutter gibt Einblick in ihre Ausgaben – und erklärt, mit welchen Deals sie durchkommt.",
+      "image": "https://img.zeit.de/familie/2026-12/alleinerziehend-finanziell-dezember-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/alleinerziehend-weihnachten-dezember-kinder-finanzen",
+      "published": "Thu, 17 Dec 2026 04:09:11 -0000",
+      "published_display": "17.12.2026 · 04:09 Uhr"
+    },
+    {
+      "title": "Israel: Israels Parlament kippt Benjamin Netanjahus umstrittenes Mediengesetz",
+      "summary": "Das israelische Parlament hat ein Gesetz zur Schaffung einer Medienaufsichtsbehörde zurückgenommen. Oppositionsabgeordnete hatten versucht, die Abstimmung zu verzögern.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/rundfunkgesetz-israel-knesset-benjamin-netanjahu-medien-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/rundfunkgesetz-israel-knesset-benjamin-netanjahu-medien",
+      "published": "Thu, 17 Dec 2026 03:24:44 -0000",
+      "published_display": "17.12.2026 · 03:24 Uhr"
+    },
+    {
+      "title": "EU-Gipfel: EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen",
+      "summary": "Die EU lobt den Reformwillen der Ukraine und will die letzten Verhandlungsblöcke beginnen. Über weitere Hilfen soll bei der Haushaltsdebatte im Januar gesprochen werden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/eu-beitrittsverhandlungen-ukraine-friedrich-merz-russland-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/eu-beitrittsverhandlungen-ukraine-friedrich-merz-russland",
+      "published": "Thu, 17 Dec 2026 02:35:28 -0000",
+      "published_display": "17.12.2026 · 02:35 Uhr"
+    },
+    {
+      "title": "Marine Le Pen: Marine Le Pen würde auch mit Fußfessel Wahlkampf machen",
+      "summary": "Marine Le Pen würde bei einer rechtskräftigen Verurteilung nun doch mit Fußfessel zur Wahl antreten. Ihre Aussage könnte mit Fragen zu ihrer Wählbarkeit zusammenhängen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/marine-le-pen-fussfessel-wahlkampf-frankreich-praesidentschaft-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/marine-le-pen-fussfessel-wahlkampf-frankreich-praesidentschaft",
+      "published": "Thu, 17 Dec 2026 02:11:37 -0000",
+      "published_display": "17.12.2026 · 02:11 Uhr"
+    },
+    {
+      "title": "Howard Lutnick: Kostet die Nvidia-Affäre Trumps Lieblingsminister das Amt?",
+      "summary": "US-Wirtschaftsminister Howard Lutnick ist Trumps loyalster Minister. Heute muss er wegen der Nvidia-Affäre vor dem Kongress aussagen – es könnte ihn zu Fall bringen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-11/howard-lutnick-ndivia-trump-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-11/howard-lutnick-usa-minister-wirtschaftspolitik-donald-trump",
+      "published": "Thu, 17 Dec 2026 01:22:46 -0000",
+      "published_display": "17.12.2026 · 01:22 Uhr"
+    },
+    {
+      "title": "Künstliche Intelligenz: Trump zeigt sich nach Gespräch mit Xi offen für KI-Richtlinien",
+      "summary": "Der US-Präsident hat mit dem chinesischen Staatschef über Leitplanken für KI gesprochen. Sollte Xi Jinping sie einführen, wolle er dies auch tun, sagte Donald Trump.",
+      "image": "https://img.zeit.de/politik/2026-12/trump-xi-g20-ki/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-xi-jinping-china-ki-leitplanken-g20",
+      "published": "Thu, 17 Dec 2026 00:37:31 -0000",
+      "published_display": "17.12.2026 · 00:37 Uhr"
     },
     {
       "title": "Vereinte Nationen: António Guterres bringt Übergangslösung für seine Nachfolge ins Spiel",
-      "summary": "Der UN-Sicherheitsrat diskutiert seit Wochen über die Nachfolge des Generalsekretärs António Guterres. Lateinamerikanische Staaten fordern eine Person aus ihrer Region.",
+      "summary": "Der UN-Sicherheitsrat sucht noch immer nach einem Nachfolger des Generalsekretärs António Guterres. Lateinamerikanische Staaten fordern eine Person aus ihrer Region.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/guterres-un-sicherheitsrat/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-antonio-guterres-nachfolge-sicherheitsrat",
       "published": "Wed, 16 Dec 2026 23:41:14 -0000",
       "published_display": "16.12.2026 · 23:41 Uhr"
     },
     {
-      "title": "Krieg gegen die Ukraine: Selenskyj wirft Trump Parteinahme zugunsten Russlands vor",
-      "summary": "Donald Trump habe sich mit jüngsten Aussagen auf die Seite Wladimir Putins geschlagen, sagt Wolodymyr Selenskyj. Rumänien schießt ein verdächtiges Objekt ab. Das Liveblog",
-      "image": "https://img.zeit.de/politik/2026-12/wolodymyr-selenskyj-ukraine-krieg/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Wed, 16 Dec 2026 23:31:17 -0000",
-      "published_display": "16.12.2026 · 23:31 Uhr"
-    },
-    {
-      "title": "Hohe Inflation im Euroraum: Pablo Hernández de Cos übernimmt die EZB in schwieriger Zeit",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/pablo-hern-ndez-de-cos-uebernimmt-die-ezb-in-schwieriger-zeit-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/pablo-hern-ndez-de-cos-uebernimmt-die-ezb-in-schwieriger-zeit",
-      "published": "Wed, 16 Dec 2026 23:30:06 -0000",
-      "published_display": "16.12.2026 · 23:30 Uhr"
-    },
-    {
       "title": "Frauenhäuser in Sachsen-Anhalt: Siegmund sichert Frauenhäusern nach Kritik weitere Finanzierung zu",
-      "summary": "Ulrich Siegmund hat mit angekündigten Kürzungen bei Schutzeinrichtungen für Frauen für Entsetzen und Protest gesorgt. Nun rudert Sachsen-Anhalts Ministerpräsident zurück.",
+      "summary": "Ulrich Siegmund hat mit angekündigten Kürzungen bei Schutzeinrichtungen für Frauen für Entsetzen gesorgt. Nun rückt Sachsen-Anhalts Ministerpräsident von den Plänen ab.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/frauenhaeuser-sachsen-anhalt-afd-ulrich-siegmund-finanzierung-haushaltssperre-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/frauenhaeuser-sachsen-anhalt-afd-ulrich-siegmund-finanzierung-haushaltssperre",
       "published": "Wed, 16 Dec 2026 23:03:53 -0000",
       "published_display": "16.12.2026 · 23:03 Uhr"
-    },
-    {
-      "title": "Kalenderblatt: Was geschah am 17. Dezember?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/16/was-geschah-am-17-dezember-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/16/was-geschah-am-17-dezember",
-      "published": "Wed, 16 Dec 2026 22:55:04 -0000",
-      "published_display": "16.12.2026 · 22:55 Uhr"
-    },
-    {
-      "title": "Polizeieinsatz: Schussgeräusche an Klinik in Düren - Festnahme",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/16/fahndung-nach-person-in-dueren-mit-hubschrauber-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/16/fahndung-nach-person-in-dueren-mit-hubschrauber",
-      "published": "Wed, 16 Dec 2026 22:49:27 -0000",
-      "published_display": "16.12.2026 · 22:49 Uhr"
     },
     {
       "title": "Champions League der Frauen: Bayern gewinnt gegen Barcelona und zieht ins Viertelfinale ein",
@@ -75,36 +203,12 @@
       "published_display": "16.12.2026 · 22:29 Uhr"
     },
     {
-      "title": "Verkehr: Südschnellweg-Brücke über die Leine in Hannover gesperrt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/16/suedschnellweg-bruecke-ueber-die-leine-in-hannover-gesperrt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/16/suedschnellweg-bruecke-ueber-die-leine-in-hannover-gesperrt",
-      "published": "Wed, 16 Dec 2026 22:14:33 -0000",
-      "published_display": "16.12.2026 · 22:14 Uhr"
-    },
-    {
       "title": "Europäische Zentralbank: Spanier Hernández de Cos zum künftigen EZB-Chef ernannt",
       "summary": "Pablo Hernández de Cos wird neuer Präsident der Europäischen Zentralbank und löst Christine Lagarde ab. Ratspräsident António Costa gratulierte dem Spanier.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/pablo-hernandez-de-cos-ezb-praesident-europaeische-zentralbank-spanien-foto-1/original__640x360",
+      "image": "https://img.zeit.de/wirtschaft/ausland/2026-12/pablo-hernandez-de-cos-ezb-praesident-europaeische-zentralbank-spanien-bild-2/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/pablo-hernandez-de-cos-ezb-praesident-europaeische-zentralbank-spanien",
       "published": "Wed, 16 Dec 2026 22:03:12 -0000",
       "published_display": "16.12.2026 · 22:03 Uhr"
-    },
-    {
-      "title": "Führungswechsel bei der EZB: Spanier Hernández de Cos wird neuer EZB-Präsident",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/16/spanier-hern-ndez-de-cos-zum-kuenftigen-ezb-chef-ernannt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/16/spanier-hern-ndez-de-cos-zum-kuenftigen-ezb-chef-ernannt",
-      "published": "Wed, 16 Dec 2026 21:58:26 -0000",
-      "published_display": "16.12.2026 · 21:58 Uhr"
-    },
-    {
-      "title": "Verkehrsunfall: Auto prallt gegen Baum – Mann lebensgefährlich verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/16/auto-prallt-gegen-baum-mann-lebensgefaehrlich-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/16/auto-prallt-gegen-baum-mann-lebensgefaehrlich-verletzt",
-      "published": "Wed, 16 Dec 2026 21:57:05 -0000",
-      "published_display": "16.12.2026 · 21:57 Uhr"
     },
     {
       "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
@@ -115,52 +219,12 @@
       "published_display": "16.12.2026 · 21:51 Uhr"
     },
     {
-      "title": "IOC: Olympiavertreter sprechen sich gegen politische Sanktionen aus",
-      "summary": "Spitzenvertreter aus dem olympischen Sport haben ihre Kritik an EU-Sanktionen gegen russische Sportler erneuert. Olympia und der Sport stünden über einzelnen Ländern.",
-      "image": "https://img.zeit.de/sport/2026-12/olympische-bewegung-russland-internationales-olympisches-komitee-sanktionen-sportler-foto-1/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/olympia-russland-internationales-olympisches-komitee-sanktionen-sportler",
-      "published": "Wed, 16 Dec 2026 21:48:34 -0000",
-      "published_display": "16.12.2026 · 21:48 Uhr"
-    },
-    {
-      "title": "SPD-Parteivorsitz: SPD-Gremien billigen Doppelkandidatur von Schwesig und Heil",
-      "summary": "Das SPD-Präsidium hat Hubertus Heil als zweiten Kandidaten für die Parteiführung nominiert. Die bereits nominierte Manuela Schwesig tritt zusammen mit ihm an.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/manuela-schwesig-hubertus-heil-spd/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-manuela-schwesig-hubertus-heil-doppelspitze",
-      "published": "Wed, 16 Dec 2026 20:51:48 -0000",
-      "published_display": "16.12.2026 · 20:51 Uhr"
-    },
-    {
-      "title": "Fußball: Fifa-Friedenspreis soll weiter ausgebaut werden",
-      "summary": "Die Fifa will ihren umstrittenen Friedenspreis nicht abschaffen, aber überarbeiten. Die erste Vergabe der Auszeichnung an Donald Trump hatte für schwere Kritik gesorgt.",
-      "image": "https://img.zeit.de/sport/2026-12/fifa-friedenspreis-donald-trump-gianni-infantino-foto-1/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/fifa-friedenspreis-donald-trump-gianni-infantino",
-      "published": "Wed, 16 Dec 2026 20:18:30 -0000",
-      "published_display": "16.12.2026 · 20:18 Uhr"
-    },
-    {
-      "title": "Kulturförderung in Sachsen-Anhalt: Landtag Sachsen-Anhalts stimmt gegen politische Vorgaben in der Kultur",
-      "summary": "Die Opposition im Magdeburger Landtag hat die AfD-Regierung aufgerufen, die Freiheit von Kunst und Kultur zu achten. Ein Antrag dazu wurde gegen AfD-Stimmen angenommen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/kulturfoerderung-sachsen-anhalt-cdu-antrag-martin-reichardt-afd-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/kulturfoerderung-sachsen-anhalt-cdu-antrag-martin-reichardt-afd",
-      "published": "Wed, 16 Dec 2026 19:36:34 -0000",
-      "published_display": "16.12.2026 · 19:36 Uhr"
-    },
-    {
       "title": "Stalking: Wenn Liebe zur Besessenheit wird",
       "summary": "Ihre Beziehung ist ein toxisches Hin und Her. Als sich Miriam schließlich trennt, kippt Josefs Zuneigung in eine Obsession – und er fasst einen furchtbaren Entschluss.",
       "image": "https://img.zeit.de/gesellschaft/2026-02/stalking-beziehungsende-ex-partner-psychische-gewalt-verbrechen-videopodcast-foto/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/2026-02/stalking-beziehungsende-ex-partner-psychische-gewalt-verbrechen-videopodcast",
       "published": "Wed, 16 Dec 2026 19:30:10 -0000",
       "published_display": "16.12.2026 · 19:30 Uhr"
-    },
-    {
-      "title": "Jonathan Hinder: »You're prioritizing people's skin color«",
-      "summary": "A conversation with Labour MP Jonathan Hinder",
-      "image": "https://img.zeit.de/video/2026-12/tmm-bittner-20261208/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/jonathan-hinder-labour-grossbritannien-polizei-rassismus",
-      "published": "Wed, 16 Dec 2026 19:29:00 -0000",
-      "published_display": "16.12.2026 · 19:29 Uhr"
     },
     {
       "title": "Verordnung zur Schlachtung: Hat das Schwein doch noch eine Lobby?",
@@ -179,36 +243,12 @@
       "published_display": "16.12.2026 · 19:26 Uhr"
     },
     {
-      "title": "Handball-EM: Deutsche Handballerinnen ziehen als Gruppensieger ins Halbfinale ein",
-      "summary": "Die DHB-Frauen haben durch einen Sieg gegen die Niederlande ihre EM-Hauptrundengruppe gewonnen. Das bisher ungeschlagene deutsche Team trifft im Halbfinale auf Ungarn.",
-      "image": "https://img.zeit.de/sport/2026-12/handball-em-frauen-2026-deutschland-niederlande-dhb-foto-1/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-deutschland-niederlande-dhb",
-      "published": "Wed, 16 Dec 2026 19:25:13 -0000",
-      "published_display": "16.12.2026 · 19:25 Uhr"
-    },
-    {
-      "title": "Europäische Staatsanwaltschaft: EU beantragt Aufhebung der Immunität von vier deutschen Abgeordneten",
-      "summary": "Wegen Vorwürfen zu Straftaten hat die Europäische Staatsanwaltschaft die Immunitätsaufhebung vierer Abgeordneter beantragt. Die Deutschen stammen demnach aus AfD und CSU.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/europaeische-staatsanwaltschaft-eppo-immunitaet-afd-csu-europaparlament-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/europaeische-staatsanwaltschaft-eppo-immunitaet-afd-csu-europaparlament",
-      "published": "Wed, 16 Dec 2026 18:59:22 -0000",
-      "published_display": "16.12.2026 · 18:59 Uhr"
-    },
-    {
       "title": "»Dune: Part Three«: So hoffnungslos ging noch kaum eine Trilogie zu Ende",
       "summary": "Hat Denis Villeneuve seine Vision aus den Augen verloren? Visuell ist »Dune: Part Three« eindrucksvoll. Und doch waren die Erwartungen größer als der Film selbst.",
       "image": "https://img.zeit.de/2026/55/und-taugt-wenigstens-dune-was-bild-2/original__640x360",
       "link": "https://www.zeit.de/2026/55/dune-part-three-denis-villeneuve-film",
       "published": "Wed, 16 Dec 2026 18:59:08 -0000",
       "published_display": "16.12.2026 · 18:59 Uhr"
-    },
-    {
-      "title": "AfD in Sachsen-Anhalt: Unverhohlen rechtsextrem",
-      "summary": "Eine Woche AfD-Regierung: Wie Österreicher und Schweizer auf Sachsen-Anhalt blicken und was dort anders ist als bei FPÖ oder SVP.",
-      "image": "https://img.zeit.de/video/2026-08/servus-gruezi-hallo-bymarzenaskubatz-61a5524-1-bild-1/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/afd-sachsen-anhalt-fpoe-alpenpodcast-videopodcast",
-      "published": "Wed, 16 Dec 2026 18:39:15 -0000",
-      "published_display": "16.12.2026 · 18:39 Uhr"
     },
     {
       "title": "Sachsen-Anhalt: Das erste Frauenhaus entlässt schon Mitarbeiterinnen",
@@ -489,14 +529,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/isolde-barth-schauspielerin-tod-neuer-deutscher-film",
       "published": "Tue, 15 Dec 2026 21:26:05 -0000",
       "published_display": "15.12.2026 · 21:26 Uhr"
-    },
-    {
-      "title": "Korruptionsprozess in Österreich: Unternehmer Wolf und früherer Finanzminister Schelling freigesprochen",
-      "summary": "Der Korruptionsprozess um den österreichischen Unternehmer Siegfried Wolf endet mit einem Freispruch. Auch der frühere Finanzminister Schelling wurde freigesprochen.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/siegfried-wolf-hans-joerg-schelling-freispruch-schoeffensenat-wiener-neustadt-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/siegfried-wolf-hans-joerg-schelling-freispruch-schoeffensenat-wiener-neustadt",
-      "published": "Tue, 15 Dec 2026 19:46:09 -0000",
-      "published_display": "15.12.2026 · 19:46 Uhr"
     },
     {
       "title": "Rigaer Straße 94: Festnahmen bei vier Wohnungsräumungen in besetztem Haus in Berlin",
