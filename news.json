@@ -1,30 +1,182 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-17T18:05:42.713885+00:00",
+  "updated": "2026-12-17T21:58:23.322647+00:00",
   "items": [
     {
+      "title": "Wohlstandsmüll: Strengere Regeln für Abfall-Exporte",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/strengere-regeln-fuer-abfall-exporte-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/strengere-regeln-fuer-abfall-exporte",
+      "published": "Thu, 17 Dec 2026 21:55:41 -0000",
+      "published_display": "17.12.2026 · 21:55 Uhr"
+    },
+    {
+      "title": "Allgemeines Gleichbehandlungsgesetz: Bundestag beschließt umfassenderen Schutz vor Diskriminierung",
+      "summary": "Das Gleichbehandlungsgesetz soll besser gegen sexuelle Belästigungen schützen und auch bei KI gelten. Die Antidiskriminierungsbeauftragte fordert weitere Änderungen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/allgemeines-gleichbehandlungsgesetz-diskriminierung-alltag-gesetz-agg-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/allgemeines-gleichbehandlungsgesetz-diskriminierung-alltag-gesetz-agg",
+      "published": "Thu, 17 Dec 2026 21:53:31 -0000",
+      "published_display": "17.12.2026 · 21:53 Uhr"
+    },
+    {
+      "title": "Sabotage in Rumänien: Rumänien wirft Russland Anschlagspläne gegen Nato-Stützpunkt vor",
+      "summary": "Nach Angaben des Verteidigungsministeriums hat Russland Sabotageakte in Rumänien vorbereitet. Ziel war demnach auch ein Militärstützpunkt am Schwarzen Meer.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ein-deutscher-eurofighter-startet-auf-dem-flugplatz-mihail-kogalniceanu-2/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/sabotage-rumaenien-russland-militaer-nato",
+      "published": "Thu, 17 Dec 2026 21:50:47 -0000",
+      "published_display": "17.12.2026 · 21:50 Uhr"
+    },
+    {
+      "title": "Weiterstadt: Zweimal festgefahren - Lkw-Fahrer stirbt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/zweimal-festgefahren-lkw-fahrer-stirbt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/zweimal-festgefahren-lkw-fahrer-stirbt",
+      "published": "Thu, 17 Dec 2026 21:50:14 -0000",
+      "published_display": "17.12.2026 · 21:50 Uhr"
+    },
+    {
+      "title": "Europäische Union: EU-Staaten vertagen Entscheidung zur Abkehr vom Verbrenner-Aus",
+      "summary": "Die Europäische Union hat sich in der Debatte um die Abkehr vom Verbrenner-Aus im Jahr 2035 erneut nicht einigen können. Am Freitag soll weiterverhandelt werden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/verbrenner-aus-eu-autos-2035-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/verbrenner-aus-eu-autos-2035",
+      "published": "Thu, 17 Dec 2026 21:35:24 -0000",
+      "published_display": "17.12.2026 · 21:35 Uhr"
+    },
+    {
+      "title": "Tech-Milliardär: Erster Sohn für Mark Zuckerberg und Priscilla Chan",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/erster-sohn-fuer-mark-zuckerberg-und-priscilla-chan-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/erster-sohn-fuer-mark-zuckerberg-und-priscilla-chan",
+      "published": "Thu, 17 Dec 2026 21:31:43 -0000",
+      "published_display": "17.12.2026 · 21:31 Uhr"
+    },
+    {
+      "title": "Fahndung: Zwei Polizisten von Auto angefahren - Fahrer auf Flucht",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/groesserer-polizeieinsatz-im-rhein-lahn-kreis-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/groesserer-polizeieinsatz-im-rhein-lahn-kreis",
+      "published": "Thu, 17 Dec 2026 21:17:02 -0000",
+      "published_display": "17.12.2026 · 21:17 Uhr"
+    },
+    {
+      "title": "Militäranlagen in Gefahr: Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt",
+      "published": "Thu, 17 Dec 2026 21:00:49 -0000",
+      "published_display": "17.12.2026 · 21:00 Uhr"
+    },
+    {
+      "title": "Argentinien: Hausarrest von argentinischer Ex-Präsidentin de Kirchner gelockert",
+      "summary": "Seit 2025 ist die argentinische Ex-Präsidentin Cristina Fernández de Kirchner im Hausarrest. Die Haftstrafe wegen Korruption wurde von einem Berufungsgericht gelockert.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/cristina-fernandez-de-kirchner-hausarrest-argentinien-praesidentin-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/cristina-fernandez-de-kirchner-hausarrest-argentinien-praesidentin",
+      "published": "Thu, 17 Dec 2026 20:59:11 -0000",
+      "published_display": "17.12.2026 · 20:59 Uhr"
+    },
+    {
+      "title": "Rechtsstreit wegen Leertickets: OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf",
+      "published": "Thu, 17 Dec 2026 20:55:31 -0000",
+      "published_display": "17.12.2026 · 20:55 Uhr"
+    },
+    {
+      "title": "Unfälle: Fußgänger bei Unfall in Demmin schwer verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/fussgaenger-bei-unfall-in-demmin-schwer-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/fussgaenger-bei-unfall-in-demmin-schwer-verletzt",
+      "published": "Thu, 17 Dec 2026 20:53:47 -0000",
+      "published_display": "17.12.2026 · 20:53 Uhr"
+    },
+    {
+      "title": "Auto: EU-Staaten vertagen Entscheidung zu Verbrenner-Aus",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/eu-staaten-vertagen-entscheidung-zu-verbrenner-aus-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/eu-staaten-vertagen-entscheidung-zu-verbrenner-aus",
+      "published": "Thu, 17 Dec 2026 20:41:47 -0000",
+      "published_display": "17.12.2026 · 20:41 Uhr"
+    },
+    {
+      "title": "Tammy Bruce: Donald Trump entlässt stellvertretende UN-Botschafterin Bruce",
+      "summary": "Tammy Bruce muss ihren Posten bei den Vereinten Nationen aufgeben. Berichten zufolge hatte sie sich mit dem bisherigen US-Botschafter Mike Waltz überworfen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/tammy-bruce-donald-trump-un-vereinte-nationen-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/tammy-bruce-donald-trump-un-vereinte-nationen",
+      "published": "Thu, 17 Dec 2026 20:36:31 -0000",
+      "published_display": "17.12.2026 · 20:36 Uhr"
+    },
+    {
+      "title": "USA: Auch US-Senat überstimmt Donald Trumps Veto im Fall Epstein",
+      "summary": "Neben dem US-Repräsentantenhaus hat auch der Senat gegen Trumps Veto gestimmt. Damit kann das Gesetz zur Aufarbeitung des Epstein-Skandals in Kraft treten.",
+      "image": "https://img.zeit.de/politik/2026-12/us-politics-congress-justice-epstein-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/auch-us-senat-ueberstimmt-donald-trumps-veto-im-fall-epstein",
+      "published": "Thu, 17 Dec 2026 20:11:14 -0000",
+      "published_display": "17.12.2026 · 20:11 Uhr"
+    },
+    {
+      "title": "Israel: Wie es nach Netanjahu in Israel weitergeht",
+      "summary": "Gadi Eisenkot ist Israels Ministerpräsident, der Machtwechsel war historisch. Was plant er bei der Siedlerpolitik und im Gazastreifen? Mehr bei »Was jetzt?",
+      "image": "https://img.zeit.de/video/2026-12/wjdw-israel/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/israel-gadi-eisenkot-benjamin-netanjahu-nachrichtenpodcast",
+      "published": "Thu, 17 Dec 2026 19:59:17 -0000",
+      "published_display": "17.12.2026 · 19:59 Uhr"
+    },
+    {
+      "title": "Autobahn GmbH: Autobahngesellschaft bekommt mehr finanzielle Spielräume",
+      "summary": "Die Autobahn GmbH erhält künftig Gelder aus der Lkw‑Maut – und darf Kredite aufnehmen, um langfristigere Vorhaben zu finanzieren. Das hat der Bundestag beschlossen.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/autobahn-gmbh-finanzierung-kredite-ausbau-lkw-maut-steffen-bilger-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/autobahn-gmbh-finanzierung-kredite-ausbau-lkw-maut-steffen-bilger",
+      "published": "Thu, 17 Dec 2026 19:07:40 -0000",
+      "published_display": "17.12.2026 · 19:07 Uhr"
+    },
+    {
+      "title": "Banksy-Fälschungen: Alles falsch!",
+      "summary": "Fast 1. 000 Werke von Banksy sollen gefälscht sein. Warum es eine furchtbar schlechte Idee ist, die Kunst eines Streetartists zu kaufen.",
+      "image": "https://img.zeit.de/feuilleton/kunst/2026-12/banksy-faelschungen-kunst-handel-auktion-bilder/topshot-britain-art-banksy-bild-2/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/kunst/2026-12/banksy-faelschungen-kunst-handel-auktion-galerien",
+      "published": "Thu, 17 Dec 2026 19:07:18 -0000",
+      "published_display": "17.12.2026 · 19:07 Uhr"
+    },
+    {
+      "title": "Theater in Gebärdensprache: »Mal fünf Minuten die Fresse halten«",
+      "summary": "Still ist es hier nie: Das Schauspiel Leipzig zeigt erstmals ein Stück komplett in Gebärdensprache – mit Live-Synchronisation für Hörende.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/theater-leipzig-fuenf-minuten-stille-gehoerlose-bild-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/theater-leipzig-fuenf-minuten-stille-gehoerlose",
+      "published": "Thu, 17 Dec 2026 18:51:12 -0000",
+      "published_display": "17.12.2026 · 18:51 Uhr"
+    },
+    {
+      "title": "Sprengstofffabrik bei Belgrad: EU will Serbien nach Explosion mit 60 Millionen Euro unterstützen",
+      "summary": "EU-Kommissionspräsidentin von der Leyen hat bei einem Besuch in Belgrad Nothilfen nach den massiven Explosionen versprochen. 60 Millionen Euro sollen an Serbien fließen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/serbien-explosion-sprengstofflager-obrenovac-belgrad-baric-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/serbien-explosion-sprengstofflager-obrenovac-belgrad-baric",
+      "published": "Thu, 17 Dec 2026 18:38:51 -0000",
+      "published_display": "17.12.2026 · 18:38 Uhr"
+    },
+    {
+      "title": "US-Gesetz zum Importverbot: US-Repräsentantenhaus beschließt Importverbot für chinesische Autos",
+      "summary": "Mit großer Mehrheit haben die US-Abgeordneten einem Verbot chinesischer Fahrzeuge bis mindestens 2042 zugestimmt. Die Regelung könnte auch deutsche Hersteller betreffen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/chinesische-autos-usa-import-verbot-repraesentantenhaus-donald-trump-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/chinesische-autos-usa-import-verbot-repraesentantenhaus-donald-trump",
+      "published": "Thu, 17 Dec 2026 18:36:49 -0000",
+      "published_display": "17.12.2026 · 18:36 Uhr"
+    },
+    {
+      "title": "Alternative für Deutschland: »Hells Angels«-Chef besuchte AfD-Wahlkampfparty in Sachsen-Anhalt",
+      "summary": "Der »Hells Angels«-Präsident in der Altmark hat offenbar an der AfD-Wahlkampfparty in Sachsen-Anhalt teilgenommen. Das ergaben Recherchen des ARD-Magazins »Monitor«.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/hells-angels-afd-sebastian-koch-sachsen-anhalt-altmark-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/hells-angels-afd-sebastian-koch-sachsen-anhalt-altmark",
+      "published": "Thu, 17 Dec 2026 18:28:17 -0000",
+      "published_display": "17.12.2026 · 18:28 Uhr"
+    },
+    {
       "title": "Ginette Kolinka: Le Pen vergiftet selbst das Gedenken",
-      "summary": "Bei einem Staatsakt in Paris wird die NS-Überlebende Ginette Kolinka geehrt. Aber eine Debatte überlagert die Feier: Warum sind Vertreter der extremen Rechten gekommen?",
+      "summary": "Ein Streit um die Teilnahme der Rechtsextremen überschattet den Staatsakt für die NS-Überlebende Ginette Kolinka. Ihr Enkel fühlt sich um das »Adieus der Nation« beraubt.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/ginette-kolinka-rn-frankreich-bild-2/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/ginette-golinka-holocaust-frankreich-staatsakt-marine-le-pen",
       "published": "Thu, 17 Dec 2026 17:55:07 -0000",
       "published_display": "17.12.2026 · 17:55 Uhr"
-    },
-    {
-      "title": "Innenministerium: Innenminister prüft Akten zur AfD Sachsen-Anhalt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/innenminister-prueft-akten-zur-afd-sachsen-anhalt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/innenminister-prueft-akten-zur-afd-sachsen-anhalt",
-      "published": "Thu, 17 Dec 2026 17:51:55 -0000",
-      "published_display": "17.12.2026 · 17:51 Uhr"
-    },
-    {
-      "title": "Polizei: Störungen des Polizeinotrufs 110 in Thüringen behoben",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/teilweiser-ausfall-des-polizeinotrufs-110-in-thueringen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/teilweiser-ausfall-des-polizeinotrufs-110-in-thueringen",
-      "published": "Thu, 17 Dec 2026 17:49:56 -0000",
-      "published_display": "17.12.2026 · 17:49 Uhr"
     },
     {
       "title": "Nvidia: US-Wirtschaftsminister Lutnick bestreitet Mitschuld im Spionageskandal",
@@ -35,36 +187,12 @@
       "published_display": "17.12.2026 · 17:41 Uhr"
     },
     {
-      "title": "Einsatz an der Säbener Straße: Mann stundenlang auf Mast - Polizei am Bayern-Gelände",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/polizei-am-bayern-trainingsgelaende-mann-klettert-auf-mast-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/polizei-am-bayern-trainingsgelaende-mann-klettert-auf-mast",
-      "published": "Thu, 17 Dec 2026 17:38:52 -0000",
-      "published_display": "17.12.2026 · 17:38 Uhr"
-    },
-    {
-      "title": "«Gottlos» und «Licht»: Rapper Haftbefehl meldet sich mit neuen Alben aus Auszeit",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/rapper-haftbefehl-meldet-sich-mit-neuen-alben-aus-auszeit-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/rapper-haftbefehl-meldet-sich-mit-neuen-alben-aus-auszeit",
-      "published": "Thu, 17 Dec 2026 17:34:28 -0000",
-      "published_display": "17.12.2026 · 17:34 Uhr"
-    },
-    {
       "title": "Andy Burnham: Jetzt also auch das House of Lords",
       "summary": "Der britische Premier Andy Burnham kündigt in einem Zehnjahresplan einschneidende Änderungen an. Aber ist das wirklich das, was Großbritannien jetzt braucht?",
-      "image": "",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/andy-burnham-house-of-lords-bild-02/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/andy-burnham-reform-parlament-house-of-lords-grossbritannien",
       "published": "Thu, 17 Dec 2026 17:30:22 -0000",
       "published_display": "17.12.2026 · 17:30 Uhr"
-    },
-    {
-      "title": "Hannover: Entscheidung über marode Leinebrücke kommende Woche",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/entscheidung-ueber-marode-leinebruecke-kommende-woche-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/entscheidung-ueber-marode-leinebruecke-kommende-woche",
-      "published": "Thu, 17 Dec 2026 17:25:27 -0000",
-      "published_display": "17.12.2026 · 17:25 Uhr"
     },
     {
       "title": "Streamingdienste: Bundestag beschließt Investitionspflicht für Streamingdienste",
@@ -91,22 +219,6 @@
       "published_display": "17.12.2026 · 17:15 Uhr"
     },
     {
-      "title": "Weltmeere: Der Ozean schützt uns auch nicht mehr",
-      "summary": "Es ist eine ungekannte Eskalation: Lange bewahrten die Weltmeere die Erde vor den schlimmsten Klimafolgen. Doch der Effekt lässt nach.",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/klimawandel-ererwaermung-ozeane-naturkatastrophen-entwicklung-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/55/weltmeere-klimawandel-meerestemperatur-el-nino-ozeanversauerung-co2",
-      "published": "Thu, 17 Dec 2026 17:10:49 -0000",
-      "published_display": "17.12.2026 · 17:10 Uhr"
-    },
-    {
-      "title": "Cannabis und Medikamente: Drogenhandel: 180 Polizisten durchsuchen Wohnungen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/drogenhandel-180-polizisten-durchsuchen-wohnungen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/drogenhandel-180-polizisten-durchsuchen-wohnungen",
-      "published": "Thu, 17 Dec 2026 17:10:40 -0000",
-      "published_display": "17.12.2026 · 17:10 Uhr"
-    },
-    {
       "title": "Angela Merkel: Und Merkel hisst die Regenbogenflagge",
       "summary": "Die AfD in Sachsen-Anhalt will Regenbogenflaggen an Schulen verbieten. Und die CDU? Die Altkanzlerin setzt einen queerfreundlichen Akzent – gegen den Trend ihrer Partei.",
       "image": "https://img.zeit.de/feuilleton/2026-12/angela-merkel-cdu-queerness-regenbogenfahne-bild/original__640x360",
@@ -115,68 +227,12 @@
       "published_display": "17.12.2026 · 17:09 Uhr"
     },
     {
-      "title": "USA: US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-      "summary": "Das Repräsentantenhaus hat sich für die weitere Aufarbeitung des Epstein-Skandals ausgesprochen. Wenn der Senat ebenfalls zustimmt, kann Trumps Veto verhindert werden.",
-      "image": "https://img.zeit.de/politik/2026-12/us-kapitol-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/us-repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz",
-      "published": "Thu, 17 Dec 2026 16:56:42 -0000",
-      "published_display": "17.12.2026 · 16:56 Uhr"
-    },
-    {
       "title": "Scout Motors von Audi: Audi investiert weitere 800 Millionen Dollar in den USA",
       "summary": "In South Carolina soll ein Geländewagen speziell für Kunden in Nordamerika produziert werden. Audi will dort in das Werk einer anderen VW-Tochter investieren.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk",
       "published": "Thu, 17 Dec 2026 16:33:19 -0000",
       "published_display": "17.12.2026 · 16:33 Uhr"
-    },
-    {
-      "title": "Krankenkassenreform: Gesundheitswesen legt Regelungen für Teilkrankschreibungen fest",
-      "summary": "Arztpraxen, Kliniken und Krankenkassen haben sich auf nähere Vorgaben für Teilkrankschreibungen geeinigt. Möglich werden sollen sie demnach ab Juli 2028.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/teilkrankschreibung-aerzte-gemeinsamer-bundesausschuss-arbeitgeber-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/teilkrankschreibung-aerzte-gemeinsamer-bundesausschuss-arbeitgeber",
-      "published": "Thu, 17 Dec 2026 16:12:00 -0000",
-      "published_display": "17.12.2026 · 16:12 Uhr"
-    },
-    {
-      "title": "Andreas Scheuer: Andreas Scheuer wurde verurteilt",
-      "summary": "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer (CSU) wegen Falschaussage zu sechs Monaten Haft auf Bewährung verurteilt.",
-      "image": "https://img.zeit.de/video/2026-12/odd-andersen-getty-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/scheuer-hp-tt",
-      "published": "Thu, 17 Dec 2026 15:55:40 -0000",
-      "published_display": "17.12.2026 · 15:55 Uhr"
-    },
-    {
-      "title": "Unzufrieden im Job: Ist Ihre Arbeit ein goldener Käfig?",
-      "summary": "Sie sind zutiefst unglücklich in Ihrem Job, aber wollen nicht kündigen, weil Sie Ihre Privilegien nicht aufgeben wollen? Erzählen Sie uns davon.",
-      "image": "https://img.zeit.de/arbeit/2026-12/unzufrieden-job-arbeitsmarkt-ungluecklich-bezahlung-lohn-bild/original__640x360",
-      "link": "https://www.zeit.de/arbeit/2026-12/unzufrieden-job-arbeitsmarkt-ungluecklich-bezahlung-lohn",
-      "published": "Thu, 17 Dec 2026 15:46:06 -0000",
-      "published_display": "17.12.2026 · 15:46 Uhr"
-    },
-    {
-      "title": "Meinung von Lehrkräften: Muss dein Lehrer politisch neutral sein?",
-      "summary": "Diese Behauptung geistert immer wieder durch das Internet. Doch das ist ein Irrtum – auch Lehrer:innen dürfen sich politisch äußern.",
-      "image": "https://img.zeit.de/video/2026-12/261217-was-du-rfen-lehrer-tn-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/261217-was-duerfen-lehrer-riegel",
-      "published": "Thu, 17 Dec 2026 15:41:58 -0000",
-      "published_display": "17.12.2026 · 15:41 Uhr"
-    },
-    {
-      "title": "Frauenhäuser in Sachsen-Anhalt: Siegmund verspricht Finanzierung für Frauenhäuser",
-      "summary": "Sachsen-Anhalts Ministerpräsident Siegmund (AfD) hat sich nach Kritik an seinen Aussagen über Einsparungen bei Frauenhäusern nun doch zur weiteren Finanzierung bekannt.",
-      "image": "https://img.zeit.de/video/2026-12/newly-elected-state-premier-of-saxony-anhalt-siegmund-addresses-the-state-parliament-in-magdeburg-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/17122026-siegmund-frauenhaeuser-tiktok",
-      "published": "Thu, 17 Dec 2026 15:30:19 -0000",
-      "published_display": "17.12.2026 · 15:30 Uhr"
-    },
-    {
-      "title": "Kegelrobbe: Babyrobben-Rekord auf Helgoland",
-      "summary": "Über 1. 100 Kegelrobben wurden dieses Jahr seit November auf der Helgoländer Düne geboren. Das sind so viele wie nie zuvor, und die Saison läuft noch bis Januar.",
-      "image": "https://img.zeit.de/video/2026-12/bildschirmfoto-2026-12-17-um-15-33-54-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/261217-robben-artenschutz-riegel01",
-      "published": "Thu, 17 Dec 2026 15:21:40 -0000",
-      "published_display": "17.12.2026 · 15:21 Uhr"
     },
     {
       "title": "Skydive von OpenAI: So beeindruckend (und gruselig) ist die neue ChatGPT-Sprachsteuerung",
@@ -193,22 +249,6 @@
       "link": "https://www.zeit.de/digital/internet/2026-12/verschluesselung-kuenstliche-intelligenz-sicherheit-meta-digitalpodcast",
       "published": "Thu, 17 Dec 2026 15:17:19 -0000",
       "published_display": "17.12.2026 · 15:17 Uhr"
-    },
-    {
-      "title": "Abschiebeabkommen mit Ruanda: Ruanda rechnet mit Aufnahme erster Migranten Mitte 2027",
-      "summary": "Fünf EU-Länder planen, abgelehnte Asylsuchende nach Ostafrika abzuschieben. Ruanda will dafür bilaterale Abkommen schließen – und schon bald erste Migranten aufnehmen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/ruanda-migrationsabkommen-asyl-eu-paul-kagame-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/ruanda-migrationsabkommen-asyl-eu-paul-kagame",
-      "published": "Thu, 17 Dec 2026 15:06:27 -0000",
-      "published_display": "17.12.2026 · 15:06 Uhr"
-    },
-    {
-      "title": "Rüstungsabkommen mit Israel: Israel gibt Rüstungsdeal mit Deutschland bekannt",
-      "summary": "Israel hat einen Rüstungsvertrag über fünf Milliarden US-Dollar mit dem deutschen Verteidigungsministerium unterzeichnet. Elbit Systems und Diehl Defense liefern Raketen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ruestungsabkommen-israel-bundeswehr-elbit-diehl-raketen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/ruestungsabkommen-israel-bundeswehr-elbit-diehl-raketen",
-      "published": "Thu, 17 Dec 2026 15:03:43 -0000",
-      "published_display": "17.12.2026 · 15:03 Uhr"
     },
     {
       "title": "Europäische Zentralbank: EZB hebt Leitzins auf 2,75 Prozent",
@@ -499,14 +539,6 @@
       "published_display": "16.12.2026 · 12:09 Uhr"
     },
     {
-      "title": "Wechselmodell: Halb bei Mama, halb bei Papa. Super, aber auch teuer",
-      "summary": "Wenn Familien nach einer Trennung im Wechselmodell leben, steigen die Ausgaben enorm. Hier erzählen Getrennte, was sie die gleichberechtigte Sorge beider Eltern kostet.",
-      "image": "https://img.zeit.de/familie/2026-12/wechselmodell-trennung-eltern-familie-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/wechselmodell-trennung-eltern-familie",
-      "published": "Wed, 16 Dec 2026 11:59:49 -0000",
-      "published_display": "16.12.2026 · 11:59 Uhr"
-    },
-    {
       "title": "Energieverbrauch in Deutschland: Energieverbrauch in Deutschland erreicht neuen Tiefstand",
       "summary": "So wenig Energie wie 2026 hat Deutschland seit der Wiedervereinigung nicht verbraucht. Enormen Einfluss hatte laut der AG Energiebilanzen der hohe Ölpreis.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/primaerenergieverbrauch-deutschland-ageb-erneuerbare-energien-co2-gxe-foto-1/original__640x360",
@@ -569,22 +601,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/hpv-impfung-gebaermutterhalskrebs-junge-frauen-impfquote-gxe",
       "published": "Wed, 16 Dec 2026 06:19:54 -0000",
       "published_display": "16.12.2026 · 06:19 Uhr"
-    },
-    {
-      "title": "Oscarshortlist: »Das geträumte Abenteuer« von Valeska Grisebach in Vorrunde der Oscars",
-      "summary": "»Das geträumte Abenteuer« steht auf der Shortlist für den besten internationalen Film. Deutschlands offizielle Einreichung für den Oscar scheitert in der Vorrunde.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/oscar-shortlist-das-getraeumte-abenteuer-valeska-grisebach-international-feature-film-bild-2/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/oscar-shortlist-das-getraeumte-abenteuer-valeska-grisebach-international-feature-film",
-      "published": "Tue, 15 Dec 2026 22:04:03 -0000",
-      "published_display": "15.12.2026 · 22:04 Uhr"
-    },
-    {
-      "title": "Isolde Barth: Schauspielerin Isolde Barth ist tot",
-      "summary": "Im Alter von 78 Jahren ist die Schauspielerin Isolde Barth gestorben. Sie war auch für ihre Zusammenarbeit mit Regisseuren des Neuen Deutschen Films bekannt.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/isolde-barth-schauspielerin-tod-die-ehe-der-maria-braun-2/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/isolde-barth-schauspielerin-tod-neuer-deutscher-film",
-      "published": "Tue, 15 Dec 2026 21:26:05 -0000",
-      "published_display": "15.12.2026 · 21:26 Uhr"
     },
     {
       "title": "Alkohol: Eine kleine Geste kann verändern, was Kinder über Alkohol denken",
