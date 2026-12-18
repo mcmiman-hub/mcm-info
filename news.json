@@ -1,110 +1,270 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-18T13:45:32.390490+00:00",
+  "updated": "2026-12-18T18:26:08.672700+00:00",
   "items": [
+    {
+      "title": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
+      "summary": "Mit einem 29:25-Sieg gegen Ungarn ziehen die deutschen Handballerinnen ungeschlagen ins EM-Endspiel ein. Dort treffen sie entweder auf Norwegen oder Frankreich.",
+      "image": "https://img.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb-foto-1/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb",
+      "published": "Fri, 18 Dec 2026 18:20:14 -0000",
+      "published_display": "18.12.2026 · 18:20 Uhr"
+    },
+    {
+      "title": "Kriminalität: Vorwurf Dreifachmord: Todesursache in einem Fall offen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/vorwurf-dreifachmord-frage-nach-todesursache-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/vorwurf-dreifachmord-frage-nach-todesursache",
+      "published": "Fri, 18 Dec 2026 18:18:55 -0000",
+      "published_display": "18.12.2026 · 18:18 Uhr"
+    },
+    {
+      "title": "Erste EM-Medaille seit 1994: Gold-Traum lebt: Handballerinnen stehen im EM-Finale",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/gold-traum-lebt-handballerinnen-stehen-im-em-finale-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/gold-traum-lebt-handballerinnen-stehen-im-em-finale",
+      "published": "Fri, 18 Dec 2026 18:17:44 -0000",
+      "published_display": "18.12.2026 · 18:17 Uhr"
+    },
+    {
+      "title": "Handball: Deutsche Handballerinnen erreichen das EM-Finale",
+      "summary": "",
+      "image": "",
+      "link": "https://www.zeit.de/news/2026-12/18/deutsche-handballerinnen-erreichen-das-em-finale",
+      "published": "Fri, 18 Dec 2026 18:17:41 -0000",
+      "published_display": "18.12.2026 · 18:17 Uhr"
+    },
+    {
+      "title": "Polizeieinsatz: Pyrotechnik explodiert - Einkaufszentrum evakuiert",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/pyrotechnik-explodiert-einkaufszentrum-evakuiert-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/pyrotechnik-explodiert-einkaufszentrum-evakuiert",
+      "published": "Fri, 18 Dec 2026 18:17:20 -0000",
+      "published_display": "18.12.2026 · 18:17 Uhr"
+    },
+    {
+      "title": "Zweite Fußball-Bundesliga: Stürmer Cigerci in Cottbus vor dem Aus",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/stuermer-cigerci-in-cottbus-vor-dem-aus-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/stuermer-cigerci-in-cottbus-vor-dem-aus",
+      "published": "Fri, 18 Dec 2026 18:04:39 -0000",
+      "published_display": "18.12.2026 · 18:04 Uhr"
+    },
+    {
+      "title": "Auftakt Tarifverhandlungen: Stahltarife: IG Metall weist Angebot der Arbeitgeber zurück",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/stahltarife-ig-metall-weist-angebot-der-arbeitgeber-zurueck-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/stahltarife-ig-metall-weist-angebot-der-arbeitgeber-zurueck",
+      "published": "Fri, 18 Dec 2026 17:57:05 -0000",
+      "published_display": "18.12.2026 · 17:57 Uhr"
+    },
+    {
+      "title": "Totschlag: Vater getötet und ans Auto gebunden - BGH weist Revision ab",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/vater-getoetet-und-ans-auto-gebunden-bgh-weist-revision-ab-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/vater-getoetet-und-ans-auto-gebunden-bgh-weist-revision-ab",
+      "published": "Fri, 18 Dec 2026 17:55:08 -0000",
+      "published_display": "18.12.2026 · 17:55 Uhr"
+    },
+    {
+      "title": "Landesparteitag in Halle: Neue SPD-Doppelspitze in Sachsen-Anhalt gewählt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/neue-spd-doppelspitze-in-sachsen-anhalt-gewaehlt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/neue-spd-doppelspitze-in-sachsen-anhalt-gewaehlt",
+      "published": "Fri, 18 Dec 2026 17:54:53 -0000",
+      "published_display": "18.12.2026 · 17:54 Uhr"
+    },
+    {
+      "title": "Anna-Maria Ferchichi und Sarah Connor: Wenn zwei sich streiten",
+      "summary": "Anna-Maria Ferchichi arbeitet derzeit ein Kindheitstrauma auf, an dem ihre Schwester Sarah Connor schuld sein soll. Was soll man davon halten, so kurz vor Weihnachten?",
+      "image": "https://img.zeit.de/zeit-magazin/2026-12/anna-maria-ferchichi-sarah-connor-streit-familie-bild/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/unterhaltung/2026-12/anna-maria-ferchichi-sarah-connor-streit-familie",
+      "published": "Fri, 18 Dec 2026 17:44:00 -0000",
+      "published_display": "18.12.2026 · 17:44 Uhr"
+    },
+    {
+      "title": "Neue SPD-Doppelspitze: Ihre künftige Rolle hat sie schon angenommen",
+      "summary": "Noch ist Manuela Schwesig nicht SPD-Chefin, tritt aber bereits so auf. Sie freue sich auf ihr Team aus »starken Männern«. Und macht klar, was der Kanzler zu erwarten hat.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/neue-spd-doppelspitze-hubertus-heil-manuela-schwesig-bild-03/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/neue-spd-doppelspitze-hubertus-heil-manuela-schwesig",
+      "published": "Fri, 18 Dec 2026 17:43:05 -0000",
+      "published_display": "18.12.2026 · 17:43 Uhr"
+    },
+    {
+      "title": "E4-R4-Format: Wadephul signalisiert Bereitschaft zu Beteiligung an Iran-Gesprächen",
+      "summary": "In Berlin hat sich Johann Wadephul mit sieben weiteren Außenministern getroffen. Im Zentrum standen die Sicherheit der Schifffahrt sowie eine Lösung des Irankriegs.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/e4-r4-format-iran-krieg-schifffahrt-strasse-von-hormus-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/e4-r4-format-iran-krieg-schifffahrt-strasse-von-hormus",
+      "published": "Fri, 18 Dec 2026 17:37:49 -0000",
+      "published_display": "18.12.2026 · 17:37 Uhr"
+    },
+    {
+      "title": "Babyrobben auf Helgoland: Das größte Raubtier Deutschlands",
+      "summary": "Auf Helgoland werden gerade so viele niedliche Babyrobben geboren wie noch nie zuvor.",
+      "image": "https://img.zeit.de/video/2026-12/5-fakten-04-00-01-07-19-standbild004-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/kegelrobben-helgoland-raubtiere",
+      "published": "Fri, 18 Dec 2026 17:23:40 -0000",
+      "published_display": "18.12.2026 · 17:23 Uhr"
+    },
+    {
+      "title": "Heinrich-Heine-Preis: Diese Frau erzählt Europa neu",
+      "summary": "Sie nennt Europa den »gleichgültigen Kontinent« und schreibt eindrücklich dagegen an. Laudatio auf Nino Haratischwili, die Heine-Preisträgerin des Jahres 2026",
+      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/heinrich-heine-preis-nino-haratischwili-schriftstellerin-bild-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/literatur/2026-12/heinrich-heine-preis-nino-haratischwili-schriftstellerin",
+      "published": "Fri, 18 Dec 2026 17:22:32 -0000",
+      "published_display": "18.12.2026 · 17:22 Uhr"
+    },
+    {
+      "title": "Wahl im Januar: Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen",
+      "summary": "Die bayerische Landtagspräsidentin Ilse Aigner ist jetzt offiziell Kandidatin für das Amt der Bundespräsidentin. Union, SPD und Grüne schlugen sie gemeinsam vor.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/ilse-aigner-bundespraesidentin-nachfolge-frank-walter-steinmeier-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/ilse-aigner-bundespraesidentin-nachfolge-frank-walter-steinmeier",
+      "published": "Fri, 18 Dec 2026 17:22:06 -0000",
+      "published_display": "18.12.2026 · 17:22 Uhr"
+    },
+    {
+      "title": "Haushaltssperre in Sachsen-Anhalt: Wie die AfD Sachsen-Anhalt umbauen könnte – ganz legal",
+      "summary": "Die neue AfD-Regierung hat eine Haushaltssperre verhängt. Kein ungewöhnlicher Schritt angesichts leerer Kassen. Und dennoch ein mächtiges Instrument.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/haushaltssperre-sachsen-anhalt-afd-regierung-frauenhaeuser-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/haushaltssperre-sachsen-anhalt-afd-regierung-frauenhaeuser",
+      "published": "Fri, 18 Dec 2026 17:09:13 -0000",
+      "published_display": "18.12.2026 · 17:09 Uhr"
+    },
+    {
+      "title": "Überschwemmungen: Mehr als 32.000 Vertriebene durch El Niño in Paraguay",
+      "summary": "Überflutungen infolge des Klimaphänomens El Niño haben in Paraguay Zehntausende Menschen aus ihren Häusern vertrieben. Zuletzt wurde ein 6. 000-Einwohner-Dorf evakuiert.",
+      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/paraguay-ueberschwemmung-el-nino-nanawa-asuncion-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/umwelt/2026-12/paraguay-ueberschwemmung-el-nino-nanawa-asuncion-gxe",
+      "published": "Fri, 18 Dec 2026 16:57:12 -0000",
+      "published_display": "18.12.2026 · 16:57 Uhr"
+    },
+    {
+      "title": "Weihnachtswichtel: Alles fürs Kind. Das ist gelogen",
+      "summary": "Wenn im Advent der Wichtel einzieht, ist es mit der Abendruhe vorbei. Spätestens nach zwei Wochen wird er zur Aufgabe. Für Eltern liegt darin auch eine Chance.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie",
+      "published": "Fri, 18 Dec 2026 16:38:52 -0000",
+      "published_display": "18.12.2026 · 16:38 Uhr"
+    },
+    {
+      "title": "Farm Bill: US-Senat verabschiedet Agrargesetz",
+      "summary": "Der US-Senat hat einen Gesetzentwurf zur Erhöhung der staatlichen Unterstützung für Landwirte beschlossen. Die Abstimmung beendet einen jahrelangen Streit um das Gesetz.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/agrargesetz-usa-senat-donald-trump-landwirtschaft-ernaehrungshilfeprogramm-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/agrargesetz-usa-senat-donald-trump-landwirtschaft-ernaehrungshilfeprogramm-gxe",
+      "published": "Fri, 18 Dec 2026 16:38:24 -0000",
+      "published_display": "18.12.2026 · 16:38 Uhr"
+    },
+    {
+      "title": "Jeffrey Epstein: Epstein-Akten: Fast alle gegen Trump",
+      "summary": "Der US-Kongress hat Trumps Veto überstimmt. Was bedeutet das für den Epstein-Fall – und den Präsidenten? Und: Bund-Länder-Arbeitsgruppe soll AfD-Verbotsverfahren prüfen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/fall-jeffrey-epstein-us-kongress-donald-trump-nachrichtenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/fall-jeffrey-epstein-us-kongress-donald-trump-nachrichtenpodcast",
+      "published": "Fri, 18 Dec 2026 16:22:27 -0000",
+      "published_display": "18.12.2026 · 16:22 Uhr"
+    },
+    {
+      "title": "Obdachlosenhilfe: Nachts mit Streetworkern unterwegs",
+      "summary": "Straßensozialarbeiter:innen versuchen, auf obdachlose Menschen auf der Straße zuzugehen und ihnen langfristig dabei zu helfen, zurück in ein eigenes Zuhause zu finden.",
+      "image": "https://img.zeit.de/video/2026-12/261202-gangway-sozialarbeiter-tn-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/streetwork-sozialarbeit-obdachlosigkeit-berlin",
+      "published": "Fri, 18 Dec 2026 16:03:24 -0000",
+      "published_display": "18.12.2026 · 16:03 Uhr"
+    },
+    {
+      "title": "Urlaubsplanung: Mehr als doppelt so viel Urlaub in 2027",
+      "summary": "Im nächsten Jahr kannst du deine Urlaubstage geschickt mit den Feiertagen kombinieren und so deutlich mehr freie Zeit herausholen.",
+      "image": "https://img.zeit.de/video/2026-12/2612xx-urlaubsmaxxing-02-insta-00-00-03-16-standbild003-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/urlaub-planung-brueckentage-feiertage-urlaubstage",
+      "published": "Fri, 18 Dec 2026 16:01:58 -0000",
+      "published_display": "18.12.2026 · 16:01 Uhr"
+    },
+    {
+      "title": "Änderungen 2027: Das ändert sich im neuen Jahr",
+      "summary": "Das musst du noch vor Mitternacht wissen. Diese vier Dinge ändern sich im neuen Jahr!",
+      "image": "https://img.zeit.de/video/2026-12/1127-tn-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/preisveraenderungen-minijob-mindestlohn-tabak-deutschlandticket",
+      "published": "Fri, 18 Dec 2026 16:00:19 -0000",
+      "published_display": "18.12.2026 · 16:00 Uhr"
+    },
+    {
+      "title": "Silvester: So schmuggeln die Deutschen Polenböller nach Deutschland",
+      "summary": "Viele Deutsche fahren über die polnische Grenze, um Feuerwerk der Kategorien F3 und F4 zu kaufen, das man in Deutschland nur mit behördlicher Erlaubnis besitzen darf.",
+      "image": "https://img.zeit.de/video/2026-12/bildschirmfoto-2026-12-15-um-16-47-27-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/unerlaubtes-feuerwerk-polen-schmuggel-pyro-boeller",
+      "published": "Fri, 18 Dec 2026 15:45:27 -0000",
+      "published_display": "18.12.2026 · 15:45 Uhr"
+    },
+    {
+      "title": "Feuerwerk aus Polen: So viel geben die Deutschen für Polenböller aus",
+      "summary": "Viele Deutsche fahren über die polnische Grenze, um Feuerwerk der Kategorie F3 und F4 zu kaufen, das man in Deutschland nur mit behördlicher Erlaubnis besitzen darf.",
+      "image": "https://img.zeit.de/video/2026-12/bildschirmfoto-2026-12-15-um-16-49-55-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/feuerwerk-polen-silvester-pyro-boeller-verletzungen",
+      "published": "Fri, 18 Dec 2026 15:41:50 -0000",
+      "published_display": "18.12.2026 · 15:41 Uhr"
+    },
     {
       "title": "Entscheidungen im Bundesrat: Bundesrat stimmt Spritpreisdeckel, Zuckersteuer und Pflegereform zu",
       "summary": "Der Bundesrat hat den Bundeshaushalt und mehrere Gesetzesreformen abgesegnet. Spritpreisdeckel und Pflegereform greifen ab Januar, die Zuckersteuer kommt im Jahr 2028.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe",
-      "published": "Fri, 18 Dec 2026 13:39:00 -0000",
-      "published_display": "18.12.2026 · 13:39 Uhr"
+      "published": "Fri, 18 Dec 2026 15:32:20 -0000",
+      "published_display": "18.12.2026 · 15:32 Uhr"
     },
     {
-      "title": "Bundesliga-Abstiegsduell: Hoffnung oder Tristesse: Gladbach vor NRW-Kracher am Abgrund",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/hoffnung-oder-tristesse-gladbach-vor-nrw-kracher-am-abgrund-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/hoffnung-oder-tristesse-gladbach-vor-nrw-kracher-am-abgrund",
-      "published": "Fri, 18 Dec 2026 13:38:38 -0000",
-      "published_display": "18.12.2026 · 13:38 Uhr"
+      "title": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
+      "summary": "2027 ist der Bau eines der größten Batteriespeicherkraftwerke Europas in Baden-Württemberg geplant. Die Anlage soll so viel Leistung wie ein Atomkraftwerk erbringen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe-foto/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe",
+      "published": "Fri, 18 Dec 2026 15:29:06 -0000",
+      "published_display": "18.12.2026 · 15:29 Uhr"
     },
     {
-      "title": "Frankfurt: Weiterer Abschnitt der B-Ebene unter Hauptbahnhof offen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/weiterer-abschnitt-der-b-ebene-unter-hauptbahnhof-offen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/weiterer-abschnitt-der-b-ebene-unter-hauptbahnhof-offen",
-      "published": "Fri, 18 Dec 2026 13:37:12 -0000",
-      "published_display": "18.12.2026 · 13:37 Uhr"
+      "title": "Astrophysik: Heino Falcke, wo ist Gott?",
+      "summary": "Der Astrophysiker fotografierte als Erster ein Schwarzes Loch, und er predigt in der Kirche. Im Podcast erzählt er, wie er die Weihnachtsgeschichte neu entdeckte.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/heino-falcke-interviewpodcast-alles-gesagt-aufmacher/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/heino-falcke-interviewpodcast-alles-gesagt",
+      "published": "Fri, 18 Dec 2026 15:22:40 -0000",
+      "published_display": "18.12.2026 · 15:22 Uhr"
     },
     {
-      "title": "AfD-Verbotsverfahren: Bundesrat beschließt Prüfung von AfD-Verbotsverfahren",
-      "summary": "Die meisten Landesregierungen wollen ein AfD-Verbotsverfahren prüfen lassen. Bayern und Sachsen-Anhalt stimmten dagegen.",
-      "image": "https://img.zeit.de/video/2026-12/2026-12-18t105150z-317247353-rc2aapao9ofz-rtrmadp-3-germany-politics-afd-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/afd-verbotsverfahren-pruefung-bundesrat",
-      "published": "Fri, 18 Dec 2026 13:36:30 -0000",
-      "published_display": "18.12.2026 · 13:36 Uhr"
+      "title": "Céline Flores Willers: »Ich bin oft Anti-Mainstream, das nutze ich für Reichweite«",
+      "summary": "Postet ein CEO etwas, steckt vielleicht sie dahinter: Céline Flores Willers wollte Model werden. Jetzt ist sie berühmt auf LinkedIn – auch für zwei, drei Shitstorms.",
+      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/celine-flores-willers-linkedin-influencer-unternehmerin-billd/original__640x360",
+      "link": "https://www.zeit.de/zeit-fuer-unternehmer/2026/04/celine-flores-willers-linkedin-influencer-unternehmerin",
+      "published": "Fri, 18 Dec 2026 15:20:52 -0000",
+      "published_display": "18.12.2026 · 15:20 Uhr"
     },
     {
       "title": "AfD-Verbotsantrag: Bundesrat beschließt Prüfung von AfD-Verbotsverfahren",
       "summary": "Die Landesregierungen wollen ein AfD-Verbotsverfahren prüfen lassen. Im Bundesrat sprach sich eine klare Mehrheit für einen entsprechenden Antrag aus.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbot-berlin-demo/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren",
-      "published": "Fri, 18 Dec 2026 13:36:28 -0000",
-      "published_display": "18.12.2026 · 13:36 Uhr"
+      "published": "Fri, 18 Dec 2026 15:12:32 -0000",
+      "published_display": "18.12.2026 · 15:12 Uhr"
     },
     {
-      "title": "Erdbeben: Schweres Erdbeben vor Japans Küste",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/schweres-erdbeben-vor-japans-kueste-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/schweres-erdbeben-vor-japans-kueste",
-      "published": "Fri, 18 Dec 2026 13:36:22 -0000",
-      "published_display": "18.12.2026 · 13:36 Uhr"
+      "title": "Parshad Esmaeili: Jungs, habt ihr Streit mit Deorollern?",
+      "summary": "Parshad Esmaeili hat ein sensationell lustiges Buch über ihr Leben geschrieben: über misogynen Brainwash, rettende Comedy und ihre große Liebe Frankfurt.",
+      "image": "https://img.zeit.de/2026/55/jungs-habt-ihr-streit-mit-deorollern-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/55/parshad-esmaeili-comedy-zdfneo-neo-match-up-buch",
+      "published": "Fri, 18 Dec 2026 14:56:22 -0000",
+      "published_display": "18.12.2026 · 14:56 Uhr"
     },
     {
-      "title": "Rückruf von Bier: Brauerei Karlsberg ruft falsch etikettiertes Bier zurück",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/brauerei-karlsberg-ruft-falsch-etikettiertes-bier-zurueck-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/brauerei-karlsberg-ruft-falsch-etikettiertes-bier-zurueck",
-      "published": "Fri, 18 Dec 2026 13:36:11 -0000",
-      "published_display": "18.12.2026 · 13:36 Uhr"
+      "title": "Vedran Džihić: »Ja, ich heule auch ständig«",
+      "summary": "Der Politikwissenschaftler Vedran Džihić floh als Jugendlicher vor dem Krieg nach Österreich. Sein neues Buch erzählt von der politischen Macht der Tränen.",
+      "image": "https://img.zeit.de/2026/55/ja-ich-heule-auch-staendig-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/55/vedran-dzihic-weinen-vor-plastikblumen-buch-jugoslawienkrieg",
+      "published": "Fri, 18 Dec 2026 13:55:07 -0000",
+      "published_display": "18.12.2026 · 13:55 Uhr"
     },
     {
-      "title": "Unfall: Autofahrer niest und kommt von der Straße ab",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/autofahrer-niest-und-kommt-von-der-strasse-ab-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/autofahrer-niest-und-kommt-von-der-strasse-ab",
-      "published": "Fri, 18 Dec 2026 13:35:32 -0000",
-      "published_display": "18.12.2026 · 13:35 Uhr"
-    },
-    {
-      "title": "Rechtsextremismus: Sachsen-Anhalt prüft AfD-Einstufung binnen zwei Wochen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/sachsen-anhalt-prueft-afd-einstufung-binnen-zwei-wochen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/sachsen-anhalt-prueft-afd-einstufung-binnen-zwei-wochen",
-      "published": "Fri, 18 Dec 2026 13:34:30 -0000",
-      "published_display": "18.12.2026 · 13:34 Uhr"
-    },
-    {
-      "title": "Diebstahl und Betrug: 123 Pakete verschwunden – Polizei ermittelt gegen Zusteller",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/123-pakete-verschwunden-polizei-ermittelt-gegen-zusteller-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/123-pakete-verschwunden-polizei-ermittelt-gegen-zusteller",
-      "published": "Fri, 18 Dec 2026 13:34:01 -0000",
-      "published_display": "18.12.2026 · 13:34 Uhr"
-    },
-    {
-      "title": "Gesundheit: Grundschule wegen Hepatitis-A-Infektionen geschlossen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/grundschule-wegen-hepatitis-a-infektionen-geschlossen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/grundschule-wegen-hepatitis-a-infektionen-geschlossen",
-      "published": "Fri, 18 Dec 2026 13:34:00 -0000",
-      "published_display": "18.12.2026 · 13:34 Uhr"
-    },
-    {
-      "title": "Livestream: SPD-Pressekonferenz: Live: Schwesig und Heil sprechen über ihre Pläne für die SPD",
-      "summary": "Die designierten SPD-Vorsitzenden Manuela Schwesig und Hubertus Heil treten gemeinsam vor die Presse. Zusammen mit Lars Klingbeil, Tim Klüssendorf und Matthias Miersch",
-      "image": "https://img.zeit.de/video/2026-12/schwesig-heil-spd-spitze-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/spd-pressekonferenz-manuela-schwesig-hubertus-heil",
-      "published": "Fri, 18 Dec 2026 13:33:39 -0000",
-      "published_display": "18.12.2026 · 13:33 Uhr"
-    },
-    {
-      "title": "Fußball: DFB beschließt Regionalliga-Reform",
-      "summary": "Der DFB hat beschlossen, dass es künftig statt bislang fünf nur vier Regionalligen geben soll. Mit der Reform ist dem Meister der jeweiligen Liga der Aufstieg sicher.",
-      "image": "https://img.zeit.de/sport/2026-12/dfb-regionalliga-reform-kompassmodell-aufstieg-3-liga-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/dfb-regionalliga-reform-kompassmodell-aufstieg-3-liga-gxe",
-      "published": "Fri, 18 Dec 2026 13:31:40 -0000",
-      "published_display": "18.12.2026 · 13:31 Uhr"
+      "title": "Sprechende Namen: Jetzt mal was anderes",
+      "summary": "Eisenkot und Nothdurft, Holly Golightly und Else Schweigestill: Manche Namen schmücken und manche sprechen zu uns – und manche versprechen viel.",
+      "image": "https://img.zeit.de/2026/55/jetzt-mal-was-nderes-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/55/sprechende-namen-politiker-gadi-eisenkot-laurens-nothdurft-holly-golightly",
+      "published": "Fri, 18 Dec 2026 13:53:57 -0000",
+      "published_display": "18.12.2026 · 13:53 Uhr"
     },
     {
       "title": "Galleri-Bluttest: Dieser Test soll Leben retten. Doch es gibt Zweifel",
@@ -115,30 +275,6 @@
       "published_display": "18.12.2026 · 13:29 Uhr"
     },
     {
-      "title": "Altkanzler Gerhard Schröder: Schröder lässt Aufsichtsratsmandat bei russischem Einzelhändler ruhen",
-      "summary": "Erst kürzlich war Altkanzler Schröder Teil des Aufsichtsrats einer russischen Supermarktkette geworden. Aufgrund neuer EU-Sanktionen muss er das Mandat ruhen lassen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/gerhard-schroeder-hyperglobus-russland-aufsichtsrat-eu-sanktionen-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/gerhard-schroeder-hyperglobus-russland-aufsichtsrat-eu-sanktionen-gxe",
-      "published": "Fri, 18 Dec 2026 13:26:51 -0000",
-      "published_display": "18.12.2026 · 13:26 Uhr"
-    },
-    {
-      "title": "Maximilian Krah: AfD-Politiker Krah hat Russlands Ex-Präsidenten Medwedew getroffen",
-      "summary": "In Moskau hat der AfD-Bundestagsabgeordnete Maximilian Krah mit dem früheren russischen Staatschef Medwedew gesprochen. Auch weitere deutsche Politiker waren vor Ort.",
-      "image": "https://img.zeit.de/politik/2026-12/maximilian-krah-afd-moskau-dmitri-medwedew-brics-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/maximilian-krah-afd-moskau-dmitri-medwedew-brics-gxe",
-      "published": "Fri, 18 Dec 2026 13:19:42 -0000",
-      "published_display": "18.12.2026 · 13:19 Uhr"
-    },
-    {
-      "title": "Romano Floriani Mussolini: Hinten rechts verteidigt Mussolini",
-      "summary": "Benito Mussolinis Urenkel spielt für Lazio Rom in der Serie A. Für die rechtsextremen Ultras ein Freudenfest – vor allem, weil er sich nicht gegen sie stellt.",
-      "image": "https://img.zeit.de/sport/2026-12/romano-floriano-mussolini-lazio-rom-benito-mussolini-bild/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/romano-floriano-mussolini-lazio-rom-benito-mussolini",
-      "published": "Fri, 18 Dec 2026 12:47:08 -0000",
-      "published_display": "18.12.2026 · 12:47 Uhr"
-    },
-    {
       "title": "Jahresrückblicke von Apps: Recaps, recapped",
       "summary": "Vom Hundetracker bis zum Liefersupermarkt: Jede noch so banale App hat jetzt einen Jahresrückblick. Aber was lernt man über sich aus der Zahl seiner Weichspülerkäufe?",
       "image": "https://img.zeit.de/digital/2026-12/internet-kolumne-rose-recaps-bild/original__640x360",
@@ -147,36 +283,12 @@
       "published_display": "18.12.2026 · 12:37 Uhr"
     },
     {
-      "title": "Weihnachtswichtel: Alles fürs Kind. Das ist gelogen",
-      "summary": "Wenn im Advent der Wichtel einzieht, ist es mit der Abendruhe vorbei. Spätestens nach zwei Wochen wird er zur Aufgabe. Für Eltern liegt darin auch eine Chance.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie",
-      "published": "Fri, 18 Dec 2026 12:33:16 -0000",
-      "published_display": "18.12.2026 · 12:33 Uhr"
-    },
-    {
       "title": "Rheinmetall: »Mit uns ist es wie mit dem FC Bayern«",
       "summary": "Die Rüstung boomt, doch die Rheinmetall-Aktie bricht ein. Warum? Hier spricht CEO Armin Papperger über richtige und falsche Waffen, die AfD – und Anschlagspläne auf ihn.",
       "image": "https://img.zeit.de/2026/55/mit-uns-ist-es-wie-mit-dem-fc-bayern-bild-1/original__640x360",
       "link": "https://www.zeit.de/2026/55/rheinmetall-armin-papperger-ruestungskonzern-aktie",
       "published": "Fri, 18 Dec 2026 11:59:22 -0000",
       "published_display": "18.12.2026 · 11:59 Uhr"
-    },
-    {
-      "title": "US-Kongress: US-Kongress überstimmt Trumps Veto für Epstein-Gesetz",
-      "summary": "Der US-Kongress hat das Veto von US-Präsident Donald Trump im Fall Jeffrey Epstein überstimmt. Das neue Gesetz soll die Veröffentlichung weiterer Akten erzwingen.",
-      "image": "https://img.zeit.de/video/2026-12/2026-12-15t172408z-245941506-rc2h8pazipl3-rtrmadp-3-g20-summit-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/us-kongress-donald-trump-veto-epstein-gesetz",
-      "published": "Fri, 18 Dec 2026 11:39:22 -0000",
-      "published_display": "18.12.2026 · 11:39 Uhr"
-    },
-    {
-      "title": "Gadi Eisenkot: Der Anti-Netanjahu",
-      "summary": "Israel hat eine neue Regierung. Kann der neue Premier Gadi Eisenkot das traumatisierte Land in neue, bessere Zeiten führen? Die Chancen stehen nicht schlecht.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-premierminister-benjamin-netanjahu-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/gadi-eisenkot-israel-premierminister-benjamin-netanjahu",
-      "published": "Fri, 18 Dec 2026 11:34:18 -0000",
-      "published_display": "18.12.2026 · 11:34 Uhr"
     },
     {
       "title": "Deutsche Post: Versand von Briefen und Paketen wird teurer",
@@ -193,30 +305,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lampedusa-fluechtlinge-schiffbruch-mittelmeer-gxe",
       "published": "Fri, 18 Dec 2026 10:53:27 -0000",
       "published_display": "18.12.2026 · 10:53 Uhr"
-    },
-    {
-      "title": "Bundesrat zu AfD-Verbotsverfahren: Ministerpräsidenten warnen vor »zunehmender Radikalisierung« der AfD",
-      "summary": "Mehrere Länderchefs haben im Bundesrat den Kurs der AfD angegriffen und für die Prüfung eines AfD-Verbots plädiert. AfD-Ministerpräsident Ulrich Siegmund lehnte das ab.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/manuela-schwesig-bundesrat-afd-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-verbotsverfahren-daniel-guenther-manuela-schwesig",
-      "published": "Fri, 18 Dec 2026 10:35:59 -0000",
-      "published_display": "18.12.2026 · 10:35 Uhr"
-    },
-    {
-      "title": "Handball EM-Halbfinale: Wer kann euch stoppen? »Ich glaube: niemand«",
-      "summary": "Die deutschen Frauen wollen bei der Europameisterschaft endlich wieder einen großen Handballtitel gewinnen. Das sind die sechs Spielerinnen, auf die es jetzt ankommt.",
-      "image": "https://img.zeit.de/sport/2026-12/handball-em-halbfinale-2026/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/handball-em-halbfinale-2026-frauen-deutschland-ungarn",
-      "published": "Fri, 18 Dec 2026 10:27:42 -0000",
-      "published_display": "18.12.2026 · 10:27 Uhr"
-    },
-    {
-      "title": "Sanierung des Schienennetzes: Bahn will 100 Milliarden Euro in Sanierung investieren",
-      "summary": "Die Bahn will das deutsche Schienennetz erneuern. Die Mittel dafür hat sie nun gemeinsam mit dem Bundesverkehrsministerium für fünf Jahre festgelegt.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/deutsche-bahn-schienennetz-sanierung-vereinbarung-steffen-bilger-evelyn-palla-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-schienennetz-sanierung-vereinbarung-steffen-bilger-evelyn-palla-gxe",
-      "published": "Fri, 18 Dec 2026 10:21:57 -0000",
-      "published_display": "18.12.2026 · 10:21 Uhr"
     },
     {
       "title": "IP-Adressenspeicherung: Bundestag beschließt umstrittene Vorratsdatenspeicherung",
@@ -411,14 +499,6 @@
       "published_display": "17.12.2026 · 10:28 Uhr"
     },
     {
-      "title": "Wirecard-Prozess: Verteidigerin von Ex-Wirecard-Chef Braun fordert Freispruch",
-      "summary": "Im Wirecard-Prozess sieht die Verteidigung des früheren Vorstandschefs keinen zweifelsfreien Beweis für Brauns persönliche Schuld. Sie fordert, den Haftbefehl aufzuheben.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/wirecard-prozess-markus-braun-theres-krausslach-freispruch-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/wirecard-prozess-markus-braun-theres-krausslach-freispruch-gxe",
-      "published": "Thu, 17 Dec 2026 10:11:23 -0000",
-      "published_display": "17.12.2026 · 10:11 Uhr"
-    },
-    {
       "title": "Tourettesyndrom: Treffen sich zwei Touretter …",
       "summary": "Wer Tourette hat, flucht. Wirklich? Zwei Betroffene erzählen, welche Vorurteile stimmen und wie sie mit Zwinker-, Husten- oder Grimassen-Tics durch den Alltag kommen.",
       "image": "https://img.zeit.de/zeit-wissen/2026/06/treffen-sich-touretter-bild-1/original__640x360",
@@ -441,14 +521,6 @@
       "link": "https://www.zeit.de/familie/2026-12/alleinerziehend-weihnachten-dezember-kinder-finanzen",
       "published": "Thu, 17 Dec 2026 04:09:11 -0000",
       "published_display": "17.12.2026 · 04:09 Uhr"
-    },
-    {
-      "title": "Howard Lutnick: Kostet die Nvidia-Affäre Trumps Lieblingsminister das Amt?",
-      "summary": "US-Wirtschaftsminister Howard Lutnick ist Trumps loyalster Minister. Heute muss er wegen der Nvidia-Affäre vor dem Kongress aussagen – es könnte ihn zu Fall bringen.",
-      "image": "https://img.zeit.de/wirtschaft/2026-11/howard-lutnick-ndivia-trump-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-11/howard-lutnick-usa-minister-wirtschaftspolitik-donald-trump",
-      "published": "Thu, 17 Dec 2026 01:22:46 -0000",
-      "published_display": "17.12.2026 · 01:22 Uhr"
     },
     {
       "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
@@ -531,27 +603,11 @@
       "published_display": "16.12.2026 · 15:52 Uhr"
     },
     {
-      "title": "Sprechende Namen: Jetzt mal was anderes",
-      "summary": "Eisenkot und Nothdurft, Holly Golightly und Else Schweigestill – manche Namen schmücken und manche sprechen zu uns – und manche versprechen viel.",
-      "image": "https://img.zeit.de/2026/55/jetzt-mal-was-nderes-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/55/sprechende-namen-politiker-gadi-eisenkot-laurens-nothdurft-holly-golightly",
-      "published": "Wed, 16 Dec 2026 15:52:48 -0000",
-      "published_display": "16.12.2026 · 15:52 Uhr"
-    },
-    {
       "title": "Steuerparadies Schweiz: Postleitzahl: 1000",
       "summary": "Ein neues Buch erzählt die Geschichte der Schweiz in 120 Essays.",
       "image": "https://img.zeit.de/2026/55/1000-bild-2/original__640x360",
       "link": "https://www.zeit.de/2026/55/steuerparadies-schweiz-waadt-erbschaftsteuer-auslaendische-millionaere",
       "published": "Wed, 16 Dec 2026 15:52:38 -0000",
-      "published_display": "16.12.2026 · 15:52 Uhr"
-    },
-    {
-      "title": "Jem Calder: Zwei Millennials spielen Bullshit-Bingo",
-      "summary": "Jem Calder wirft mit seinem Millennial-Roman pseudo-originelle Fragen auf.",
-      "image": "https://img.zeit.de/2026/55/was-fehlt-zum-guten-leben-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/55/jem-calder-ich-moechte-dass-du-gluecklich-bist-roman-london",
-      "published": "Wed, 16 Dec 2026 15:52:04 -0000",
       "published_display": "16.12.2026 · 15:52 Uhr"
     },
     {
@@ -561,22 +617,6 @@
       "link": "https://www.zeit.de/digital/internet/2026-12/abhaengigkeit-europa-usa-plattformen-digitale-souveraenitaet",
       "published": "Wed, 16 Dec 2026 12:36:10 -0000",
       "published_display": "16.12.2026 · 12:36 Uhr"
-    },
-    {
-      "title": "77. Internationale Filmfestspiele Berlin: Regisseur Gus Van Sant erhält Goldenen Ehrenbären der Berlinale",
-      "summary": "Die Berlinale will den US-Regisseur Gus Van Sant im Februar mit dem Goldenen Ehrenbären ehren. Zu seinen Werken zählen Filme wie »Good Will Hunting« und »Milk«.",
-      "image": "https://img.zeit.de/feuilleton/film/2026-12/gus-van-sant-goldener-ehrenbaer-berlinale-us-independent-kino-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/film/2026-12/gus-van-sant-goldener-ehrenbaer-berlinale-us-independent-kino-gxe",
-      "published": "Wed, 16 Dec 2026 12:09:17 -0000",
-      "published_display": "16.12.2026 · 12:09 Uhr"
-    },
-    {
-      "title": "Urheberrecht: Moses Pelham unterliegt im Sampling-Streit mit Kraftwerk",
-      "summary": "Im Rechtsstreit mit Kraftwerk muss Moses Pelham eine weitere Niederlage hinnehmen: Zwischen 2002 und 2021 durfte er einen Songschnipsel der Band nicht verwenden.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/kraftwerk-moses-pelham-sampling-urheberrecht-bundesverfassungsgericht-gxe-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/musik/2026-12/kraftwerk-moses-pelham-sampling-urheberrecht-bundesverfassungsgericht-gxe",
-      "published": "Wed, 16 Dec 2026 10:47:01 -0000",
-      "published_display": "16.12.2026 · 10:47 Uhr"
     },
     {
       "title": "»Nur eine Frage«: Verstehen Maschinen Menschen, Antonio Krüger?",
