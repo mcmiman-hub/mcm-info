@@ -1,19 +1,115 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-17T21:58:23.322647+00:00",
+  "updated": "2026-12-18T01:22:14.861864+00:00",
   "items": [
     {
-      "title": "Wohlstandsmüll: Strengere Regeln für Abfall-Exporte",
+      "title": "Fahndung: Zwei Polizisten von Auto angefahren - Fahrer flieht",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/strengere-regeln-fuer-abfall-exporte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/strengere-regeln-fuer-abfall-exporte",
-      "published": "Thu, 17 Dec 2026 21:55:41 -0000",
-      "published_display": "17.12.2026 · 21:55 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/18/groesserer-polizeieinsatz-im-rhein-lahn-kreis-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/groesserer-polizeieinsatz-im-rhein-lahn-kreis",
+      "published": "Fri, 18 Dec 2026 01:17:54 -0000",
+      "published_display": "18.12.2026 · 01:17 Uhr"
+    },
+    {
+      "title": "Neue SPD-Spitze: Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren",
+      "published": "Fri, 18 Dec 2026 00:49:10 -0000",
+      "published_display": "18.12.2026 · 00:49 Uhr"
+    },
+    {
+      "title": "In Friedland: Mann mutmaßlich von Minderjährigen geschlagen und ausgeraubt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/mann-mutmasslich-von-minderjaehrigen-geschlagen-und-ausgeraubt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/mann-mutmasslich-von-minderjaehrigen-geschlagen-und-ausgeraubt",
+      "published": "Fri, 18 Dec 2026 00:33:45 -0000",
+      "published_display": "18.12.2026 · 00:33 Uhr"
+    },
+    {
+      "title": "Donald Trumps Veto: Seine Macht schwindet",
+      "summary": "Die Republikaner verlieren bald ihre Mehrheiten im Kongress. Doch schon vor dem Machtwechsel ist ihre Loyalität zum Präsidenten nicht mehr selbstverständlich.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-repraesentantenhaus-veto-donald-trump-freigabe-epstein-files/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-veto-freigabe-akten-jeffrey-epstein-us-justizministerium",
+      "published": "Fri, 18 Dec 2026 00:30:11 -0000",
+      "published_display": "18.12.2026 · 00:30 Uhr"
+    },
+    {
+      "title": "Umweltstrafrecht: Höhere Strafen für Umweltkriminalität in Deutschland",
+      "summary": "In Deutschland werden Verstöße gegen Gesetze zum Schutz der Umwelt künftig stärker geahndet. Auch die Regeln für den Export von Müll werden strenger.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/grossbrand-in-recyclingfirma-in-ochtendung-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/umweltstrafrecht-eu-richtlinie-bundestag-strafen-unternehmen",
+      "published": "Fri, 18 Dec 2026 00:11:04 -0000",
+      "published_display": "18.12.2026 · 00:11 Uhr"
+    },
+    {
+      "title": "Einschüchterungsklagen: Gesetz garantiert besseren Schutz vor Einschüchterungsklagen",
+      "summary": "Unbegründete Klagen gegen Medienschaffende, Wissenschaftlerinnen oder Aktivisten können künftig leichter abgewiesen werden. Auf Kläger können zudem Strafen zukommen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/einschuechterungsklagen-anti-slapp-richtlinie-journalisten-bundestag-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/einschuechterungsklagen-anti-slapp-richtlinie-journalisten-bundestag",
+      "published": "Fri, 18 Dec 2026 00:01:26 -0000",
+      "published_display": "18.12.2026 · 00:01 Uhr"
+    },
+    {
+      "title": "Rüstungskooperation: Israel: Milliarden-Rüstungsdeal mit Deutschland",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/israel-milliarden-ruestungsdeal-mit-deutschland-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/israel-milliarden-ruestungsdeal-mit-deutschland",
+      "published": "Thu, 17 Dec 2026 23:37:52 -0000",
+      "published_display": "17.12.2026 · 23:37 Uhr"
+    },
+    {
+      "title": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
+      "summary": "Der Bundestag stärkt die Reserve der Bundeswehr. Das Prinzip der doppelten Freiwilligkeit wird gestrichen, Reservisten können auch in Friedenszeiten verpflichtet werden.",
+      "image": "https://img.zeit.de/politik/2026-12/nationaler-veteranentag-vechta-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-reserve-gesetz-wehruebung-reservisten-doppelte-freiwilligkeit-nato",
+      "published": "Thu, 17 Dec 2026 23:27:34 -0000",
+      "published_display": "17.12.2026 · 23:27 Uhr"
+    },
+    {
+      "title": "Turnier in London: Blamage nach arroganter Ansage: Darts-WM nun ohne Price",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/blamage-nach-arroganter-ansage-darts-wm-nun-ohne-price-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/blamage-nach-arroganter-ansage-darts-wm-nun-ohne-price",
+      "published": "Thu, 17 Dec 2026 23:05:05 -0000",
+      "published_display": "17.12.2026 · 23:05 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 18. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/was-geschah-am-18-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/was-geschah-am-18-dezember",
+      "published": "Thu, 17 Dec 2026 22:55:04 -0000",
+      "published_display": "17.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Landkreis Lüchow-Dannenberg: Mutter bei Autounfall getötet - Dreijähriger Sohn überlebt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/mutter-bei-autounfall-getoetet-dreijaehriger-sohn-ueberlebt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/mutter-bei-autounfall-getoetet-dreijaehriger-sohn-ueberlebt",
+      "published": "Thu, 17 Dec 2026 22:49:00 -0000",
+      "published_display": "17.12.2026 · 22:49 Uhr"
+    },
+    {
+      "title": "Unfälle: Frau bei mutmaßlichem Autorennen lebensgefährlich verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/17/schwerverletzte-bei-unfall-hinweise-auf-autorennen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/17/schwerverletzte-bei-unfall-hinweise-auf-autorennen",
+      "published": "Thu, 17 Dec 2026 22:40:59 -0000",
+      "published_display": "17.12.2026 · 22:40 Uhr"
+    },
+    {
+      "title": "Europäische Union: EU-Staaten vertagen Entscheidung zur Abkehr vom Verbrenner-Aus",
+      "summary": "Die EU-Staaten haben sich in der Debatte um die Abkehr vom Verbrenner-Aus im Jahr 2035 erneut nicht einigen können. Am Freitag soll weiterverhandelt werden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/verbrenner-aus-eu-autos-2035-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/verbrenner-aus-eu-autos-2035",
+      "published": "Thu, 17 Dec 2026 21:59:01 -0000",
+      "published_display": "17.12.2026 · 21:59 Uhr"
     },
     {
       "title": "Allgemeines Gleichbehandlungsgesetz: Bundestag beschließt umfassenderen Schutz vor Diskriminierung",
       "summary": "Das Gleichbehandlungsgesetz soll besser gegen sexuelle Belästigungen schützen und auch bei KI gelten. Die Antidiskriminierungsbeauftragte fordert weitere Änderungen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/allgemeines-gleichbehandlungsgesetz-diskriminierung-alltag-gesetz-agg-foto-1/original__640x360",
+      "image": "https://img.zeit.de/politik/2026-12/bundestag-agg-diskriminierung/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/allgemeines-gleichbehandlungsgesetz-diskriminierung-alltag-gesetz-agg",
       "published": "Thu, 17 Dec 2026 21:53:31 -0000",
       "published_display": "17.12.2026 · 21:53 Uhr"
@@ -27,76 +123,12 @@
       "published_display": "17.12.2026 · 21:50 Uhr"
     },
     {
-      "title": "Weiterstadt: Zweimal festgefahren - Lkw-Fahrer stirbt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/zweimal-festgefahren-lkw-fahrer-stirbt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/zweimal-festgefahren-lkw-fahrer-stirbt",
-      "published": "Thu, 17 Dec 2026 21:50:14 -0000",
-      "published_display": "17.12.2026 · 21:50 Uhr"
-    },
-    {
-      "title": "Europäische Union: EU-Staaten vertagen Entscheidung zur Abkehr vom Verbrenner-Aus",
-      "summary": "Die Europäische Union hat sich in der Debatte um die Abkehr vom Verbrenner-Aus im Jahr 2035 erneut nicht einigen können. Am Freitag soll weiterverhandelt werden.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/verbrenner-aus-eu-autos-2035-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/verbrenner-aus-eu-autos-2035",
-      "published": "Thu, 17 Dec 2026 21:35:24 -0000",
-      "published_display": "17.12.2026 · 21:35 Uhr"
-    },
-    {
-      "title": "Tech-Milliardär: Erster Sohn für Mark Zuckerberg und Priscilla Chan",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/erster-sohn-fuer-mark-zuckerberg-und-priscilla-chan-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/erster-sohn-fuer-mark-zuckerberg-und-priscilla-chan",
-      "published": "Thu, 17 Dec 2026 21:31:43 -0000",
-      "published_display": "17.12.2026 · 21:31 Uhr"
-    },
-    {
-      "title": "Fahndung: Zwei Polizisten von Auto angefahren - Fahrer auf Flucht",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/groesserer-polizeieinsatz-im-rhein-lahn-kreis-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/groesserer-polizeieinsatz-im-rhein-lahn-kreis",
-      "published": "Thu, 17 Dec 2026 21:17:02 -0000",
-      "published_display": "17.12.2026 · 21:17 Uhr"
-    },
-    {
-      "title": "Militäranlagen in Gefahr: Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt",
-      "published": "Thu, 17 Dec 2026 21:00:49 -0000",
-      "published_display": "17.12.2026 · 21:00 Uhr"
-    },
-    {
       "title": "Argentinien: Hausarrest von argentinischer Ex-Präsidentin de Kirchner gelockert",
-      "summary": "Seit 2025 ist die argentinische Ex-Präsidentin Cristina Fernández de Kirchner im Hausarrest. Die Haftstrafe wegen Korruption wurde von einem Berufungsgericht gelockert.",
+      "summary": "Seit 2025 ist die argentinische Ex-Präsidentin, Cristina Fernández de Kirchner, im Hausarrest. Die Haftstrafe wegen Korruption wurde von einem Berufungsgericht gelockert.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/cristina-fernandez-de-kirchner-hausarrest-argentinien-praesidentin-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/cristina-fernandez-de-kirchner-hausarrest-argentinien-praesidentin",
       "published": "Thu, 17 Dec 2026 20:59:11 -0000",
       "published_display": "17.12.2026 · 20:59 Uhr"
-    },
-    {
-      "title": "Rechtsstreit wegen Leertickets: OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf",
-      "published": "Thu, 17 Dec 2026 20:55:31 -0000",
-      "published_display": "17.12.2026 · 20:55 Uhr"
-    },
-    {
-      "title": "Unfälle: Fußgänger bei Unfall in Demmin schwer verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/fussgaenger-bei-unfall-in-demmin-schwer-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/fussgaenger-bei-unfall-in-demmin-schwer-verletzt",
-      "published": "Thu, 17 Dec 2026 20:53:47 -0000",
-      "published_display": "17.12.2026 · 20:53 Uhr"
-    },
-    {
-      "title": "Auto: EU-Staaten vertagen Entscheidung zu Verbrenner-Aus",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/17/eu-staaten-vertagen-entscheidung-zu-verbrenner-aus-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/17/eu-staaten-vertagen-entscheidung-zu-verbrenner-aus",
-      "published": "Thu, 17 Dec 2026 20:41:47 -0000",
-      "published_display": "17.12.2026 · 20:41 Uhr"
     },
     {
       "title": "Tammy Bruce: Donald Trump entlässt stellvertretende UN-Botschafterin Bruce",
@@ -179,35 +211,11 @@
       "published_display": "17.12.2026 · 17:55 Uhr"
     },
     {
-      "title": "Nvidia: US-Wirtschaftsminister Lutnick bestreitet Mitschuld im Spionageskandal",
-      "summary": "Mehrere Stunden äußerte sich Wirtschaftsminister Lutnick zu Vorwürfen, er habe Ausfuhrkontrollen von Nvidia-Chips nicht ausreichend umgesetzt. Das wies Lutnick zurück.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/howard-lutnick-nvidia-cantor-fitzgerald-china-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/howard-lutnick-nvidia-cantor-fitzgerald-china",
-      "published": "Thu, 17 Dec 2026 17:41:48 -0000",
-      "published_display": "17.12.2026 · 17:41 Uhr"
-    },
-    {
-      "title": "Andy Burnham: Jetzt also auch das House of Lords",
-      "summary": "Der britische Premier Andy Burnham kündigt in einem Zehnjahresplan einschneidende Änderungen an. Aber ist das wirklich das, was Großbritannien jetzt braucht?",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/andy-burnham-house-of-lords-bild-02/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/andy-burnham-reform-parlament-house-of-lords-grossbritannien",
-      "published": "Thu, 17 Dec 2026 17:30:22 -0000",
-      "published_display": "17.12.2026 · 17:30 Uhr"
-    },
-    {
       "title": "Streamingdienste: Bundestag beschließt Investitionspflicht für Streamingdienste",
       "summary": "Acht Prozent des Nettoumsatzes müssen Streaminganbieter künftig in deutsche und europäische Werke investieren. Das beschlossen Union, SPD und Grüne im Bundestag.",
       "image": "https://img.zeit.de/feuilleton/2026-12/investitionspflicht-streamingdienste-medieninvestvg-netflix-disney-produktion-foto-1/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/investitionspflicht-streamingdienste-medieninvestvg-netflix-disney-produktion",
       "published": "Thu, 17 Dec 2026 17:16:14 -0000",
-      "published_display": "17.12.2026 · 17:16 Uhr"
-    },
-    {
-      "title": "Mietmarkt: Was das neue Mietgesetz für Mieter bedeutet",
-      "summary": "Die Regierung will Mieter stärker schützen. Bringt ein neues Gesetz die versprochene Abhilfe? Und: Der ehemalige Verkehrsminister Andreas Scheuer wurde verurteilt.",
-      "image": "https://img.zeit.de/politik/2026-12/mietmarkt-bundesregierung-gesetzentwurf-nachrichtenpodcast-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/mietmarkt-bundesregierung-gesetzentwurf-nachrichtenpodcast",
-      "published": "Thu, 17 Dec 2026 17:16:08 -0000",
       "published_display": "17.12.2026 · 17:16 Uhr"
     },
     {
@@ -313,6 +321,14 @@
       "link": "https://www.zeit.de/gesellschaft/2026-12/pflegebeduerftigkeit-deutschland-statistik-bundesamt-pflege-heim-gxe",
       "published": "Thu, 17 Dec 2026 10:52:48 -0000",
       "published_display": "17.12.2026 · 10:52 Uhr"
+    },
+    {
+      "title": "Gasspeicher: Wenn das mal gut geht, Frau Reiche",
+      "summary": "Der kalte November hat die Pegel der Gasspeicher stark sinken lassen. Experten sprechen von Rationierung, die Wirtschaftsministerin von Panikmache. Wer hat recht?",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/gaskrise-gasspeicher-gasversorgung-bundesnetzagentur-katharina-reiche-teaser/original__640x360",
+      "link": "https://www.zeit.de/2026/55/gaskrise-gasspeicher-gasversorgung-bundesnetzagentur-katharina-reiche",
+      "published": "Thu, 17 Dec 2026 10:28:45 -0000",
+      "published_display": "17.12.2026 · 10:28 Uhr"
     },
     {
       "title": "Wirecard-Prozess: Verteidigerin von Ex-Wirecard-Chef Braun fordert Freispruch",
@@ -553,22 +569,6 @@
       "link": "https://www.zeit.de/feuilleton/musik/2026-12/kraftwerk-moses-pelham-sampling-urheberrecht-bundesverfassungsgericht-gxe",
       "published": "Wed, 16 Dec 2026 10:47:01 -0000",
       "published_display": "16.12.2026 · 10:47 Uhr"
-    },
-    {
-      "title": "Freispruch für Siegfried Wolf: Im Zweifel für Sigi",
-      "summary": "Siegfried Wolf, eine der schillerndsten Figuren der Automobilbranche, wird in Österreich vom Korruptionsvorwurf freigesprochen. Obwohl der Richter seine Zweifel hat.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/siegfried-wolf-prozess-korruption-urteil-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/siegfried-wolf-prozess-korruption-urteil",
-      "published": "Wed, 16 Dec 2026 10:30:20 -0000",
-      "published_display": "16.12.2026 · 10:30 Uhr"
-    },
-    {
-      "title": "Wohnungsbau: Fast jedes zweite Wohnungsbauunternehmen beklagt Auftragsmangel",
-      "summary": "Während in Deutschland Hunderttausende Wohnungen fehlen, beklagen hiesige Wohnungsbauunternehmen eine maue Auftragslage. Das zeigt eine Umfrage des ifo Instituts.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/wohnungsbau-ifo-institut-geschaeftsklima-auftragsmangel-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/wohnungsbau-ifo-institut-geschaeftsklima-auftragsmangel-gxe",
-      "published": "Wed, 16 Dec 2026 10:10:00 -0000",
-      "published_display": "16.12.2026 · 10:10 Uhr"
     },
     {
       "title": "»Nur eine Frage«: Verstehen Maschinen Menschen, Antonio Krüger?",
