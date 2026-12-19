@@ -1,38 +1,102 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-19T20:28:02.460383+00:00",
+  "updated": "2026-12-19T23:22:49.122613+00:00",
   "items": [
+    {
+      "title": "Ecuador: Überschwemmungen in Ecuador töten zwölf Menschen",
+      "summary": "Ecuador leidet unter den gravierenden Auswirkungen des Wetterphänomens El Niño. Bei schweren Überschwemmungen starben jetzt weitere zwölf Menschen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/ecuador-extreme-weather-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-ecuador-el-nino-san-vicente-manta",
+      "published": "Sat, 19 Dec 2026 23:10:00 -0000",
+      "published_display": "19.12.2026 · 23:10 Uhr"
+    },
+    {
+      "title": "Kriminalität in Rio de Janeiro: Dieb stiehlt Reporterin während Live-Sendung das Handy",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/dieb-stiehlt-reporterin-waehrend-live-sendung-das-handy-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/dieb-stiehlt-reporterin-waehrend-live-sendung-das-handy",
+      "published": "Sat, 19 Dec 2026 23:05:05 -0000",
+      "published_display": "19.12.2026 · 23:05 Uhr"
+    },
+    {
+      "title": "Streit über Umgang mit AfD: AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/afd-verbotsverfahren-oezdemir-appelliert-an-bund-und-laender-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/afd-verbotsverfahren-oezdemir-appelliert-an-bund-und-laender",
+      "published": "Sat, 19 Dec 2026 23:01:04 -0000",
+      "published_display": "19.12.2026 · 23:01 Uhr"
+    },
+    {
+      "title": "Bei Potsdam: Nach tödlichem ICE-Unfall: Ein Gleis wieder frei",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/nach-toedlichem-ice-unfall-ein-gleis-wieder-frei-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/nach-toedlichem-ice-unfall-ein-gleis-wieder-frei",
+      "published": "Sat, 19 Dec 2026 22:58:22 -0000",
+      "published_display": "19.12.2026 · 22:58 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 20. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/was-geschah-am-20-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/was-geschah-am-20-dezember",
+      "published": "Sat, 19 Dec 2026 22:55:04 -0000",
+      "published_display": "19.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein",
+      "published": "Sat, 19 Dec 2026 22:40:49 -0000",
+      "published_display": "19.12.2026 · 22:40 Uhr"
+    },
+    {
+      "title": "Israel: Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
+      "summary": "Der abgewählte ehemalige Ministerpräsident Benjamin Netanjahu ruft zum Sturz der neuen Regierung auf. Bei Protesten kommt es erneut zu Gewalt.",
+      "image": "https://img.zeit.de/politik/2026-12/proteste-israel-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv",
+      "published": "Sat, 19 Dec 2026 22:21:11 -0000",
+      "published_display": "19.12.2026 · 22:21 Uhr"
+    },
+    {
+      "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/rechte-opposition-protestiert-gegen-israelische-regierung-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/rechte-opposition-protestiert-gegen-israelische-regierung",
+      "published": "Sat, 19 Dec 2026 21:54:21 -0000",
+      "published_display": "19.12.2026 · 21:54 Uhr"
+    },
+    {
+      "title": "Unfälle: Kollision: B31 nach stundenlanger Sperrung wieder frei",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/auto-kollidiert-mit-lastwagen-b31-voll-gesperrt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/auto-kollidiert-mit-lastwagen-b31-voll-gesperrt",
+      "published": "Sat, 19 Dec 2026 21:52:51 -0000",
+      "published_display": "19.12.2026 · 21:52 Uhr"
+    },
+    {
+      "title": "Basketball: Basketball-Bundesliga: Weißenfels meldet sich zurück",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/basketball-bundesliga-weissenfels-meldet-sich-zurueck-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/basketball-bundesliga-weissenfels-meldet-sich-zurueck",
+      "published": "Sat, 19 Dec 2026 21:49:03 -0000",
+      "published_display": "19.12.2026 · 21:49 Uhr"
+    },
+    {
+      "title": "Frankreich: Zehntausende protestieren in Frankreich",
+      "summary": "Wegen hoher Lebenshaltungskosten sind Zehntausende in Frankreich auf die Straße gegangen. 70. 000 Polizisten und Gendarmen wurden landesweit mobilisiert.",
+      "image": "https://img.zeit.de/politik/2026-12/frankreich-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen",
+      "published": "Sat, 19 Dec 2026 21:48:42 -0000",
+      "published_display": "19.12.2026 · 21:48 Uhr"
+    },
     {
       "title": "Explosionen in Sprengstofffabrik: US-Geheimdienste verdächtigen wohl Russland nach Explosion in Serbien",
       "summary": "Einem Medienbericht zufolge sehen US-Geheimdienste einen russischen Geheimdienst in der Verantwortung für die Explosionen in Serbien. 16 Menschen starben dabei.",
       "image": "https://img.zeit.de/2026-12/prva-iskra-serbien-bild/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstoffwerk-prva-iskra-russland-gru",
-      "published": "Sat, 19 Dec 2026 20:21:10 -0000",
-      "published_display": "19.12.2026 · 20:21 Uhr"
-    },
-    {
-      "title": "Handball: Verletzungssorgen um DHB-Kapitän Golla kurz vor Heim-WM",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/verletzungssorgen-um-dhb-kapitaen-golla-kurz-vor-heim-wm-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/verletzungssorgen-um-dhb-kapitaen-golla-kurz-vor-heim-wm",
-      "published": "Sat, 19 Dec 2026 20:12:26 -0000",
-      "published_display": "19.12.2026 · 20:12 Uhr"
-    },
-    {
-      "title": "Anschlag am Breitscheidplatz: Zehn Jahre nach Terroranschlag: Berlin gedenkt der Opfer",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/terroranschlag-vor-zehn-jahren-gefaehrder-festgenommen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/terroranschlag-vor-zehn-jahren-gefaehrder-festgenommen",
-      "published": "Sat, 19 Dec 2026 20:10:12 -0000",
-      "published_display": "19.12.2026 · 20:10 Uhr"
-    },
-    {
-      "title": "8. «Twinkle Light Cruise»: Hunderte bunt beleuchtete Oldtimer fahren durch Hannover",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/hunderte-bunt-beleuchtete-oldtimer-fahren-durch-hannover-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/hunderte-bunt-beleuchtete-oldtimer-fahren-durch-hannover",
-      "published": "Sat, 19 Dec 2026 19:58:27 -0000",
-      "published_display": "19.12.2026 · 19:58 Uhr"
+      "published": "Sat, 19 Dec 2026 21:38:19 -0000",
+      "published_display": "19.12.2026 · 21:38 Uhr"
     },
     {
       "title": "Bundesliga, 14. Spieltag – Samstag: Leipzig schlägt dezimierte Dortmunder – Leverkusen ist »Wintermeister«",
@@ -41,22 +105,6 @@
       "link": "https://www.zeit.de/sport/2026-12/bundesliga-bayer-04-leverkusen-eintracht-frankfurt-sv-elversberg-hamburger-sv-mainz-05-1-fc-koeln-fc-augsburg-sc-paderborn-gxe",
       "published": "Sat, 19 Dec 2026 19:57:48 -0000",
       "published_display": "19.12.2026 · 19:57 Uhr"
-    },
-    {
-      "title": "Fußball-Bundesliga: Zwei Platzverweise: BVB verpasst Weihnachtsmeisterschaft",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/zwei-platzverweise-bvb-verpasst-weihnachtsmeisterschaft-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/zwei-platzverweise-bvb-verpasst-weihnachtsmeisterschaft",
-      "published": "Sat, 19 Dec 2026 19:55:06 -0000",
-      "published_display": "19.12.2026 · 19:55 Uhr"
-    },
-    {
-      "title": "Handball: Kiels Handballer siegen auch in der Liga gegen Melsungen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/kiels-handballer-siegen-auch-in-der-liga-gegen-melsungen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/kiels-handballer-siegen-auch-in-der-liga-gegen-melsungen",
-      "published": "Sat, 19 Dec 2026 19:51:59 -0000",
-      "published_display": "19.12.2026 · 19:51 Uhr"
     },
     {
       "title": "»Ein Leopardenhut« von Anne Serre: Vom dunklen Gefühl getrieben",
@@ -73,30 +121,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/donald-trump-regierung-us-kongress-stephen-miller-todd-blanche-mafiafilme",
       "published": "Sat, 19 Dec 2026 19:36:34 -0000",
       "published_display": "19.12.2026 · 19:36 Uhr"
-    },
-    {
-      "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – Proteste kleiner",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/riesen-polizeiaufgebot-in-frankreich-wenige-demonstranten-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/riesen-polizeiaufgebot-in-frankreich-wenige-demonstranten",
-      "published": "Sat, 19 Dec 2026 19:33:39 -0000",
-      "published_display": "19.12.2026 · 19:33 Uhr"
-    },
-    {
-      "title": "Basketball-Bundesliga: Niners Chemnitz feiern klaren Heimsieg",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/niners-chemnitz-feiern-klaren-heimsieg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/niners-chemnitz-feiern-klaren-heimsieg",
-      "published": "Sat, 19 Dec 2026 19:29:00 -0000",
-      "published_display": "19.12.2026 · 19:29 Uhr"
-    },
-    {
-      "title": "Fußball-Bundesliga: Sieg gegen Frankfurt: Leverkusen springt an Tabellenspitze",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/sieg-gegen-frankfurt-leverkusen-springt-an-tabellenspitze-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/sieg-gegen-frankfurt-leverkusen-springt-an-tabellenspitze",
-      "published": "Sat, 19 Dec 2026 19:27:21 -0000",
-      "published_display": "19.12.2026 · 19:27 Uhr"
     },
     {
       "title": "Anschlag am Breitscheidplatz: Steinmeier beklagt bei Gedenkveranstaltung Fehler des Staates",
@@ -209,14 +233,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/sparkasse-gelsenkirchen-einbruch-gutachten-tresor",
       "published": "Sat, 19 Dec 2026 13:34:50 -0000",
       "published_display": "19.12.2026 · 13:34 Uhr"
-    },
-    {
-      "title": "AfD-Verbotsverfahren: Linke ruft Länder zu eigenständiger Prüfung eines AfD-Verbots auf",
-      "summary": "Die Linken-Fraktionschefin Bünger hält Dobrindt wegen seiner Ablehnung einer Prüfung eines AfD-Verbots für »respektlos«. Sie fordert die Länder zu eigenem Handeln auf.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-alexander-dobrindt-clara-buenger-csu-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-alexander-dobrindt-clara-buenger-csu-gxe",
-      "published": "Sat, 19 Dec 2026 12:44:16 -0000",
-      "published_display": "19.12.2026 · 12:44 Uhr"
     },
     {
       "title": "Science-Fiction-Trilogie: Kinos in China sagen Dune-Premieren wohl wegen Dalai-Lama-Anleihen ab",
@@ -505,14 +521,6 @@
       "link": "https://www.zeit.de/2026/55/sexueller-missbrauch-kinderarzt-havelland-kliniken",
       "published": "Thu, 17 Dec 2026 12:53:28 -0000",
       "published_display": "17.12.2026 · 12:53 Uhr"
-    },
-    {
-      "title": "Potsdam: Kinderarzt wegen Missbrauchs zu zwölf Jahren Haft verurteilt",
-      "summary": "Einen Kinderarzt aus Brandenburg erwartet eine langjährige Haftstrafe mit anschließender Sicherungsverwahrung. Er missbrauchte über mehrere Jahre junge Patienten.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/kinderarzt-missbrauch-potsdam-haft-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/kinderarzt-missbrauch-potsdam-haft-gxe",
-      "published": "Thu, 17 Dec 2026 12:00:03 -0000",
-      "published_display": "17.12.2026 · 12:00 Uhr"
     },
     {
       "title": "Social Media: EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
