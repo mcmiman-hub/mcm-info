@@ -1,22 +1,166 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-19T01:25:33.647884+00:00",
+  "updated": "2026-12-19T06:52:24.812593+00:00",
   "items": [
     {
-      "title": "Unfall an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "title": "Organisierte Kriminalität: Schusswaffenkriminalität: Berlins Polizei stockt Fahnder auf",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg",
-      "published": "Sat, 19 Dec 2026 00:41:42 -0000",
-      "published_display": "19.12.2026 · 00:41 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/19/schusswaffenkriminalitaet-berlins-polizei-stockt-fahnder-auf-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/schusswaffenkriminalitaet-berlins-polizei-stockt-fahnder-auf",
+      "published": "Sat, 19 Dec 2026 06:30:05 -0000",
+      "published_display": "19.12.2026 · 06:30 Uhr"
     },
     {
-      "title": "US-Militär: «Wir sind nicht dumm»: Trump droht Südkorea mit Truppenabzug",
+      "title": "Krankenkassenreform: Ärzteverband warnt wegen Teilkrankschreibung vor Überforderung",
+      "summary": "Bei längeren Erkrankungen sollen Beschäftigte ab 2028 mit reduzierten Stunden weiterarbeiten dürfen. Der Hausärzteverband hält die Regelung weiterhin für »realitätsfern«.",
+      "image": "https://img.zeit.de/arbeit/2026-12/teilkrankschreibung-gemeinsamer-bundesausschuss-gesetz-arbeit-gxe-foto/original__640x360",
+      "link": "https://www.zeit.de/arbeit/2026-12/teilkrankschreibung-gemeinsamer-bundesausschuss-gesetz-arbeit-gxe",
+      "published": "Sat, 19 Dec 2026 06:20:29 -0000",
+      "published_display": "19.12.2026 · 06:20 Uhr"
+    },
+    {
+      "title": "Wetterbericht: Wo es am Wochenende stürmisch wird",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug",
-      "published": "Fri, 18 Dec 2026 23:44:53 -0000",
-      "published_display": "18.12.2026 · 23:44 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/19/wo-es-am-wochenende-stuermisch-wird-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/wo-es-am-wochenende-stuermisch-wird",
+      "published": "Sat, 19 Dec 2026 06:09:31 -0000",
+      "published_display": "19.12.2026 · 06:09 Uhr"
+    },
+    {
+      "title": "Tödlicher Unfall bei Potsdam: ICE rammt Auto an Bahnübergang - Ost-West-Achse betroffen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt",
+      "published": "Sat, 19 Dec 2026 06:09:11 -0000",
+      "published_display": "19.12.2026 · 06:09 Uhr"
+    },
+    {
+      "title": "Wetter in Bayern: Ein trüber Start ins vierte Adventswochenende",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/ein-trueber-start-ins-vierte-adventswochenende-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/ein-trueber-start-ins-vierte-adventswochenende",
+      "published": "Sat, 19 Dec 2026 06:07:13 -0000",
+      "published_display": "19.12.2026 · 06:07 Uhr"
+    },
+    {
+      "title": "Abschiebung aus den USA: US-Regierung ermöglicht Abschiebung tausender Somalier",
+      "summary": "Die US-Regierung will mehr als 4. 000 somalische Einwanderer ohne dauerhaften Aufenthaltsstatus abschieben. Somalier sind seit Langem im Visier von Präsident Trump.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/file-photo-us-secretary-of-state-marco-rubio-in-washington-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/abschiebung-usa-somalia-marco-rubio-fluechtlinge",
+      "published": "Sat, 19 Dec 2026 06:02:15 -0000",
+      "published_display": "19.12.2026 · 06:02 Uhr"
+    },
+    {
+      "title": "Behörde: In Berlin geht die Zahl der Einbürgerungen deutlich zurück",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/in-berlin-geht-die-zahl-der-einbuergerungen-deutlich-zurueck-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/in-berlin-geht-die-zahl-der-einbuergerungen-deutlich-zurueck",
+      "published": "Sat, 19 Dec 2026 06:01:04 -0000",
+      "published_display": "19.12.2026 · 06:01 Uhr"
+    },
+    {
+      "title": "Traditionen: Ofenkastanien statt Fleisch: So feiert Zarrella Weihnachten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/ofenkastanien-statt-fleisch-so-feiert-zarrella-weihnachten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/ofenkastanien-statt-fleisch-so-feiert-zarrella-weihnachten",
+      "published": "Sat, 19 Dec 2026 06:00:05 -0000",
+      "published_display": "19.12.2026 · 06:00 Uhr"
+    },
+    {
+      "title": "Verkehr: Lange Einschränkungen bei S1 - Verband fordert Verbesserung",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/lange-einschraenkungen-bei-s1-verband-fordert-verbesserung-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/lange-einschraenkungen-bei-s1-verband-fordert-verbesserung",
+      "published": "Sat, 19 Dec 2026 05:30:05 -0000",
+      "published_display": "19.12.2026 · 05:30 Uhr"
+    },
+    {
+      "title": "Strafmaßnahmen gegen Russland: EU-Sanktionen: DOSB warnt vor Schaden für europäischen Sport",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/eu-sanktionen-dosb-warnt-vor-schaden-fuer-europaeischen-sport-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/eu-sanktionen-dosb-warnt-vor-schaden-fuer-europaeischen-sport",
+      "published": "Sat, 19 Dec 2026 05:29:04 -0000",
+      "published_display": "19.12.2026 · 05:29 Uhr"
+    },
+    {
+      "title": "Haushaltssperre für Sachsen-Anhalt: AfD in Sachsen-Anhalt – wann wird sparen politisch?",
+      "summary": "In Sachsen-Anhalt sorgt eine Haushaltssperre für Unsicherheit bei Vereinen und Trägern. Welche Folgen hat das? Und: Wie gefährlich ist die aufgeheizte Stimmung in Israel?",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/haushaltssperre-sachsen-anhalt-frauenhaeuser-nachrichtenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/haushaltssperre-sachsen-anhalt-frauenhaeuser-nachrichtenpodcast",
+      "published": "Sat, 19 Dec 2026 05:12:46 -0000",
+      "published_display": "19.12.2026 · 05:12 Uhr"
+    },
+    {
+      "title": "Dresdner Christstollen: Warum ich auf fünf Dresdner Christstollen sitzen geblieben bin",
+      "summary": "Unser Autor möchte gern Dresdner Christstollen verschenken – was schwieriger ist als gedacht. Aber soll man deshalb gleich schnöde Lebkuchen verteilen?",
+      "image": "https://img.zeit.de/zeit-magazin/2026/55/6409690830112-still/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026/55/dresdner-christstollen-rosinen-veganer-geschenk",
+      "published": "Sat, 19 Dec 2026 05:12:22 -0000",
+      "published_display": "19.12.2026 · 05:12 Uhr"
+    },
+    {
+      "title": "Altersabstand zwischen Geschwistern: Schnell noch ein Baby, weil sie dann so schön spielen?",
+      "summary": "Geringe Altersabstände zwischen Geschwistern werden gerne romantisiert. Doch es gibt gute wissenschaftliche und gesundheitliche Gründe, die eher dagegensprechen.",
+      "image": "https://img.zeit.de/familie/2026-11/altersabstand-geschwister-kinder-famile/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/altersabstand-geschwister-kinder-familie-gesundheit",
+      "published": "Sat, 19 Dec 2026 05:04:02 -0000",
+      "published_display": "19.12.2026 · 05:04 Uhr"
+    },
+    {
+      "title": "Susan Sziborra-Seidlitz: »Ich bin wütend auf Sven Schulze«",
+      "summary": "Der CDU-Fraktionschef behauptet, Abgeordnete von SPD und Grüne hätten sich bei der Wahl von Ulrich Siegmund enthalten. Die Grüne Susan Sziborra-Seidlitz nennt das infam.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/susan-sziborra-seidlitz-sachsen-anhalt-landtag-die-gruenen-ulrich-siegmund-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/susan-sziborra-seidlitz-sachsen-anhalt-landtag-die-gruenen-ulrich-siegmund",
+      "published": "Sat, 19 Dec 2026 04:58:39 -0000",
+      "published_display": "19.12.2026 · 04:58 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Drohnen treffen drei Handelsschiffe im Schwarzen Meer",
+      "summary": "Rumänien macht Russland für Angriffe auf Schiffe im Schwarzen Meer verantwortlich. Ukraines Ex-Armeechef Saluschnyj gibt Botschafterposten in London auf. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/ukraine-krieg-news-liveblog-oris-sofi-tanker-rumaenien-2/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Sat, 19 Dec 2026 04:34:51 -0000",
+      "published_display": "19.12.2026 · 04:34 Uhr"
+    },
+    {
+      "title": "Breitscheidplatz: Anschlag am Berliner Breitscheidplatz jährt sich zum zehnten Mal",
+      "summary": "Vor zehn Jahren tötete ein Terrorist auf dem Weihnachtsmarkt am Berliner Breitscheidplatz 13 Menschen. Zur Gedenkfeier wird auch Bundespräsident Steinmeier erwartet.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/gedenkort-des-anschlags-am-breitscheidplatz-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/breitscheidplatz-anschlag-berlin-jahrestag-gedenken",
+      "published": "Sat, 19 Dec 2026 04:27:57 -0000",
+      "published_display": "19.12.2026 · 04:27 Uhr"
+    },
+    {
+      "title": "Bahn: ICE-Strecke bei Potsdam nach tödlichem Unfall gesperrt",
+      "summary": "Eine wichtige Umleitung für den Bahnverkehr zwischen Berlin und Hannover ist in der Nacht gesperrt worden. Ein Auto war mit einem ICE kollidiert. Zwei Menschen starben.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/brandenburg-ice-unfall-bahnuebergang-potsdam-auto-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/brandenburg-ice-unfall-bahnuebergang-potsdam-auto",
+      "published": "Sat, 19 Dec 2026 03:41:19 -0000",
+      "published_display": "19.12.2026 · 03:41 Uhr"
+    },
+    {
+      "title": "UN-Generalsekretär: UN-Sicherheitsrat findet keine Nachfolge für Generalsekretär Guterres",
+      "summary": "António Guterres räumt in elf Tagen seinen Posten als UN-Generalsekretär. Der Sicherheitsrat ist sich über seine Nachfolge uneins. Nun wird eine Übergangslösung erwogen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/un-diplomacy-conflict-ukraine-russia-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-sicherheitsrat-catherine-pollard-antonio-guterres",
+      "published": "Sat, 19 Dec 2026 03:18:46 -0000",
+      "published_display": "19.12.2026 · 03:18 Uhr"
+    },
+    {
+      "title": "Kreis Gütersloh: Kritik an versuchter Abschiebung aus Kirchenasyl",
+      "summary": "Behörden in NRW haben versucht, eine Familie aus dem Kirchenasyl abzuschieben. Die Aktion misslang, da die Mutter nicht angetroffen wurde. Kirchenvertreter üben Kritik.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/abschiebung-kirchenasyl-guetersloh-auslaenderbehoerde-irak-bamf-foto/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/abschiebung-kirchenasyl-guetersloh-auslaenderbehoerde-irak-bamf",
+      "published": "Sat, 19 Dec 2026 01:30:08 -0000",
+      "published_display": "19.12.2026 · 01:30 Uhr"
+    },
+    {
+      "title": "BKA: Großteil der Gefährder in Deutschland sind weiter Islamisten",
+      "summary": "Die mit Abstand meisten Gefährder in Deutschland sind laut Bundeskriminalamt auch Ende 2026 Islamisten. An zweiter Stelle stehen Rechtsextremisten.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/mutmassliche-mitglieder-islamistischer-terrorgruppe-gefasst-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/bka-gefaehrder-islamismus-rechtsextremismus-linksextremismus",
+      "published": "Sat, 19 Dec 2026 01:23:02 -0000",
+      "published_display": "19.12.2026 · 01:23 Uhr"
     },
     {
       "title": "Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch",
@@ -35,30 +179,6 @@
       "published_display": "18.12.2026 · 23:17 Uhr"
     },
     {
-      "title": "Kirche und Politik: Bischof wünscht sich Brandmauer der Kirche auch nach links",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/bischof-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/bischof-wuenscht-sich-brandmauer-der-kirche-auch-nach-links",
-      "published": "Fri, 18 Dec 2026 23:05:06 -0000",
-      "published_display": "18.12.2026 · 23:05 Uhr"
-    },
-    {
-      "title": "Leute: Johannes B. Kerner: Gehe regelmäßig in die Kirche",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/johannes-b-kerner-gehe-regelmaessig-in-die-kirche-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/johannes-b-kerner-gehe-regelmaessig-in-die-kirche",
-      "published": "Fri, 18 Dec 2026 23:02:04 -0000",
-      "published_display": "18.12.2026 · 23:02 Uhr"
-    },
-    {
-      "title": "Kalenderblatt: Was geschah am 19. Dezember?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/was-geschah-am-19-dezember-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/was-geschah-am-19-dezember",
-      "published": "Fri, 18 Dec 2026 22:55:04 -0000",
-      "published_display": "18.12.2026 · 22:55 Uhr"
-    },
-    {
       "title": "Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt",
       "summary": "Vor zwei Jahren erschoss Luigi Mangione in Manhattan auf offener Straße einen Versicherungschef. Jetzt hat ein Gericht in New York das Strafmaß verkündet.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/file-photo-luigi-mangione-appears-in-court-in-new-york-bild/original__640x360",
@@ -67,36 +187,12 @@
       "published_display": "18.12.2026 · 22:46 Uhr"
     },
     {
-      "title": "Kriminalität: Durchsuchungen in Augsburg",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/durchsuchungen-in-augsburg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/durchsuchungen-in-augsburg",
-      "published": "Fri, 18 Dec 2026 22:04:57 -0000",
-      "published_display": "18.12.2026 · 22:04 Uhr"
-    },
-    {
-      "title": "Fernsehen: Böhmermann verabschiedet sich mit einer Endabrechnung",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung",
-      "published": "Fri, 18 Dec 2026 22:01:48 -0000",
-      "published_display": "18.12.2026 · 22:01 Uhr"
-    },
-    {
       "title": "Bundesliga, 14. Spieltag – Freitag: Bayern München gewinnt gegen Werder Bremen",
       "summary": "Der FC Bayern gewinnt sein letztes Spiel im Jahr 2026 ohne Gegentor. Mit dem Sieg gegen Bremen bleiben die Münchner in Schlagdistanz zur Tabellenspitze. Der Spielbericht",
       "image": "https://img.zeit.de/sport/2026-12/bundesliga-bayern-muenchen-werder-bremen-fussball-foto-1/original__640x360",
       "link": "https://www.zeit.de/sport/2026-12/bundesliga-bayern-muenchen-werder-bremen-fussball",
       "published": "Fri, 18 Dec 2026 21:58:03 -0000",
       "published_display": "18.12.2026 · 21:58 Uhr"
-    },
-    {
-      "title": "Frankfurter Flughafen: Auch ein Weltmeisterschaftsgewinn muss verzollt werden",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/auch-ein-weltmeisterschaftsgewinn-muss-verzollt-werden-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/auch-ein-weltmeisterschaftsgewinn-muss-verzollt-werden",
-      "published": "Fri, 18 Dec 2026 21:48:47 -0000",
-      "published_display": "18.12.2026 · 21:48 Uhr"
     },
     {
       "title": "AfD-Verbotsverfahren: Bundesregierung sucht einheitliche Linie im Umgang mit der AfD",
@@ -123,36 +219,12 @@
       "published_display": "18.12.2026 · 19:26 Uhr"
     },
     {
-      "title": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
-      "summary": "Mit einem 29:25-Sieg gegen Ungarn ziehen die deutschen Handballerinnen ungeschlagen ins EM-Endspiel ein. Dort treffen sie auf die WM-Dritten aus Frankreich.",
-      "image": "https://img.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb-foto-1/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb",
-      "published": "Fri, 18 Dec 2026 18:58:51 -0000",
-      "published_display": "18.12.2026 · 18:58 Uhr"
-    },
-    {
       "title": "Haftbefehl: Hier rappt ein Sterbender",
       "summary": "Nach seiner Drogensucht meldet sich Haftbefehl mit gleich zwei Alben zurück. »Gottlos« und »Licht« erzählen von seinen inneren Dämonen – und der Sehnsucht nach Erlösung.",
       "image": "https://img.zeit.de/feuilleton/2026-12/haftbefehl-alben-licht-gottlos-sucht-bild/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/haftbefehl-alben-licht-gottlos-sucht",
       "published": "Fri, 18 Dec 2026 18:26:47 -0000",
       "published_display": "18.12.2026 · 18:26 Uhr"
-    },
-    {
-      "title": "E4-R4-Format: Wadephul signalisiert Bereitschaft zu Beteiligung an Iran-Gesprächen",
-      "summary": "In Berlin hat sich Johann Wadephul mit sieben weiteren Außenministern getroffen. Im Zentrum standen die Sicherheit der Schifffahrt sowie eine Beilegung des Irankriegs.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/e4-r4-format-iran-krieg-schifffahrt-strasse-von-hormus-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/e4-r4-format-iran-krieg-schifffahrt-strasse-von-hormus",
-      "published": "Fri, 18 Dec 2026 17:37:49 -0000",
-      "published_display": "18.12.2026 · 17:37 Uhr"
-    },
-    {
-      "title": "Babyrobben auf Helgoland: Das größte Raubtier Deutschlands",
-      "summary": "Auf Helgoland werden gerade so viele niedliche Babyrobben geboren wie noch nie zuvor.",
-      "image": "https://img.zeit.de/video/2026-12/5-fakten-04-00-01-07-19-standbild004-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/kegelrobben-helgoland-raubtiere",
-      "published": "Fri, 18 Dec 2026 17:23:40 -0000",
-      "published_display": "18.12.2026 · 17:23 Uhr"
     },
     {
       "title": "Heinrich-Heine-Preis: Diese Frau erzählt Europa neu",
@@ -163,60 +235,12 @@
       "published_display": "18.12.2026 · 17:22 Uhr"
     },
     {
-      "title": "Wahl im Januar: Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen",
-      "summary": "Die bayerische Landtagspräsidentin Ilse Aigner ist jetzt offiziell Kandidatin für das Amt der Bundespräsidentin. Union, SPD und Grüne schlugen sie gemeinsam vor.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/ilse-aigner-bundespraesidentin-nachfolge-frank-walter-steinmeier-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/ilse-aigner-bundespraesidentin-nachfolge-frank-walter-steinmeier",
-      "published": "Fri, 18 Dec 2026 17:22:06 -0000",
-      "published_display": "18.12.2026 · 17:22 Uhr"
-    },
-    {
-      "title": "Überschwemmungen: Mehr als 32.000 Vertriebene durch El Niño in Paraguay",
-      "summary": "Überflutungen infolge des Klimaphänomens El Niño haben in Paraguay Zehntausende Menschen aus ihren Häusern vertrieben. Zuletzt wurde ein 6. 000-Einwohner-Dorf evakuiert.",
-      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/paraguay-ueberschwemmung-el-nino-nanawa-asuncion-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/umwelt/2026-12/paraguay-ueberschwemmung-el-nino-nanawa-asuncion-gxe",
-      "published": "Fri, 18 Dec 2026 16:57:12 -0000",
-      "published_display": "18.12.2026 · 16:57 Uhr"
-    },
-    {
       "title": "Weihnachtswichtel: Alles fürs Kind. Das ist gelogen",
       "summary": "Wenn im Advent der Wichtel einzieht, ist es mit der Abendruhe vorbei. Spätestens nach zwei Wochen wird er zur Aufgabe. Für Eltern liegt darin auch eine Chance.",
       "image": "https://img.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie-bild/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie",
       "published": "Fri, 18 Dec 2026 16:38:52 -0000",
       "published_display": "18.12.2026 · 16:38 Uhr"
-    },
-    {
-      "title": "Farm Bill: US-Senat verabschiedet Agrargesetz",
-      "summary": "Der US-Senat hat einen Gesetzentwurf zur Erhöhung der staatlichen Unterstützung für Landwirte beschlossen. Die Abstimmung beendet einen jahrelangen Streit um das Gesetz.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/agrargesetz-usa-senat-donald-trump-landwirtschaft-ernaehrungshilfeprogramm-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/agrargesetz-usa-senat-donald-trump-landwirtschaft-ernaehrungshilfeprogramm-gxe",
-      "published": "Fri, 18 Dec 2026 16:38:24 -0000",
-      "published_display": "18.12.2026 · 16:38 Uhr"
-    },
-    {
-      "title": "Jeffrey Epstein: Epstein-Akten: Fast alle gegen Trump",
-      "summary": "Der US-Kongress hat Trumps Veto überstimmt. Was bedeutet das für den Epstein-Fall – und den Präsidenten? Und: Bund-Länder-Arbeitsgruppe soll AfD-Verbotsverfahren prüfen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/fall-jeffrey-epstein-us-kongress-donald-trump-nachrichtenpodcast-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/fall-jeffrey-epstein-us-kongress-donald-trump-nachrichtenpodcast",
-      "published": "Fri, 18 Dec 2026 16:22:27 -0000",
-      "published_display": "18.12.2026 · 16:22 Uhr"
-    },
-    {
-      "title": "Obdachlosenhilfe: Nachts mit Streetworkern unterwegs",
-      "summary": "Straßensozialarbeiter:innen versuchen, auf obdachlose Menschen auf der Straße zuzugehen und ihnen langfristig dabei zu helfen, zurück in ein eigenes Zuhause zu finden.",
-      "image": "https://img.zeit.de/video/2026-12/261202-gangway-sozialarbeiter-tn-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/streetwork-sozialarbeit-obdachlosigkeit-berlin",
-      "published": "Fri, 18 Dec 2026 16:03:24 -0000",
-      "published_display": "18.12.2026 · 16:03 Uhr"
-    },
-    {
-      "title": "Urlaubsplanung: Mehr als doppelt so viel Urlaub in 2027",
-      "summary": "Im nächsten Jahr kannst du deine Urlaubstage geschickt mit den Feiertagen kombinieren und so deutlich mehr freie Zeit herausholen.",
-      "image": "https://img.zeit.de/video/2026-12/2612xx-urlaubsmaxxing-02-insta-00-00-03-16-standbild003-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/urlaub-planung-brueckentage-feiertage-urlaubstage",
-      "published": "Fri, 18 Dec 2026 16:01:58 -0000",
-      "published_display": "18.12.2026 · 16:01 Uhr"
     },
     {
       "title": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
@@ -457,14 +481,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/kinderbetreuung-betreuungsplaetze-unter-drei-jahre-bedarf-geburten-gxe",
       "published": "Thu, 17 Dec 2026 11:30:43 -0000",
       "published_display": "17.12.2026 · 11:30 Uhr"
-    },
-    {
-      "title": "Pflege in Deutschland: Zahl der Pflegebedürftigen stark gestiegen",
-      "summary": "Die Zahl der Pflegebedürftigen in Deutschland ist innerhalb von zwei Jahren um 13 Prozent gestiegen. Die meisten von ihnen werden zu Hause versorgt.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/pflegebeduerftigkeit-deutschland-statistik-bundesamt-pflege-heim-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/pflegebeduerftigkeit-deutschland-statistik-bundesamt-pflege-heim-gxe",
-      "published": "Thu, 17 Dec 2026 10:52:48 -0000",
-      "published_display": "17.12.2026 · 10:52 Uhr"
     },
     {
       "title": "Tourettesyndrom: Treffen sich zwei Touretter …",
