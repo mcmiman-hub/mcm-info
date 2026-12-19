@@ -1,7 +1,71 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-18T22:21:29.138906+00:00",
+  "updated": "2026-12-19T01:25:33.647884+00:00",
   "items": [
+    {
+      "title": "Unfall an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg",
+      "published": "Sat, 19 Dec 2026 00:41:42 -0000",
+      "published_display": "19.12.2026 · 00:41 Uhr"
+    },
+    {
+      "title": "US-Militär: «Wir sind nicht dumm»: Trump droht Südkorea mit Truppenabzug",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug",
+      "published": "Fri, 18 Dec 2026 23:44:53 -0000",
+      "published_display": "18.12.2026 · 23:44 Uhr"
+    },
+    {
+      "title": "Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch",
+      "summary": "Der französische Premier Lecornu bringt den Haushalt für 2027 durchs Parlament. Dabei stützt er sich auf die Hilfe des rechtspopulistischen Rassemblement National.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/france-politics-parliament-budget-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung",
+      "published": "Fri, 18 Dec 2026 23:33:31 -0000",
+      "published_display": "18.12.2026 · 23:33 Uhr"
+    },
+    {
+      "title": "Hakeem Jeffries: US-Demokraten stellen ihre Agenda für die ersten 100 Stunden vor",
+      "summary": "Hakeem Jeffries will mit den Demokraten keine Zeit verlieren. Der Krieg im Iran, Änderungen bei Medicaid und Trumps Zollpolitik stehen auf der Agenda für die ersten Tage.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/hakeem-jeffries-demokraten-kongress-usa-speaker-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/hakeem-jeffries-demokraten-kongress-usa-speaker",
+      "published": "Fri, 18 Dec 2026 23:17:48 -0000",
+      "published_display": "18.12.2026 · 23:17 Uhr"
+    },
+    {
+      "title": "Kirche und Politik: Bischof wünscht sich Brandmauer der Kirche auch nach links",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/bischof-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/bischof-wuenscht-sich-brandmauer-der-kirche-auch-nach-links",
+      "published": "Fri, 18 Dec 2026 23:05:06 -0000",
+      "published_display": "18.12.2026 · 23:05 Uhr"
+    },
+    {
+      "title": "Leute: Johannes B. Kerner: Gehe regelmäßig in die Kirche",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/19/johannes-b-kerner-gehe-regelmaessig-in-die-kirche-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/19/johannes-b-kerner-gehe-regelmaessig-in-die-kirche",
+      "published": "Fri, 18 Dec 2026 23:02:04 -0000",
+      "published_display": "18.12.2026 · 23:02 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 19. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/18/was-geschah-am-19-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/18/was-geschah-am-19-dezember",
+      "published": "Fri, 18 Dec 2026 22:55:04 -0000",
+      "published_display": "18.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt",
+      "summary": "Vor zwei Jahren erschoss Luigi Mangione in Manhattan auf offener Straße einen Versicherungschef. Jetzt hat ein Gericht in New York das Strafmaß verkündet.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/file-photo-luigi-mangione-appears-in-court-in-new-york-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/luigi-mangione-brian-thompson-unitedhealthcare-new-york",
+      "published": "Fri, 18 Dec 2026 22:46:39 -0000",
+      "published_display": "18.12.2026 · 22:46 Uhr"
+    },
     {
       "title": "Kriminalität: Durchsuchungen in Augsburg",
       "summary": "",
@@ -20,7 +84,7 @@
     },
     {
       "title": "Bundesliga, 14. Spieltag – Freitag: Bayern München gewinnt gegen Werder Bremen",
-      "summary": "Der FC Bayern gewinnt sein letztes Spiel im Jahr 2026 ohne Gegentor. Mit dem Sieg gegen Bremen bleiben die Münchener in Schlagdistanz zur Tabellenspitze. Der Spielbericht",
+      "summary": "Der FC Bayern gewinnt sein letztes Spiel im Jahr 2026 ohne Gegentor. Mit dem Sieg gegen Bremen bleiben die Münchner in Schlagdistanz zur Tabellenspitze. Der Spielbericht",
       "image": "https://img.zeit.de/sport/2026-12/bundesliga-bayern-muenchen-werder-bremen-fussball-foto-1/original__640x360",
       "link": "https://www.zeit.de/sport/2026-12/bundesliga-bayern-muenchen-werder-bremen-fussball",
       "published": "Fri, 18 Dec 2026 21:58:03 -0000",
@@ -33,46 +97,6 @@
       "link": "https://www.zeit.de/news/2026-12/18/auch-ein-weltmeisterschaftsgewinn-muss-verzollt-werden",
       "published": "Fri, 18 Dec 2026 21:48:47 -0000",
       "published_display": "18.12.2026 · 21:48 Uhr"
-    },
-    {
-      "title": "Fußball-Bundesliga: Versöhnlicher Abschluss: Bayern besiegt Werder 2:0",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/versoehnlicher-abschluss-bayern-besiegt-werder-2-0-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/versoehnlicher-abschluss-bayern-besiegt-werder-2-0",
-      "published": "Fri, 18 Dec 2026 21:47:30 -0000",
-      "published_display": "18.12.2026 · 21:47 Uhr"
-    },
-    {
-      "title": "Tödlicher Angriff in New York: US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet",
-      "published": "Fri, 18 Dec 2026 21:44:26 -0000",
-      "published_display": "18.12.2026 · 21:44 Uhr"
-    },
-    {
-      "title": "Prozesse: US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
-      "summary": "",
-      "image": "",
-      "link": "https://www.zeit.de/news/2026-12/18/us-versicherungschef-erschossen-35-jahre-haft-fuer-mangione",
-      "published": "Fri, 18 Dec 2026 21:34:39 -0000",
-      "published_display": "18.12.2026 · 21:34 Uhr"
-    },
-    {
-      "title": "Unfall auf A7: Milch-Lkw kippt auf A7 um - drei Schwerverletzte",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/milch-lkw-kippt-auf-a7-um-drei-schwerverletzte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/milch-lkw-kippt-auf-a7-um-drei-schwerverletzte",
-      "published": "Fri, 18 Dec 2026 21:30:51 -0000",
-      "published_display": "18.12.2026 · 21:30 Uhr"
-    },
-    {
-      "title": "Erste EM-Medaille seit 1994: Gold-Traum lebt: Handballerinnen stehen im EM-Finale",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/18/gold-traum-lebt-handballerinnen-stehen-im-em-finale-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/18/gold-traum-lebt-handballerinnen-stehen-im-em-finale",
-      "published": "Fri, 18 Dec 2026 21:27:47 -0000",
-      "published_display": "18.12.2026 · 21:27 Uhr"
     },
     {
       "title": "AfD-Verbotsverfahren: Bundesregierung sucht einheitliche Linie im Umgang mit der AfD",
@@ -99,28 +123,12 @@
       "published_display": "18.12.2026 · 19:26 Uhr"
     },
     {
-      "title": "FPÖ: Was man in Österreich über rechtsextreme Regierungen lernen kann",
-      "summary": "Im Nachbarland regiert die FPÖ schon seit Jahrzehnten immer wieder. Dort kann man erkennen, wie auch die AfD in Sachsen-Anhalt vorgehen könnte.",
-      "image": "https://img.zeit.de/politik/2026-12/fpoe-oesterreich-rechtsextreme-regierung-afd-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/fpoe-oesterreich-rechtsextreme-regierung-afd",
-      "published": "Fri, 18 Dec 2026 19:02:12 -0000",
-      "published_display": "18.12.2026 · 19:02 Uhr"
-    },
-    {
       "title": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
       "summary": "Mit einem 29:25-Sieg gegen Ungarn ziehen die deutschen Handballerinnen ungeschlagen ins EM-Endspiel ein. Dort treffen sie auf die WM-Dritten aus Frankreich.",
       "image": "https://img.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb-foto-1/original__640x360",
       "link": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb",
       "published": "Fri, 18 Dec 2026 18:58:51 -0000",
       "published_display": "18.12.2026 · 18:58 Uhr"
-    },
-    {
-      "title": "Oxford und Cambridge: Vorsicht! Könnte nachdenklich machen",
-      "summary": "Oxford und Cambridge galten lange als elitär. Heute prägen Gleichstellungsprogramme und Warnhinweise den Universitätsalltag. Beherrschen diese Maßnahmen die Unis jetzt?",
-      "image": "https://img.zeit.de/2026/55/vorsicht-koennte-nachdenklich-machen-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/oxford-cambridge-jason-arday-diversitaet-universitaet",
-      "published": "Fri, 18 Dec 2026 18:46:20 -0000",
-      "published_display": "18.12.2026 · 18:46 Uhr"
     },
     {
       "title": "Haftbefehl: Hier rappt ein Sterbender",
@@ -209,30 +217,6 @@
       "link": "https://www.zeit.de/video/2026-12/urlaub-planung-brueckentage-feiertage-urlaubstage",
       "published": "Fri, 18 Dec 2026 16:01:58 -0000",
       "published_display": "18.12.2026 · 16:01 Uhr"
-    },
-    {
-      "title": "Änderungen 2027: Das ändert sich im neuen Jahr",
-      "summary": "Das musst du noch vor Mitternacht wissen. Diese vier Dinge ändern sich im neuen Jahr!",
-      "image": "https://img.zeit.de/video/2026-12/1127-tn-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/preisveraenderungen-minijob-mindestlohn-tabak-deutschlandticket",
-      "published": "Fri, 18 Dec 2026 16:00:19 -0000",
-      "published_display": "18.12.2026 · 16:00 Uhr"
-    },
-    {
-      "title": "Silvester: So schmuggeln die Deutschen Polenböller nach Deutschland",
-      "summary": "Viele Deutsche fahren über die polnische Grenze, um Feuerwerk der Kategorien F3 und F4 zu kaufen, das man in Deutschland nur mit behördlicher Erlaubnis besitzen darf.",
-      "image": "https://img.zeit.de/video/2026-12/bildschirmfoto-2026-12-15-um-16-47-27-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/unerlaubtes-feuerwerk-polen-schmuggel-pyro-boeller",
-      "published": "Fri, 18 Dec 2026 15:45:27 -0000",
-      "published_display": "18.12.2026 · 15:45 Uhr"
-    },
-    {
-      "title": "Feuerwerk aus Polen: So viel geben die Deutschen für Polenböller aus",
-      "summary": "Viele Deutsche fahren über die polnische Grenze, um Feuerwerk der Kategorie F3 und F4 zu kaufen, das man in Deutschland nur mit behördlicher Erlaubnis besitzen darf.",
-      "image": "https://img.zeit.de/video/2026-12/bildschirmfoto-2026-12-15-um-16-49-55-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/feuerwerk-polen-silvester-pyro-boeller-verletzungen",
-      "published": "Fri, 18 Dec 2026 15:41:50 -0000",
-      "published_display": "18.12.2026 · 15:41 Uhr"
     },
     {
       "title": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
@@ -411,14 +395,6 @@
       "published_display": "17.12.2026 · 17:09 Uhr"
     },
     {
-      "title": "Scout Motors von Audi: Audi investiert weitere 800 Millionen Dollar in den USA",
-      "summary": "In South Carolina soll ein Geländewagen speziell für Kunden in Nordamerika produziert werden. Audi will dort in das Werk einer anderen VW-Tochter investieren.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk",
-      "published": "Thu, 17 Dec 2026 16:33:19 -0000",
-      "published_display": "17.12.2026 · 16:33 Uhr"
-    },
-    {
       "title": "Skydive von OpenAI: So beeindruckend (und gruselig) ist die neue ChatGPT-Sprachsteuerung",
       "summary": "OpenAI lässt Nutzer ihren Computer per Stimme steuern. Ein KI-Agent besteht ein Fernstudium. Trump kann sich internationale Regulierung vorstellen.",
       "image": "https://img.zeit.de/digital/internet/2026-12/skydive-openai-chatgpt-sprachsteuerung-verarbeitung-datenschutz-bild/original__640x360",
@@ -433,14 +409,6 @@
       "link": "https://www.zeit.de/digital/internet/2026-12/verschluesselung-kuenstliche-intelligenz-sicherheit-meta-digitalpodcast",
       "published": "Thu, 17 Dec 2026 15:17:19 -0000",
       "published_display": "17.12.2026 · 15:17 Uhr"
-    },
-    {
-      "title": "Europäische Zentralbank: EZB hebt Leitzins auf 2,75 Prozent",
-      "summary": "Die EZB erhöht den Leitzins wegen der anhaltend erhöhten Inflation im Euroraum zum dritten Mal in diesem Jahr. Er soll auf 2,75 Prozent steigen.",
-      "image": "https://img.zeit.de/wirtschaft/deutschland/2026-12/ezb-leitzins-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/ezb-hebt-leitzins-auf-2-75-prozent",
-      "published": "Thu, 17 Dec 2026 13:56:37 -0000",
-      "published_display": "17.12.2026 · 13:56 Uhr"
     },
     {
       "title": "»Kien« von Maxim Biller: Dieses Stück kommt zur rechten Zeit",
@@ -499,14 +467,6 @@
       "published_display": "17.12.2026 · 10:52 Uhr"
     },
     {
-      "title": "Gasspeicher: Wenn das mal gut geht, Frau Reiche",
-      "summary": "Der kalte November hat die Pegel der Gasspeicher stark sinken lassen. Experten sprechen von Rationierung, die Wirtschaftsministerin von Panikmache. Wer hat recht?",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/gaskrise-gasspeicher-gasversorgung-bundesnetzagentur-katharina-reiche-teaser/original__640x360",
-      "link": "https://www.zeit.de/2026/55/gaskrise-gasspeicher-gasversorgung-bundesnetzagentur-katharina-reiche",
-      "published": "Thu, 17 Dec 2026 10:28:45 -0000",
-      "published_display": "17.12.2026 · 10:28 Uhr"
-    },
-    {
       "title": "Tourettesyndrom: Treffen sich zwei Touretter …",
       "summary": "Wer Tourette hat, flucht. Wirklich? Zwei Betroffene erzählen, welche Vorurteile stimmen und wie sie mit Zwinker-, Husten- oder Grimassen-Tics durch den Alltag kommen.",
       "image": "https://img.zeit.de/zeit-wissen/2026/06/treffen-sich-touretter-bild-1/original__640x360",
@@ -515,36 +475,12 @@
       "published_display": "17.12.2026 · 09:55 Uhr"
     },
     {
-      "title": "Daniela Klette: Die letzten Geheimnisse der RAF",
-      "summary": "Die Linksextremistin Daniela Klette soll an drei Anschlägen der RAF beteiligt gewesen sein. Die Anklage zeigt, wie groß die Lücken der Ermittler noch immer sind.",
-      "image": "https://img.zeit.de/2026/55/die-letzten-geheimnisse-der-raf-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/55/daniela-klette-raf-anschlag-jva-weiterstadt",
-      "published": "Thu, 17 Dec 2026 06:29:38 -0000",
-      "published_display": "17.12.2026 · 06:29 Uhr"
-    },
-    {
-      "title": "Alleinerziehend und Weihnachten: Schokolade? Gibt’s nur im Adventskalender",
-      "summary": "Der Dezember ist für viele Alleinerziehende der schwerste Monat des Jahres. Eine Mutter gibt Einblick in ihre Ausgaben – und erklärt, wie sie durchkommt.",
-      "image": "https://img.zeit.de/familie/2026-12/alleinerziehend-finanziell-dezember-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/alleinerziehend-weihnachten-dezember-kinder-finanzen",
-      "published": "Thu, 17 Dec 2026 04:09:11 -0000",
-      "published_display": "17.12.2026 · 04:09 Uhr"
-    },
-    {
       "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
       "summary": "Wegen KI-Anwendungen in Suchmaschinen für Schulen muss Google eine Strafe in Milliardenhöhe zahlen. Außerdem sollen Schulen künftig KI-Funktionen deaktivieren können.",
       "image": "https://img.zeit.de/digital/2026-12/google-milliarde-strafe/original__640x360",
       "link": "https://www.zeit.de/digital/2026-12/google-schul-suche-ki-ftc-daten-kinder",
       "published": "Wed, 16 Dec 2026 21:51:34 -0000",
       "published_display": "16.12.2026 · 21:51 Uhr"
-    },
-    {
-      "title": "Stalking: Wenn Liebe zur Besessenheit wird",
-      "summary": "Ihre Beziehung ist ein toxisches Hin und Her. Als sich Miriam schließlich trennt, kippt Josefs Zuneigung in eine Obsession – und er fasst einen furchtbaren Entschluss.",
-      "image": "https://img.zeit.de/gesellschaft/2026-02/stalking-beziehungsende-ex-partner-psychische-gewalt-verbrechen-videopodcast-foto/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-02/stalking-beziehungsende-ex-partner-psychische-gewalt-verbrechen-videopodcast",
-      "published": "Wed, 16 Dec 2026 19:30:10 -0000",
-      "published_display": "16.12.2026 · 19:30 Uhr"
     },
     {
       "title": "Verordnung zur Schlachtung: Hat das Schwein doch noch eine Lobby?",
@@ -571,14 +507,6 @@
       "published_display": "16.12.2026 · 18:59 Uhr"
     },
     {
-      "title": "Sachsen-Anhalt: Das erste Frauenhaus entlässt schon Mitarbeiterinnen",
-      "summary": "Gefährdet die AfD den Schutz von Frauen? Wegen der Haushaltssperre bangen Sachsen-Anhalts Frauenhäuser um ihre Existenz – in einer Zeit, in der häusliche Gewalt zunimmt.",
-      "image": "https://img.zeit.de/familie/deutschland/2026-12/sachsen-anhalt-frauenhaeuser-gewalt-2/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/sachsen-anhalt-frauenhaeuser-gewalt-haushaltssperre",
-      "published": "Wed, 16 Dec 2026 18:03:25 -0000",
-      "published_display": "16.12.2026 · 18:03 Uhr"
-    },
-    {
       "title": "Bluttest Galleri: USA lassen umstrittenen Bluttest zur Erkennung von Krebs zu",
       "summary": "Der Bluttest Galleri weist etwa in einem Drittel aller Fälle auf eine vorhandene Krebserkrankung hin. Die US-Behörden haben den umstrittenen Test dennoch zugelassen.",
       "image": "https://img.zeit.de/gesundheit/2026-12/bluttest-galleri-krebs-fda-grail-frueherkennung-foto-1/original__640x360",
@@ -593,14 +521,6 @@
       "link": "https://www.zeit.de/feuilleton/kunst/2026-12/banksy-newport-wandgemaelde-street-art",
       "published": "Wed, 16 Dec 2026 17:54:08 -0000",
       "published_display": "16.12.2026 · 17:54 Uhr"
-    },
-    {
-      "title": "»Ein Leopardenhut« von Anne Serre: Vom dunklen Gefühl getrieben",
-      "summary": "Die stille Heiterkeit des Ernstes: Mit dem Roman »Ein Leopardenhut« hat Anne Serre ein Meisterstück vorgelegt.",
-      "image": "https://img.zeit.de/2026/55/vom-dunklen-gefuehl-getrieben-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/55/anne-serre-ein-leopardenhut-roman",
-      "published": "Wed, 16 Dec 2026 15:52:59 -0000",
-      "published_display": "16.12.2026 · 15:52 Uhr"
     },
     {
       "title": "Europas digitale Abhängigkeit: Wenn’s dir nicht gefällt, mach neu",
@@ -675,14 +595,6 @@
       "published_display": "14.12.2026 · 08:04 Uhr"
     },
     {
-      "title": "Meta: Störungen bei Instagram, WhatsApp und Facebook",
-      "summary": "Auf den Meta-Plattformen Instagram, WhatsApp und Facebook kommt es derzeit zu Störungen. Das melden seit dem frühen Morgen vermehrt Nutzer.",
-      "image": "https://img.zeit.de/digital/2026-12/stoerung-whatsapp-instagram-facebook-meta-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/stoerung-whatsapp-instagram-facebook-meta-gxe",
-      "published": "Mon, 14 Dec 2026 07:50:50 -0000",
-      "published_display": "14.12.2026 · 07:50 Uhr"
-    },
-    {
       "title": "Biowaffen: UN machen Weg für Kontrollen von Biowaffen frei",
       "summary": "Eine Gruppe der Vereinten Nationen soll rechtsverbindliche Kontrollen zum Biowaffenverbot erarbeiten. Bisher hatten sich vor allem die USA einer Überprüfung widersetzt.",
       "image": "https://img.zeit.de/gesundheit/2026-12/biowaffenuebereinkommen-kontrollmechanismus-uno-genf-usa-foto-1/original__640x360",
@@ -715,20 +627,20 @@
       "published_display": "12.12.2026 · 08:44 Uhr"
     },
     {
-      "title": "Organspende: Mediziner fordern weitere Schritte für mehr Organspenden",
-      "summary": "Transplantationsmediziner plädieren dafür, Organspenden auch nach einem Herz-Kreislauf-Stillstand zu ermöglichen. Sie hoffen zudem auf eine höhere Spendenbereitschaft.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-widerspruchsregelung-bundestag-kirchen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/organspende-widerspruchsregelung-bundestag-kirchen",
-      "published": "Fri, 11 Dec 2026 06:47:08 -0000",
-      "published_display": "11.12.2026 · 06:47 Uhr"
+      "title": "Medizinnobelpreis: »Mittlerweile können wir wieder ganz gut miteinander reden«",
+      "summary": "Peter Hegemann und Georg Nagel erhalten heute den Medizinnobelpreis. Hier erzählen sie in ihrem ersten gemeinsamen Interview über ihr Leben in der Wissenschaft.",
+      "image": "https://img.zeit.de/2026/54/mittlerweile-koennen-wir-wieder-ganz-gut-miteinander-reden-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/54/medizinnobelpreis-peter-hegemann-georg-nagel-optogenetik",
+      "published": "Thu, 10 Dec 2026 11:32:50 -0000",
+      "published_display": "10.12.2026 · 11:32 Uhr"
     },
     {
-      "title": "Impfquoten in Deutschland: Kinder erhalten Standardimpfungen laut RKI häufig zu spät",
-      "summary": "Nur 77 Prozent der Zweijährigen sind vollständig gegen Masern, Mumps und Röteln geimpft. Das Robert Koch-Institut warnt vor unzureichendem Impfschutz.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/impfquoten-deutschland-kinder-erwachsene-masern-diphtherie-rsv-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/impfquoten-deutschland-kinder-erwachsene-masern-diphtherie-rsv",
-      "published": "Fri, 11 Dec 2026 05:08:41 -0000",
-      "published_display": "11.12.2026 · 05:08 Uhr"
+      "title": "Organspende: Sie hoffen auf ein neues Organ. Und dass sie die Warteliste überleben",
+      "summary": "Tausende Menschen warten in Deutschland auf eine neue Niere, Lunge oder Herz. Doch die Spenderorgane sind knapp. Exklusive Daten zeigen, welche Auswirkungen das hat.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesun-teaserbild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesung",
+      "published": "Thu, 10 Dec 2026 07:31:21 -0000",
+      "published_display": "10.12.2026 · 07:31 Uhr"
     }
   ]
 }
