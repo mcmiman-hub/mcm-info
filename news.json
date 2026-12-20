@@ -1,38 +1,174 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-20T02:15:20.872355+00:00",
+  "updated": "2026-12-20T08:17:24.893457+00:00",
   "items": [
     {
-      "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
+      "title": "Baden-Württemberg: Frau in Pizzeria vergessen und eingeschlossen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente",
-      "published": "Sun, 20 Dec 2026 02:00:07 -0000",
-      "published_display": "20.12.2026 · 02:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/20/frau-in-pizzeria-vergessen-und-eingeschlossen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/frau-in-pizzeria-vergessen-und-eingeschlossen",
+      "published": "Sun, 20 Dec 2026 08:12:35 -0000",
+      "published_display": "20.12.2026 · 08:12 Uhr"
     },
     {
-      "title": "Prüfung eines AfD-Verbot: SPD-Generalsekretär fordert Unterstützung vom Bund bei AfD-Prüfung",
+      "title": "Politik in Bayern: In Aiwangers Fußstapfen: Freie Wähler küren Doppelspitze",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/in-aiwangers-fussstapfen-freie-waehler-kueren-doppelspitze-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/in-aiwangers-fussstapfen-freie-waehler-kueren-doppelspitze",
+      "published": "Sun, 20 Dec 2026 08:11:50 -0000",
+      "published_display": "20.12.2026 · 08:11 Uhr"
+    },
+    {
+      "title": "Wetterprognose: Mildes Wetter in NRW: Zum Wochenstart viele Wolken und Regen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/mildes-wetter-in-nrw-zum-wochenstart-viele-wolken-und-regen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/mildes-wetter-in-nrw-zum-wochenstart-viele-wolken-und-regen",
+      "published": "Sun, 20 Dec 2026 08:11:10 -0000",
+      "published_display": "20.12.2026 · 08:11 Uhr"
+    },
+    {
+      "title": "Die blaue Grenze: DDR-Fluchtwege: Die Ostsee lässt sich nicht absperren",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/ddr-fluchtwege-die-ostsee-laesst-sich-nicht-absperren-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/ddr-fluchtwege-die-ostsee-laesst-sich-nicht-absperren",
+      "published": "Sun, 20 Dec 2026 08:05:44 -0000",
+      "published_display": "20.12.2026 · 08:05 Uhr"
+    },
+    {
+      "title": "Kellerbrand: Zwei Menschen bei Brand in Köln leicht verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/zwei-menschen-bei-brand-in-koeln-leicht-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/zwei-menschen-bei-brand-in-koeln-leicht-verletzt",
+      "published": "Sun, 20 Dec 2026 08:02:28 -0000",
+      "published_display": "20.12.2026 · 08:02 Uhr"
+    },
+    {
+      "title": "Kriminalität: Moderatorin Höppner erstattet Anzeige wegen Deepfake-Video",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/moderatorin-hoeppner-erstattet-anzeige-wegen-deepfake-video-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/moderatorin-hoeppner-erstattet-anzeige-wegen-deepfake-video",
+      "published": "Sun, 20 Dec 2026 07:57:00 -0000",
+      "published_display": "20.12.2026 · 07:57 Uhr"
+    },
+    {
+      "title": "Basketball: Vertragstrick: NBA-Team kassiert 15-Millionen-Dollar-Strafe",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/vertragstrick-nba-team-kassiert-15-millionen-dollar-strafe-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/vertragstrick-nba-team-kassiert-15-millionen-dollar-strafe",
+      "published": "Sun, 20 Dec 2026 07:43:38 -0000",
+      "published_display": "20.12.2026 · 07:43 Uhr"
+    },
+    {
+      "title": "Bahnverkehr: Bilger plant Test von Ticketschranken an deutschen Bahnhöfen",
+      "summary": "In vielen Ländern kommen Ticketschranken am Bahnhof zum Einsatz. Der Bundesverkehrsminister will testen, ob sich das auch an deutschen Bahnhöfen lohnt.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-deutsche-bahn-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-deutsche-bahn-gxe",
+      "published": "Sun, 20 Dec 2026 07:41:56 -0000",
+      "published_display": "20.12.2026 · 07:41 Uhr"
+    },
+    {
+      "title": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf",
+      "published": "Sun, 20 Dec 2026 07:35:34 -0000",
+      "published_display": "20.12.2026 · 07:35 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Russland meldet erneuten Angriff auf die Krim-Brücke",
+      "summary": "Die Ukraine hat russischen Angaben zufolge erneut die Krim-Brücke angegriffen. In Saporischschja starben mehrere Menschen durch Angriffe. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/russland-meldet-erneuten-ukrainischen-angriff-auf-die-krim-bruecke-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Sun, 20 Dec 2026 07:08:39 -0000",
+      "published_display": "20.12.2026 · 07:08 Uhr"
+    },
+    {
+      "title": "Glaube: Gibt es Gott?",
+      "summary": "Seit Jahrhunderten streitet die Philosophie über die Glaubensfrage. Aber ist sie noch zeitgemäß? Wir finden: Ja!",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/glaube-gott-religion-philosophie-wissen-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/glaube-gott-religion-philosophie-wissen-podcast",
+      "published": "Sun, 20 Dec 2026 07:05:06 -0000",
+      "published_display": "20.12.2026 · 07:05 Uhr"
+    },
+    {
+      "title": "Explosion in Sprengstofffabrik: Steckt Russland hinter der Explosion in Serbien?",
+      "summary": "Die US-Geheimdienste vermuten laut »New York Times« russische Sabotage hinter den Explosionen in Serbien. Was wir über den Vorfall in der Sprengstofffabrik Barič wissen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-mit-zahlreichen-verletzten-in-serbien-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/serbien-explosionen-sprengstofffabrik-russland-medienbericht-geheimdienst",
+      "published": "Sun, 20 Dec 2026 06:23:46 -0000",
+      "published_display": "20.12.2026 · 06:23 Uhr"
+    },
+    {
+      "title": "»Turning Point USA«: JD Vance wird auf christlicher Jugendkonferenz ausgebuht",
+      "summary": "Seine Rede auf dem »America Fest« sollte für JD Vance ein Heimspiel werden. Die Jugend buhte ihn aus, seine mögliche Präsidentschaftskandidatur scheint nicht beliebt.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/jd-vance-turning-point-usa-americafest-ausbuhen-phoenix-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/jd-vance-turning-point-usa-americafest-ausbuhen-phoenix-gxe",
+      "published": "Sun, 20 Dec 2026 06:11:03 -0000",
+      "published_display": "20.12.2026 · 06:11 Uhr"
+    },
+    {
+      "title": "Der Hafen hilft: Eine Cocktaillounge fürs Jugendzentrum",
+      "summary": "Kreuzfahrtschiffe mustern regelmäßig Möbel und Geschirr aus. Eine Hamburgerin vermittelt viele tausend dieser besonderen Stücke an gemeinnützige Vereine – weltweit.",
+      "image": "https://img.zeit.de/hamburg/2026-12/der-hafen-hilft-organisation-spenden-mobiliar-aida-kreuzfahrtschiffe-bild-19/original__640x360",
+      "link": "https://www.zeit.de/hamburg/2026-12/der-hafen-hilft-organisation-spenden-mobiliar-aida-kreuzfahrtschiffe",
+      "published": "Sun, 20 Dec 2026 05:33:47 -0000",
+      "published_display": "20.12.2026 · 05:33 Uhr"
+    },
+    {
+      "title": "Teilkrankschreibung: »Wer krank ist, ist krank« – gilt das bald nicht mehr?",
+      "summary": "Ab 2028 soll es in Deutschland eine freiwillige Teilkrankschreibung geben. Was bedeutet das für Arbeitnehmer? Und: Was Pendler morgens im Regionalexpress beschäftigt.",
+      "image": "https://img.zeit.de/politik/2026-12/teilkrankschreibung-arbeitnehmer-gesetz-nachrichtenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/teilkrankschreibung-arbeitnehmer-gesetz-nachrichtenpodcast",
+      "published": "Sun, 20 Dec 2026 05:29:43 -0000",
+      "published_display": "20.12.2026 · 05:29 Uhr"
+    },
+    {
+      "title": "Rüstung: Verteidigungsministerium kritisiert Rüstungsindustrie wegen Lieferzeit",
+      "summary": "Verzögerung bei Rüstungslieferungen sorgt im Verteidigungsministerium für Unmut. Die Industrie müsse das Ziel im Blick behalten, sagt Rüstungsdirektor Carsten Stawitzki.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/interview-mit-carsten-stawitzki-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/carsten-stawitzki-ruestungsdirektor-ruestungsindustrie-lieferverzoegerungen-management",
+      "published": "Sun, 20 Dec 2026 05:25:07 -0000",
+      "published_display": "20.12.2026 · 05:25 Uhr"
+    },
+    {
+      "title": "USA: US-Militär tötet vier Menschen bei Angriff auf Boot in der Karibik",
+      "summary": "Das US-Militär hat erneut ein angebliches Drogenboot angegriffen und vier Menschen getötet. Das Vorgehen wird von Kritikern als außergerichtliche Hinrichtung verurteilt.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/screenshot-2026-12-19-at-10-55-59-pm-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-militaer-karibik-southcom-drogenschmuggel-southern-spear",
+      "published": "Sun, 20 Dec 2026 05:17:43 -0000",
+      "published_display": "20.12.2026 · 05:17 Uhr"
+    },
+    {
+      "title": "Stiftung Trias: Du kriegst das Haus, ich die Miete",
+      "summary": "Wolfgang Heiermann hat keine Kinder, dafür ein Haus voller Mieter. Er fürchtete, dass die nach seinem Tod ausziehen müssten. Und fand eine ungewöhnliche Lösung.",
+      "image": "https://img.zeit.de/2026/55/du-kriegst-das-haus-ich-die-miete-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/55/stiftung-trias-immobilien-schenkung-bezahlbarer-wohnraum",
+      "published": "Sun, 20 Dec 2026 05:11:38 -0000",
+      "published_display": "20.12.2026 · 05:11 Uhr"
+    },
+    {
+      "title": "Weihnachtstraditionen: »Christmas is cancelled!« … und andere schöne Weihnachtserinnerungen",
+      "summary": "Das Spotlight-Team bringt sich in Weihnachtsstimmung – mit 15 Fragen rund ums Fest. Außerdem mit dabei: Drei Buchtipps für die Feiertage",
+      "image": "https://img.zeit.de/wissen/2024-05/raubkunst-kolonialzeit-grossbritannien-englisch-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/weihnachtsfolge-spotlight-buchempfehlungen-podcast",
+      "published": "Sun, 20 Dec 2026 05:00:21 -0000",
+      "published_display": "20.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Sachsen-Anhalt: CDU-Kommission in Sachsen-Anhalt berät ab Januar über Umgang mit AfD",
+      "summary": "Eine Kommission soll den künftigen Kurs der CDU gegenüber der AfD ausloten. Ihr Leiter ist für seine Kritik an der sogenannten Brandmauer bekannt.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/sitzung-des-landtags-von-sachsen-anhalt-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/cdu-sachsen-anhalt-afd-holger-stahlknecht-kommission",
+      "published": "Sun, 20 Dec 2026 02:50:00 -0000",
+      "published_display": "20.12.2026 · 02:50 Uhr"
+    },
+    {
+      "title": "Prüfung eines AfD-Verbots: SPD-Generalsekretär fordert Unterstützung vom Bund bei AfD-Prüfung",
       "summary": "Tim Klüssendorf will, dass der Bund eine Arbeitsgruppe zur Prüfung eines AfD-Verbots unterstützt. Cem Özdemir fordert Kompromissbereitschaft von Bund und Ländern.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-generalsekretaer-tim-kluessendorf-bild/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bund-laender-arbeitsgruppe-tim-kluessendorf-alexander-dobrindt",
       "published": "Sun, 20 Dec 2026 01:22:01 -0000",
       "published_display": "20.12.2026 · 01:22 Uhr"
-    },
-    {
-      "title": "Fußball-Bundesliga: TV-Experte trägt aus Versehen Mantel seiner Schwiegermutter",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/tv-experte-traegt-aus-versehen-mantel-seiner-schwiegermutter-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/tv-experte-traegt-aus-versehen-mantel-seiner-schwiegermutter",
-      "published": "Sun, 20 Dec 2026 01:20:04 -0000",
-      "published_display": "20.12.2026 · 01:20 Uhr"
-    },
-    {
-      "title": "Bahnreisende brauchen Geduld: Weiter Verzögerungen im Zugverkehr nach tödlichem ICE-Unfall",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/nach-toedlichem-ice-unfall-ein-gleis-wieder-frei-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/nach-toedlichem-ice-unfall-ein-gleis-wieder-frei",
-      "published": "Sun, 20 Dec 2026 01:03:17 -0000",
-      "published_display": "20.12.2026 · 01:03 Uhr"
     },
     {
       "title": "Frankreich: Zehntausende protestieren in Frankreich",
@@ -43,60 +179,20 @@
       "published_display": "20.12.2026 · 00:25 Uhr"
     },
     {
-      "title": "Volleyball-Bundesliga: Dresdner Volleyballerinnen beenden Hinrunde mit Sieg",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/dresdner-volleyballerinnen-beenden-hinrunde-mit-sieg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/dresdner-volleyballerinnen-beenden-hinrunde-mit-sieg",
-      "published": "Sat, 19 Dec 2026 23:53:07 -0000",
-      "published_display": "19.12.2026 · 23:53 Uhr"
-    },
-    {
-      "title": "Israel: Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
-      "summary": "Der abgewählte ehemalige Ministerpräsident Benjamin Netanjahu ruft zum Sturz der neuen Regierung auf. Bei Protesten kommt es erneut zu Gewalt.",
+      "title": "Israel: Netanjahu ruft zum Sturz der Regierung auf",
+      "summary": "In Israel haben erneut Tausende gegen die Regierung protestiert. Ex-Ministerpräsident Netanjahu ruft seine Anhänger auf zu demonstrieren, bis die Regierung abgelöst sei.",
       "image": "https://img.zeit.de/politik/2026-12/proteste-israel-bild/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv",
       "published": "Sat, 19 Dec 2026 23:48:35 -0000",
       "published_display": "19.12.2026 · 23:48 Uhr"
     },
     {
-      "title": "Protest gegen Trump-Regierung: JD Vance auf konservativer Jugendkonferenz ausgebuht",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht",
-      "published": "Sat, 19 Dec 2026 23:41:10 -0000",
-      "published_display": "19.12.2026 · 23:41 Uhr"
-    },
-    {
-      "title": "Ecuador: Überschwemmungen in Ecuador töten zwölf Menschen",
+      "title": "Ecuador: Zwölf Tote nach Überschwemmungen in Ecuador",
       "summary": "Ecuador leidet unter den gravierenden Auswirkungen des Wetterphänomens El Niño. Bei schweren Überschwemmungen starben jetzt weitere zwölf Menschen.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/ecuador-extreme-weather-bild/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-ecuador-el-nino-san-vicente-manta",
       "published": "Sat, 19 Dec 2026 23:10:00 -0000",
       "published_display": "19.12.2026 · 23:10 Uhr"
-    },
-    {
-      "title": "Kriminalität in Rio de Janeiro: Dieb stiehlt Reporterin während Live-Sendung das Handy",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/dieb-stiehlt-reporterin-waehrend-live-sendung-das-handy-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/dieb-stiehlt-reporterin-waehrend-live-sendung-das-handy",
-      "published": "Sat, 19 Dec 2026 23:05:05 -0000",
-      "published_display": "19.12.2026 · 23:05 Uhr"
-    },
-    {
-      "title": "Streit über Umgang mit AfD: AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/afd-verbotsverfahren-oezdemir-appelliert-an-bund-und-laender-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/afd-verbotsverfahren-oezdemir-appelliert-an-bund-und-laender",
-      "published": "Sat, 19 Dec 2026 23:01:04 -0000",
-      "published_display": "19.12.2026 · 23:01 Uhr"
-    },
-    {
-      "title": "Kalenderblatt: Was geschah am 20. Dezember?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/19/was-geschah-am-20-dezember-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/19/was-geschah-am-20-dezember",
-      "published": "Sat, 19 Dec 2026 22:55:04 -0000",
-      "published_display": "19.12.2026 · 22:55 Uhr"
     },
     {
       "title": "Explosionen in Sprengstofffabrik: US-Geheimdienste verdächtigen wohl Russland nach Explosion in Serbien",
@@ -105,14 +201,6 @@
       "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstoffwerk-prva-iskra-russland-gru",
       "published": "Sat, 19 Dec 2026 21:38:19 -0000",
       "published_display": "19.12.2026 · 21:38 Uhr"
-    },
-    {
-      "title": "Bundesliga, 14. Spieltag – Samstag: Leipzig schlägt dezimierte Dortmunder – Leverkusen ist »Wintermeister«",
-      "summary": "Der BVB muss in Leipzig zwei Rote Karten hinnehmen und verliert die Tabellenspitze. Leverkusen führt die Liga nach dem klaren Sieg gegen Frankfurt an. Die Spielberichte",
-      "image": "https://img.zeit.de/2026-12/rb-leipzig-borussia-dortmund-bild-2/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/bundesliga-bayer-04-leverkusen-eintracht-frankfurt-sv-elversberg-hamburger-sv-mainz-05-1-fc-koeln-fc-augsburg-sc-paderborn-gxe",
-      "published": "Sat, 19 Dec 2026 19:57:48 -0000",
-      "published_display": "19.12.2026 · 19:57 Uhr"
     },
     {
       "title": "»Ein Leopardenhut« von Anne Serre: Vom dunklen Gefühl getrieben",
@@ -131,84 +219,12 @@
       "published_display": "19.12.2026 · 19:36 Uhr"
     },
     {
-      "title": "Anschlag am Breitscheidplatz: Steinmeier beklagt bei Gedenkveranstaltung Fehler des Staates",
-      "summary": "Am zehnten Jahrestag des Anschlags am Breitscheidplatz hat der Bundespräsident staatliche Fehler moniert. Das Sicherheitsversprechen sei nicht eingelöst worden.",
-      "image": "https://img.zeit.de/2026-12/frank-walter-steinmeier-kaiser-wilhelm-gedaechtniskirche-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/anschlag-breitscheidplatz-berlin-frank-walter-steinmeier-gxe",
-      "published": "Sat, 19 Dec 2026 19:26:39 -0000",
-      "published_display": "19.12.2026 · 19:26 Uhr"
-    },
-    {
-      "title": "SPD-Parteiführung: SPD nominiert unter anderem Andreas Bovenschulte als Parteivize",
-      "summary": "Die SPD hat eine Führungsmannschaft nominiert, die der neuen Doppelspitze zur Seite stehen soll. Künftig will man die Bedürfnisse der Kommunen mehr im Blick haben.",
-      "image": "https://img.zeit.de/2026-12/andreas-bovenschulte-bild-2/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteispitze-manuela-schwesig-hubertus-heil-parteivorstand-bremen-gxe",
-      "published": "Sat, 19 Dec 2026 19:23:56 -0000",
-      "published_display": "19.12.2026 · 19:23 Uhr"
-    },
-    {
-      "title": "Irankrieg: US-Demokraten kündigen Untersuchung zum Irankrieg an",
-      "summary": "Die US-Demokraten wollen klären lassen, wie es zum Irankrieg kam. Der Iran gibt an, eine Anlage zur Steuerung von US-Drohnen in Kuwait beschossen zu haben. Das Liveblog",
-      "image": "https://img.zeit.de/2026-12/chris-coons-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-      "published": "Sat, 19 Dec 2026 18:54:26 -0000",
-      "published_display": "19.12.2026 · 18:54 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Drohnen treffen drei Handelsschiffe im Schwarzen Meer",
-      "summary": "Rumänien macht Russland für Angriffe auf Schiffe im Schwarzen Meer verantwortlich. Ukraines Ex-Armeechef Saluschnyj gibt Botschafterposten in London auf. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/ukraine-krieg-news-liveblog-oris-sofi-tanker-rumaenien-2/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Sat, 19 Dec 2026 18:15:51 -0000",
-      "published_display": "19.12.2026 · 18:15 Uhr"
-    },
-    {
-      "title": "Freie Wähler Bayern: Fabian Mehring und Sonja Rahm führen Freie Wähler als Doppelspitze",
-      "summary": "Nach dem plötzlichen Tod von Hubert Aiwanger stellen sich die Freien Wähler in Bayern mit einer Doppelspitze neu auf. Fabian Mehring und Sonja Rahm wurden gewählt.",
-      "image": "https://img.zeit.de/2026-12/fabian-mehring-sonja-rahm-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/freie-waehler-bayern-fabian-mehring-sonja-rahm-hubert-aiwanger-gxe",
-      "published": "Sat, 19 Dec 2026 17:35:11 -0000",
-      "published_display": "19.12.2026 · 17:35 Uhr"
-    },
-    {
       "title": "Mascha Kaléko: Die Liebe zwischen U-Bahn-Knattern und Büro",
       "summary": "Die Dichterin Mascha Kaléko fand zeitlos schöne Worte für das Leben in Berlin. Eine Ausstellung zeigt, wie untrennbar diese beiden, Kaléko und Berlin, zusammengehören.",
       "image": "https://img.zeit.de/feuilleton/literatur/2026-12/mascha-kaleko-ausstellung-neue-synagoge-berlin-bild-1/original__640x360",
       "link": "https://www.zeit.de/feuilleton/literatur/2026-12/mascha-kaleko-ausstellung-neue-synagoge-berlin",
       "published": "Sat, 19 Dec 2026 16:02:56 -0000",
       "published_display": "19.12.2026 · 16:02 Uhr"
-    },
-    {
-      "title": "AfD in Sachsen-Anhalt: AfD in Sachsen-Anhalt ändert Vorgaben zur Verfassungstreue für Beamte",
-      "summary": "Erst im November hatte die Vorgängerregierung in Sachsen-Anhalt Regeln für Neueinstellungen im Staatsdienst überarbeitet. Die neue AfD-Regierung schwächt die Vorgaben ab.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe",
-      "published": "Sat, 19 Dec 2026 15:50:27 -0000",
-      "published_display": "19.12.2026 · 15:50 Uhr"
-    },
-    {
-      "title": "Sachsen-Anhalt: Als Siegmund ins Amt kommt, sagt er: Wir müssen los. Sofort.",
-      "summary": "Sachsen-Anhalt ist Dilans Zuhause, hier lebt sie im Kirchenasyl. Doch als Ulrich Siegmund Regierungschef wird, steht ihr Pfarrer vor der Tür. Sie soll fliehen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/kirchenasyl-flucht-sachsen-anhalt-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-afd-flucht-kirchenasyl",
-      "published": "Sat, 19 Dec 2026 14:58:55 -0000",
-      "published_display": "19.12.2026 · 14:58 Uhr"
-    },
-    {
-      "title": "Lampedusa: Zahl der Toten nach Bootsunglück vor Lampedusa steigt auf 20",
-      "summary": "Vor der Küste von Lampedusa sind vier weitere Leichen gefunden worden. Palermos Erzbischof spricht von »Opfern eines Unrechts«. Er sieht die Schuld auch bei der EU.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/lampedusa-bootsunglueck-migranten-mittelmeer-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/lampedusa-bootsunglueck-migranten-mittelmeer-gxe",
-      "published": "Sat, 19 Dec 2026 14:53:30 -0000",
-      "published_display": "19.12.2026 · 14:53 Uhr"
-    },
-    {
-      "title": "Romano Floriani Mussolini: Hinten rechts verteidigt Mussolini",
-      "summary": "Benito Mussolinis Urenkel spielt für Lazio Rom in der Serie A. Für die rechtsextremen Ultras ein Freudenfest – vor allem, weil er sich nicht gegen sie stellt.",
-      "image": "https://img.zeit.de/sport/2026-12/romano-floriano-mussolini-lazio-rom-benito-mussolini-bild/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/romano-floriano-mussolini-lazio-rom-benito-mussolini",
-      "published": "Sat, 19 Dec 2026 14:31:06 -0000",
-      "published_display": "19.12.2026 · 14:31 Uhr"
     },
     {
       "title": "Barbara Sukowa: »Keiner in den USA kennt Toast Hawaii«",
@@ -449,14 +465,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/konsumklima-deutschland-gfk-nim-privater-konsum-gxe",
       "published": "Fri, 18 Dec 2026 08:17:55 -0000",
       "published_display": "18.12.2026 · 08:17 Uhr"
-    },
-    {
-      "title": "Wohnungsbau: Behörden genehmigten im Oktober deutlich mehr Bauvorhaben",
-      "summary": "Rund 22. 500 Bauvorhaben wurden im Oktober laut Statistischem Bundesamt zugelassen. Damit steigt die Zahl nach zuletzt rückläufigen Genehmigungen deutlich an.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/baugenehmigungen-wohnungen-statistisches-bundesamt-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/baugenehmigungen-wohnungen-statistisches-bundesamt-gxe",
-      "published": "Fri, 18 Dec 2026 08:06:06 -0000",
-      "published_display": "18.12.2026 · 08:06 Uhr"
     },
     {
       "title": "USA: Jahrespass für US-Nationalparks ab 2027 wieder ohne Trump-Porträt",
