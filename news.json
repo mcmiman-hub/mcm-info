@@ -1,78 +1,182 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-20T14:37:25.941908+00:00",
+  "updated": "2026-12-20T18:53:43.329958+00:00",
   "items": [
     {
-      "title": "Libanon: Tausende Anhänger der Hisbollah protestieren in Beirut gegen Regierung",
-      "summary": "Etwa 75. 000 Menschen sind im Zentrum der libanesischen Hauptstadt auf die Straße gegangen. Sie demonstrieren gegen die geplante Entwaffnung der Hisbollah-Miliz.",
+      "title": "Handball-Bundesliga: ThSV Eisenach feiert dritten Sieg in Serie",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/thsv-eisenach-feiert-dritten-sieg-in-serie-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/thsv-eisenach-feiert-dritten-sieg-in-serie",
+      "published": "Sun, 20 Dec 2026 18:48:32 -0000",
+      "published_display": "20.12.2026 · 18:48 Uhr"
+    },
+    {
+      "title": "Fußball-Bundesliga: Union desolat in die Weihnachtspause: «War zu wenig»",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/union-desolat-in-die-weihnachtspause-war-zu-wenig-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/union-desolat-in-die-weihnachtspause-war-zu-wenig",
+      "published": "Sun, 20 Dec 2026 18:46:46 -0000",
+      "published_display": "20.12.2026 · 18:46 Uhr"
+    },
+    {
+      "title": "Videospiele: Das sind die 26 besten Spiele des Jahres",
+      "summary": "Ein neues »Zelda«, eine Film-noir-Maus, zweimal »Star Wars« und »GTA VI«: Ein volles Spielejahr geht zu Ende. ZEIT-Gamesautoren empfehlen ihre Lieblingsspiele des Jahres.",
+      "image": "https://img.zeit.de/digital/games/2026-12/videospiele-2026-gaming-zelda-gta-6-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/games/2026-12/videospiele-2026-gaming-zelda-gta-6",
+      "published": "Sun, 20 Dec 2026 18:45:17 -0000",
+      "published_display": "20.12.2026 · 18:45 Uhr"
+    },
+    {
+      "title": "14. Spieltag der Bundesliga: Hoffenheim siegt hoch über Union Berlin, Stuttgart unterliegt Freiburg",
+      "summary": "Hoffenheim schlägt Union Berlin deutlich. Freiburg setzt sich gegen den Stuttgart durch und steht auf dem zweiten Platz der Tabellenspitze. Die Spielberichte",
+      "image": "https://img.zeit.de/2026-12/tsg-1899-hoffenheim-fc-union-berlin-bild/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/bundesliga-14-spieltag-freiburg-vfb-stuttgart-union-berlin-tsg-hoffenheim-schalke-04-borussia-moenchengladbach-gxe",
+      "published": "Sun, 20 Dec 2026 18:44:09 -0000",
+      "published_display": "20.12.2026 · 18:44 Uhr"
+    },
+    {
+      "title": "Blickkontakt: »Durch Blicke anderer hinterfragen wir uns selbst«",
+      "summary": "Die Psychologin Anne Böckler-Raettig erforscht, was Augenkontakt in uns auslöst – und warum es manchmal so schwer ist, ihn auszuhalten. Einen Tipp fürs Date hat sie auch.",
+      "image": "https://img.zeit.de/2026/55/durch-blicke-anderer-hinterfragen-wir-uns-selbst-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/55/blickkontakt-augen-psychologie-kommunikation",
+      "published": "Sun, 20 Dec 2026 18:43:30 -0000",
+      "published_display": "20.12.2026 · 18:43 Uhr"
+    },
+    {
+      "title": "Anschlag auf Weihnachtsmarkt: Magdeburg erinnert an Weihnachtsmarkt-Anschlag",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/magdeburg-erinnert-an-weihnachtsmarkt-anschlag-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/magdeburg-erinnert-an-weihnachtsmarkt-anschlag",
+      "published": "Sun, 20 Dec 2026 18:40:07 -0000",
+      "published_display": "20.12.2026 · 18:40 Uhr"
+    },
+    {
+      "title": "Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
+      "summary": "",
+      "image": "https://img.zeit.de/administratives/eilmeldung/fallback-bild/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich",
+      "published": "Sun, 20 Dec 2026 18:39:36 -0000",
+      "published_display": "20.12.2026 · 18:39 Uhr"
+    },
+    {
+      "title": "DHB-Team geht unter: Halbzeit-Debakel: DHB-Frauen verpassen historisches EM-Gold",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold",
+      "published": "Sun, 20 Dec 2026 18:36:41 -0000",
+      "published_display": "20.12.2026 · 18:36 Uhr"
+    },
+    {
+      "title": "Handball: Deutschlands Handballerinnen verpassen historisches EM-Gold",
+      "summary": "",
+      "image": "",
+      "link": "https://www.zeit.de/news/2026-12/20/deutschlands-handballerinnen-verpassen-historisches-em-gold",
+      "published": "Sun, 20 Dec 2026 18:36:30 -0000",
+      "published_display": "20.12.2026 · 18:36 Uhr"
+    },
+    {
+      "title": "Tierschützer protestieren: Mahnwache für zum Abschuss freigegebenen Wolf",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/mahnwache-fuer-zum-abschuss-freigegebenen-wolf-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/mahnwache-fuer-zum-abschuss-freigegebenen-wolf",
+      "published": "Sun, 20 Dec 2026 18:30:48 -0000",
+      "published_display": "20.12.2026 · 18:30 Uhr"
+    },
+    {
+      "title": "Premier League: Manchester United am Tiefpunkt: Tabellenletzter in England",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/manchester-united-am-tiefpunkt-tabellenletzter-in-england-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/manchester-united-am-tiefpunkt-tabellenletzter-in-england",
+      "published": "Sun, 20 Dec 2026 18:27:17 -0000",
+      "published_display": "20.12.2026 · 18:27 Uhr"
+    },
+    {
+      "title": "Auto auf Gleisen: Auto steckt auf Stadtbahn-Gleisen in Fellbach fest",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/auto-steckt-stadtbahn-gleisen-in-fellbach-fest-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/auto-steckt-stadtbahn-gleisen-in-fellbach-fest",
+      "published": "Sun, 20 Dec 2026 18:24:56 -0000",
+      "published_display": "20.12.2026 · 18:24 Uhr"
+    },
+    {
+      "title": "ICE-Unfall bei Potsdam: Bahn rechnet nach ICE-Unfall mit Reparaturen über mehrere Tage",
+      "summary": "Nach der tödlichen Kollision eines ICE mit einem Auto hat die Bahn sich zu Reparaturen geäußert. Etwa 1. 000 Schwellen müssen erneuert werden, es soll mehrere Tage dauern.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/ice-unfall-potsdam-bahnuebergang-sperrung-fernverkehr-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/ice-unfall-potsdam-bahnuebergang-sperrung-fernverkehr-gxe",
+      "published": "Sun, 20 Dec 2026 18:09:28 -0000",
+      "published_display": "20.12.2026 · 18:09 Uhr"
+    },
+    {
+      "title": "Sachsen-Anhalt: Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags 2024",
+      "summary": "Zwei Jahre nach dem Anschlag auf den Magdeburger Weihnachtsmarkt erinnert die Stadt an die Verletzten und Toten. Am Abend soll es eine Menschen-Lichterkette geben.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/magdeburg-anschlag-weihnachtsmarkt-gedenken-opfer-bettina-schlauraff-simone-borris-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/magdeburg-anschlag-weihnachtsmarkt-gedenken-opfer-bettina-schlauraff-simone-borris-gxe",
+      "published": "Sun, 20 Dec 2026 17:23:07 -0000",
+      "published_display": "20.12.2026 · 17:23 Uhr"
+    },
+    {
+      "title": "Alternative für Deutschland: So änderte die AfD die Regeln für Beamte in Sachsen-Anhalt",
+      "summary": "Beamte müssen sich aktiv zum Grundgesetz bekennen – oder doch nicht? Was die Landesregierung in Magdeburg von neuen Beamten erwartet – und was Verfassungstreue bedeutet.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/alternative-fuer-deutschland-verfassungstreue-beamte-faq-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/alternative-fuer-deutschland-verfassungstreue-beamte-faq",
+      "published": "Sun, 20 Dec 2026 17:02:15 -0000",
+      "published_display": "20.12.2026 · 17:02 Uhr"
+    },
+    {
+      "title": "AfD-Verbot: Dann lasst sie doch Opfer sein",
+      "summary": "Ausgerechnet diejenigen, die die AfD lieber inhaltlich stellen wollen, argumentieren inhaltsleer gegen ein Verbot: Man dürfe die AfD nicht zum Märtyrer machen. Falsch.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-opferrolle-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/alternative-fuer-deutschland-verbot-argumente-inhalte",
+      "published": "Sun, 20 Dec 2026 17:01:41 -0000",
+      "published_display": "20.12.2026 · 17:01 Uhr"
+    },
+    {
+      "title": "Proteste in Israel: Israels Straßen brennen wieder",
+      "summary": "Rechter Protest und rassistische Ausschreitungen: In Tel Aviv tobt der Kampf um ein Symbol. Auch Regierungsmitglieder werden bedroht. Wird die Gewalt weiter eskalieren?",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/protest-ausschreitungen-israel-tel-aviv-gewalt-eskalation-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-rassismus-rechtsextremismus-gewalt-opposition",
+      "published": "Sun, 20 Dec 2026 16:20:52 -0000",
+      "published_display": "20.12.2026 · 16:20 Uhr"
+    },
+    {
+      "title": "Mecklenburg-Vorpommern: Auszeichnung rechtsextremen Lokalpolitikers löst Streit in Anklam aus",
+      "summary": "Anklam hat einen rechtsextremen Politiker mit einem Demokratie-Orden ausgezeichnet. Bürgermeister Galander sprach von einer Schande für die Stadt.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/ehrennadel-michael-andrejewski-rechtsextremismus-die-heimat-anklam-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/ehrennadel-michael-andrejewski-rechtsextremismus-die-heimat-anklam-gxe",
+      "published": "Sun, 20 Dec 2026 16:01:51 -0000",
+      "published_display": "20.12.2026 · 16:01 Uhr"
+    },
+    {
+      "title": "Wissenstest des Tages: Diese Quizfragen konnten Sie nicht beantworten",
+      "summary": "Wo gab es 2025 die meisten Haiangriffe? Und wer adoptiert am häufigsten? Im Wissenstest des Tages wussten das nur wenige.",
+      "image": "https://img.zeit.de/gesellschaft/deutschland/2026-12/quiz-schwierigsten-fragen-des-jahres-2026-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/quiz-schwierigsten-fragen-des-jahres-2026",
+      "published": "Sun, 20 Dec 2026 15:20:11 -0000",
+      "published_display": "20.12.2026 · 15:20 Uhr"
+    },
+    {
+      "title": "Sachsen: Kretschmer fordert CDU auf, ihr Wirtschaftsprofil zu definieren",
+      "summary": "Sachsens Ministerpräsident Michael Kretschmer stören an seiner Partei »zu viel Steuerung und zu viel Staat«. Die CDU müsse sich wieder zu Leistungsgerechtigkeit bekennen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/michael-kretschmer-cdu-christdemokratisches-profil-buergergeld-energiepreise-braunkohle-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/michael-kretschmer-cdu-christdemokratisches-profil-buergergeld-energiepreise-braunkohle-gxe",
+      "published": "Sun, 20 Dec 2026 14:55:45 -0000",
+      "published_display": "20.12.2026 · 14:55 Uhr"
+    },
+    {
+      "title": "Cyberattacke: Australien meldet Hackerangriff auf Innenministerium",
+      "summary": "Das australische Innenministerium hat nach eigenen Angaben Ermittlungen wegen eines »Cybervorfalls« eingeleitet. Mehrere Onlineportale seien offline genommen worden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe",
+      "published": "Sun, 20 Dec 2026 14:33:06 -0000",
+      "published_display": "20.12.2026 · 14:33 Uhr"
+    },
+    {
+      "title": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
+      "summary": "Zehntausende haben in Beirut gegen die geplante Entwaffnung der Hisbollah demonstriert. Nach der Großkundgebung kam es zu Schüssen – mindestens ein Mensch wurde getötet.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe",
       "published": "Sun, 20 Dec 2026 14:20:46 -0000",
       "published_display": "20.12.2026 · 14:20 Uhr"
-    },
-    {
-      "title": "3. Fußball-Liga: Neuer Waldhof-Geschäftsführer hat Profi-Erfahrung",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/neuer-waldhof-geschaeftsfuehrer-hat-profi-erfahrung-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/neuer-waldhof-geschaeftsfuehrer-hat-profi-erfahrung",
-      "published": "Sun, 20 Dec 2026 14:20:31 -0000",
-      "published_display": "20.12.2026 · 14:20 Uhr"
-    },
-    {
-      "title": "Maßregelvollzug: Handgemenge bei Festnahme von flüchtigem Forensik-Häftling",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/handgemenge-bei-festnahme-von-fluechtigem-forensik-haeftling-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/handgemenge-bei-festnahme-von-fluechtigem-forensik-haeftling",
-      "published": "Sun, 20 Dec 2026 14:18:03 -0000",
-      "published_display": "20.12.2026 · 14:18 Uhr"
-    },
-    {
-      "title": "Extremismusverdacht: SPD-Parteizentrale mit Steinen beworfen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/spd-parteizentrale-mit-steinen-beworfen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/spd-parteizentrale-mit-steinen-beworfen",
-      "published": "Sun, 20 Dec 2026 14:13:08 -0000",
-      "published_display": "20.12.2026 · 14:13 Uhr"
-    },
-    {
-      "title": "Rasende Weihnachtsmänner und Lichterglanz",
-      "summary": "HINWEIS: Dieser Beitrag wird ihnen als \"No-Comment\"-Stück überspielt.",
-      "image": "https://img.zeit.de/video/2026-12/6409958236112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/rasende-weihnachtsmaenner-und-lichterglanz",
-      "published": "Sun, 20 Dec 2026 14:11:13 -0000",
-      "published_display": "20.12.2026 · 14:11 Uhr"
-    },
-    {
-      "title": "Hackerangriff in Australien: Australien meldet Hackerangriff auf Innenministerium",
-      "summary": "Das australische Innenministerium hat nach eigenen Angaben Ermittlungen wegen eines »Cybervorfalls« eingeleitet. Mehrere Online-Portale seien offline genommen worden.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe",
-      "published": "Sun, 20 Dec 2026 14:07:10 -0000",
-      "published_display": "20.12.2026 · 14:07 Uhr"
-    },
-    {
-      "title": "Extremismusverdacht: Ermittlungen zu Angriff auf kirchlichen Israelladen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/ermittlungen-zu-angriff-auf-kirchlichen-israelladen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/ermittlungen-zu-angriff-auf-kirchlichen-israelladen",
-      "published": "Sun, 20 Dec 2026 14:05:40 -0000",
-      "published_display": "20.12.2026 · 14:05 Uhr"
-    },
-    {
-      "title": "Katastrophe 2009: 17 Jahre nach Erdbeben: L'Aquila hat Kathedrale wieder",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/17-jahre-nach-erdbeben-l-aquila-hat-kathedrale-wieder-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/17-jahre-nach-erdbeben-l-aquila-hat-kathedrale-wieder",
-      "published": "Sun, 20 Dec 2026 14:05:06 -0000",
-      "published_display": "20.12.2026 · 14:05 Uhr"
-    },
-    {
-      "title": "Russische Desinformation: Putin zielt auf die politisch Entfremdeten. Auch in Sachsen-Anhalt.",
-      "summary": "Die russische Einflussnahme im Westen setzt primär nicht mehr auf Desinformation, sondern auf Zynismus. Deshalb müssen die Demokratien sich anders wehren.",
-      "image": "https://img.zeit.de/politik/2026-12/russische-desinformation-zynismus-west-sachsen-anhalt-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/russische-desinformation-zynismus-west-sachsen-anhalt",
-      "published": "Sun, 20 Dec 2026 14:03:00 -0000",
-      "published_display": "20.12.2026 · 14:03 Uhr"
     },
     {
       "title": "Verteidigungsausgaben: US-Senat blockiert Gesetz für Militärausgaben von über einer Billion",
@@ -83,44 +187,20 @@
       "published_display": "20.12.2026 · 14:03 Uhr"
     },
     {
-      "title": "Riesenslalom: Deutsche Ski-Asse bei Regenchaos in Alta Badia abgeschlagen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/deutsche-ski-asse-bei-regenchaos-in-alta-badia-abgeschlagen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/deutsche-ski-asse-bei-regenchaos-in-alta-badia-abgeschlagen",
-      "published": "Sun, 20 Dec 2026 13:59:37 -0000",
-      "published_display": "20.12.2026 · 13:59 Uhr"
+      "title": "Russische Desinformation: Putin zielt auf die politisch Entfremdeten. Auch in Sachsen-Anhalt.",
+      "summary": "Die russische Einflussnahme im Westen setzt primär nicht mehr auf Desinformation, sondern auf Zynismus. Deshalb müssen die Demokratien sich anders wehren.",
+      "image": "https://img.zeit.de/politik/2026-12/russische-desinformation-zynismus-west-sachsen-anhalt-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/russische-desinformation-zynismus-west-sachsen-anhalt",
+      "published": "Sun, 20 Dec 2026 14:03:00 -0000",
+      "published_display": "20.12.2026 · 14:03 Uhr"
     },
     {
-      "title": "Falsche Polizisten: 95 und 97 Jahre altes Ehepaar wird Opfer von Betrügern",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/95-und-97-jahre-altes-ehepaar-wird-opfer-von-betruegern-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/95-und-97-jahre-altes-ehepaar-wird-opfer-von-betruegern",
-      "published": "Sun, 20 Dec 2026 13:49:29 -0000",
-      "published_display": "20.12.2026 · 13:49 Uhr"
-    },
-    {
-      "title": "Finanzielle Abhängigkeit: »Einige wissen nicht einmal, bei welcher Bank ihr Mann das Konto hat«",
+      "title": "Finanzielle Abhängigkeit: »Vielen wird erst in der Krise ihre finanzielle Abhängigkeit klar«",
       "summary": "Kristina Herrmann hat als Familienrichterin, dann als Mediatorin Scheidungen begleitet. Sie erklärt, wie sich Frauen finanziell auf eine Trennung vorbereiten sollten.",
       "image": "https://img.zeit.de/geld/2026-12/finanzielle-abhaengigkeit-frauen-trennung-scheidung/original__640x360",
       "link": "https://www.zeit.de/geld/2026-12/finanzielle-abhaengigkeit-frauen-trennung-scheidung-ehevertrag",
       "published": "Sun, 20 Dec 2026 12:40:48 -0000",
       "published_display": "20.12.2026 · 12:40 Uhr"
-    },
-    {
-      "title": "Weihnachtsfiguren und Bräuche: Wer kommt denn da?",
-      "summary": "Santa Claus kommt in anderen Regionen als das Christkind. Und manchmal bringen die Wichtel Geschenke. Wie sich das Feiertagspersonal unterscheidet.",
-      "image": "https://img.zeit.de/2026/55/weihnachtsfiguren-braeuche-christkind-nikolaus-weihnachtsmann-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/55/weihnachtsfiguren-braeuche-christkind-nikolaus-weihnachtsmann",
-      "published": "Sun, 20 Dec 2026 12:23:58 -0000",
-      "published_display": "20.12.2026 · 12:23 Uhr"
-    },
-    {
-      "title": "Schweiz nach 2026: Viel verhindert, nichts erreicht",
-      "summary": "Halbierter Rundfunk, fixe Migrationsobergrenze: Aus den radikalen Ideen der Schweizer Rechtspopulisten wurde nichts. Eigene setzen die anderen aber auch nicht um. Wieso?",
-      "image": "https://img.zeit.de/2026/55/viel-verhindert-nichts-erreicht-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/schweiz-svp-marco-chiesa-volksinitiativen",
-      "published": "Sun, 20 Dec 2026 12:22:23 -0000",
-      "published_display": "20.12.2026 · 12:22 Uhr"
     },
     {
       "title": "Jahresrückblicke von Apps: Recaps, recapped",
@@ -155,14 +235,6 @@
       "published_display": "20.12.2026 · 12:00 Uhr"
     },
     {
-      "title": "AfD-Verbotsverfahren: Wüst hält Kompromiss zu AfD-Prüfverfahren für möglich",
-      "summary": "Im Streit um die Prüfung eines AfD-Verbots sieht Hendrik Wüst Chancen auf eine Einigung zwischen Bund und Ländern. Alexander Dobrindts Vorschlag könne »eine Brücke« sein.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbot-hendrik-wuest-cdu-alexander-dobrindt-csu-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-hendrik-wuest-cdu-alexander-dobrindt-csu-gxe",
-      "published": "Sun, 20 Dec 2026 11:02:52 -0000",
-      "published_display": "20.12.2026 · 11:02 Uhr"
-    },
-    {
       "title": "Gasspeicher: Branchenverband sieht Gasversorgung für diesen Winter gesichert",
       "summary": "Die deutschen Gasspeicher sind derzeit nicht einmal zur Hälfte gefüllt. Laut Branchenverband ist Deutschland aber gut vorbereitet – sogar auf einen extrem kalten Winter.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/gasspeicher-fuellstand-gasversorgung-bundesnetzagentur-ines-reiche-gxe-foto-1/original__640x360",
@@ -171,52 +243,12 @@
       "published_display": "20.12.2026 · 10:37 Uhr"
     },
     {
-      "title": "Israel: Eisenkot mahnt israelische Opposition nach Gewalt zur Verantwortung",
-      "summary": "Israels neuer Premierminister Gadi Eisenkot hat die gewaltsamen Proteste der Opposition verurteilt. Gewalt zu schüren, um politische Ziele zu erreichen, sei gefährlich.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-benjamin-netanjahu-tel-aviv-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-benjamin-netanjahu-tel-aviv-gxe",
-      "published": "Sun, 20 Dec 2026 10:05:55 -0000",
-      "published_display": "20.12.2026 · 10:05 Uhr"
-    },
-    {
-      "title": "»Was sollen wir lesen?«: Das sind die 13 besten Bücher des Jahres",
-      "summary": "Ein Jahr, 13 Bücher: Volker Weidermann kürt seine Favoriten, von Judith Hermann bis Siri Hustvedt. Sein Buch des Jahres ist eine Liebesgeschichte aus Berlin.",
-      "image": "https://img.zeit.de/video/2026-12/image-2-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/buecher-des-jahres-2026-shafak-vowinckel-weidermann",
-      "published": "Sun, 20 Dec 2026 09:27:06 -0000",
-      "published_display": "20.12.2026 · 09:27 Uhr"
-    },
-    {
       "title": "Automobilindustrie: Tesla will Tausende neue Mitarbeiter für Werksausbau einstellen",
       "summary": "Im Zuge des Ausbaus seines Werks in Grünheide will Tesla »eine substanzielle vierstellige Anzahl« neuer Jobs schaffen. Ein Bauantrag steht aber noch aus.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe",
       "published": "Sun, 20 Dec 2026 08:30:54 -0000",
       "published_display": "20.12.2026 · 08:30 Uhr"
-    },
-    {
-      "title": "Bahnverkehr: Bilger plant Test von Ticketschranken an deutschen Bahnhöfen",
-      "summary": "In vielen Ländern kommen Ticketschranken am Bahnhof zum Einsatz. Der Bundesverkehrsminister will testen, ob sich das auch an deutschen Bahnhöfen lohnt.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-deutsche-bahn-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-deutsche-bahn-gxe",
-      "published": "Sun, 20 Dec 2026 08:21:41 -0000",
-      "published_display": "20.12.2026 · 08:21 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Russland meldet erneuten Angriff auf die Krim-Brücke",
-      "summary": "Die Ukraine hat russischen Angaben zufolge erneut die Krim-Brücke angegriffen. In Saporischschja starben mehrere Menschen durch Angriffe. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/russland-meldet-erneuten-ukrainischen-angriff-auf-die-krim-bruecke-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Sun, 20 Dec 2026 07:08:39 -0000",
-      "published_display": "20.12.2026 · 07:08 Uhr"
-    },
-    {
-      "title": "Explosion in Sprengstofffabrik: Steckt Russland hinter der Explosion in Serbien?",
-      "summary": "Die US-Geheimdienste vermuten laut »New York Times« russische Sabotage hinter den Explosionen in Serbien. Was wir über den Vorfall in der Sprengstofffabrik Barič wissen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-mit-zahlreichen-verletzten-in-serbien-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/serbien-explosionen-sprengstofffabrik-russland-medienbericht-geheimdienst",
-      "published": "Sun, 20 Dec 2026 06:23:46 -0000",
-      "published_display": "20.12.2026 · 06:23 Uhr"
     },
     {
       "title": "Stiftung Trias: Du kriegst das Haus, ich die Miete",
@@ -427,14 +459,6 @@
       "published_display": "18.12.2026 · 13:55 Uhr"
     },
     {
-      "title": "Sprechende Namen: Jetzt mal was anderes",
-      "summary": "Eisenkot und Nothdurft, Holly Golightly und Else Schweigestill: Manche Namen schmücken und manche sprechen zu uns – und manche versprechen viel.",
-      "image": "https://img.zeit.de/2026/55/jetzt-mal-was-nderes-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/55/sprechende-namen-politiker-gadi-eisenkot-laurens-nothdurft-holly-golightly",
-      "published": "Fri, 18 Dec 2026 13:53:57 -0000",
-      "published_display": "18.12.2026 · 13:53 Uhr"
-    },
-    {
       "title": "Galleri-Bluttest: Dieser Test soll Leben retten. Doch es gibt Zweifel",
       "summary": "Ein Bluttest soll helfen, rund 100 Krebsarten früh zu erkennen. Funktioniert er, wäre das für viele ein Traum. Aber er könnte Menschen in trügerischer Sicherheit wiegen.",
       "image": "https://img.zeit.de/gesundheit/2026-12/galleri-bluttest-fda-krebs-erkennung-usa-bild/original__640x360",
@@ -459,28 +483,12 @@
       "published_display": "18.12.2026 · 11:33 Uhr"
     },
     {
-      "title": "Lampedusa: Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
-      "summary": "Bei dem Untergang eines Boots kurz vor der italienischen Mittelmeerinsel Lampedusa sind mindestens 14 Menschen gestorben. Die Zahl der Toten könnte noch steigen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/lampedusa-fluechtlinge-schiffbruch-mittelmeer-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lampedusa-fluechtlinge-schiffbruch-mittelmeer-gxe",
-      "published": "Fri, 18 Dec 2026 10:53:27 -0000",
-      "published_display": "18.12.2026 · 10:53 Uhr"
-    },
-    {
       "title": "IP-Adressenspeicherung: Bundestag beschließt umstrittene Vorratsdatenspeicherung",
       "summary": "Internetanbieter müssen künftig die IP-Adressen ihrer Kunden für drei Monate speichern. Der Bundestag verabschiedete ein Gesetz zur sogenannten Vorratsdatenspeicherung.",
       "image": "https://img.zeit.de/digital/2026-12/ip-adressen-speicherung-internetkriminalitaet-bundestag-gesetz-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/digital/2026-12/ip-adressen-speicherung-internetkriminalitaet-bundestag-gesetz-gxe",
       "published": "Fri, 18 Dec 2026 10:00:00 -0000",
       "published_display": "18.12.2026 · 10:00 Uhr"
-    },
-    {
-      "title": "USA: Jahrespass für US-Nationalparks ab 2027 wieder ohne Trump-Porträt",
-      "summary": "Für das kommende Jahr zeigt die Jahreskarte der US-Nationalparks entsprechend der Vorgaben wieder ein preisgekröntes Nationalparkmotiv. Es ersetzt ein Porträt Trumps.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/nationalpark-pass-usa-donald-trump-portraet-america-the-beautiful-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/nationalpark-pass-usa-donald-trump-portraet-america-the-beautiful-gxe",
-      "published": "Fri, 18 Dec 2026 05:53:54 -0000",
-      "published_display": "18.12.2026 · 05:53 Uhr"
     },
     {
       "title": "Banksy-Fälschungen: Alles falsch!",
