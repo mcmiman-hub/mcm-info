@@ -1,94 +1,286 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-21T07:22:06.619587+00:00",
+  "updated": "2026-12-21T16:58:19.102454+00:00",
   "items": [
     {
-      "title": "Bundesligarückschau: Leise rieselt der BVB",
-      "summary": "Weil Dortmund alle Jahre wieder strauchelt, ist es an der Tabellenspitze so eng, wie seit mehr als 20 Jahren nicht mehr. Außerdem: Schicks Schwalbengala am 14. Spieltag",
-      "image": "https://img.zeit.de/sport/2026-12/weihnachtssingen-borussia-dortmund/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/borussia-dortmund-titelrennen-bayer-leverkusen-patrik-schick",
-      "published": "Mon, 21 Dec 2026 07:19:07 -0000",
-      "published_display": "21.12.2026 · 07:19 Uhr"
+      "title": "Ticketschranken an Bahnhöfen: Was Ticketschranken an Bahnhöfen bringen",
+      "summary": "Bundesverkehrsminister Bilger will Ticketschranken an Bahnhöfen testen. Was bringt das? Und: Was bedeutet der Sabotageverdacht für die serbisch-russischen Beziehungen?",
+      "image": "https://img.zeit.de/politik/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-nachrichtenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-nachrichtenpodcast",
+      "published": "Mon, 21 Dec 2026 16:54:18 -0000",
+      "published_display": "21.12.2026 · 16:54 Uhr"
     },
     {
-      "title": "Extremismusverdacht: Angriff auf Israelladen - so geht die Polizei nun vor",
+      "title": "Vorbestrafter IS-Unterstützer: Ermittlungen gegen Islamisten aus Iserlohn",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/ermittlungen-nach-angriff-auf-israelladen-gehen-weiter-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/ermittlungen-nach-angriff-auf-israelladen-gehen-weiter",
-      "published": "Mon, 21 Dec 2026 07:17:04 -0000",
-      "published_display": "21.12.2026 · 07:17 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/21/ermittlungen-gegen-islamisten-aus-iserlohn-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/ermittlungen-gegen-islamisten-aus-iserlohn",
+      "published": "Mon, 21 Dec 2026 16:51:21 -0000",
+      "published_display": "21.12.2026 · 16:51 Uhr"
     },
     {
-      "title": "Fotografie: Bilder des Tages",
+      "title": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/bilder-des-tages-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/bilder-des-tages",
-      "published": "Mon, 21 Dec 2026 07:16:38 -0000",
-      "published_display": "21.12.2026 · 07:16 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/21/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab",
+      "published": "Mon, 21 Dec 2026 16:42:45 -0000",
+      "published_display": "21.12.2026 · 16:42 Uhr"
     },
     {
-      "title": "Beate Ditzen: Gibt es echte Liebe, Beate Ditzen?",
-      "summary": "Kann man Liebe per Hirnscan messen? Und wenn es echte Liebe gibt, woran erkenne ich sie? Die Psychologin über ein großes Gefühl.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/n1f-ditzen-wegner-duo-podcast/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/beate-ditzen-liebe-psychologie-hirnscan-podcast",
-      "published": "Mon, 21 Dec 2026 07:16:04 -0000",
-      "published_display": "21.12.2026 · 07:16 Uhr"
-    },
-    {
-      "title": "Zwei Gleise gesperrt: Nach ICE-Unfall: Reparaturarbeiten führen zu Verzögerungen",
+      "title": "Messerangriff auf Schüler: Messerangriff auf Schüler - Vater überwältigt 17-Jährigen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/nach-ice-unfall-reparaturarbeiten-fuehren-zu-verzoegerungen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/nach-ice-unfall-reparaturarbeiten-fuehren-zu-verzoegerungen",
-      "published": "Mon, 21 Dec 2026 07:15:57 -0000",
-      "published_display": "21.12.2026 · 07:15 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/21/festnahme-nach-versuchtem-toetungsdelikt-an-schule-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/festnahme-nach-versuchtem-toetungsdelikt-an-schule",
+      "published": "Mon, 21 Dec 2026 16:41:48 -0000",
+      "published_display": "21.12.2026 · 16:41 Uhr"
     },
     {
-      "title": "Brände: Dienstwagen brennen auf Firmengelände in Halle",
+      "title": "Landgericht Bremen: Paar mit Lanze erstochen - 23-jähriger Nachbar vor Gericht",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/dienstwagen-brennen-auf-firmengelaende-in-halle-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/dienstwagen-brennen-auf-firmengelaende-in-halle",
-      "published": "Mon, 21 Dec 2026 07:14:17 -0000",
-      "published_display": "21.12.2026 · 07:14 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/21/paar-mit-lanze-erstochen-23-jaehriger-nachbar-vor-gericht-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/paar-mit-lanze-erstochen-23-jaehriger-nachbar-vor-gericht",
+      "published": "Mon, 21 Dec 2026 16:41:42 -0000",
+      "published_display": "21.12.2026 · 16:41 Uhr"
     },
     {
-      "title": "Nachfolge des UN-Generalsekretärs: UN erwägt kommissarische Besetzung für Generalsekretärsamt",
-      "summary": "Bei der Suche nach einem neuen UN-Generalsekretär strebt der UN‑Sicherheitsrat eine zweimonatige Übergangslösung an. Erstmals könnte dabei eine Frau das Amt besetzen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-antonio-guterres-catherine-pollard-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-antonio-guterres-catherine-pollard-gxe",
-      "published": "Mon, 21 Dec 2026 07:09:27 -0000",
-      "published_display": "21.12.2026 · 07:09 Uhr"
+      "title": "Onsernone: Bei Zuzug Kind",
+      "summary": "Niedrige Geburtenraten machen erfinderisch. In der Schweiz bekommt jedes Paar, das nach Onsernone im Tessin zieht, einen Beitrag zur künstlichen Befruchtung",
+      "image": "https://img.zeit.de/2026/55/ihr-kinderlein-kommet-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/55/onsernone-abwanderung-schweizer-alpen-foerderung-in-vitro-fertilisation",
+      "published": "Mon, 21 Dec 2026 16:41:03 -0000",
+      "published_display": "21.12.2026 · 16:41 Uhr"
     },
     {
-      "title": "AfD-Regierung in Sachsen-Anhalt: So verlaufen die ersten 100 Tage der AfD-Minderheitsregierung",
-      "summary": "Die AfD will Sachsen-Anhalt verändern, für die ersten 100 Tage hat sie große Pläne. Was die Regierung von Ulrich Siegmund umsetzt und woran sie scheitert. Unser Liveblog",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-regierung-magdeburg-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-nach-der-wahl",
-      "published": "Mon, 21 Dec 2026 07:08:27 -0000",
-      "published_display": "21.12.2026 · 07:08 Uhr"
-    },
-    {
-      "title": "Betrug: Frau steigt nach unbezahlter Fahrt direkt ins nächste Taxi",
+      "title": "Mit Daimler Truck und Volvo: Brüssel erlaubt Toyota-Einstieg bei Cellcentric",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/frau-steigt-nach-unbezahlter-fahrt-direkt-ins-naechste-taxi-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/frau-steigt-nach-unbezahlter-fahrt-direkt-ins-naechste-taxi",
-      "published": "Mon, 21 Dec 2026 07:03:52 -0000",
-      "published_display": "21.12.2026 · 07:03 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/21/bruessel-erlaubt-toyota-einstieg-bei-cellcentric-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/bruessel-erlaubt-toyota-einstieg-bei-cellcentric",
+      "published": "Mon, 21 Dec 2026 16:40:29 -0000",
+      "published_display": "21.12.2026 · 16:40 Uhr"
     },
     {
-      "title": "Junger Indie-Rapper: Yung Pepp singt neues Intro von «Schloss Einstein»",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/yung-pepp-singt-neues-intro-von-schloss-einstein-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/yung-pepp-singt-neues-intro-von-schloss-einstein",
-      "published": "Mon, 21 Dec 2026 07:03:12 -0000",
-      "published_display": "21.12.2026 · 07:03 Uhr"
+      "title": "Beatrice de Graaf: Putin als Zar? »Dann lächelt er und wiegt den Kopf«",
+      "summary": "Die Historikerin Beatrice de Graaf hat Tausende Reden und Aufsätze Wladimir Putins analysiert. Sie ist sicher: Der russische Präsident glaubt an einen heiligen Krieg.",
+      "image": "https://img.zeit.de/politik/2026-12/putin-beatrice-de-graaf-donald-trump-russland-radikalisierung-geschichte-religion-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/putin-beatrice-de-graaf-donald-trump-russland-radikalisierung-geschichte-religion",
+      "published": "Mon, 21 Dec 2026 16:37:04 -0000",
+      "published_display": "21.12.2026 · 16:37 Uhr"
     },
     {
-      "title": "Justiz: Justizminister meidet Kontakt zum AfD-Kollegen in Magdeburg",
+      "title": "Urteil in Großbritannien: Ex-Mann bot Frau im Internet an - Mindestens 24 Jahre Haft",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/justizminister-meidet-kontakt-zum-afd-kollegen-in-magdeburg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/justizminister-meidet-kontakt-zum-afd-kollegen-in-magdeburg",
-      "published": "Mon, 21 Dec 2026 06:57:13 -0000",
-      "published_display": "21.12.2026 · 06:57 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/21/ex-mann-bot-frau-im-internet-an-mindestens-24-jahre-haft-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/ex-mann-bot-frau-im-internet-an-mindestens-24-jahre-haft",
+      "published": "Mon, 21 Dec 2026 16:37:04 -0000",
+      "published_display": "21.12.2026 · 16:37 Uhr"
+    },
+    {
+      "title": "Hannes Kessel und Jeremy Okoth: »Mit dieser Energie im Hörsaal zu hocken, hätte nicht funktioniert«",
+      "summary": "Als Kinder konnten sie sich nicht leiden. Heute führen sie ein Unternehmen mit 20 Leuten. Was die Karlsruher Stadtbibliothek und Pissoirs in Sydney damit zu tun haben.",
+      "image": "https://img.zeit.de/campus/2027/01/hannes-kessel-jeremy-okoth-splash-app-tiktok-bild/original__640x360",
+      "link": "https://www.zeit.de/campus/2027/01/hannes-kessel-jeremy-okoth-splash-app-tiktok",
+      "published": "Mon, 21 Dec 2026 16:34:51 -0000",
+      "published_display": "21.12.2026 · 16:34 Uhr"
+    },
+    {
+      "title": "Warnung vor Verzehr: Salmonellenverdacht - Rapunzel ruft Pinienkerne zurück",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/salmonellenverdacht-rapunzel-ruft-pinienkerne-zurueck-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/salmonellenverdacht-rapunzel-ruft-pinienkerne-zurueck",
+      "published": "Mon, 21 Dec 2026 16:30:29 -0000",
+      "published_display": "21.12.2026 · 16:30 Uhr"
+    },
+    {
+      "title": "Landtag: Sachsens Landtag verabschiedet Doppelhaushalt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/sachsens-landtag-verabschiedet-doppelhaushalt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/sachsens-landtag-verabschiedet-doppelhaushalt",
+      "published": "Mon, 21 Dec 2026 16:30:06 -0000",
+      "published_display": "21.12.2026 · 16:30 Uhr"
+    },
+    {
+      "title": "Jahresrückblick: Was wissen Sie noch aus 2026?",
+      "summary": "Kriege und Krisen, Wahlen und Wale, Hitze und Hits prägten das Jahr 2026. An welche Geschehnisse können Sie sich noch erinnern? Testen Sie Ihr Wissen in unserem Quiz.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/jahresrueckblick-2026-quiz-bild/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/jahresrueckblick-2026-quiz",
+      "published": "Mon, 21 Dec 2026 16:24:04 -0000",
+      "published_display": "21.12.2026 · 16:24 Uhr"
+    },
+    {
+      "title": "Israel: Eisenkot hält an Ziel der Hamas-Entmachtung im Gazastreifen fest",
+      "summary": "Bei einem Treffen mit dem sogenannten Friedensrat positioniert sich Eisenkot zum Umgang mit der Hamas. Die Terrorgruppe dürfe im Gazastreifen nicht an der Macht bleiben.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-hamas-gaza-trump-20-punkte-plan-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-hamas-gaza-trump-20-punkte-plan",
+      "published": "Mon, 21 Dec 2026 16:17:28 -0000",
+      "published_display": "21.12.2026 · 16:17 Uhr"
+    },
+    {
+      "title": "Explosionen in Serbien: Russland laut Medienberichten für Detonationen verantwortlich",
+      "summary": "",
+      "image": "https://img.zeit.de/video/2026-12/2026-12-15t150012z-1643343236-rc278pajoc09-rtrmadp-3-serbia-blast-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/serbien-update-hp-tt-1",
+      "published": "Mon, 21 Dec 2026 16:05:55 -0000",
+      "published_display": "21.12.2026 · 16:05 Uhr"
+    },
+    {
+      "title": "Mühlhausen: 17-Jähriger wird nach Gewalttat an Thüringer Grundschule festgenommen",
+      "summary": "An einer Schule im thüringischen Mühlhausen hat ein Jugendlicher zwei Schüler und einen Vater mit einem Messer verletzt. Er wurde überwältigt und vorläufig festgenommen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/messerangriff-muehlhausen-schule-thueringen-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/messerangriff-muehlhausen-schule-thueringen",
+      "published": "Mon, 21 Dec 2026 16:02:21 -0000",
+      "published_display": "21.12.2026 · 16:02 Uhr"
+    },
+    {
+      "title": "Litauen und Belarus: Litauen kündigt härteres Vorgehen gegen Schmuggelballons an",
+      "summary": "Die belarussisch-litauische Grenze ist ein Umschlagplatz für Schmuggelware. Nun kam es zu einem Sicherheitsvorfall. Litauens Regierungschef will härter durchgreifen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/schmuggel-ballons-belarus-litauen-mindaugas-sinkevicius-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/schmuggel-ballons-belarus-litauen-mindaugas-sinkevicius",
+      "published": "Mon, 21 Dec 2026 15:32:06 -0000",
+      "published_display": "21.12.2026 · 15:32 Uhr"
+    },
+    {
+      "title": "Serienjahr 2026: Das sind die besten Serien des Jahres",
+      "summary": "Glühende Kufen und Herzen beim Eishockey, Junkies auf Sylt-Entzug und Ärzte ohne persönliche Grenzen: An diesen Serien gab es im Jahr 2026 kein Vorbeikommen.",
+      "image": "https://img.zeit.de/feuilleton/film/2026-12/die-besten-serien-filme-musik-schlechteste-2026-bilder/serien-standbild-s-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/die-besten-serien-2026-heated-rivalry-friesenjunkies-jahresrueckblick",
+      "published": "Mon, 21 Dec 2026 15:27:19 -0000",
+      "published_display": "21.12.2026 · 15:27 Uhr"
+    },
+    {
+      "title": "Organspende: Organspende, nur nicht an Männer? Wir factchecken das!",
+      "summary": "",
+      "image": "https://img.zeit.de/video/2026-12/thumbnail-organspende-clean-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/mona-fragt-ingo-v5-2",
+      "published": "Mon, 21 Dec 2026 15:08:46 -0000",
+      "published_display": "21.12.2026 · 15:08 Uhr"
+    },
+    {
+      "title": "Regionen in Deutschland: Über welchen Nachbarort wird bei Ihnen gelästert?",
+      "summary": "Viele Städte, Gemeinden und sogar Ortsteile verbindet eine jahrhundertealte Konkurrenz. Düsseldorf und Köln zum Beispiel. Von welcher Rivalität können Sie uns erzählen?",
+      "image": "https://img.zeit.de/zeit-magazin/2026-12/regionen-deutschland-nachbarorte-gemeinden-aufruf-bild/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026-12/regionen-deutschland-nachbarorte-gemeinden-aufruf",
+      "published": "Mon, 21 Dec 2026 15:02:22 -0000",
+      "published_display": "21.12.2026 · 15:02 Uhr"
+    },
+    {
+      "title": "Volkswagen in der Krise: IG Metall kündigt Warnstreiks bei Volkswagen für Januar an",
+      "summary": "In den Tarifverhandlungen mit VW bahnt sich ein Arbeitskampf an. Die IG Metall spricht sich für Warnstreiks aus. Wann gestreikt wird, werde zu Jahresbeginn verkündet.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-freibild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei",
+      "published": "Mon, 21 Dec 2026 15:00:47 -0000",
+      "published_display": "21.12.2026 · 15:00 Uhr"
+    },
+    {
+      "title": "Fall Christina Block: Oberlandesgericht stuft Durchsuchung bei der ZEIT als rechtswidrig ein",
+      "summary": "Ermittler stellten im Oktober ZEIT-Rechercheinhalte sicher. Die ZEIT wehrte sich juristisch – und bekam nun vollumfänglich recht. Die Behörden müssen die Dateien löschen.",
+      "image": "https://img.zeit.de/gesellschaft/ausland/2026-12/die-zeit-hanseatisches-oberlandesgricht-christina-block-landgericht-hamburg-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/die-zeit-hanseatisches-oberlandesgricht-christina-block-landgericht-hamburg",
+      "published": "Mon, 21 Dec 2026 14:44:53 -0000",
+      "published_display": "21.12.2026 · 14:44 Uhr"
+    },
+    {
+      "title": "Stationäre Pflege: Kosten für Pflegeplätze steigen laut Studie seit 2024 deutlich",
+      "summary": "Im Schnitt 461 Euro mehr müssen im Vergleich zu 2024 für Pflegeheimplätze zugezahlt werden. Am meisten bezahlt man in Baden-Württemberg, am wenigsten in Sachsen-Anhalt.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/kosten-pflegeheime-pflegeatlas-institut-deutsches-wirtschaft-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/kosten-pflegeheime-pflegeatlas-institut-deutsches-wirtschaft",
+      "published": "Mon, 21 Dec 2026 14:44:47 -0000",
+      "published_display": "21.12.2026 · 14:44 Uhr"
+    },
+    {
+      "title": "Wirecard-Prozess: Verteidiger des Wirecard-Kronzeugen Bellenhaus fordern mildes Urteil",
+      "summary": "Die Staatsanwaltschaft forderte trotz seiner Hilfe sechs Jahre Haft für den Wirecard-Kronzeugen Oliver Bellenhaus. Die Verteidigung plädiert für eine mildere Strafe.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/wirecard-prozess-oliver-bellenhaus-kronzeuge-haftstrafe-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/wirecard-prozess-oliver-bellenhaus-kronzeuge-haftstrafe-gxe",
+      "published": "Mon, 21 Dec 2026 14:41:48 -0000",
+      "published_display": "21.12.2026 · 14:41 Uhr"
+    },
+    {
+      "title": "Andreas Scheuer: Andreas Scheuer legt Revision gegen Falschaussage-Urteil ein",
+      "summary": "Ex-Verkehrsminister Scheuer wurde im Prozess um die Pkw-Maut zu sechs Monaten auf Bewährung verurteilt. Wie angekündigt will der CSU-Politiker das nicht akzeptieren.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/andreas-scheuer-gerhard-schulz-bgh-pkw-maut-falschaussage-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/andreas-scheuer-gerhard-schulz-bgh-pkw-maut-falschaussage-gxe",
+      "published": "Mon, 21 Dec 2026 13:52:22 -0000",
+      "published_display": "21.12.2026 · 13:52 Uhr"
+    },
+    {
+      "title": "Straße von Hormus: Verhaftet vor der Straße von Hormus",
+      "summary": "Die Straße von Hormus, Lebensader der Weltwirtschaft, ist zum Schlachtfeld geworden. Unser Reporter wagt sich morgens auf ein Fischerboot. Abends wird er verhaftet.",
+      "image": "https://img.zeit.de/2026-12/susie-ang-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/strasse-von-hormus-reporter-verhaftet",
+      "published": "Mon, 21 Dec 2026 13:34:35 -0000",
+      "published_display": "21.12.2026 · 13:34 Uhr"
+    },
+    {
+      "title": "Urlaubsplanung: Mehr als doppelt so viel Urlaub in 2027",
+      "summary": "Im nächsten Jahr kannst du deine Urlaubstage geschickt mit den Feiertagen kombinieren und so deutlich mehr freie Zeit herausholen.",
+      "image": "https://img.zeit.de/video/2026-12/2612xx-urlaubsmaxxing-02-insta-00-00-03-16-standbild003-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/urlaub-planung-brueckentage-feiertage-urlaubstage",
+      "published": "Mon, 21 Dec 2026 13:30:06 -0000",
+      "published_display": "21.12.2026 · 13:30 Uhr"
+    },
+    {
+      "title": "Ernährung: »Es ist eine Verkaufsstrategie, den Leuten Angst zu machen«",
+      "summary": "Eine Studie zeigt: Das allermeiste, was Influencer über Ernährung erzählen, ist falsch. Die meisten wollen einfach Nahrungsergänzungsmittel verkaufen – mit Fearmongering.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst",
+      "published": "Mon, 21 Dec 2026 13:22:11 -0000",
+      "published_display": "21.12.2026 · 13:22 Uhr"
+    },
+    {
+      "title": "Jens-Frederik Nielsen: Grönlands Regierungschef befürchtete Entführung durch die USA",
+      "summary": "Zu Zeiten des Konflikts mit den USA fürchtete Grönlands Regierungschef seine Entführung. Eine Militäraktion habe zwischenzeitlich nicht ausgeschlossen werden können.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/jens-frederik-nielsen-groenland-usa-regierungschef-entfuehrung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/jens-frederik-nielsen-groenland-usa-regierungschef-entfuehrung-gxe",
+      "published": "Mon, 21 Dec 2026 12:49:42 -0000",
+      "published_display": "21.12.2026 · 12:49 Uhr"
+    },
+    {
+      "title": "Heiner Wilmer: Herr Bischof, fällt es Ihnen leicht, in diesen Zeiten auf Gott zu vertrauen? »Als Kind war Gott mir näher. Heute ist er für mich ein Geheimnis, ein Unbegreiflicher«",
+      "summary": "Heiner Wilmer führt 19 Millionen deutsche Katholiken. Ein Gespräch über die Nöte im Land, die AfD – und wie man innere Ruhe findet.",
+      "image": "https://img.zeit.de/2026/55/herr-bischof-faellt-es-ihnen-leicht-in-diesen-zeiten-auf-gott-zu-vertrauen-als-kind-war-gott-mir-nae-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/55/heiner-wilmer-bischof-muenster-katholiken",
+      "published": "Mon, 21 Dec 2026 10:45:14 -0000",
+      "published_display": "21.12.2026 · 10:45 Uhr"
+    },
+    {
+      "title": "Künstliche Intelligenz: Telekom kündigt großes KI-Rechenzentrum in Bayern an",
+      "summary": "Der Freistaat Bayern und die Telekom wollen den Ausbau von KI-Infrastruktur beschleunigen. Teil einer Absichtserklärung ist der Bau eines Rechenzentrums in Schweinfurt.",
+      "image": "https://img.zeit.de/digital/2026-12/deutsche-telekom-bayern-ki-gigafactory-schweinfurt-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/deutsche-telekom-bayern-ki-gigafactory-schweinfurt-gxe",
+      "published": "Mon, 21 Dec 2026 10:00:08 -0000",
+      "published_display": "21.12.2026 · 10:00 Uhr"
+    },
+    {
+      "title": "Elif Shafak: Emma Bovary schreibt zurück",
+      "summary": "In ihrem Roman erzählt Elif Shafak die Lebensgeschichte des Schriftstellers Gustave Flaubert aus Sicht der Frauen, über die er schrieb. Aber: Das ist keine Abrechnung.",
+      "image": "https://img.zeit.de/2026/55/auf-den-spuren-gustave-flauberts-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/55/elif-shafak-in-einem-augenblick-die-ewigkeit-gustave-flaubert-madame-bovary",
+      "published": "Mon, 21 Dec 2026 09:32:54 -0000",
+      "published_display": "21.12.2026 · 09:32 Uhr"
+    },
+    {
+      "title": "Immobilie der Eltern: Warum es klug sein kann, den Eltern ihr Haus abzukaufen",
+      "summary": "Eltern für eine Immobilie bezahlen, die sie einem einfach vererben oder schenken könnten? Und so profitieren? Mit einer Steuerberaterin checken wir ein Beispiel hart.",
+      "image": "https://img.zeit.de/geld/2026-12/immobilie-eltern-kauf-erbe-schenkung-steuer-bild/original__640x360",
+      "link": "https://www.zeit.de/geld/2026-12/immobilie-eltern-kauf-erbe-schenkung-steuer",
+      "published": "Mon, 21 Dec 2026 09:29:34 -0000",
+      "published_display": "21.12.2026 · 09:29 Uhr"
+    },
+    {
+      "title": "Feiertage: Jeder Vierte in Deutschland arbeitet an Heiligabend",
+      "summary": "Am Morgen des 24. Dezember Geschenke besorgen oder den Baum schmücken – das schaffen viele Beschäftigte nicht. Besonders im Handel und der Logistik wird noch gearbeitet.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/arbeit-heiligabend-weihnachten-silvester-lohnfortzahlung-tarifvertrag-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/arbeit-heiligabend-weihnachten-silvester-lohnfortzahlung-tarifvertrag-gxe",
+      "published": "Mon, 21 Dec 2026 08:44:49 -0000",
+      "published_display": "21.12.2026 · 08:44 Uhr"
+    },
+    {
+      "title": "Frankie Valli: Four-Seasons-Sänger Frankie Valli ist tot",
+      "summary": "Mit seiner Band Four Seasons verkaufte er seit den Sechzigerjahren mehr als 100 Millionen Platten. Nun ist der Sänger Frankie Valli im Alter von 92 Jahren gestorben.",
+      "image": "https://img.zeit.de/feuilleton/musik/2026-12/frankie-valli-four-seasons-sherry-cant-take-my-eyes-off-you-tod-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/musik/2026-12/frankie-valli-four-seasons-sherry-cant-take-my-eyes-off-you-tod-gxe",
+      "published": "Mon, 21 Dec 2026 08:10:20 -0000",
+      "published_display": "21.12.2026 · 08:10 Uhr"
     },
     {
       "title": "Forsa-Umfrage: Mehrheit der Deutschen will öffentlich-rechtlichen Rundfunk behalten",
@@ -97,14 +289,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/forsa-umfrage-oeffentlich-rechtlicher-rundfunk-ard-afd",
       "published": "Mon, 21 Dec 2026 06:54:20 -0000",
       "published_display": "21.12.2026 · 06:54 Uhr"
-    },
-    {
-      "title": "OpenAI stoppt Experiment: KI-Agenten bauten virtuelle Welt für Hochzeit",
-      "summary": "OpenAI hat ein außer Kontrolle geratenes KI-Experiment abgebrochen. Interne KI-Agenten, die eigentlich für die Halbleiterentwicklung gedacht waren, entwickelten stattdessen ein Eigenleben.",
-      "image": "https://img.zeit.de/video/2026-12/6409979654112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/openai-stoppt-experiment-ki-agenten-bauten-virtuelle-welt-fuer-hochzeit",
-      "published": "Mon, 21 Dec 2026 06:51:25 -0000",
-      "published_display": "21.12.2026 · 06:51 Uhr"
     },
     {
       "title": "Attacken auf IT-Systeme: Microsoft-Chef fordert mehr Sicherheit durch gemeinsame KI-Forschung",
@@ -123,60 +307,12 @@
       "published_display": "21.12.2026 · 05:58 Uhr"
     },
     {
-      "title": "Explosion in Serbien: Sabotage in Serbien? Welche Ziele Russland verfolgt",
-      "summary": "Medienberichten zufolge steckt Russland hinter der Explosion einer Sprengstofffabrik in Serbien. Was folgt daraus? Und: Wie geht es weiter mit der AfD-Verbotsdebatte?",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-russland-usa-eu-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/explosion-serbien-sprengstofffabrik-russland-usa-eu",
-      "published": "Mon, 21 Dec 2026 04:59:24 -0000",
-      "published_display": "21.12.2026 · 04:59 Uhr"
-    },
-    {
-      "title": "Republikaner: US-Präsident Trump rechnet mit kritischen Parteikollegen ab",
-      "summary": "Donald Trump äußert in mehreren Posts seine Wut über andere Republikaner. Es geht dem US-Präsidenten um eine Abstimmung zum Sturm auf das Kapitol – und Jeffrey Epstein.",
-      "image": "https://img.zeit.de/politik/2026-12/donald-trump-republikaner-truth-social-friedhof-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-republikaner-truth-social-friedhof",
-      "published": "Mon, 21 Dec 2026 04:36:54 -0000",
-      "published_display": "21.12.2026 · 04:36 Uhr"
-    },
-    {
       "title": "USA und China: US-Senat billigt strengere Exportregeln für Hochleistungschips",
       "summary": "Der US-Senat hat nach dem Spionageskandal bei Nvidia drei Gesetzen für härtere Exportbeschränkungen bei KI-Chips zugestimmt. Das Repräsentantenhaus will Montag abstimmen.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz",
       "published": "Mon, 21 Dec 2026 03:02:12 -0000",
       "published_display": "21.12.2026 · 03:02 Uhr"
-    },
-    {
-      "title": "Irankrieg: Behörde meldet Angriffe auf zwei Schiffe in Straße von Hormus",
-      "summary": "Die britische Behörde ​für maritime Sicherheit meldet Beschuss gegen zwei Schiffe in der Straße von Hormus. US-Demokraten wollen eine Untersuchung zum Krieg. Das Liveblog",
-      "image": "https://img.zeit.de/politik/2026-12/strasse-von-hormus-ukmto-beschuss/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-      "published": "Mon, 21 Dec 2026 02:55:55 -0000",
-      "published_display": "21.12.2026 · 02:55 Uhr"
-    },
-    {
-      "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize schlägt Bund-Länder-Gruppe ohne AfD vor",
-      "summary": "Sonja Eichwede schlägt im Streit über die Prüfung eines Verbotsverfahrens einen Kompromiss vor. Die AfD müsse nicht Teil der Arbeitsgruppe sein, sagt die SPD-Politikerin.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
-      "published": "Mon, 21 Dec 2026 01:00:17 -0000",
-      "published_display": "21.12.2026 · 01:00 Uhr"
-    },
-    {
-      "title": "Mutmaßliche russische Sabotage: Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-      "summary": "Nach den Explosionen in Serbien dringt der Vorsitzende des Verteidigungsausschusses auf ein gemeinsames Lagezentrum. Die Grünen sehen die Rüstungsindustrie gefährdet.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger",
-      "published": "Mon, 21 Dec 2026 00:53:27 -0000",
-      "published_display": "21.12.2026 · 00:53 Uhr"
-    },
-    {
-      "title": "MDR: AfD-Landesregierung will Laurens Nothdurft in MDR-Rundfunkrat schicken",
-      "summary": "Sachsen-Anhalts Staatskanzleichef Laurens Nothdurft hat seinen Einzug in das Aufsichtsgremium des MDR laut einem Bericht bestätigt. Damit wäre die AfD erstmals im Rat.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/mdr-rundfunkrat-laurens-nothdurft-afd-sachsen-anhalt-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/mdr-rundfunkrat-laurens-nothdurft-afd-sachsen-anhalt",
-      "published": "Sun, 20 Dec 2026 23:45:46 -0000",
-      "published_display": "20.12.2026 · 23:45 Uhr"
     },
     {
       "title": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
@@ -187,16 +323,8 @@
       "published_display": "20.12.2026 · 23:41 Uhr"
     },
     {
-      "title": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag",
-      "summary": "Schulen und Behörden sollen im Iran erneut einen Tag zu bleiben, an Universitäten gibt es nur Onlineunterricht. Die iranische Führung reagiert damit auf Energiemangel.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse",
-      "published": "Sun, 20 Dec 2026 22:19:18 -0000",
-      "published_display": "20.12.2026 · 22:19 Uhr"
-    },
-    {
-      "title": "Korntal-Münchingen: Offenbar Anschlag auf Israelladen bei Ludwigsburg",
-      "summary": "Ein Unbekannter hat einen Brandsatz in ein Geschäft geworfen, das Gegenstände aus Israel verkauft. Gegen den Täter wird auch wegen versuchten Mordes ermittelt.",
+      "title": "Brandanschlag: Nach Angriff auf Israelladen ermittelt auch der Staatsschutz",
+      "summary": "Bei dem Brandanschlag auf ein Israelgeschäft gehen die Ermittler von einem möglichen extremistischen Hintergrund aus. Sie ermitteln auch wegen versuchten Mordes.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe",
       "published": "Sun, 20 Dec 2026 22:05:17 -0000",
@@ -212,7 +340,7 @@
     },
     {
       "title": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
-      "summary": "Unser Darm schützt schlechter vor Krankheiten, sagt ein Forscherpaar aus Kiel. Das liegt am Lebensstil. Deshalb reisen sie zu Urvölkern, um zu verstehen, was fehlt.",
+      "summary": "Unser Darm schützt schlechter vor Krankheiten, sagt ein Forscherpaar aus Kiel. Das liegt am Lebensstil. Also reisen sie zu indigenen Völkern, um zu verstehen, was fehlt.",
       "image": "https://img.zeit.de/2026/55/die-vielfalt-der-mikroben-verkuemmert-bild-4/original__640x360",
       "link": "https://www.zeit.de/2026/55/mikrobiom-darm-bakterien-industrialisierung-mathilde-poyet-mathieu-groussin",
       "published": "Sun, 20 Dec 2026 19:51:40 -0000",
@@ -339,22 +467,6 @@
       "published_display": "19.12.2026 · 14:06 Uhr"
     },
     {
-      "title": "Gewerkschaften: DGB-Chefin sieht Lohnkosten nicht als Standortnachteil für Deutschland",
-      "summary": "Dass die Wirtschaft wegen hoher Arbeitskosten schwächele, hält Gewerkschaftschefin Yasmin Fahimi für »ausgedacht«. Sie fordert Zugeständnisse von den Betrieben.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe",
-      "published": "Sat, 19 Dec 2026 13:48:36 -0000",
-      "published_display": "19.12.2026 · 13:48 Uhr"
-    },
-    {
-      "title": "Sparkasse Gelsenkirchen: Ihr Einbrecher, kommet!",
-      "summary": "Ein Jahr nach dem Coup in der Sparkasse Gelsenkirchen: Ein Gutachter, der den Tresorraum inspizierte, bescheinigt der Bank vor allem eines – Leichtsinn.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/sparkasse-gelsenkirchen-einbruch-gutachten-tresor-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/sparkasse-gelsenkirchen-einbruch-gutachten-tresor",
-      "published": "Sat, 19 Dec 2026 13:34:50 -0000",
-      "published_display": "19.12.2026 · 13:34 Uhr"
-    },
-    {
       "title": "Science-Fiction-Trilogie: Kinos in China sagen Dune-Premieren wohl wegen Dalai-Lama-Anleihen ab",
       "summary": "In China wurden mehrere Kinopremieren von »Dune: Part Three« abgesagt. In dem Film trägt der Schauspieler Timothée Chalamet ein vom Dalai Lama inspiriertes Gewand.",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/dune-part-three-premiere-china-absage-dalai-lama-gxe-foto-1/original__640x360",
@@ -387,38 +499,6 @@
       "published_display": "19.12.2026 · 08:41 Uhr"
     },
     {
-      "title": "Überforderung von Eltern: Gefühlt alles superanstrengend",
-      "summary": "Man weiß mehr über Erziehung und kindliche Entwicklung als je zuvor. Trotzdem verzweifeln viele Familien an den Grundpfeilern – Schlaf, Essen, Reden. Was wirklich hilft.",
-      "image": "https://img.zeit.de/2026/55/gefuehlt-alles-superanstrengend-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/ueberforderung-eltern-erziehung-smartphones-beduerfnisorientierte-erziehung",
-      "published": "Sat, 19 Dec 2026 08:09:29 -0000",
-      "published_display": "19.12.2026 · 08:09 Uhr"
-    },
-    {
-      "title": "Altersabstand zwischen Geschwistern: Schnell noch ein Baby, weil sie dann so schön spielen?",
-      "summary": "Geringe Altersabstände zwischen Geschwistern werden gerne romantisiert. Doch es gibt gute wissenschaftliche und gesundheitliche Gründe, die eher dagegensprechen.",
-      "image": "https://img.zeit.de/familie/2026-11/altersabstand-geschwister-kinder-famile/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/altersabstand-geschwister-kinder-familie-gesundheit",
-      "published": "Sat, 19 Dec 2026 05:04:02 -0000",
-      "published_display": "19.12.2026 · 05:04 Uhr"
-    },
-    {
-      "title": "Breitscheidplatz: Bundeskanzler Merz erinnert an Anschlag am Berliner Breitscheidplatz",
-      "summary": "»Der Terroranschlag auf dem Breitscheidplatz hat tiefe Wunden gerissen«, sagt Friedrich Merz am zehnten Jahrestag. Zur Gedenkfeier wird auch der Bundespräsident erwartet.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/gedenkort-des-anschlags-am-breitscheidplatz-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/breitscheidplatz-anschlag-berlin-jahrestag-gedenken",
-      "published": "Sat, 19 Dec 2026 04:27:57 -0000",
-      "published_display": "19.12.2026 · 04:27 Uhr"
-    },
-    {
-      "title": "Kreis Gütersloh: Kritik an versuchter Abschiebung aus Kirchenasyl",
-      "summary": "Behörden in NRW haben versucht, eine Familie aus dem Kirchenasyl abzuschieben. Die Aktion misslang, da die Mutter nicht angetroffen wurde. Kirchenvertreter üben Kritik.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/abschiebung-kirchenasyl-guetersloh-auslaenderbehoerde-irak-bamf-foto/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/abschiebung-kirchenasyl-guetersloh-auslaenderbehoerde-irak-bamf",
-      "published": "Sat, 19 Dec 2026 01:30:08 -0000",
-      "published_display": "19.12.2026 · 01:30 Uhr"
-    },
-    {
       "title": "Haftbefehl: Hier rappt ein Sterbender",
       "summary": "Nach seiner Drogensucht meldet sich Haftbefehl mit gleich zwei Alben zurück. »Gottlos« und »Licht« erzählen von seinen inneren Dämonen – und der Sehnsucht nach Erlösung.",
       "image": "https://img.zeit.de/feuilleton/2026-12/haftbefehl-alben-licht-gottlos-sucht-bild/original__640x360",
@@ -433,30 +513,6 @@
       "link": "https://www.zeit.de/feuilleton/literatur/2026-12/heinrich-heine-preis-nino-haratischwili-schriftstellerin",
       "published": "Fri, 18 Dec 2026 17:22:32 -0000",
       "published_display": "18.12.2026 · 17:22 Uhr"
-    },
-    {
-      "title": "Weihnachtswichtel: Alles fürs Kind. Das ist gelogen",
-      "summary": "Wenn im Advent der Wichtel einzieht, ist es mit der Abendruhe vorbei. Spätestens nach zwei Wochen wird er zur Aufgabe. Für Eltern liegt darin auch eine Chance.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie",
-      "published": "Fri, 18 Dec 2026 16:38:52 -0000",
-      "published_display": "18.12.2026 · 16:38 Uhr"
-    },
-    {
-      "title": "Parshad Esmaeili: Jungs, habt ihr Streit mit Deorollern?",
-      "summary": "Parshad Esmaeili hat ein sensationell lustiges Buch über ihr Leben geschrieben: über misogynen Brainwash, rettende Comedy und ihre große Liebe Frankfurt.",
-      "image": "https://img.zeit.de/2026/55/jungs-habt-ihr-streit-mit-deorollern-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/55/parshad-esmaeili-comedy-zdfneo-neo-match-up-buch",
-      "published": "Fri, 18 Dec 2026 14:56:22 -0000",
-      "published_display": "18.12.2026 · 14:56 Uhr"
-    },
-    {
-      "title": "Vedran Džihić: »Ja, ich heule auch ständig«",
-      "summary": "Der Politikwissenschaftler Vedran Džihić floh als Jugendlicher vor dem Krieg nach Österreich. Sein neues Buch erzählt von der politischen Macht der Tränen.",
-      "image": "https://img.zeit.de/2026/55/ja-ich-heule-auch-staendig-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/vedran-dzihic-weinen-vor-plastikblumen-buch-jugoslawienkrieg",
-      "published": "Fri, 18 Dec 2026 13:55:07 -0000",
-      "published_display": "18.12.2026 · 13:55 Uhr"
     },
     {
       "title": "Galleri-Bluttest: Dieser Test soll Leben retten. Doch es gibt Zweifel",
@@ -513,14 +569,6 @@
       "link": "https://www.zeit.de/zeit-wissen/2026/06/tourettesyndrom-tics-fluchen-zuckungen-neurologie",
       "published": "Thu, 17 Dec 2026 09:55:10 -0000",
       "published_display": "17.12.2026 · 09:55 Uhr"
-    },
-    {
-      "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-      "summary": "Wegen KI-Anwendungen in Suchmaschinen für Schulen muss Google eine Strafe in Milliardenhöhe zahlen. Außerdem sollen Schulen künftig KI-Funktionen deaktivieren können.",
-      "image": "https://img.zeit.de/digital/2026-12/google-milliarde-strafe/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/google-schul-suche-ki-ftc-daten-kinder",
-      "published": "Wed, 16 Dec 2026 21:51:34 -0000",
-      "published_display": "16.12.2026 · 21:51 Uhr"
     },
     {
       "title": "Bluttest Galleri: USA lassen umstrittenen Bluttest zur Erkennung von Krebs zu",
@@ -609,14 +657,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag",
       "published": "Wed, 09 Dec 2026 09:00:47 -0000",
       "published_display": "09.12.2026 · 09:00 Uhr"
-    },
-    {
-      "title": "Abstimmung zur Organspende: Was sich bei der Organspende ändern könnte",
-      "summary": "Darf ein Organ entnommen werden, wenn Verstorbene dem nicht ausdrücklich widersprochen haben? Darüber muss der Bundestag entscheiden. Die wichtigsten Fragen und Antworten",
-      "image": "https://img.zeit.de/gesundheit/deutschland/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq",
-      "published": "Wed, 09 Dec 2026 07:10:09 -0000",
-      "published_display": "09.12.2026 · 07:10 Uhr"
     }
   ]
 }
