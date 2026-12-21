@@ -1,10 +1,162 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-21T01:19:22.981717+00:00",
+  "updated": "2026-12-21T07:22:06.619587+00:00",
   "items": [
     {
+      "title": "Bundesligarückschau: Leise rieselt der BVB",
+      "summary": "Weil Dortmund alle Jahre wieder strauchelt, ist es an der Tabellenspitze so eng, wie seit mehr als 20 Jahren nicht mehr. Außerdem: Schicks Schwalbengala am 14. Spieltag",
+      "image": "https://img.zeit.de/sport/2026-12/weihnachtssingen-borussia-dortmund/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/borussia-dortmund-titelrennen-bayer-leverkusen-patrik-schick",
+      "published": "Mon, 21 Dec 2026 07:19:07 -0000",
+      "published_display": "21.12.2026 · 07:19 Uhr"
+    },
+    {
+      "title": "Extremismusverdacht: Angriff auf Israelladen - so geht die Polizei nun vor",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/ermittlungen-nach-angriff-auf-israelladen-gehen-weiter-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/ermittlungen-nach-angriff-auf-israelladen-gehen-weiter",
+      "published": "Mon, 21 Dec 2026 07:17:04 -0000",
+      "published_display": "21.12.2026 · 07:17 Uhr"
+    },
+    {
+      "title": "Fotografie: Bilder des Tages",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/bilder-des-tages-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/bilder-des-tages",
+      "published": "Mon, 21 Dec 2026 07:16:38 -0000",
+      "published_display": "21.12.2026 · 07:16 Uhr"
+    },
+    {
+      "title": "Beate Ditzen: Gibt es echte Liebe, Beate Ditzen?",
+      "summary": "Kann man Liebe per Hirnscan messen? Und wenn es echte Liebe gibt, woran erkenne ich sie? Die Psychologin über ein großes Gefühl.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/n1f-ditzen-wegner-duo-podcast/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/beate-ditzen-liebe-psychologie-hirnscan-podcast",
+      "published": "Mon, 21 Dec 2026 07:16:04 -0000",
+      "published_display": "21.12.2026 · 07:16 Uhr"
+    },
+    {
+      "title": "Zwei Gleise gesperrt: Nach ICE-Unfall: Reparaturarbeiten führen zu Verzögerungen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/nach-ice-unfall-reparaturarbeiten-fuehren-zu-verzoegerungen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/nach-ice-unfall-reparaturarbeiten-fuehren-zu-verzoegerungen",
+      "published": "Mon, 21 Dec 2026 07:15:57 -0000",
+      "published_display": "21.12.2026 · 07:15 Uhr"
+    },
+    {
+      "title": "Brände: Dienstwagen brennen auf Firmengelände in Halle",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/dienstwagen-brennen-auf-firmengelaende-in-halle-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/dienstwagen-brennen-auf-firmengelaende-in-halle",
+      "published": "Mon, 21 Dec 2026 07:14:17 -0000",
+      "published_display": "21.12.2026 · 07:14 Uhr"
+    },
+    {
+      "title": "Nachfolge des UN-Generalsekretärs: UN erwägt kommissarische Besetzung für Generalsekretärsamt",
+      "summary": "Bei der Suche nach einem neuen UN-Generalsekretär strebt der UN‑Sicherheitsrat eine zweimonatige Übergangslösung an. Erstmals könnte dabei eine Frau das Amt besetzen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-antonio-guterres-catherine-pollard-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-antonio-guterres-catherine-pollard-gxe",
+      "published": "Mon, 21 Dec 2026 07:09:27 -0000",
+      "published_display": "21.12.2026 · 07:09 Uhr"
+    },
+    {
+      "title": "AfD-Regierung in Sachsen-Anhalt: So verlaufen die ersten 100 Tage der AfD-Minderheitsregierung",
+      "summary": "Die AfD will Sachsen-Anhalt verändern, für die ersten 100 Tage hat sie große Pläne. Was die Regierung von Ulrich Siegmund umsetzt und woran sie scheitert. Unser Liveblog",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-regierung-magdeburg-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-nach-der-wahl",
+      "published": "Mon, 21 Dec 2026 07:08:27 -0000",
+      "published_display": "21.12.2026 · 07:08 Uhr"
+    },
+    {
+      "title": "Betrug: Frau steigt nach unbezahlter Fahrt direkt ins nächste Taxi",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/frau-steigt-nach-unbezahlter-fahrt-direkt-ins-naechste-taxi-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/frau-steigt-nach-unbezahlter-fahrt-direkt-ins-naechste-taxi",
+      "published": "Mon, 21 Dec 2026 07:03:52 -0000",
+      "published_display": "21.12.2026 · 07:03 Uhr"
+    },
+    {
+      "title": "Junger Indie-Rapper: Yung Pepp singt neues Intro von «Schloss Einstein»",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/yung-pepp-singt-neues-intro-von-schloss-einstein-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/yung-pepp-singt-neues-intro-von-schloss-einstein",
+      "published": "Mon, 21 Dec 2026 07:03:12 -0000",
+      "published_display": "21.12.2026 · 07:03 Uhr"
+    },
+    {
+      "title": "Justiz: Justizminister meidet Kontakt zum AfD-Kollegen in Magdeburg",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/justizminister-meidet-kontakt-zum-afd-kollegen-in-magdeburg-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/justizminister-meidet-kontakt-zum-afd-kollegen-in-magdeburg",
+      "published": "Mon, 21 Dec 2026 06:57:13 -0000",
+      "published_display": "21.12.2026 · 06:57 Uhr"
+    },
+    {
+      "title": "Forsa-Umfrage: Mehrheit der Deutschen will öffentlich-rechtlichen Rundfunk behalten",
+      "summary": "54 Prozent der Befragten wollen ARD und ZDF laut einer Forsa-Umfrage behalten, rund ein Drittel umfassend reformieren. Im Osten ist die Zustimmung zu einer Reform größer.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/forsa-umfrage-oeffentlich-rechtlicher-rundfunk-ard-afd-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/forsa-umfrage-oeffentlich-rechtlicher-rundfunk-ard-afd",
+      "published": "Mon, 21 Dec 2026 06:54:20 -0000",
+      "published_display": "21.12.2026 · 06:54 Uhr"
+    },
+    {
+      "title": "OpenAI stoppt Experiment: KI-Agenten bauten virtuelle Welt für Hochzeit",
+      "summary": "OpenAI hat ein außer Kontrolle geratenes KI-Experiment abgebrochen. Interne KI-Agenten, die eigentlich für die Halbleiterentwicklung gedacht waren, entwickelten stattdessen ein Eigenleben.",
+      "image": "https://img.zeit.de/video/2026-12/6409979654112-still/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/openai-stoppt-experiment-ki-agenten-bauten-virtuelle-welt-fuer-hochzeit",
+      "published": "Mon, 21 Dec 2026 06:51:25 -0000",
+      "published_display": "21.12.2026 · 06:51 Uhr"
+    },
+    {
+      "title": "Attacken auf IT-Systeme: Microsoft-Chef fordert mehr Sicherheit durch gemeinsame KI-Forschung",
+      "summary": "Cyberkriminelle können mithilfe von KI Sicherheitslücken aufdecken. Deshalb regt Microsoft-Chef Nadella an, dass sich die Anbieter führender KI-Modelle zusammenschließen.",
+      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/satya-nadella-microsoft-ki-cyberangriffe-sicherheit-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/satya-nadella-microsoft-ki-cyberangriffe-sicherheit-gxe",
+      "published": "Mon, 21 Dec 2026 06:31:11 -0000",
+      "published_display": "21.12.2026 · 06:31 Uhr"
+    },
+    {
+      "title": "OpenAI: OpenAI stoppt KI, die ihre Wartezeit kreativ nutzte",
+      "summary": "Eine KI von OpenAI sollte eigentlich Chips optimieren. Stattdessen schrieb sie Gedichte und komponierte Lieder. Am Ende organisierte sie sogar eine »Gruppenhochzeit«.",
+      "image": "https://img.zeit.de/digital/2026-12/openai-eim1-ki-modell-agenten-internet-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/openai-eim1-ki-modell-agenten-internet-gxe",
+      "published": "Mon, 21 Dec 2026 05:58:45 -0000",
+      "published_display": "21.12.2026 · 05:58 Uhr"
+    },
+    {
+      "title": "Explosion in Serbien: Sabotage in Serbien? Welche Ziele Russland verfolgt",
+      "summary": "Medienberichten zufolge steckt Russland hinter der Explosion einer Sprengstofffabrik in Serbien. Was folgt daraus? Und: Wie geht es weiter mit der AfD-Verbotsdebatte?",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-russland-usa-eu-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/explosion-serbien-sprengstofffabrik-russland-usa-eu",
+      "published": "Mon, 21 Dec 2026 04:59:24 -0000",
+      "published_display": "21.12.2026 · 04:59 Uhr"
+    },
+    {
+      "title": "Republikaner: US-Präsident Trump rechnet mit kritischen Parteikollegen ab",
+      "summary": "Donald Trump äußert in mehreren Posts seine Wut über andere Republikaner. Es geht dem US-Präsidenten um eine Abstimmung zum Sturm auf das Kapitol – und Jeffrey Epstein.",
+      "image": "https://img.zeit.de/politik/2026-12/donald-trump-republikaner-truth-social-friedhof-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-republikaner-truth-social-friedhof",
+      "published": "Mon, 21 Dec 2026 04:36:54 -0000",
+      "published_display": "21.12.2026 · 04:36 Uhr"
+    },
+    {
+      "title": "USA und China: US-Senat billigt strengere Exportregeln für Hochleistungschips",
+      "summary": "Der US-Senat hat nach dem Spionageskandal bei Nvidia drei Gesetzen für härtere Exportbeschränkungen bei KI-Chips zugestimmt. Das Repräsentantenhaus will Montag abstimmen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz",
+      "published": "Mon, 21 Dec 2026 03:02:12 -0000",
+      "published_display": "21.12.2026 · 03:02 Uhr"
+    },
+    {
+      "title": "Irankrieg: Behörde meldet Angriffe auf zwei Schiffe in Straße von Hormus",
+      "summary": "Die britische Behörde ​für maritime Sicherheit meldet Beschuss gegen zwei Schiffe in der Straße von Hormus. US-Demokraten wollen eine Untersuchung zum Krieg. Das Liveblog",
+      "image": "https://img.zeit.de/politik/2026-12/strasse-von-hormus-ukmto-beschuss/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "published": "Mon, 21 Dec 2026 02:55:55 -0000",
+      "published_display": "21.12.2026 · 02:55 Uhr"
+    },
+    {
       "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize schlägt Bund-Länder-Gruppe ohne AfD vor",
-      "summary": "Sonja Eichwede schlägt im Streit um ein AfD-Verbotsverfahren einen Kompromiss vor. Die AfD müsse nicht Teil der Bund-Länder-Arbeitsgruppe sein, sagt die SPD-Politikerin.",
+      "summary": "Sonja Eichwede schlägt im Streit über die Prüfung eines Verbotsverfahrens einen Kompromiss vor. Die AfD müsse nicht Teil der Arbeitsgruppe sein, sagt die SPD-Politikerin.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
       "published": "Mon, 21 Dec 2026 01:00:17 -0000",
@@ -17,14 +169,6 @@
       "link": "https://www.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger",
       "published": "Mon, 21 Dec 2026 00:53:27 -0000",
       "published_display": "21.12.2026 · 00:53 Uhr"
-    },
-    {
-      "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/starship-testflug-abgesagt-problem-am-boden-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
-      "published": "Mon, 21 Dec 2026 00:01:36 -0000",
-      "published_display": "21.12.2026 · 00:01 Uhr"
     },
     {
       "title": "MDR: AfD-Landesregierung will Laurens Nothdurft in MDR-Rundfunkrat schicken",
@@ -43,32 +187,8 @@
       "published_display": "20.12.2026 · 23:41 Uhr"
     },
     {
-      "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den «TRUMP FRIEDHOF»",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof",
-      "published": "Sun, 20 Dec 2026 23:06:10 -0000",
-      "published_display": "20.12.2026 · 23:06 Uhr"
-    },
-    {
-      "title": "Kalenderblatt: Was geschah am 21. Dezember?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/was-geschah-am-21-dezember-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/was-geschah-am-21-dezember",
-      "published": "Sun, 20 Dec 2026 22:55:04 -0000",
-      "published_display": "20.12.2026 · 22:55 Uhr"
-    },
-    {
-      "title": "Unfallbeteiligte verschwunden: 29-Jährige bei Frontalzusammenstoß lebensgefährlich verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
-      "published": "Sun, 20 Dec 2026 22:20:57 -0000",
-      "published_display": "20.12.2026 · 22:20 Uhr"
-    },
-    {
       "title": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag",
-      "summary": "Schulen und Behörden sollen im Iran einen Tag geschlossen bleiben, an Universitäten gibt es nur Onlineunterricht. Die iranische Führung reagiert damit auf Energiemangel.",
+      "summary": "Schulen und Behörden sollen im Iran erneut einen Tag zu bleiben, an Universitäten gibt es nur Onlineunterricht. Die iranische Führung reagiert damit auf Energiemangel.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse",
       "published": "Sun, 20 Dec 2026 22:19:18 -0000",
@@ -83,44 +203,12 @@
       "published_display": "20.12.2026 · 22:05 Uhr"
     },
     {
-      "title": "Highlight im «Ally Pally»: Clemens scheitert bei Darts-WM an Greaves - Littler weiter",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/clemens-scheitert-bei-der-darts-wm-an-greaves-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/clemens-scheitert-bei-der-darts-wm-an-greaves",
-      "published": "Sun, 20 Dec 2026 21:57:42 -0000",
-      "published_display": "20.12.2026 · 21:57 Uhr"
-    },
-    {
-      "title": "Gala in Baden-Baden: Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres",
-      "published": "Sun, 20 Dec 2026 21:49:10 -0000",
-      "published_display": "20.12.2026 · 21:49 Uhr"
-    },
-    {
-      "title": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
-      "summary": "Zehntausende haben in Beirut gegen die geplante Entwaffnung der Hisbollah demonstriert. Nach der Großkundgebung kam es zu Schüssen – mindestens ein Mensch wurde getötet.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe",
-      "published": "Sun, 20 Dec 2026 21:35:05 -0000",
-      "published_display": "20.12.2026 · 21:35 Uhr"
-    },
-    {
       "title": "»Tatort« Wiesbaden: Willst du mich ghosten?",
       "summary": "In Wiesbaden spukt es, das Mordopfer selbst unterstützt die Ermittler. Zumindest die Idee dieses »Tatorts« ist geistreich.",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/tatort-wiesbaden-murot-und-das-gespenst-ulrich-tukur-bild/original__640x360",
       "link": "https://www.zeit.de/feuilleton/film/2026-12/tatort-wiesbaden-murot-und-das-gespenst-ulrich-tukur",
       "published": "Sun, 20 Dec 2026 21:13:58 -0000",
       "published_display": "20.12.2026 · 21:13 Uhr"
-    },
-    {
-      "title": "Bundesliga, 14. Spieltag – Sonntag: Schalke siegt gegen Gladbach, Stuttgart unterliegt Freiburg",
-      "summary": "Hoffenheim schlägt Union Berlin deutlich. Freiburg setzt sich gegen Stuttgart durch, während Tabellenletzter Gladbach gegen Schalke verliert. Die Spielberichte",
-      "image": "https://img.zeit.de/2026-12/tsg-1899-hoffenheim-fc-union-berlin-bild/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/bundesliga-14-spieltag-freiburg-vfb-stuttgart-union-berlin-tsg-hoffenheim-schalke-04-borussia-moenchengladbach-gxe",
-      "published": "Sun, 20 Dec 2026 21:08:59 -0000",
-      "published_display": "20.12.2026 · 21:08 Uhr"
     },
     {
       "title": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
@@ -131,28 +219,12 @@
       "published_display": "20.12.2026 · 19:51 Uhr"
     },
     {
-      "title": "Handball-Europameisterschaft: Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
-      "summary": "Im Finale der Handball-EM hat Deutschland den Sieg gegen das starke Team aus Frankreich verpasst. Bronze sicherte sich Ungarn gegen den Titelverteidiger Norwegen.",
-      "image": "https://img.zeit.de/2026-12/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-bild/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich",
-      "published": "Sun, 20 Dec 2026 19:24:34 -0000",
-      "published_display": "20.12.2026 · 19:24 Uhr"
-    },
-    {
       "title": "Videospiele: Das sind die 26 besten Spiele des Jahres",
       "summary": "Ein neues »Zelda«, eine Film-noir-Maus, zweimal »Star Wars« und »GTA VI«: Ein volles Spielejahr geht zu Ende. ZEIT-Gamesautoren empfehlen ihre Lieblingsspiele des Jahres.",
       "image": "https://img.zeit.de/digital/games/2026-12/videospiele-2026-gaming-zelda-gta-6-bild/original__640x360",
       "link": "https://www.zeit.de/digital/games/2026-12/videospiele-2026-gaming-zelda-gta-6",
       "published": "Sun, 20 Dec 2026 18:45:17 -0000",
       "published_display": "20.12.2026 · 18:45 Uhr"
-    },
-    {
-      "title": "ICE-Unfall bei Potsdam: Bahn rechnet nach ICE-Unfall mit Reparaturen über mehrere Tage",
-      "summary": "Nach der tödlichen Kollision eines ICE mit einem Auto hat die Bahn sich zu Reparaturen geäußert. Etwa 1. 000 Schwellen müssen erneuert werden, es soll mehrere Tage dauern.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/ice-unfall-potsdam-bahnuebergang-sperrung-fernverkehr-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/ice-unfall-potsdam-bahnuebergang-sperrung-fernverkehr-gxe",
-      "published": "Sun, 20 Dec 2026 18:09:28 -0000",
-      "published_display": "20.12.2026 · 18:09 Uhr"
     },
     {
       "title": "Sachsen-Anhalt: Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags 2024",
@@ -163,36 +235,12 @@
       "published_display": "20.12.2026 · 17:23 Uhr"
     },
     {
-      "title": "Proteste in Israel: Israels Straßen brennen wieder",
-      "summary": "Rechter Protest und rassistische Ausschreitungen: In Tel Aviv tobt der Kampf um ein Symbol. Auch Regierungsmitglieder werden bedroht. Wird die Gewalt weiter eskalieren?",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/protest-ausschreitungen-israel-tel-aviv-gewalt-eskalation-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-rassismus-rechtsextremismus-gewalt-opposition",
-      "published": "Sun, 20 Dec 2026 16:20:52 -0000",
-      "published_display": "20.12.2026 · 16:20 Uhr"
-    },
-    {
-      "title": "Mecklenburg-Vorpommern: Auszeichnung rechtsextremen Lokalpolitikers löst Streit in Anklam aus",
-      "summary": "Anklam hat einen rechtsextremen Politiker mit einem Demokratie-Orden ausgezeichnet. Bürgermeister Galander sprach von einer Schande für die Stadt.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/ehrennadel-michael-andrejewski-rechtsextremismus-die-heimat-anklam-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/ehrennadel-michael-andrejewski-rechtsextremismus-die-heimat-anklam-gxe",
-      "published": "Sun, 20 Dec 2026 16:01:51 -0000",
-      "published_display": "20.12.2026 · 16:01 Uhr"
-    },
-    {
       "title": "Wissenstest des Tages: Diese Quizfragen konnten Sie nicht beantworten",
       "summary": "Wo gab es 2025 die meisten Haiangriffe? Und wer adoptiert am häufigsten? Im Wissenstest des Tages wussten das nur wenige.",
       "image": "https://img.zeit.de/gesellschaft/deutschland/2026-12/quiz-schwierigsten-fragen-des-jahres-2026-bild/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/2026-12/quiz-schwierigsten-fragen-des-jahres-2026",
       "published": "Sun, 20 Dec 2026 15:20:11 -0000",
       "published_display": "20.12.2026 · 15:20 Uhr"
-    },
-    {
-      "title": "Sachsen: Kretschmer fordert CDU auf, ihr Wirtschaftsprofil zu definieren",
-      "summary": "Sachsens Ministerpräsident Michael Kretschmer stören an seiner Partei »zu viel Steuerung und zu viel Staat«. Die CDU müsse sich wieder zu Leistungsgerechtigkeit bekennen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/michael-kretschmer-cdu-christdemokratisches-profil-buergergeld-energiepreise-braunkohle-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/michael-kretschmer-cdu-christdemokratisches-profil-buergergeld-energiepreise-braunkohle-gxe",
-      "published": "Sun, 20 Dec 2026 14:55:45 -0000",
-      "published_display": "20.12.2026 · 14:55 Uhr"
     },
     {
       "title": "Russische Desinformation: Putin zielt auf die politisch Entfremdeten. Auch in Sachsen-Anhalt.",
@@ -331,14 +379,6 @@
       "published_display": "19.12.2026 · 11:06 Uhr"
     },
     {
-      "title": "Lloyd’s-Versicherung: »Es klingt nach Science-Fiction, aber die Möglichkeit ist real«",
-      "summary": "Beschossene Öltanker, Bombenanschläge: Der Chef des Versicherers Lloyd’s muss Lösungen für immer neue Probleme finden. Selbst für welche, die aus dem Weltraum kommen.",
-      "image": "https://img.zeit.de/2026/54/sind-manche-gefahren-unversicherbar-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/54/lloyds-versicherung-charles-roxburgh-risiko",
-      "published": "Sat, 19 Dec 2026 09:04:57 -0000",
-      "published_display": "19.12.2026 · 09:04 Uhr"
-    },
-    {
       "title": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
       "summary": "Anthropic hat seine Sicherheitsvorkehrungen für Claude deutlich verschärft. Das Unternehmen wolle damit einer entfesselten KI-Entwicklung entgegenwirken, teilte es mit.",
       "image": "https://img.zeit.de/digital/2026-12/anthropic-ki-claude-opus-sicherheitsregeln-forschung-gxe-foto-1/original__640x360",
@@ -401,14 +441,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/weihnachtswichtel-gnom-streiche-weihnachten-kinder-familie",
       "published": "Fri, 18 Dec 2026 16:38:52 -0000",
       "published_display": "18.12.2026 · 16:38 Uhr"
-    },
-    {
-      "title": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
-      "summary": "2027 ist der Bau eines der größten Batteriespeicherkraftwerke Europas in Baden-Württemberg geplant. Die Anlage soll so viel Leistung wie ein Atomkraftwerk erbringen.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe-foto/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe",
-      "published": "Fri, 18 Dec 2026 15:29:06 -0000",
-      "published_display": "18.12.2026 · 15:29 Uhr"
     },
     {
       "title": "Parshad Esmaeili: Jungs, habt ihr Streit mit Deorollern?",
@@ -497,14 +529,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/bluttest-galleri-krebs-fda-grail-frueherkennung",
       "published": "Wed, 16 Dec 2026 18:00:17 -0000",
       "published_display": "16.12.2026 · 18:00 Uhr"
-    },
-    {
-      "title": "Europas digitale Abhängigkeit: Wenn’s dir nicht gefällt, mach neu",
-      "summary": "Wie kann Europa die Marktmacht von Meta und TikTok brechen? Das fragen sich Europas soziale Plattformen in Paris. Erstaunlich: Es ist vielleicht einfacher als gedacht.",
-      "image": "https://img.zeit.de/digital/internet/2026-12/abhaengigkeit-europa-usa-plattformen-digitale-souveraenitaet-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/internet/2026-12/abhaengigkeit-europa-usa-plattformen-digitale-souveraenitaet",
-      "published": "Wed, 16 Dec 2026 12:36:10 -0000",
-      "published_display": "16.12.2026 · 12:36 Uhr"
     },
     {
       "title": "Bluttests: Gib mir einen Tropfen Blut, und ich sag dir, ob du krank wirst",
