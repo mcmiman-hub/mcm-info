@@ -1,10 +1,82 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-20T22:14:32.742119+00:00",
+  "updated": "2026-12-21T01:19:22.981717+00:00",
   "items": [
     {
+      "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize schlägt Bund-Länder-Gruppe ohne AfD vor",
+      "summary": "Sonja Eichwede schlägt im Streit um ein AfD-Verbotsverfahren einen Kompromiss vor. Die AfD müsse nicht Teil der Bund-Länder-Arbeitsgruppe sein, sagt die SPD-Politikerin.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
+      "published": "Mon, 21 Dec 2026 01:00:17 -0000",
+      "published_display": "21.12.2026 · 01:00 Uhr"
+    },
+    {
+      "title": "Mutmaßliche russische Sabotage: Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+      "summary": "Nach den Explosionen in Serbien dringt der Vorsitzende des Verteidigungsausschusses auf ein gemeinsames Lagezentrum. Die Grünen sehen die Rüstungsindustrie gefährdet.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger",
+      "published": "Mon, 21 Dec 2026 00:53:27 -0000",
+      "published_display": "21.12.2026 · 00:53 Uhr"
+    },
+    {
+      "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/starship-testflug-abgesagt-problem-am-boden-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
+      "published": "Mon, 21 Dec 2026 00:01:36 -0000",
+      "published_display": "21.12.2026 · 00:01 Uhr"
+    },
+    {
+      "title": "MDR: AfD-Landesregierung will Laurens Nothdurft in MDR-Rundfunkrat schicken",
+      "summary": "Sachsen-Anhalts Staatskanzleichef Laurens Nothdurft hat seinen Einzug in das Aufsichtsgremium des MDR laut einem Bericht bestätigt. Damit wäre die AfD erstmals im Rat.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/mdr-rundfunkrat-laurens-nothdurft-afd-sachsen-anhalt-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/mdr-rundfunkrat-laurens-nothdurft-afd-sachsen-anhalt",
+      "published": "Sun, 20 Dec 2026 23:45:46 -0000",
+      "published_display": "20.12.2026 · 23:45 Uhr"
+    },
+    {
+      "title": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
+      "summary": "Trotz eines Erlöses von 100 Milliarden Dollar hat Alphabet 2025 in der EU außerhalb Irlands kaum Ertragsteuer gezahlt. Google verweist auf Investitionen am Arbeitsmarkt.",
+      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland",
+      "published": "Sun, 20 Dec 2026 23:41:57 -0000",
+      "published_display": "20.12.2026 · 23:41 Uhr"
+    },
+    {
+      "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den «TRUMP FRIEDHOF»",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof",
+      "published": "Sun, 20 Dec 2026 23:06:10 -0000",
+      "published_display": "20.12.2026 · 23:06 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 21. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/was-geschah-am-21-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/was-geschah-am-21-dezember",
+      "published": "Sun, 20 Dec 2026 22:55:04 -0000",
+      "published_display": "20.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Unfallbeteiligte verschwunden: 29-Jährige bei Frontalzusammenstoß lebensgefährlich verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
+      "published": "Sun, 20 Dec 2026 22:20:57 -0000",
+      "published_display": "20.12.2026 · 22:20 Uhr"
+    },
+    {
+      "title": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag",
+      "summary": "Schulen und Behörden sollen im Iran einen Tag geschlossen bleiben, an Universitäten gibt es nur Onlineunterricht. Die iranische Führung reagiert damit auf Energiemangel.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse",
+      "published": "Sun, 20 Dec 2026 22:19:18 -0000",
+      "published_display": "20.12.2026 · 22:19 Uhr"
+    },
+    {
       "title": "Korntal-Münchingen: Offenbar Anschlag auf Israelladen bei Ludwigsburg",
-      "summary": "Unbekannte haben einen Brandsatz in ein Geschäft geworfen, das Gegenstände aus Israel verkauft. Gegen den Täter wird auch wegen versuchten Mordes ermittelt.",
+      "summary": "Ein Unbekannter hat einen Brandsatz in ein Geschäft geworfen, das Gegenstände aus Israel verkauft. Gegen den Täter wird auch wegen versuchten Mordes ermittelt.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe",
       "published": "Sun, 20 Dec 2026 22:05:17 -0000",
@@ -25,14 +97,6 @@
       "link": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres",
       "published": "Sun, 20 Dec 2026 21:49:10 -0000",
       "published_display": "20.12.2026 · 21:49 Uhr"
-    },
-    {
-      "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
-      "published": "Sun, 20 Dec 2026 21:40:54 -0000",
-      "published_display": "20.12.2026 · 21:40 Uhr"
     },
     {
       "title": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
@@ -57,46 +121,6 @@
       "link": "https://www.zeit.de/sport/2026-12/bundesliga-14-spieltag-freiburg-vfb-stuttgart-union-berlin-tsg-hoffenheim-schalke-04-borussia-moenchengladbach-gxe",
       "published": "Sun, 20 Dec 2026 21:08:59 -0000",
       "published_display": "20.12.2026 · 21:08 Uhr"
-    },
-    {
-      "title": "Unfall: 85-Jähriger stirbt bei Autounfall im Rems-Murr-Kreis",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/85-jaehriger-stirbt-bei-autounfall-im-rems-murr-kreis-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/85-jaehriger-stirbt-bei-autounfall-im-rems-murr-kreis",
-      "published": "Sun, 20 Dec 2026 21:04:47 -0000",
-      "published_display": "20.12.2026 · 21:04 Uhr"
-    },
-    {
-      "title": "Fußball-Bundesliga: Schalke jubelt im Abstiegskracher gegen Gladbach spät",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet",
-      "published": "Sun, 20 Dec 2026 20:58:34 -0000",
-      "published_display": "20.12.2026 · 20:58 Uhr"
-    },
-    {
-      "title": "Adventsparty: Ho Ho Ho und Schalala: So besinnlich feiert der Ballermann",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/ho-ho-ho-und-schalala-so-besinnlich-feiert-der-ballermann-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/ho-ho-ho-und-schalala-so-besinnlich-feiert-der-ballermann",
-      "published": "Sun, 20 Dec 2026 20:53:50 -0000",
-      "published_display": "20.12.2026 · 20:53 Uhr"
-    },
-    {
-      "title": "Gala in Baden-Baden: Hockey-Männer sind Mannschaft des Jahres",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/hockey-maenner-sind-mannschaft-des-jahres-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/hockey-maenner-sind-mannschaft-des-jahres",
-      "published": "Sun, 20 Dec 2026 20:49:32 -0000",
-      "published_display": "20.12.2026 · 20:49 Uhr"
-    },
-    {
-      "title": "Gala in Baden-Baden: Ski-Ass Aicher zur Sportlerin des Jahres gekürt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/20/ski-ass-aicher-zur-sportlerin-des-jahres-gekuert-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/20/ski-ass-aicher-zur-sportlerin-des-jahres-gekuert",
-      "published": "Sun, 20 Dec 2026 19:58:33 -0000",
-      "published_display": "20.12.2026 · 19:58 Uhr"
     },
     {
       "title": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
@@ -171,26 +195,10 @@
       "published_display": "20.12.2026 · 14:55 Uhr"
     },
     {
-      "title": "Cyberattacke: Australien meldet Hackerangriff auf Innenministerium",
-      "summary": "Das australische Innenministerium hat nach eigenen Angaben Ermittlungen wegen eines »Cybervorfalls« eingeleitet. Mehrere Onlineportale seien offline genommen worden.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe",
-      "published": "Sun, 20 Dec 2026 14:33:06 -0000",
-      "published_display": "20.12.2026 · 14:33 Uhr"
-    },
-    {
       "title": "Russische Desinformation: Putin zielt auf die politisch Entfremdeten. Auch in Sachsen-Anhalt.",
       "summary": "Die russische Einflussnahme im Westen setzt primär nicht mehr auf Desinformation, sondern auf Zynismus. Deshalb müssen die Demokratien sich anders wehren.",
       "image": "https://img.zeit.de/politik/2026-12/russische-desinformation-zynismus-west-sachsen-anhalt-bild/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/russische-desinformation-zynismus-west-sachsen-anhalt",
-      "published": "Sun, 20 Dec 2026 14:03:00 -0000",
-      "published_display": "20.12.2026 · 14:03 Uhr"
-    },
-    {
-      "title": "Verteidigungsausgaben: US-Senat blockiert Gesetz für Militärausgaben von über einer Billion",
-      "summary": "Führende Republikaner wollten den nächsten US-Verteidigungshaushalt noch vor der Machtübernahme der Demokraten beschließen. Doch das Gesetz fand keine Mehrheit.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/national-defense-authorization-act-ndaa-militaerausgaben-usa-republikaner-donald-trump-fisa-ueberwachung-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/national-defense-authorization-act-ndaa-militaerausgaben-usa-republikaner-donald-trump-fisa-ueberwachung-gxe",
       "published": "Sun, 20 Dec 2026 14:03:00 -0000",
       "published_display": "20.12.2026 · 14:03 Uhr"
     },
@@ -217,14 +225,6 @@
       "link": "https://www.zeit.de/gesellschaft/2026-12/weihnachtsfolge-spotlight-buchempfehlungen-podcast",
       "published": "Sun, 20 Dec 2026 12:20:28 -0000",
       "published_display": "20.12.2026 · 12:20 Uhr"
-    },
-    {
-      "title": "Glaube: Gibt es Gott?",
-      "summary": "Seit Jahrhunderten streitet die Philosophie über die Glaubensfrage. Aber ist sie noch zeitgemäß? Wir finden: Ja!",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/glaube-gott-religion-philosophie-wissen-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/glaube-gott-religion-philosophie-wissen-podcast",
-      "published": "Sun, 20 Dec 2026 12:19:44 -0000",
-      "published_display": "20.12.2026 · 12:19 Uhr"
     },
     {
       "title": "Gasspeicher: Branchenverband sieht Gasversorgung für diesen Winter gesichert",
@@ -379,14 +379,6 @@
       "published_display": "19.12.2026 · 01:30 Uhr"
     },
     {
-      "title": "Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt",
-      "summary": "Vor zwei Jahren erschoss Luigi Mangione in Manhattan auf offener Straße einen Versicherungschef. Jetzt hat ein Gericht in New York das Strafmaß verkündet.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/file-photo-luigi-mangione-appears-in-court-in-new-york-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/luigi-mangione-brian-thompson-unitedhealthcare-new-york",
-      "published": "Fri, 18 Dec 2026 22:46:39 -0000",
-      "published_display": "18.12.2026 · 22:46 Uhr"
-    },
-    {
       "title": "Haftbefehl: Hier rappt ein Sterbender",
       "summary": "Nach seiner Drogensucht meldet sich Haftbefehl mit gleich zwei Alben zurück. »Gottlos« und »Licht« erzählen von seinen inneren Dämonen – und der Sehnsucht nach Erlösung.",
       "image": "https://img.zeit.de/feuilleton/2026-12/haftbefehl-alben-licht-gottlos-sucht-bild/original__640x360",
@@ -419,14 +411,6 @@
       "published_display": "18.12.2026 · 15:29 Uhr"
     },
     {
-      "title": "Céline Flores Willers: »Ich bin oft Anti-Mainstream, das nutze ich für Reichweite«",
-      "summary": "Postet ein CEO etwas, steckt vielleicht sie dahinter: Céline Flores Willers wollte Model werden. Jetzt ist sie berühmt auf LinkedIn – auch für zwei, drei Shitstorms.",
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/celine-flores-willers-linkedin-influencer-unternehmerin-billd/original__640x360",
-      "link": "https://www.zeit.de/zeit-fuer-unternehmer/2026/04/celine-flores-willers-linkedin-influencer-unternehmerin",
-      "published": "Fri, 18 Dec 2026 15:20:52 -0000",
-      "published_display": "18.12.2026 · 15:20 Uhr"
-    },
-    {
       "title": "Parshad Esmaeili: Jungs, habt ihr Streit mit Deorollern?",
       "summary": "Parshad Esmaeili hat ein sensationell lustiges Buch über ihr Leben geschrieben: über misogynen Brainwash, rettende Comedy und ihre große Liebe Frankfurt.",
       "image": "https://img.zeit.de/2026/55/jungs-habt-ihr-streit-mit-deorollern-bild-2/original__640x360",
@@ -449,22 +433,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/galleri-bluttest-fda-krebs-erkennung-usa",
       "published": "Fri, 18 Dec 2026 13:29:13 -0000",
       "published_display": "18.12.2026 · 13:29 Uhr"
-    },
-    {
-      "title": "Rheinmetall: »Mit uns ist es wie mit dem FC Bayern«",
-      "summary": "Die Rüstung boomt, doch die Rheinmetall-Aktie bricht ein. Warum? Hier spricht CEO Armin Papperger über richtige und falsche Waffen, die AfD – und Anschlagspläne auf ihn.",
-      "image": "https://img.zeit.de/2026/55/mit-uns-ist-es-wie-mit-dem-fc-bayern-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/rheinmetall-armin-papperger-ruestungskonzern-aktie",
-      "published": "Fri, 18 Dec 2026 11:59:22 -0000",
-      "published_display": "18.12.2026 · 11:59 Uhr"
-    },
-    {
-      "title": "Deutsche Post: Versand von Briefen und Paketen wird teurer",
-      "summary": "Die Bundesnetzagentur genehmigt die bisher stärkste Portoerhöhung der Deutschen Post. Das Unternehmen begründet die Erhöhung mit steigenden Personal- und Energiekosten.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/portoerhoehung-deutsche-post-briefporto-standardbrief-kompaktbrief-grossbrief-maxibrief-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/portoerhoehung-deutsche-post-briefporto-standardbrief-kompaktbrief-grossbrief-maxibrief-gxe",
-      "published": "Fri, 18 Dec 2026 11:33:53 -0000",
-      "published_display": "18.12.2026 · 11:33 Uhr"
     },
     {
       "title": "IP-Adressenspeicherung: Bundestag beschließt umstrittene Vorratsdatenspeicherung",
@@ -539,14 +507,6 @@
       "published_display": "16.12.2026 · 12:36 Uhr"
     },
     {
-      "title": "»Nur eine Frage«: Verstehen Maschinen Menschen, Antonio Krüger?",
-      "summary": "Chatbots scheinen uns oft besser zu verstehen als unsere Freunde. Aber: Wie viel kapieren die Maschinen wirklich? KI-Forscher Antonio Krüger klärt auf.",
-      "image": "https://img.zeit.de/digital/2026-12/photograph-by-marzena-skubatz-bild-3/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-11/antonio-krueger-deutsches-forschungszentrum-kuenstliche-intelligenz",
-      "published": "Wed, 16 Dec 2026 10:00:38 -0000",
-      "published_display": "16.12.2026 · 10:00 Uhr"
-    },
-    {
       "title": "Bluttests: Gib mir einen Tropfen Blut, und ich sag dir, ob du krank wirst",
       "summary": "Zehn Jahre nach dem Theranos-Skandal versprechen Start-ups wieder, aus winzigen Proben Krankheiten vorherzusagen. Aber ist die Wissenschaft wirklich so weit?",
       "image": "https://img.zeit.de/gesundheit/2026-12/bluttests-blutprobe-medizinische-forschung-theranos-elizabeth-holmes-bild/original__640x360",
@@ -595,14 +555,6 @@
       "published_display": "14.12.2026 · 11:03 Uhr"
     },
     {
-      "title": "Biowaffen: UN machen Weg für Kontrollen von Biowaffen frei",
-      "summary": "Eine Gruppe der Vereinten Nationen soll rechtsverbindliche Kontrollen zum Biowaffenverbot erarbeiten. Bisher hatten sich vor allem die USA einer Überprüfung widersetzt.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/biowaffenuebereinkommen-kontrollmechanismus-uno-genf-usa-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/biowaffenuebereinkommen-kontrollmechanismus-uno-genf-usa",
-      "published": "Sun, 13 Dec 2026 03:54:17 -0000",
-      "published_display": "13.12.2026 · 03:54 Uhr"
-    },
-    {
       "title": "Erkältung: Hausmittel gegen Erkältung? Das bringen sie wirklich",
       "summary": "Milch mit Knoblauch, Senfwickel, Quittenschleim und heißer Pflaumenschnaps: In anderen Ländern bekämpfen Menschen damit ihre Erkältung. Was hilft – und vor allem warum?",
       "image": "https://img.zeit.de/gesundheit/2026-12/erkaeltung-hausmittel-laender-suppe-getraenke-bild/original__640x360",
@@ -633,6 +585,14 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag",
       "published": "Wed, 09 Dec 2026 09:00:47 -0000",
       "published_display": "09.12.2026 · 09:00 Uhr"
+    },
+    {
+      "title": "Abstimmung zur Organspende: Was sich bei der Organspende ändern könnte",
+      "summary": "Darf ein Organ entnommen werden, wenn Verstorbene dem nicht ausdrücklich widersprochen haben? Darüber muss der Bundestag entscheiden. Die wichtigsten Fragen und Antworten",
+      "image": "https://img.zeit.de/gesundheit/deutschland/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq",
+      "published": "Wed, 09 Dec 2026 07:10:09 -0000",
+      "published_display": "09.12.2026 · 07:10 Uhr"
     }
   ]
 }
