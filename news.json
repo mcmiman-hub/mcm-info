@@ -1,98 +1,234 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-22T04:05:48.047664+00:00",
+  "updated": "2026-12-22T11:23:51.071982+00:00",
   "items": [
     {
-      "title": "Ungeklärte Schicksale: Mehr als 1.000 Menschen gelten in Niedersachsen als vermisst",
+      "title": "Betrug: Falscher Polizist erbeutet Goldmünzen für über 100.000 Euro",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/mehr-als-1-000-menschen-gelten-in-niedersachsen-als-vermisst-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/mehr-als-1-000-menschen-gelten-in-niedersachsen-als-vermisst",
-      "published": "Tue, 22 Dec 2026 03:45:04 -0000",
-      "published_display": "22.12.2026 · 03:45 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/falscher-polizist-erbeutet-goldmuenzen-fuer-ueber-100-000-euro-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/falscher-polizist-erbeutet-goldmuenzen-fuer-ueber-100-000-euro",
+      "published": "Tue, 22 Dec 2026 11:18:03 -0000",
+      "published_display": "22.12.2026 · 11:18 Uhr"
     },
     {
-      "title": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "summary": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu",
-      "published": "Tue, 22 Dec 2026 03:44:57 -0000",
-      "published_display": "22.12.2026 · 03:44 Uhr"
-    },
-    {
-      "title": "Irankrieg: Irak wirft USA nach Angriff auf Auto Verletzung des Völkerrechts vor",
-      "summary": "Mehreren Berichten zufolge haben die USA tödliche Angriffe auf iranische Ziele im Irak ausgeführt. Der Iran beschießt eine US-Basis in Kuwait. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/angriff-usa-irak-iran-kataib-hisbollah-auto-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-      "published": "Tue, 22 Dec 2026 03:33:52 -0000",
-      "published_display": "22.12.2026 · 03:33 Uhr"
-    },
-    {
-      "title": "Weiter keine Einigung: Zeit für ein Naturkundemuseum im Elbtower läuft ab",
+      "title": "Frau starb im Juli: Messerangriff auf Mutter: Mann soll dauerhaft in Psychiatrie",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/zeit-fuer-ein-naturkundemuseum-im-elbtower-laeuft-ab-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/zeit-fuer-ein-naturkundemuseum-im-elbtower-laeuft-ab",
-      "published": "Tue, 22 Dec 2026 03:30:16 -0000",
-      "published_display": "22.12.2026 · 03:30 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/messerangriff-auf-mutter-mann-soll-dauerhaft-in-psychiatrie-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/messerangriff-auf-mutter-mann-soll-dauerhaft-in-psychiatrie",
+      "published": "Tue, 22 Dec 2026 11:17:39 -0000",
+      "published_display": "22.12.2026 · 11:17 Uhr"
     },
     {
-      "title": "Umleitung: Berlin-Hannover: Täglich elf Tage Verspätung bei der Bahn",
+      "title": "Nach verheerendem Brand: Expertengruppe soll bald zu Aufbau von Kehlsteinhaus beraten",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/berlin-hannover-taeglich-elf-tage-verspaetung-bei-der-bahn-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/berlin-hannover-taeglich-elf-tage-verspaetung-bei-der-bahn",
-      "published": "Tue, 22 Dec 2026 03:30:15 -0000",
-      "published_display": "22.12.2026 · 03:30 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/expertengruppe-soll-bald-zu-aufbau-von-kehlsteinhaus-beraten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/expertengruppe-soll-bald-zu-aufbau-von-kehlsteinhaus-beraten",
+      "published": "Tue, 22 Dec 2026 11:14:14 -0000",
+      "published_display": "22.12.2026 · 11:14 Uhr"
     },
     {
-      "title": "Wahlkampf: BSW zieht mit Ulrike Guérot in NRW-Landtagswahl",
+      "title": "Explosion in Bahnhofsnähe: Festnahme nach Handgranatenexplosion in Augsburg",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/bsw-zieht-mit-ulrike-gu-rot-in-nrw-landtagswahl-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/bsw-zieht-mit-ulrike-gu-rot-in-nrw-landtagswahl",
-      "published": "Tue, 22 Dec 2026 03:30:14 -0000",
-      "published_display": "22.12.2026 · 03:30 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/festnahme-nach-handgranatenexplosion-in-augsburg-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/festnahme-nach-handgranatenexplosion-in-augsburg",
+      "published": "Tue, 22 Dec 2026 11:11:52 -0000",
+      "published_display": "22.12.2026 · 11:11 Uhr"
     },
     {
-      "title": "Gebührenvergleich: Studie: Parken in Städten häufig noch für einen Euro möglich",
+      "title": "Frau starb 1987: DNA-Spur führt nach fast 40 Jahren zu mutmaßlichem Täter",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/studie-parken-in-staedten-haeufig-noch-fuer-einen-euro-moeglich-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/studie-parken-in-staedten-haeufig-noch-fuer-einen-euro-moeglich",
-      "published": "Tue, 22 Dec 2026 03:30:07 -0000",
-      "published_display": "22.12.2026 · 03:30 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/dna-spur-fuehrt-nach-fast-40-jahren-zu-mutmasslichem-taeter-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/dna-spur-fuehrt-nach-fast-40-jahren-zu-mutmasslichem-taeter",
+      "published": "Tue, 22 Dec 2026 11:11:33 -0000",
+      "published_display": "22.12.2026 · 11:11 Uhr"
     },
     {
-      "title": "Festtagsdekoration: Wie Weihnachtsbeleuchtung Tiere und Pflanzen verwirrt",
+      "title": "Explosion in serbischer Sprengstofffabrik: Inzwischen 20 Tote nach Explosion in Sprengstofffabrik in Serbien",
+      "summary": "Die Zahl der Toten nach der Explosion in der serbischen Sprengstofffabrik steigt auf 20. Russland weist die Vorwürfe, dafür verantwortlich zu sein, als haltlos zurück.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe",
+      "published": "Tue, 22 Dec 2026 11:10:26 -0000",
+      "published_display": "22.12.2026 · 11:10 Uhr"
+    },
+    {
+      "title": "Betrugs-Vorwürfe: Frankfurter Awo-Prozess soll im Frühjahr beginnen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/wie-weihnachtsbeleuchtung-tiere-und-pflanzen-verwirrt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/wie-weihnachtsbeleuchtung-tiere-und-pflanzen-verwirrt",
-      "published": "Tue, 22 Dec 2026 03:30:05 -0000",
-      "published_display": "22.12.2026 · 03:30 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/frankfurter-awo-prozess-soll-im-fruehjahr-beginnen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/frankfurter-awo-prozess-soll-im-fruehjahr-beginnen",
+      "published": "Tue, 22 Dec 2026 11:08:59 -0000",
+      "published_display": "22.12.2026 · 11:08 Uhr"
     },
     {
-      "title": "Fotografie: Bilder des Tages",
+      "title": "Urteil: Töchter 16 Jahre lang missbraucht - Haft",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/bilder-des-tages-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/bilder-des-tages",
-      "published": "Tue, 22 Dec 2026 03:28:43 -0000",
-      "published_display": "22.12.2026 · 03:28 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/toechter-16-jahre-lang-missbraucht-haft-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/toechter-16-jahre-lang-missbraucht-haft",
+      "published": "Tue, 22 Dec 2026 11:06:59 -0000",
+      "published_display": "22.12.2026 · 11:06 Uhr"
     },
     {
-      "title": "Wohnen: Kiel Institut: Mietbelastung ist stabil oder geht zurück",
+      "title": "Kriminalität: Zweijähriger in Regensburg getötet - Tatverdächtige gefasst",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/kiel-institut-mietbelastung-ist-stabil-oder-geht-zurueck-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/kiel-institut-mietbelastung-ist-stabil-oder-geht-zurueck",
-      "published": "Tue, 22 Dec 2026 03:15:05 -0000",
-      "published_display": "22.12.2026 · 03:15 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/zweijaehriger-in-regensburg-getoetet-tatverdaechtige-gefasst-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/zweijaehriger-in-regensburg-getoetet-tatverdaechtige-gefasst",
+      "published": "Tue, 22 Dec 2026 11:06:26 -0000",
+      "published_display": "22.12.2026 · 11:06 Uhr"
     },
     {
-      "title": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-      "summary": "Die Suche nach einer Nachfolge für António Guterres bleibt schwierig. Nun soll die Diplomatin Catherine Pollard die Vereinten Nationen zwei Monate kommissarisch führen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres",
-      "published": "Tue, 22 Dec 2026 02:27:09 -0000",
-      "published_display": "22.12.2026 · 02:27 Uhr"
+      "title": "Waffen im Ukrainekrieg: Ukraine meldet erfolgreichen Kampfeinsatz eigener ballistischer Rakete",
+      "summary": "Zum ersten Mal setzt die Ukraine nach eigenen Angaben erfolgreich eine ballistische Rakete aus Eigenproduktion ein. Ziel war offenbar eine russische Kaserne in Cherson.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-fire-point-cherson-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-fire-point-cherson-gxe",
+      "published": "Tue, 22 Dec 2026 11:06:05 -0000",
+      "published_display": "22.12.2026 · 11:06 Uhr"
+    },
+    {
+      "title": "Anschlag in Buffalo: Rassistischem Täter von Buffalo droht Todesstrafe",
+      "summary": "2022 erschoss ein Mann zehn Menschen in einem Supermarkt – weil sie Schwarz waren. Eine Jury sprach den heute 23-Jährigen wegen rassistischer Hassverbrechen schuldig.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/buffalo-supermarkt-anschlag-todesstrafe-hassverbrechen-prozess-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/buffalo-supermarkt-anschlag-hassverbrechen-schuldspruch",
+      "published": "Tue, 22 Dec 2026 11:02:44 -0000",
+      "published_display": "22.12.2026 · 11:02 Uhr"
+    },
+    {
+      "title": "AfD-Verbotsverfahren: Banaszak kritisiert Merz, Richter lehnen Vorprüfung von AfD-Verbot ab",
+      "summary": "Der Grünenchef nennt Merz' Absage an eine Arbeitsgruppe zur AfD-Verbotsprüfung unverantwortlich. Mehrere ehemalige Verfassungsrichter sehen eine Vorprüfung kritisch.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe",
+      "published": "Tue, 22 Dec 2026 10:50:40 -0000",
+      "published_display": "22.12.2026 · 10:50 Uhr"
+    },
+    {
+      "title": "Fußball: Jonathan Tah, wie wird man einer der besten Verteidiger der Welt?",
+      "summary": "Wie geht man mit dem verschossenen Elfmeter bei der WM um? Und was sagt man als Fußballer dem Bundeskanzler? Jonathan Tah über Mentalität, Politik und Homophobie.",
+      "image": "https://img.zeit.de/sport/2026-12/jonathan-tah-interviewpodcast-alles-gesagt-aufmacher/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/jonathan-tah-interviewpodcast-alles-gesagt",
+      "published": "Tue, 22 Dec 2026 10:49:49 -0000",
+      "published_display": "22.12.2026 · 10:49 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Ukraine meldet erfolgreichen Kampfeinsatz eigener ballistischer Rakete",
+      "summary": "Eine von der Ukraine entwickelte ballistische Rakete soll erstmals ein russisches Ziel getroffen haben. Russland attackiert erneut Brücken in Saporischschja. Das Liveblog",
+      "image": "https://img.zeit.de/politik/2026-12/france-ukraine-defence-security-fair-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Tue, 22 Dec 2026 10:35:56 -0000",
+      "published_display": "22.12.2026 · 10:35 Uhr"
+    },
+    {
+      "title": "RB Leipzig: Red Bull verleiht Prügel",
+      "summary": "RB Leipzig gilt als besonders familienfreundlicher Verein. Doch nun findet sich auch dort etwas, das es bei anderen Klubs schon lange gibt: Hooligans.",
+      "image": "https://img.zeit.de/sport/2026-12/rb-leipzig-fussballverein-red-bull-hooligans-2/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/rb-leipzig-fussballverein-red-bull-hooligans",
+      "published": "Tue, 22 Dec 2026 10:33:59 -0000",
+      "published_display": "22.12.2026 · 10:33 Uhr"
+    },
+    {
+      "title": "Washington, D.C.: US-Hauptsitz des Roten Kreuzes soll offenbar an Trump-Stiftung gehen",
+      "summary": "Donald Trump will sich offenbar den historischen Hauptsitz des Roten Kreuzes für seine Präsidentenbibliothek sichern. Die Organisation wurde nicht offiziell informiert.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/red-cross-hauptsitz-washington-dc-gsa-donald-trump-praesidentenbibliothek-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/red-cross-hauptsitz-washington-dc-gsa-donald-trump-praesidentenbibliothek-gxe",
+      "published": "Tue, 22 Dec 2026 10:31:06 -0000",
+      "published_display": "22.12.2026 · 10:31 Uhr"
+    },
+    {
+      "title": "Kinojahr 2026: Das sind die besten Filme des Jahres",
+      "summary": "Tischtennis, Thomas Mann und eine Überraschung aus Südkorea: 2026 war ein großartiges Jahr für Kinogänger. Diese Filme sind uns besonders im Gedächtnis geblieben.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino",
+      "published": "Tue, 22 Dec 2026 10:17:31 -0000",
+      "published_display": "22.12.2026 · 10:17 Uhr"
+    },
+    {
+      "title": "Hongkong: Hongkonger Demokratieaktivist Jimmy Lai im Krankenhaus",
+      "summary": "Der inhaftierte Demokratieaktivist Jimmy Lai ist nach Medienberichten in eine Klinik gebracht worden. Der 79-Jährige war im Februar zu 20 Jahren Haft verurteilt worden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/jimmy-lai-hongkong-demokratie-krankenhaus-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/jimmy-lai-hongkong-demokratie-krankenhaus-gxe",
+      "published": "Tue, 22 Dec 2026 10:05:43 -0000",
+      "published_display": "22.12.2026 · 10:05 Uhr"
+    },
+    {
+      "title": "Baden-Würtemberg: Polizei nimmt Verdächtige wegen Anschlagsplänen auf Rüstungsfirma fest",
+      "summary": "Weil sie einen Brandanschlag in Südbaden vorbereitet haben sollen, befinden sich zwei Männer in Untersuchungshaft. Die Ermittler schließen russische Sabotage nicht aus.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
+      "published": "Tue, 22 Dec 2026 10:04:11 -0000",
+      "published_display": "22.12.2026 · 10:04 Uhr"
+    },
+    {
+      "title": "Bundesverfassungsgericht: Beschwerde gegen Einkommensgrenze bei Elternunterhalt gescheitert",
+      "summary": "Seit 2020 müssen nur Menschen mit hohem Einkommen für ihre pflegebedürftigen Eltern zahlen. Eine Verfassungsbeschwerde mehrerer Städte und Kreise blieb erfolglos.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/elternunterhalt-100000-euro-grenze-bundesverfassungsgericht-nrw-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/elternunterhalt-100000-euro-grenze-bundesverfassungsgericht-nrw-gxe",
+      "published": "Tue, 22 Dec 2026 09:57:43 -0000",
+      "published_display": "22.12.2026 · 09:57 Uhr"
+    },
+    {
+      "title": "Veraltete Vorsorgeverträge: So nutzen Sie das AV-Depot mit Riester, Rürup und Co.",
+      "summary": "Viele alte Vorsorgeverträge bringen kaum Rendite. Doch manche sind echte Schätze. Zusammen mit einer Expertin klären wir, welche ihr behalten solltet – und welche nicht.",
+      "image": "https://img.zeit.de/geld/2026-12/geld-podcast-altersvorsorgedepot-kommt/original__640x360",
+      "link": "https://www.zeit.de/geld/2026-12/alte-vorsorgevertraege-rendite-wechsel",
+      "published": "Tue, 22 Dec 2026 09:49:54 -0000",
+      "published_display": "22.12.2026 · 09:49 Uhr"
+    },
+    {
+      "title": "Verkehrswende: Deutsche Umwelthilfe fordert höhere Parkpreise in Innenstädten",
+      "summary": "Umweltschützer haben die Preise fürs Parken in deutschen Innenstädten als zu niedrig kritisiert. Städte »verramschten« kostbaren öffentlichen Raum.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/parkgebuehren-staedte-parken-kosten-deutsche-umwelthilfe-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/parkgebuehren-staedte-parken-kosten-deutsche-umwelthilfe-gxe",
+      "published": "Tue, 22 Dec 2026 09:39:29 -0000",
+      "published_display": "22.12.2026 · 09:39 Uhr"
+    },
+    {
+      "title": "Tod von Diego Maradona: Gericht spricht Urteil im Prozess gegen Maradonas Ärzte",
+      "summary": "Der zweite Prozess gegen das ärztliche Behandlungsteam des Fußballstars Diego Maradona endet. Die Staatsanwaltschaft wirft ihm fahrlässige Behandlung mit Todesfolge vor.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/diego-maradona-tod-prozess-argentinien-aerzte-pflege-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/diego-maradona-tod-prozess-argentinien-aerzte-pflege-gxe",
+      "published": "Tue, 22 Dec 2026 09:35:11 -0000",
+      "published_display": "22.12.2026 · 09:35 Uhr"
+    },
+    {
+      "title": "AfD-Regierung in Sachsen-Anhalt: So verlaufen die ersten 100 Tage der AfD-Minderheitsregierung",
+      "summary": "Die AfD will Sachsen-Anhalt verändern, für die ersten 100 Tage hat sie große Pläne. Was die Regierung von Ulrich Siegmund umsetzt und woran sie scheitert. Die Chronologie",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-regierung-magdeburg-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-nach-der-wahl",
+      "published": "Tue, 22 Dec 2026 09:09:17 -0000",
+      "published_display": "22.12.2026 · 09:09 Uhr"
+    },
+    {
+      "title": "Feiertage: Geburtenzahl in Deutschland an Weihnachten am niedrigsten",
+      "summary": "»Ihr Kinderlein kommet«, heißt es zu Weihnachten: Doch während der Feiertage werden in Deutschland am wenigsten Kinder im Jahr geboren. Das liegt auch am Kaiserschnitt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/geburten-weihnachten-statistik-kaiserschnitt-deutschland-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/geburten-weihnachten-statistik-kaiserschnitt-deutschland-gxe",
+      "published": "Tue, 22 Dec 2026 08:40:06 -0000",
+      "published_display": "22.12.2026 · 08:40 Uhr"
+    },
+    {
+      "title": "Jem Calder: Zwei Millennials spielen Bullshit-Bingo",
+      "summary": "Jem Calder wirft mit seinem Millennial-Roman pseudo-originelle Fragen auf.",
+      "image": "https://img.zeit.de/2026/55/was-fehlt-zum-guten-leben-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/55/jem-calder-ich-moechte-dass-du-gluecklich-bist-roman-london",
+      "published": "Tue, 22 Dec 2026 06:20:15 -0000",
+      "published_display": "22.12.2026 · 06:20 Uhr"
+    },
+    {
+      "title": "Pferdekauf: Der verschwundene Hund und das verschwiegene Pferd",
+      "summary": "Ein verschwiegenes Pferd, ein Hund auf der Flucht, Katzen mit Unterhalt. Amtsrichter Thomas Melzer zeigt, wie viel Gefühl in Tierstreits steckt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/verbrechen-podcast-weihnachten-spezial-2026/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/pferdekauf-nierenfehlbildung-streit-verbrechen-podcast",
+      "published": "Tue, 22 Dec 2026 05:00:23 -0000",
+      "published_display": "22.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Altersvorsorgedepot: Wie der Staat die Sparer warten lässt",
+      "summary": "Die Finanzindustrie wirbt ausgiebig für das Altersvorsorgedepot. Das für Sparer wichtigste Produkt aber fehlt bislang. Woran es hängt – und wie Sie damit umgehen können.",
+      "image": "https://img.zeit.de/geld/2026-12/altersvorsorge-depot-foerderung-staat-finanzen-bild/original__640x360",
+      "link": "https://www.zeit.de/geld/2026-12/altersvorsorge-depot-foerderung-staat-finanzen",
+      "published": "Tue, 22 Dec 2026 04:35:28 -0000",
+      "published_display": "22.12.2026 · 04:35 Uhr"
     },
     {
       "title": "Mieten: Mietkosten haben sich einer Studie zufolge stabilisiert",
-      "summary": "Haushalte gaben 2024 im Schnitt weniger für Miete aus als elf Jahre zuvor. Wer umziehen muss, findet dennoch weniger bezahlbaren Wohnraum, heißt es in einer IfW-Studie.",
+      "summary": "Haushalte gaben 2024 im Schnitt anteilig weniger für Miete aus als elf Jahre zuvor. Wer umziehen muss, findet dennoch weniger bezahlbaren Wohnraum, wie eine Studie zeigt.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/mietbelastung-mieten-bestandsmieten-angebotsmieten-einkommen-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/mietbelastung-mieten-bestandsmieten-angebotsmieten-einkommen",
       "published": "Tue, 22 Dec 2026 01:22:35 -0000",
@@ -107,14 +243,6 @@
       "published_display": "22.12.2026 · 01:06 Uhr"
     },
     {
-      "title": "USA: US-Kongress bewilligt einstimmig Kontrollen für Chipexporte nach China",
-      "summary": "Nach dem Nvidia-Skandal treiben Demokraten und Republikaner in seltener Eintracht neue Exportkontrollen voran. Auch deutsche und niederländische Firmen sind betroffen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/exportkontrollen-ki-chips-usa-nvidia-china-match-act-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-ki-chips-usa-kongress-repraesentantenhaus-nvidia-china-match-act",
-      "published": "Tue, 22 Dec 2026 00:25:18 -0000",
-      "published_display": "22.12.2026 · 00:25 Uhr"
-    },
-    {
       "title": "Rigaer Straße 94: Polizei nimmt 27 Personen vor besetztem Haus in Berlin fest",
       "summary": "Die »Rigaer Straße 94« gilt seit dem Ende der DDR als Hochburg der linksextremen Szene. Die Polizei räumte mehrere Wohnungen. Vermummte wehren sich und werfen Böller.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/rigaer-strasse-94-berlin-polizei-festnahmen-besetzung-foto-1/original__640x360",
@@ -123,36 +251,12 @@
       "published_display": "21.12.2026 · 23:49 Uhr"
     },
     {
-      "title": "SpaceX: Greifarme fangen untere Raketenstufe bei Testflug wieder auf",
-      "summary": "SpaceX hat eine weitere Starship-Rakete in eine Umlaufbahn geschickt. Greifarme sollen erstmals zwei Stufen auffangen. Elon Musks Unternehmen hofft auf einen Meilenstein.",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/starship-space-x-elon-musk/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/starship-spacex-testflug-elon-musk-texas",
-      "published": "Mon, 21 Dec 2026 23:38:42 -0000",
-      "published_display": "21.12.2026 · 23:38 Uhr"
-    },
-    {
       "title": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
       "summary": "Unbekannte sind in Computersysteme des Deutschen Akademischen Austauschdiensts eingedrungen. Es sollen Daten abgeflossen sein, insbesondere E-Mail-Adressen.",
       "image": "https://img.zeit.de/digital/2026-12/cyberangriff-it-systeme-deutscher-austauschdienst/original__640x360",
       "link": "https://www.zeit.de/digital/2026-12/cyberangriff-daad-monitoringtool-lernplattform-datenschutz",
       "published": "Mon, 21 Dec 2026 22:29:08 -0000",
       "published_display": "21.12.2026 · 22:29 Uhr"
-    },
-    {
-      "title": "Pressefreiheit: Aserbaidschanischer Journalist stirbt in U-Haft",
-      "summary": "Der Journalist Natiq Cavadli ist in Aserbaidschan in Untersuchungshaft gestorben. Vor seiner Festnahme war er für den regierungskritischen Exil-Sender Meydan tätig.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/aserbaidschan-journalist-in-u-haft-tot/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/aserbaidschan-natiq-cavadli-tod-journalist-meydan-tv",
-      "published": "Mon, 21 Dec 2026 21:41:35 -0000",
-      "published_display": "21.12.2026 · 21:41 Uhr"
-    },
-    {
-      "title": "Bistum Magdeburg: Sternsinger kommen nicht in Staatskanzlei von AfD-Landesregierung",
-      "summary": "Das Bistum Magdeburg will öffentliche Termine mit der AfD-Landesregierung meiden. Die Sternsinger blieben daher der Staatskanzlei fern, sagt ein Kirchenvertreter.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/bistum-magdeburg-sternsinger-afd/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/sternsinger-magdeburg-afd-bistum-kirche-ulrich-siegmund",
-      "published": "Mon, 21 Dec 2026 20:46:26 -0000",
-      "published_display": "21.12.2026 · 20:46 Uhr"
     },
     {
       "title": "Hochwasser in Südamerika: Dutzende Tote durch Überschwemmungen in Südamerika",
@@ -171,14 +275,6 @@
       "published_display": "21.12.2026 · 19:42 Uhr"
     },
     {
-      "title": "Niedersachsen: Elternrat fordert Entschädigungen nach falschen Zeugnissen",
-      "summary": "An Fachschulen in Niedersachsen haben Schüler in den vergangenen Jahren falsche Zeugnisse erhalten. Elternvertreter wollen nun Entschädigungen vom Bundesland.",
-      "image": "https://img.zeit.de/bildung/2026-12/schulzeugnisse-falsch-niedersachsen-kultusministerium-eltern-foto-1/original__640x360",
-      "link": "https://www.zeit.de/bildung/2026-12/schulzeugnisse-falsch-niedersachsen-kultusministerium-eltern",
-      "published": "Mon, 21 Dec 2026 19:24:19 -0000",
-      "published_display": "21.12.2026 · 19:24 Uhr"
-    },
-    {
       "title": "Moritz Eggert: »Wir müssen schneller werden«",
       "summary": "Marode Häuser, kein Geld, die politischen Umstände – alles richtig, sagt der Komponist Moritz Eggert. Zum Erhalt von Kunst und Kultur aber braucht es auch Selbstkritik.",
       "image": "https://img.zeit.de/feuilleton/2026-12/moritz-eggert-buehne-kulturabbau-komponist-bild-2/original__640x360",
@@ -193,14 +289,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/heinrich-bedford-strohm-weltkirchenrat-weihnachten",
       "published": "Mon, 21 Dec 2026 19:05:43 -0000",
       "published_display": "21.12.2026 · 19:05 Uhr"
-    },
-    {
-      "title": "Explosion im Hafen von Beirut: Libanons Justiz erlässt Jahre nach Beiruter Hafenexplosion Haftbefehle",
-      "summary": "Nach der Explosion in Beirut müssen sich ehemalige Regierungsmitglieder strafrechtlich verantworten. Auch gegen den Ex-Präsidenten wurde ein Haftbefehl erlassen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/beirut-explosion-hafen-libanon-haeftbefehle-michel-aoun-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/beirut-explosion-hafen-libanon-haeftbefehle-michel-aoun",
-      "published": "Mon, 21 Dec 2026 18:57:52 -0000",
-      "published_display": "21.12.2026 · 18:57 Uhr"
     },
     {
       "title": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
@@ -307,14 +395,6 @@
       "published_display": "21.12.2026 · 13:22 Uhr"
     },
     {
-      "title": "Heiner Wilmer: Herr Bischof, fällt es Ihnen leicht, in diesen Zeiten auf Gott zu vertrauen? »Als Kind war Gott mir näher. Heute ist er für mich ein Geheimnis, ein Unbegreiflicher«",
-      "summary": "Heiner Wilmer führt 19 Millionen deutsche Katholiken. Ein Gespräch über die Nöte im Land, die AfD – und wie man innere Ruhe findet.",
-      "image": "https://img.zeit.de/2026/55/herr-bischof-faellt-es-ihnen-leicht-in-diesen-zeiten-auf-gott-zu-vertrauen-als-kind-war-gott-mir-nae-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/heiner-wilmer-bischof-muenster-katholiken",
-      "published": "Mon, 21 Dec 2026 10:45:14 -0000",
-      "published_display": "21.12.2026 · 10:45 Uhr"
-    },
-    {
       "title": "Künstliche Intelligenz: Telekom kündigt großes KI-Rechenzentrum in Bayern an",
       "summary": "Der Freistaat Bayern und die Telekom wollen den Ausbau von KI-Infrastruktur beschleunigen. Teil einer Absichtserklärung ist der Bau eines Rechenzentrums in Schweinfurt.",
       "image": "https://img.zeit.de/digital/2026-12/deutsche-telekom-bayern-ki-gigafactory-schweinfurt-gxe-foto-1/original__640x360",
@@ -353,22 +433,6 @@
       "link": "https://www.zeit.de/feuilleton/musik/2026-12/frankie-valli-four-seasons-sherry-cant-take-my-eyes-off-you-tod-gxe",
       "published": "Mon, 21 Dec 2026 08:10:20 -0000",
       "published_display": "21.12.2026 · 08:10 Uhr"
-    },
-    {
-      "title": "Forsa-Umfrage: Mehrheit der Deutschen will öffentlich-rechtlichen Rundfunk behalten",
-      "summary": "54 Prozent der Befragten wollen ARD und ZDF laut einer Forsa-Umfrage behalten, rund ein Drittel umfassend reformieren. Im Osten ist die Zustimmung zu einer Reform größer.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/forsa-umfrage-oeffentlich-rechtlicher-rundfunk-ard-afd-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/forsa-umfrage-oeffentlich-rechtlicher-rundfunk-ard-afd",
-      "published": "Mon, 21 Dec 2026 06:54:20 -0000",
-      "published_display": "21.12.2026 · 06:54 Uhr"
-    },
-    {
-      "title": "Attacken auf IT-Systeme: Microsoft-Chef fordert mehr Sicherheit durch gemeinsame KI-Forschung",
-      "summary": "Cyberkriminelle können mithilfe von KI Sicherheitslücken aufdecken. Deshalb regt Microsoft-Chef Nadella an, dass sich die Anbieter führender KI-Modelle zusammenschließen.",
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/satya-nadella-microsoft-ki-cyberangriffe-sicherheit-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/satya-nadella-microsoft-ki-cyberangriffe-sicherheit-gxe",
-      "published": "Mon, 21 Dec 2026 06:31:11 -0000",
-      "published_display": "21.12.2026 · 06:31 Uhr"
     },
     {
       "title": "OpenAI: OpenAI stoppt KI, die ihre Wartezeit kreativ nutzte",
@@ -457,22 +521,6 @@
       "link": "https://www.zeit.de/feuilleton/film/2026-12/dune-part-three-premiere-china-absage-dalai-lama-gxe",
       "published": "Sat, 19 Dec 2026 12:12:30 -0000",
       "published_display": "19.12.2026 · 12:12 Uhr"
-    },
-    {
-      "title": "ZDF Magazin Royale: Und noch mal Sorry an die Taliban",
-      "summary": "In der deutschen Fernsehlandschaft war Jan Böhmermanns »ZDF Magazin Royale« oft eine der wenigen Sensationen. Seine letzte Satiresendung zeigt noch einmal, warum.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/zdf-magazin-royal-jan-boehmermann-ende-kritik-bilder/93088-6-2-s-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/zdf-magazin-royal-jan-boehmermann-ende-kritik",
-      "published": "Sat, 19 Dec 2026 12:05:17 -0000",
-      "published_display": "19.12.2026 · 12:05 Uhr"
-    },
-    {
-      "title": "AfD-Regierung in Sachsen-Anhalt: Widerstand geht anders",
-      "summary": "Hier eine eilige Demo gegen die AfD, da ein schnelles Parteienbündnis: So richtet man nichts aus gegen die AfD. Eine erfolgreiche Strategie muss ihre Wähler beachten.",
-      "image": "https://img.zeit.de/2026/55/afd-regierung-sachsen-anhalt-ulrich-siegmund-umgang-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/55/afd-regierung-sachsen-anhalt-ulrich-siegmund-umgang",
-      "published": "Sat, 19 Dec 2026 11:06:14 -0000",
-      "published_display": "19.12.2026 · 11:06 Uhr"
     },
     {
       "title": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
