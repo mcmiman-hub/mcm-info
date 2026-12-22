@@ -1,86 +1,294 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-22T11:23:51.071982+00:00",
+  "updated": "2026-12-22T18:11:32.967081+00:00",
   "items": [
     {
-      "title": "Betrug: Falscher Polizist erbeutet Goldmünzen für über 100.000 Euro",
+      "title": "Fall in Mexiko: Vampirroman soll Mord inspiriert haben - Autor festgenommen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/falscher-polizist-erbeutet-goldmuenzen-fuer-ueber-100-000-euro-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/falscher-polizist-erbeutet-goldmuenzen-fuer-ueber-100-000-euro",
-      "published": "Tue, 22 Dec 2026 11:18:03 -0000",
-      "published_display": "22.12.2026 · 11:18 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/vampirroman-soll-mord-inspiriert-haben-autor-festgenommen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/vampirroman-soll-mord-inspiriert-haben-autor-festgenommen",
+      "published": "Tue, 22 Dec 2026 18:07:42 -0000",
+      "published_display": "22.12.2026 · 18:07 Uhr"
     },
     {
-      "title": "Frau starb im Juli: Messerangriff auf Mutter: Mann soll dauerhaft in Psychiatrie",
+      "title": "MERS-Virus: Geht das schon wieder los?",
+      "summary": "In China haben sich drei Menschen mit dem MERS-Virus infiziert, einem Erreger, dem die WHO Pandemiepotenzial bescheinigt. Wie Experten die Lage einschätzen.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus",
+      "published": "Tue, 22 Dec 2026 18:04:04 -0000",
+      "published_display": "22.12.2026 · 18:04 Uhr"
+    },
+    {
+      "title": "Umgang mit der AfD: Fegebank wirft Merz Wegducken bei AfD-Verbotsprüfung vor",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/messerangriff-auf-mutter-mann-soll-dauerhaft-in-psychiatrie-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/messerangriff-auf-mutter-mann-soll-dauerhaft-in-psychiatrie",
-      "published": "Tue, 22 Dec 2026 11:17:39 -0000",
-      "published_display": "22.12.2026 · 11:17 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/fegebank-wirft-merz-wegducken-bei-afd-verbotspruefung-vor-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/fegebank-wirft-merz-wegducken-bei-afd-verbotspruefung-vor",
+      "published": "Tue, 22 Dec 2026 17:58:06 -0000",
+      "published_display": "22.12.2026 · 17:58 Uhr"
     },
     {
-      "title": "Nach verheerendem Brand: Expertengruppe soll bald zu Aufbau von Kehlsteinhaus beraten",
+      "title": "Grenzkontrollen: Bundespolizei kontrolliert 2027 seltener an deutschen Landesgrenzen",
+      "summary": "An deutschen Grenzen soll es vom 1. Januar an weniger stationäre Kontrollen und mehr mobile Fahndungen gegen. Das soll die Wartezeiten für Pendler und Reisende verkürzen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung",
+      "published": "Tue, 22 Dec 2026 17:56:13 -0000",
+      "published_display": "22.12.2026 · 17:56 Uhr"
+    },
+    {
+      "title": "Gaspreise: Gas wird deutlich günstiger – aber nicht für Verbraucher",
+      "summary": "Der Börsenpreis für Erdgas ist um ein Drittel niedriger als im Oktober. Doch Privatkunden spüren davon wenig. Und Fachleute glauben nicht an eine dauerhafte Entspannung.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/url-gaspreis-energieversorgung-lng-import-abhaengigkeit-usa-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/gaspreis-energieversorgung-lng-import-abhaengigkeit-usa",
+      "published": "Tue, 22 Dec 2026 17:55:10 -0000",
+      "published_display": "22.12.2026 · 17:55 Uhr"
+    },
+    {
+      "title": "Jagd auf auffälliges Tier: Neue Zuständigkeit im Streit um den Wolfsabschuss",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/expertengruppe-soll-bald-zu-aufbau-von-kehlsteinhaus-beraten-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/expertengruppe-soll-bald-zu-aufbau-von-kehlsteinhaus-beraten",
-      "published": "Tue, 22 Dec 2026 11:14:14 -0000",
-      "published_display": "22.12.2026 · 11:14 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/neue-zustaendigkeit-im-streit-um-den-wolfsabschuss-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/neue-zustaendigkeit-im-streit-um-den-wolfsabschuss",
+      "published": "Tue, 22 Dec 2026 17:54:05 -0000",
+      "published_display": "22.12.2026 · 17:54 Uhr"
     },
     {
-      "title": "Explosion in Bahnhofsnähe: Festnahme nach Handgranatenexplosion in Augsburg",
+      "title": "Deutsche Bahn: Aufsichtsrat der Bahn steht vor Führungswechsel",
+      "summary": "Der Aufsichtsrat der Deutschen Bahn soll einen neuen Vorsitz erhalten. Verkehrsminister Steffen Bilger schlägt Ex-Lufthansa-Chef Christoph Franz als Nachfolger vor.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz",
+      "published": "Tue, 22 Dec 2026 17:51:41 -0000",
+      "published_display": "22.12.2026 · 17:51 Uhr"
+    },
+    {
+      "title": "Genehmigung: Teslas dürfen in Deutschland Fahrassistenzsystem nutzen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/festnahme-nach-handgranatenexplosion-in-augsburg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/festnahme-nach-handgranatenexplosion-in-augsburg",
-      "published": "Tue, 22 Dec 2026 11:11:52 -0000",
-      "published_display": "22.12.2026 · 11:11 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/teslas-duerfen-in-deutschland-fahrassistenzsystem-nutzen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/teslas-duerfen-in-deutschland-fahrassistenzsystem-nutzen",
+      "published": "Tue, 22 Dec 2026 17:35:46 -0000",
+      "published_display": "22.12.2026 · 17:35 Uhr"
     },
     {
-      "title": "Frau starb 1987: DNA-Spur führt nach fast 40 Jahren zu mutmaßlichem Täter",
+      "title": "Mobbing-Affäre: Wüst nimmt Mobbing-Vorwürfe gegen Minister ernst",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/dna-spur-fuehrt-nach-fast-40-jahren-zu-mutmasslichem-taeter-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/dna-spur-fuehrt-nach-fast-40-jahren-zu-mutmasslichem-taeter",
-      "published": "Tue, 22 Dec 2026 11:11:33 -0000",
-      "published_display": "22.12.2026 · 11:11 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/wuest-nimmt-mobbing-vorwuerfe-gegen-minister-ernst-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/wuest-nimmt-mobbing-vorwuerfe-gegen-minister-ernst",
+      "published": "Tue, 22 Dec 2026 17:26:23 -0000",
+      "published_display": "22.12.2026 · 17:26 Uhr"
     },
     {
-      "title": "Explosion in serbischer Sprengstofffabrik: Inzwischen 20 Tote nach Explosion in Sprengstofffabrik in Serbien",
-      "summary": "Die Zahl der Toten nach der Explosion in der serbischen Sprengstofffabrik steigt auf 20. Russland weist die Vorwürfe, dafür verantwortlich zu sein, als haltlos zurück.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe",
-      "published": "Tue, 22 Dec 2026 11:10:26 -0000",
-      "published_display": "22.12.2026 · 11:10 Uhr"
+      "title": "Jahresrückblick 2026: Bilder, die bleiben",
+      "summary": "Krieg gegen den Iran, historische Wahlentscheidungen und Proteste, die viel in Bewegung bringen: Wir zeigen unsere besten Fotos von prägenden Ereignissen in diesem Jahr.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahresrueckblick-2026-fotografie-bilder-ereignisse-bild-65/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahresrueckblick-2026-fotografie-bilder-ereignisse",
+      "published": "Tue, 22 Dec 2026 17:25:36 -0000",
+      "published_display": "22.12.2026 · 17:25 Uhr"
     },
     {
-      "title": "Betrugs-Vorwürfe: Frankfurter Awo-Prozess soll im Frühjahr beginnen",
+      "title": "Architektur: Trump will Gelände des Weißen Hauses erweitern",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/frankfurter-awo-prozess-soll-im-fruehjahr-beginnen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/frankfurter-awo-prozess-soll-im-fruehjahr-beginnen",
-      "published": "Tue, 22 Dec 2026 11:08:59 -0000",
-      "published_display": "22.12.2026 · 11:08 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/trump-will-gelaende-des-weissen-hauses-erweitern-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/trump-will-gelaende-des-weissen-hauses-erweitern",
+      "published": "Tue, 22 Dec 2026 17:24:01 -0000",
+      "published_display": "22.12.2026 · 17:24 Uhr"
     },
     {
-      "title": "Urteil: Töchter 16 Jahre lang missbraucht - Haft",
+      "title": "Tod des Fußballhelden: Hohe Haftstrafen im Maradona-Prozess",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/toechter-16-jahre-lang-missbraucht-haft-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/toechter-16-jahre-lang-missbraucht-haft",
-      "published": "Tue, 22 Dec 2026 11:06:59 -0000",
-      "published_display": "22.12.2026 · 11:06 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/hohe-haftstrafen-fuer-angeklagte-im-maradona-prozess-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/hohe-haftstrafen-fuer-angeklagte-im-maradona-prozess",
+      "published": "Tue, 22 Dec 2026 17:22:44 -0000",
+      "published_display": "22.12.2026 · 17:22 Uhr"
     },
     {
-      "title": "Kriminalität: Zweijähriger in Regensburg getötet - Tatverdächtige gefasst",
+      "title": "Kriminelle Jugendliche Potsdam: Jugendgewalt: Teenager aus Einrichtung verschwunden",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/zweijaehriger-in-regensburg-getoetet-tatverdaechtige-gefasst-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/zweijaehriger-in-regensburg-getoetet-tatverdaechtige-gefasst",
-      "published": "Tue, 22 Dec 2026 11:06:26 -0000",
-      "published_display": "22.12.2026 · 11:06 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/22/jugendgewalt-teenager-aus-einrichtung-verschwunden-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/jugendgewalt-teenager-aus-einrichtung-verschwunden",
+      "published": "Tue, 22 Dec 2026 17:21:30 -0000",
+      "published_display": "22.12.2026 · 17:21 Uhr"
     },
     {
-      "title": "Waffen im Ukrainekrieg: Ukraine meldet erfolgreichen Kampfeinsatz eigener ballistischer Rakete",
-      "summary": "Zum ersten Mal setzt die Ukraine nach eigenen Angaben erfolgreich eine ballistische Rakete aus Eigenproduktion ein. Ziel war offenbar eine russische Kaserne in Cherson.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-fire-point-cherson-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-fire-point-cherson-gxe",
-      "published": "Tue, 22 Dec 2026 11:06:05 -0000",
-      "published_display": "22.12.2026 · 11:06 Uhr"
+      "title": "Kinojahr 2026: Das sind die besten Filme des Jahres",
+      "summary": "Tischtennis, Thomas Mann und eine Überraschung aus Südkorea: 2026 war ein großartiges Jahr für Kinogänger. Diese Filme sind uns besonders im Gedächtnis geblieben.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino",
+      "published": "Tue, 22 Dec 2026 17:07:26 -0000",
+      "published_display": "22.12.2026 · 17:07 Uhr"
+    },
+    {
+      "title": "Weihnachten und Familie: Weihnachten ist eine Zumutung. Aber vielleicht die beste, die es gibt",
+      "summary": "Manchmal erträgt man es kaum, Weihnachten »so wie immer« mit der Familie zu begehen. Doch wer die Ambivalenz erkennt und aushält, lernt etwas Wichtiges über das Leben.",
+      "image": "https://img.zeit.de/familie/2026-12/weihnachten-familie-erwartungen-stress-bild-2/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/weihnachten-familie-erwartungen-stress",
+      "published": "Tue, 22 Dec 2026 17:04:30 -0000",
+      "published_display": "22.12.2026 · 17:04 Uhr"
+    },
+    {
+      "title": "Twitch: Bundesnetzagentur fordert Streamingplattform Twitch zu Änderungen auf",
+      "summary": "Twitch soll Vorgaben des EU‑Gesetzes für digitale Dienste nicht ausreichend umgesetzt haben. Das ergab die Auswertung von Daten, die es der Prüfstelle geliefert hatte.",
+      "image": "https://img.zeit.de/digital/2026-12/twitch-bundesnetzagentur-digitale-dienste-gesetz-meldeverfahren-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/twitch-bundesnetzagentur-digitale-dienste-gesetz-meldeverfahren",
+      "published": "Tue, 22 Dec 2026 16:56:07 -0000",
+      "published_display": "22.12.2026 · 16:56 Uhr"
+    },
+    {
+      "title": "Gadi Eisenkot und Donald Trump: Eisenkot trifft zu Gespräch mit Trump in Florida ein",
+      "summary": "Der neue israelische Ministerpräsident Gadi Eisenkot ist in Florida gelandet. Er rechnet beim Treffen mit US-Präsident Trump mit einem »kurzen, zielgerichteten Gespräch«.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/gadi-eisenkot-donald-trump-treffen-florida-mar-a-lago-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-donald-trump-treffen-florida-mar-a-lago",
+      "published": "Tue, 22 Dec 2026 16:55:35 -0000",
+      "published_display": "22.12.2026 · 16:55 Uhr"
+    },
+    {
+      "title": "Fehlerhafte Abschlusszeugnisse: Skandal um fehlerhafte Zeugnisse",
+      "summary": "Weil Abschlüsse falsch berechnet wurden, haben Schulen und Weiterbildungseinrichtungen in Niedersachsen massenhaft falsche Zeugnisse vergeben.",
+      "image": "https://img.zeit.de/video/2026-12/161222-tn-wikimedia-commons-pixabay-1-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/url-abschlusszeugnisse-schulen-niedersachsen-falsch-berechnung",
+      "published": "Tue, 22 Dec 2026 16:52:00 -0000",
+      "published_display": "22.12.2026 · 16:52 Uhr"
+    },
+    {
+      "title": "Automatisiertes Fahren: Audi und Cariad dürfen autonome Systeme auf Autobahn testen",
+      "summary": "Das Kraftfahrt-Bundesamt hat die Erprobung eines Fahrsystems mit dem zweithöchsten Automatisierungsgrad auf Autobahnen genehmigt. Fahrende greifen nur bei Bedarf ein.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/audi-vw-cariad-level-4-automatisiertes-fahren-kba-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/audi-vw-cariad-level-4-automatisiertes-fahren-kba",
+      "published": "Tue, 22 Dec 2026 16:45:17 -0000",
+      "published_display": "22.12.2026 · 16:45 Uhr"
+    },
+    {
+      "title": "Archäologie: 150-Quadratmeter-Mosaik in Aristoteles-Schule entdeckt",
+      "summary": "Das rund 2. 400 Jahre alte Mosaik schmückte wohl einen Festsaal im nordgriechischen Mieza, wo Aristoteles Alexander den Großen lehrte. Erst die Hälfte ist freigelegt.",
+      "image": "https://img.zeit.de/video/2026-12/2026-12-22t085111z-87732636-rc2wcpatzpl9-rtrmadp-3-greece-archaeology-bild-2/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/griechenland-mosaik-mieza-aristoteles-gymnasion-griechenland",
+      "published": "Tue, 22 Dec 2026 16:37:52 -0000",
+      "published_display": "22.12.2026 · 16:37 Uhr"
+    },
+    {
+      "title": "Diego Maradona: Langjährige Haftstrafen gegen Hauptangeklagte im Maradona-Prozess",
+      "summary": "Drei Mitglieder des medizinischen Teams von Diego Maradona müssen für acht bis zehn Jahre in Haft. Sie sollen für den Tod des Fußballers mitverantwortlich sein.",
+      "image": "https://img.zeit.de/sport/2026-12/diego-maradona-tod-prozess-argentinien-arzt-haft-foto-1/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/diego-maradona-tod-prozess-argentinien-arzt-haft",
+      "published": "Tue, 22 Dec 2026 16:37:10 -0000",
+      "published_display": "22.12.2026 · 16:37 Uhr"
+    },
+    {
+      "title": "Gadi Eisenkot in Florida: Eisenkot trifft Trump: Wohin steuern Israel und die USA?",
+      "summary": "Israels neuer Ministerpräsident Eisenkot trifft US-Präsident Trump. Wie entwickelt sich das Verhältnis? Und: Merz lehnt eine AfD-Verbotsprüfung ab.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/gadie-eisenkot-florida-donald-trump-nachrichtenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/gadie-eisenkot-florida-donald-trump-nachrichtenpodcast",
+      "published": "Tue, 22 Dec 2026 16:18:46 -0000",
+      "published_display": "22.12.2026 · 16:18 Uhr"
+    },
+    {
+      "title": "Bundesgerichtshof: Polizist muss wegen Schüssen auf Flüchtenden erneut vor Gericht",
+      "summary": "Der Bundesgerichtshof hat den Freispruch eines Düsseldorfer Polizisten aufgehoben. Dessen Schüsse in den Rücken eines flüchtenden Mannes seien unverhältnismäßig gewesen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/bgh-polizeikommissar-duesseldorf-schuesse-freispruch-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/bgh-polizeikommissar-duesseldorf-schuesse-freispruch",
+      "published": "Tue, 22 Dec 2026 16:03:38 -0000",
+      "published_display": "22.12.2026 · 16:03 Uhr"
+    },
+    {
+      "title": "Spielekonsolen: Was, die Playstation 5 kostet jetzt 1.000 Euro?!",
+      "summary": "Wer eine Konsole verschenkt, muss viel Geld ausgeben. KI braucht so viele Chips, dass kaum welche für Gamer bleiben. Und es gibt keine Anzeichen, dass die Preise sinken.",
+      "image": "https://img.zeit.de/digital/games/2026-12/spielekonsolen-preise-ps5-xbox-nintendo-chip-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/games/2026-12/spielekonsolen-preise-ps5-xbox-nintendo-chip",
+      "published": "Tue, 22 Dec 2026 15:56:13 -0000",
+      "published_display": "22.12.2026 · 15:56 Uhr"
+    },
+    {
+      "title": "Schach: Schachbretträtsel",
+      "summary": "Mit welcher kleinen Kombination konnte Weiß am Zug gewinnen?",
+      "image": "https://img.zeit.de/spiele/spiele-schach-teaser-neu/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026/56/schach",
+      "published": "Tue, 22 Dec 2026 15:47:56 -0000",
+      "published_display": "22.12.2026 · 15:47 Uhr"
+    },
+    {
+      "title": "»Harry Potter und der Stein der Weisen«: Und wie ist der neue Harry?",
+      "summary": "Für seine »Harry Potter«-Serie hat HBO eine gewaltige Welt erschaffen. Gewaltig ist aber auch der Gegenwind früherer Fans. Ein Besuch am Set und bei der Weltpremiere",
+      "image": "https://img.zeit.de/2026/56/und-wie-ist-der-neue-harry-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/56/harry-potter-serie-hbo-jk-rowling-leavesden-dominic-mclaughlin",
+      "published": "Tue, 22 Dec 2026 15:47:45 -0000",
+      "published_display": "22.12.2026 · 15:47 Uhr"
+    },
+    {
+      "title": "ZEITmagazin-Weihnachtspreisrätsel: Zeitmagazin-Weihnachtspreisrätsel",
+      "summary": "",
+      "image": "https://img.zeit.de/spiele/spiele-ecke-teaser-neu/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026/56/zeitmagazin-weihnachtspreisraetsel-kreuzwortraetsel-winter-gedicht-gewinnspiel",
+      "published": "Tue, 22 Dec 2026 15:46:59 -0000",
+      "published_display": "22.12.2026 · 15:46 Uhr"
+    },
+    {
+      "title": "Margot Käßmann und Marianne Birthler: Ist Pazifismus heute noch vertretbar?",
+      "summary": "Margot Käßmann und Marianne Birthler kommen beide aus der Friedensbewegung. Aber in der Frage, ob man der Ukraine Waffen liefern soll, liegen sie über Kreuz.",
+      "image": "https://img.zeit.de/2026/56/ist-pazifismus-heute-noch-vertretbar-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/56/margot-kaessmann-marianne-birthler-pazifismus-ukrainekrieg-waffenlieferungen",
+      "published": "Tue, 22 Dec 2026 15:46:51 -0000",
+      "published_display": "22.12.2026 · 15:46 Uhr"
+    },
+    {
+      "title": "Türkei: Staatsanwaltschaft fordert mehr als 377 Jahre Haft für İmamoğlu",
+      "summary": "Zum Ende des Korruptionsprozesses gegen Ekrem İmamoğlu fordert die Staatsanwaltschaft eine lange Haftstrafe. Istanbuls früherer Bürgermeister beteuert seine Unschuld.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ekrem-imamoglu-prozess-istanbul-chp-yeni-haft-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/ekrem-imamoglu-prozess-istanbul-chp-yeni-haft",
+      "published": "Tue, 22 Dec 2026 15:33:39 -0000",
+      "published_display": "22.12.2026 · 15:33 Uhr"
+    },
+    {
+      "title": "Sachsen-Anhalt: AfD will Verbotsverfahren für Waffenbesitz von Mitgliedern aussetzen",
+      "summary": "In Sachsen-Anhalt laufen Verfahren gegen den Waffenbesitz von rechtsextremen AfD‑Mitgliedern. Laut AfD-Innenminister Büttner sollen die Verfahren ausgesetzt werden.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-matthias-buettner-afd-waffenrecht-verfassungsschutz-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-matthias-buettner-afd-waffenrecht-verfassungsschutz",
+      "published": "Tue, 22 Dec 2026 15:22:20 -0000",
+      "published_display": "22.12.2026 · 15:22 Uhr"
+    },
+    {
+      "title": "Anschlagsversuch: Offenbar Anschlag auf Rüstungsfirma in Südbaden vereitelt",
+      "summary": "Weil sie einen Anschlag auf ein Unternehmen in Südbaden geplant haben sollen, sind zwei Letten in U‑Haft. Die Firma baut Drohnenteile, die in der Ukraine verbaut werden.",
+      "image": "https://img.zeit.de/politik/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe-bild-2/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
+      "published": "Tue, 22 Dec 2026 15:09:04 -0000",
+      "published_display": "22.12.2026 · 15:09 Uhr"
+    },
+    {
+      "title": "Dokuserie über Justin Timberlake: Und plötzlich wird es abgründig",
+      "summary": "Eine unerwartet gute Dokuserie lässt Justin Timberlake zwei Folgen lang schlecht aussehen. Doch dann macht der Popstar öffentlich, als Kind missbraucht worden zu sein.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/justin-timberlake-doku-serie-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/dokuserie-justin-timberlake-apple-tv-streaming-missbrauch",
+      "published": "Tue, 22 Dec 2026 14:19:01 -0000",
+      "published_display": "22.12.2026 · 14:19 Uhr"
+    },
+    {
+      "title": "Kinderhilfswerk: Unicef-Foto des Jahres soll »Hommage an ukrainische Kinder« sein",
+      "summary": "Das Unicef-Foto des Jahres 2026 zeigt einen ukrainischen Jungen, der einen russischen Angriff überlebt hat. Die Fotografin Gaëlle Girbes dokumentierte Kindermut.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/unicef-foto-des-jahres-2026-gaelle-girbes-ukraine-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/unicef-foto-des-jahres-2026-gaelle-girbes-ukraine",
+      "published": "Tue, 22 Dec 2026 13:09:30 -0000",
+      "published_display": "22.12.2026 · 13:09 Uhr"
+    },
+    {
+      "title": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
+      "summary": "Pigment bietet KI-Simulationen zur Unternehmensplanung an. Zu seinen Kunden zählen große Firmen wie Anthropic. 2027 könnte SAP das französische Start-up übernehmen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung",
+      "published": "Tue, 22 Dec 2026 11:59:02 -0000",
+      "published_display": "22.12.2026 · 11:59 Uhr"
+    },
+    {
+      "title": "»Die Physiker« am Burgtheater: Holy Shit Holy Shit Holy Shit",
+      "summary": "Grandioses Gegengift zur KI-Apokalypse: In Dürrenmatts »Die Physiker« in Wien wärmt der Glaube daran, dass der Weltuntergang vielleicht doch noch verhindert werden kann.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/burg-diephysiker-hp2-tommyhetzel-740-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/die-physiker-burgtheater-wien-wissenschaft",
+      "published": "Tue, 22 Dec 2026 11:45:03 -0000",
+      "published_display": "22.12.2026 · 11:45 Uhr"
+    },
+    {
+      "title": "Pferdekauf: Der verschwundene Hund und das verschwiegene Pferd",
+      "summary": "Ein verschwiegenes Pferd, ein Hund auf der Flucht, Katzen mit Unterhalt. Amtsrichter Thomas Melzer zeigt, wie viel Gefühl in Tierstreits steckt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/verbrechen-podcast-weihnachten-spezial-2026/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/pferdekauf-nierenfehlbildung-streit-verbrechen-podcast",
+      "published": "Tue, 22 Dec 2026 11:42:47 -0000",
+      "published_display": "22.12.2026 · 11:42 Uhr"
     },
     {
       "title": "Anschlag in Buffalo: Rassistischem Täter von Buffalo droht Todesstrafe",
@@ -89,70 +297,6 @@
       "link": "https://www.zeit.de/politik/ausland/2026-12/buffalo-supermarkt-anschlag-hassverbrechen-schuldspruch",
       "published": "Tue, 22 Dec 2026 11:02:44 -0000",
       "published_display": "22.12.2026 · 11:02 Uhr"
-    },
-    {
-      "title": "AfD-Verbotsverfahren: Banaszak kritisiert Merz, Richter lehnen Vorprüfung von AfD-Verbot ab",
-      "summary": "Der Grünenchef nennt Merz' Absage an eine Arbeitsgruppe zur AfD-Verbotsprüfung unverantwortlich. Mehrere ehemalige Verfassungsrichter sehen eine Vorprüfung kritisch.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe",
-      "published": "Tue, 22 Dec 2026 10:50:40 -0000",
-      "published_display": "22.12.2026 · 10:50 Uhr"
-    },
-    {
-      "title": "Fußball: Jonathan Tah, wie wird man einer der besten Verteidiger der Welt?",
-      "summary": "Wie geht man mit dem verschossenen Elfmeter bei der WM um? Und was sagt man als Fußballer dem Bundeskanzler? Jonathan Tah über Mentalität, Politik und Homophobie.",
-      "image": "https://img.zeit.de/sport/2026-12/jonathan-tah-interviewpodcast-alles-gesagt-aufmacher/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/jonathan-tah-interviewpodcast-alles-gesagt",
-      "published": "Tue, 22 Dec 2026 10:49:49 -0000",
-      "published_display": "22.12.2026 · 10:49 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Ukraine meldet erfolgreichen Kampfeinsatz eigener ballistischer Rakete",
-      "summary": "Eine von der Ukraine entwickelte ballistische Rakete soll erstmals ein russisches Ziel getroffen haben. Russland attackiert erneut Brücken in Saporischschja. Das Liveblog",
-      "image": "https://img.zeit.de/politik/2026-12/france-ukraine-defence-security-fair-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Tue, 22 Dec 2026 10:35:56 -0000",
-      "published_display": "22.12.2026 · 10:35 Uhr"
-    },
-    {
-      "title": "RB Leipzig: Red Bull verleiht Prügel",
-      "summary": "RB Leipzig gilt als besonders familienfreundlicher Verein. Doch nun findet sich auch dort etwas, das es bei anderen Klubs schon lange gibt: Hooligans.",
-      "image": "https://img.zeit.de/sport/2026-12/rb-leipzig-fussballverein-red-bull-hooligans-2/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/rb-leipzig-fussballverein-red-bull-hooligans",
-      "published": "Tue, 22 Dec 2026 10:33:59 -0000",
-      "published_display": "22.12.2026 · 10:33 Uhr"
-    },
-    {
-      "title": "Washington, D.C.: US-Hauptsitz des Roten Kreuzes soll offenbar an Trump-Stiftung gehen",
-      "summary": "Donald Trump will sich offenbar den historischen Hauptsitz des Roten Kreuzes für seine Präsidentenbibliothek sichern. Die Organisation wurde nicht offiziell informiert.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/red-cross-hauptsitz-washington-dc-gsa-donald-trump-praesidentenbibliothek-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/red-cross-hauptsitz-washington-dc-gsa-donald-trump-praesidentenbibliothek-gxe",
-      "published": "Tue, 22 Dec 2026 10:31:06 -0000",
-      "published_display": "22.12.2026 · 10:31 Uhr"
-    },
-    {
-      "title": "Kinojahr 2026: Das sind die besten Filme des Jahres",
-      "summary": "Tischtennis, Thomas Mann und eine Überraschung aus Südkorea: 2026 war ein großartiges Jahr für Kinogänger. Diese Filme sind uns besonders im Gedächtnis geblieben.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/film/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino",
-      "published": "Tue, 22 Dec 2026 10:17:31 -0000",
-      "published_display": "22.12.2026 · 10:17 Uhr"
-    },
-    {
-      "title": "Hongkong: Hongkonger Demokratieaktivist Jimmy Lai im Krankenhaus",
-      "summary": "Der inhaftierte Demokratieaktivist Jimmy Lai ist nach Medienberichten in eine Klinik gebracht worden. Der 79-Jährige war im Februar zu 20 Jahren Haft verurteilt worden.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/jimmy-lai-hongkong-demokratie-krankenhaus-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/jimmy-lai-hongkong-demokratie-krankenhaus-gxe",
-      "published": "Tue, 22 Dec 2026 10:05:43 -0000",
-      "published_display": "22.12.2026 · 10:05 Uhr"
-    },
-    {
-      "title": "Baden-Würtemberg: Polizei nimmt Verdächtige wegen Anschlagsplänen auf Rüstungsfirma fest",
-      "summary": "Weil sie einen Brandanschlag in Südbaden vorbereitet haben sollen, befinden sich zwei Männer in Untersuchungshaft. Die Ermittler schließen russische Sabotage nicht aus.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
-      "published": "Tue, 22 Dec 2026 10:04:11 -0000",
-      "published_display": "22.12.2026 · 10:04 Uhr"
     },
     {
       "title": "Bundesverfassungsgericht: Beschwerde gegen Einkommensgrenze bei Elternunterhalt gescheitert",
@@ -171,28 +315,12 @@
       "published_display": "22.12.2026 · 09:49 Uhr"
     },
     {
-      "title": "Verkehrswende: Deutsche Umwelthilfe fordert höhere Parkpreise in Innenstädten",
-      "summary": "Umweltschützer haben die Preise fürs Parken in deutschen Innenstädten als zu niedrig kritisiert. Städte »verramschten« kostbaren öffentlichen Raum.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/parkgebuehren-staedte-parken-kosten-deutsche-umwelthilfe-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/parkgebuehren-staedte-parken-kosten-deutsche-umwelthilfe-gxe",
-      "published": "Tue, 22 Dec 2026 09:39:29 -0000",
-      "published_display": "22.12.2026 · 09:39 Uhr"
-    },
-    {
       "title": "Tod von Diego Maradona: Gericht spricht Urteil im Prozess gegen Maradonas Ärzte",
       "summary": "Der zweite Prozess gegen das ärztliche Behandlungsteam des Fußballstars Diego Maradona endet. Die Staatsanwaltschaft wirft ihm fahrlässige Behandlung mit Todesfolge vor.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/diego-maradona-tod-prozess-argentinien-aerzte-pflege-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/diego-maradona-tod-prozess-argentinien-aerzte-pflege-gxe",
       "published": "Tue, 22 Dec 2026 09:35:11 -0000",
       "published_display": "22.12.2026 · 09:35 Uhr"
-    },
-    {
-      "title": "AfD-Regierung in Sachsen-Anhalt: So verlaufen die ersten 100 Tage der AfD-Minderheitsregierung",
-      "summary": "Die AfD will Sachsen-Anhalt verändern, für die ersten 100 Tage hat sie große Pläne. Was die Regierung von Ulrich Siegmund umsetzt und woran sie scheitert. Die Chronologie",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-regierung-magdeburg-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-nach-der-wahl",
-      "published": "Tue, 22 Dec 2026 09:09:17 -0000",
-      "published_display": "22.12.2026 · 09:09 Uhr"
     },
     {
       "title": "Feiertage: Geburtenzahl in Deutschland an Weihnachten am niedrigsten",
@@ -209,14 +337,6 @@
       "link": "https://www.zeit.de/2026/55/jem-calder-ich-moechte-dass-du-gluecklich-bist-roman-london",
       "published": "Tue, 22 Dec 2026 06:20:15 -0000",
       "published_display": "22.12.2026 · 06:20 Uhr"
-    },
-    {
-      "title": "Pferdekauf: Der verschwundene Hund und das verschwiegene Pferd",
-      "summary": "Ein verschwiegenes Pferd, ein Hund auf der Flucht, Katzen mit Unterhalt. Amtsrichter Thomas Melzer zeigt, wie viel Gefühl in Tierstreits steckt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/verbrechen-podcast-weihnachten-spezial-2026/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/pferdekauf-nierenfehlbildung-streit-verbrechen-podcast",
-      "published": "Tue, 22 Dec 2026 05:00:23 -0000",
-      "published_display": "22.12.2026 · 05:00 Uhr"
     },
     {
       "title": "Altersvorsorgedepot: Wie der Staat die Sparer warten lässt",
@@ -299,14 +419,6 @@
       "published_display": "21.12.2026 · 18:14 Uhr"
     },
     {
-      "title": "Kommunikation in der Familie: Wann Schweigen in Familien zum Problem wird",
-      "summary": "Stille Nacht: Selten klingt Schweigen in Familien so laut wie an Weihnachten. Es kann Ausdruck von vielem sein, man muss es richtig deuten. So kann man es durchbrechen.",
-      "image": "https://img.zeit.de/familie/2026-12/stille-nacht-schweigen-familie-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/kommunikation-familie-schweigen-weihnachten",
-      "published": "Mon, 21 Dec 2026 17:54:15 -0000",
-      "published_display": "21.12.2026 · 17:54 Uhr"
-    },
-    {
       "title": "Brexit-Regeln für E-Autos: EU und Großbritannien verschieben Brexit-Zölle auf E-Autos",
       "summary": "Zum 1. Januar sollten Zölle von zehn Prozent auf Exporte von E-Autos fällig werden. Die Regierung in London einigt sich mit der EU auf einen Aufschub.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/brexit-e-autos-zoll-ursprungsregeln-grossbritannien-batterien-foto-1/original__640x360",
@@ -323,30 +435,6 @@
       "published_display": "21.12.2026 · 17:04 Uhr"
     },
     {
-      "title": "Großbritannien: Lebenslange Haft für Briten wegen Vergewaltigung seiner betäubten Frau",
-      "summary": "Weil er seine Frau vergewaltigte und anderen Männern zur Vergewaltigung anbot, kommt ein Brite lebenslang in Haft. Der Fall erinnert an den der Französin Gisèle Pelicot.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/grossbritannien-philip-young-haft-sexueller-missbrauch-joanne-young-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/grossbritannien-philip-young-haft-sexueller-missbrauch-joanne-young",
-      "published": "Mon, 21 Dec 2026 16:53:01 -0000",
-      "published_display": "21.12.2026 · 16:53 Uhr"
-    },
-    {
-      "title": "Onsernone: Bei Zuzug Kind",
-      "summary": "Niedrige Geburtenraten machen erfinderisch. In der Schweiz bekommt jedes Paar, das nach Onsernone im Tessin zieht, einen Beitrag zur künstlichen Befruchtung",
-      "image": "https://img.zeit.de/2026/55/ihr-kinderlein-kommet-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/55/onsernone-abwanderung-schweizer-alpen-foerderung-in-vitro-fertilisation",
-      "published": "Mon, 21 Dec 2026 16:41:03 -0000",
-      "published_display": "21.12.2026 · 16:41 Uhr"
-    },
-    {
-      "title": "Mühlhausen: 17-Jähriger wird nach Gewalttat an Thüringer Grundschule festgenommen",
-      "summary": "An einer Schule im thüringischen Mühlhausen hat ein Jugendlicher zwei Schüler und einen Vater mit einem Messer verletzt. Er wurde überwältigt und vorläufig festgenommen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/messerangriff-muehlhausen-schule-thueringen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/messerangriff-muehlhausen-schule-thueringen",
-      "published": "Mon, 21 Dec 2026 16:02:21 -0000",
-      "published_display": "21.12.2026 · 16:02 Uhr"
-    },
-    {
       "title": "Serienjahr 2026: Das sind die besten Serien des Jahres",
       "summary": "Glühende Kufen und Herzen beim Eishockey, Junkies auf Sylt-Entzug und Ärzte ohne persönliche Grenzen: An diesen Serien gab es im Jahr 2026 kein Vorbeikommen.",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/die-besten-serien-filme-musik-schlechteste-2026-bilder/serien-standbild-s-bild/original__640x360",
@@ -361,30 +449,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei",
       "published": "Mon, 21 Dec 2026 15:00:47 -0000",
       "published_display": "21.12.2026 · 15:00 Uhr"
-    },
-    {
-      "title": "Fall Christina Block: Oberlandesgericht stuft Durchsuchung bei der ZEIT als rechtswidrig ein",
-      "summary": "Ermittler stellten im Oktober ZEIT-Rechercheinhalte sicher. Die ZEIT wehrte sich juristisch – und bekam nun vollumfänglich recht. Die Behörden müssen die Dateien löschen.",
-      "image": "https://img.zeit.de/gesellschaft/ausland/2026-12/die-zeit-hanseatisches-oberlandesgricht-christina-block-landgericht-hamburg-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/die-zeit-hanseatisches-oberlandesgricht-christina-block-landgericht-hamburg",
-      "published": "Mon, 21 Dec 2026 14:44:53 -0000",
-      "published_display": "21.12.2026 · 14:44 Uhr"
-    },
-    {
-      "title": "Stationäre Pflege: Kosten für Pflegeplätze steigen laut Studie seit 2024 deutlich",
-      "summary": "Im Schnitt 461 Euro mehr müssen im Vergleich zu 2024 für Pflegeheimplätze zugezahlt werden. Am meisten bezahlt man in Baden-Württemberg, am wenigsten in Sachsen-Anhalt.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/kosten-pflegeheime-pflegeatlas-institut-deutsches-wirtschaft-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/kosten-pflegeheime-pflegeatlas-institut-deutsches-wirtschaft",
-      "published": "Mon, 21 Dec 2026 14:44:47 -0000",
-      "published_display": "21.12.2026 · 14:44 Uhr"
-    },
-    {
-      "title": "Wirecard-Prozess: Verteidiger des Wirecard-Kronzeugen Bellenhaus fordern mildes Urteil",
-      "summary": "Die Staatsanwaltschaft forderte trotz seiner Hilfe sechs Jahre Haft für den Wirecard-Kronzeugen Oliver Bellenhaus. Die Verteidigung plädiert für eine mildere Strafe.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/wirecard-prozess-oliver-bellenhaus-kronzeuge-haftstrafe-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/wirecard-prozess-oliver-bellenhaus-kronzeuge-haftstrafe-gxe",
-      "published": "Mon, 21 Dec 2026 14:41:48 -0000",
-      "published_display": "21.12.2026 · 14:41 Uhr"
     },
     {
       "title": "Ernährung: »Es ist eine Verkaufsstrategie, den Leuten Angst zu machen«",
@@ -409,22 +473,6 @@
       "link": "https://www.zeit.de/2026/55/elif-shafak-in-einem-augenblick-die-ewigkeit-gustave-flaubert-madame-bovary",
       "published": "Mon, 21 Dec 2026 09:32:54 -0000",
       "published_display": "21.12.2026 · 09:32 Uhr"
-    },
-    {
-      "title": "Immobilie der Eltern: Warum es klug sein kann, den Eltern ihr Haus abzukaufen",
-      "summary": "Eltern für eine Immobilie bezahlen, die sie einem einfach vererben oder schenken könnten? Und so profitieren? Mit einer Steuerberaterin checken wir ein Beispiel hart.",
-      "image": "https://img.zeit.de/geld/2026-12/immobilie-eltern-kauf-erbe-schenkung-steuer-bild/original__640x360",
-      "link": "https://www.zeit.de/geld/2026-12/immobilie-eltern-kauf-erbe-schenkung-steuer",
-      "published": "Mon, 21 Dec 2026 09:29:34 -0000",
-      "published_display": "21.12.2026 · 09:29 Uhr"
-    },
-    {
-      "title": "Feiertage: Jeder Vierte in Deutschland arbeitet an Heiligabend",
-      "summary": "Am Morgen des 24. Dezember Geschenke besorgen oder den Baum schmücken – das schaffen viele Beschäftigte nicht. Besonders im Handel und der Logistik wird noch gearbeitet.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/arbeit-heiligabend-weihnachten-silvester-lohnfortzahlung-tarifvertrag-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/arbeit-heiligabend-weihnachten-silvester-lohnfortzahlung-tarifvertrag-gxe",
-      "published": "Mon, 21 Dec 2026 08:44:49 -0000",
-      "published_display": "21.12.2026 · 08:44 Uhr"
     },
     {
       "title": "Frankie Valli: Four-Seasons-Sänger Frankie Valli ist tot",
@@ -499,30 +547,6 @@
       "published_display": "19.12.2026 · 19:36 Uhr"
     },
     {
-      "title": "Mascha Kaléko: Die Liebe zwischen U-Bahn-Knattern und Büro",
-      "summary": "Die Dichterin Mascha Kaléko fand zeitlos schöne Worte für das Leben in Berlin. Eine Ausstellung zeigt, wie untrennbar diese beiden, Kaléko und Berlin, zusammengehören.",
-      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/mascha-kaleko-ausstellung-neue-synagoge-berlin-bild-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/literatur/2026-12/mascha-kaleko-ausstellung-neue-synagoge-berlin",
-      "published": "Sat, 19 Dec 2026 16:02:56 -0000",
-      "published_display": "19.12.2026 · 16:02 Uhr"
-    },
-    {
-      "title": "Barbara Sukowa: »Keiner in den USA kennt Toast Hawaii«",
-      "summary": "Barbara Sukowa lebt seit 35 Jahren in New York und vermisst Deutschland. Hier spricht sie über norddeutsche Sprödigkeit, Fassbinder und ihren neuen Film »Eurotrash«.",
-      "image": "https://img.zeit.de/2026/55/keiner-in-den-usa-kennt-toast-hawaii-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/55/barbara-sukowa-schauspiel-eurotrash-zoma",
-      "published": "Sat, 19 Dec 2026 14:06:19 -0000",
-      "published_display": "19.12.2026 · 14:06 Uhr"
-    },
-    {
-      "title": "Science-Fiction-Trilogie: Kinos in China sagen Dune-Premieren wohl wegen Dalai-Lama-Anleihen ab",
-      "summary": "In China wurden mehrere Kinopremieren von »Dune: Part Three« abgesagt. In dem Film trägt der Schauspieler Timothée Chalamet ein vom Dalai Lama inspiriertes Gewand.",
-      "image": "https://img.zeit.de/feuilleton/film/2026-12/dune-part-three-premiere-china-absage-dalai-lama-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/film/2026-12/dune-part-three-premiere-china-absage-dalai-lama-gxe",
-      "published": "Sat, 19 Dec 2026 12:12:30 -0000",
-      "published_display": "19.12.2026 · 12:12 Uhr"
-    },
-    {
       "title": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
       "summary": "Anthropic hat seine Sicherheitsvorkehrungen für Claude deutlich verschärft. Das Unternehmen wolle damit einer entfesselten KI-Entwicklung entgegenwirken, teilte es mit.",
       "image": "https://img.zeit.de/digital/2026-12/anthropic-ki-claude-opus-sicherheitsregeln-forschung-gxe-foto-1/original__640x360",
@@ -553,30 +577,6 @@
       "link": "https://www.zeit.de/digital/internet/2026-12/skydive-openai-chatgpt-sprachsteuerung-verarbeitung-datenschutz",
       "published": "Thu, 17 Dec 2026 15:17:43 -0000",
       "published_display": "17.12.2026 · 15:17 Uhr"
-    },
-    {
-      "title": "IT-Sicherheit: Der KI-Knick in der Verschlüsselung",
-      "summary": "Die Aufregung um Verschlüsselung und KI war zuletzt groß. Was da dran ist. Und: Wie es wirklich ist, Metas persönlichen KI-Assistenten Muse zu nutzen.",
-      "image": "https://img.zeit.de/digital/internet/2026-12/ki-verschluesselung-podcast/original__640x360",
-      "link": "https://www.zeit.de/digital/internet/2026-12/verschluesselung-kuenstliche-intelligenz-sicherheit-meta-digitalpodcast",
-      "published": "Thu, 17 Dec 2026 15:17:19 -0000",
-      "published_display": "17.12.2026 · 15:17 Uhr"
-    },
-    {
-      "title": "Margrethe Vestager: Brauchen wir als Gesellschaft soziale Medien, Margrethe Vestager?",
-      "summary": "Als EU-Kommissarin war Margrethe Vestager bekannt für ihre harte Hand gegen Big Tech. Hier sagt sie, ob ein europäisches TikTok möglich (und wünschenswert) ist.",
-      "image": "https://img.zeit.de/digital/internet/2026-12/margrethe-vestager-eu-kommission-techkonzerne-infrastruktur-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/internet/2026-12/margrethe-vestager-eu-kommission-techkonzerne-infrastruktur",
-      "published": "Thu, 17 Dec 2026 12:57:26 -0000",
-      "published_display": "17.12.2026 · 12:57 Uhr"
-    },
-    {
-      "title": "Social Media: EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
-      "summary": "TikTok muss 1,9 Milliarden Euro Strafe zahlen, entschied die EU‑Kommission. Sie wirft der Plattform vor, zu wenig für den Schutz von Kindern und Jugendlichen zu tun.",
-      "image": "https://img.zeit.de/digital/internet/2026-12/eu-kommission-milliardenstrafe-tiktok-suchtgefahr-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/internet/2026-12/eu-kommission-milliardenstrafe-tiktok-suchtgefahr",
-      "published": "Thu, 17 Dec 2026 11:44:08 -0000",
-      "published_display": "17.12.2026 · 11:44 Uhr"
     },
     {
       "title": "Tourettesyndrom: Treffen sich zwei Touretter …",
@@ -665,14 +665,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq",
       "published": "Wed, 09 Dec 2026 07:10:09 -0000",
       "published_display": "09.12.2026 · 07:10 Uhr"
-    },
-    {
-      "title": "Vorzeitige Wechseljahre: »Ich musste erst googeln, was Menopause ist«",
-      "summary": "Hitzewallungen, Haarausfall, Hormone wie eine 50-Jährige: Sie ist gerade 18 geworden, da bekommt Marie Kümer eine überraschende und einschneidende Diagnose: Wechseljahre.",
-      "image": "https://img.zeit.de/gesundheit/2026-11/vorzeitige-wechseljahre-menopause-diagnose-praemature-ovarialinsuffizienz-bild-4/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/vorzeitige-wechseljahre-menopause-diagnose-praemature-ovarialinsuffizienz",
-      "published": "Mon, 07 Dec 2026 19:24:51 -0000",
-      "published_display": "07.12.2026 · 19:24 Uhr"
     }
   ]
 }
