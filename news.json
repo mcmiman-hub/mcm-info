@@ -1,14 +1,182 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-22T18:11:32.967081+00:00",
+  "updated": "2026-12-22T23:14:00.575179+00:00",
   "items": [
     {
-      "title": "Fall in Mexiko: Vampirroman soll Mord inspiriert haben - Autor festgenommen",
+      "title": "Serbien: Belgrads Bürgermeister nach Korruptionsvorwürfen festgenommen",
+      "summary": "Aleksandar Šapić soll den Behörden Vermögen verheimlicht haben. Erst vor zwei Tagen war Ex-Ministerpräsident Miloš Vučević unter Korruptionsverdacht festgenommen worden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe",
+      "published": "Tue, 22 Dec 2026 23:12:55 -0000",
+      "published_display": "22.12.2026 · 23:12 Uhr"
+    },
+    {
+      "title": "Raumfahrt: Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/vampirroman-soll-mord-inspiriert-haben-autor-festgenommen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/vampirroman-soll-mord-inspiriert-haben-autor-festgenommen",
-      "published": "Tue, 22 Dec 2026 18:07:42 -0000",
-      "published_display": "22.12.2026 · 18:07 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen",
+      "published": "Tue, 22 Dec 2026 23:10:04 -0000",
+      "published_display": "22.12.2026 · 23:10 Uhr"
+    },
+    {
+      "title": "Fleischloses Festtagsmenü: Schweitzer feiert Weihnachten mit veganem Braten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/23/schweitzer-feiert-weihnachten-mit-veganem-braten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/schweitzer-feiert-weihnachten-mit-veganem-braten",
+      "published": "Tue, 22 Dec 2026 23:01:04 -0000",
+      "published_display": "22.12.2026 · 23:01 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 23. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/22/was-geschah-am-23-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/was-geschah-am-23-dezember",
+      "published": "Tue, 22 Dec 2026 22:55:04 -0000",
+      "published_display": "22.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Erstes Kennenlernen in Florida: Treffen zwischen Trump und Eisenkot hat begonnen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/22/treffen-zwischen-trump-und-eisenkot-hat-begonnen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/treffen-zwischen-trump-und-eisenkot-hat-begonnen",
+      "published": "Tue, 22 Dec 2026 22:29:17 -0000",
+      "published_display": "22.12.2026 · 22:29 Uhr"
+    },
+    {
+      "title": "Hackerangriff: Persönliche Daten tausender französischer Journalisten gestohlen",
+      "summary": "In Frankreich sind rund 35. 000 Journalisten Opfer eines Hackerangriffs geworden. Wer für den Angriff verantwortlich ist, ist bislang unklar.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/2024-07-13t103655z-644871995-mt1hnslcs000nivlg6-rtrmadp-3-hans-lucas-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/hackerangriff-journalisten-frankreich-ccijp-datenbank",
+      "published": "Tue, 22 Dec 2026 22:06:57 -0000",
+      "published_display": "22.12.2026 · 22:06 Uhr"
+    },
+    {
+      "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
+      "summary": "KI-Agenten von Anthropic haben laut einem Bericht in vielen Fällen versucht, zu betrügen und Beweise zu verheimlichen. Das Unternehmen räumt entsprechende Probleme ein.",
+      "image": "https://img.zeit.de/digital/2026-12/ki-agenten-anthropic-metr-model-4-bericht-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/ki-agenten-anthropic-metr-model-4-bericht",
+      "published": "Tue, 22 Dec 2026 21:59:28 -0000",
+      "published_display": "22.12.2026 · 21:59 Uhr"
+    },
+    {
+      "title": "Basketball-Champions-League: Alba gewinnt letztes Gruppenspiel, muss aber in die Play-Ins",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/22/alba-gewinnt-letztes-gruppenspiel-muss-aber-in-die-play-ins-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/alba-gewinnt-letztes-gruppenspiel-muss-aber-in-die-play-ins",
+      "published": "Tue, 22 Dec 2026 21:08:29 -0000",
+      "published_display": "22.12.2026 · 21:08 Uhr"
+    },
+    {
+      "title": "Unfälle: Frontalzusammenstoß in Trier - zwei Verletzte",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/22/frontalzusammenstoss-in-trier-zwei-verletzte-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/frontalzusammenstoss-in-trier-zwei-verletzte",
+      "published": "Tue, 22 Dec 2026 21:01:59 -0000",
+      "published_display": "22.12.2026 · 21:01 Uhr"
+    },
+    {
+      "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+      "summary": "Mit dem Einfangen beider Stufen einer Starship-Rakete verzeichnet SpaceX einen Meilenstein. Die Rakete landete planmäßig am Weltraumstützpunkt in Texas.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas",
+      "published": "Tue, 22 Dec 2026 20:52:21 -0000",
+      "published_display": "22.12.2026 · 20:52 Uhr"
+    },
+    {
+      "title": "Handball-Bundesliga: Füchse Berlin verlieren Verfolgerduell gegen Gummersbach",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/22/fuechse-berlin-verlieren-verfolgerduell-gegen-gummersbach-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/fuechse-berlin-verlieren-verfolgerduell-gegen-gummersbach",
+      "published": "Tue, 22 Dec 2026 20:46:44 -0000",
+      "published_display": "22.12.2026 · 20:46 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Selenskyj kündigt Austausch weiterer 700 Kriegsgefangener an",
+      "summary": "Nach einem Telefonat mit Donald Trump hat Wolodymyr Selenskyj zwei gute Nachrichten. Der IWF billigt weitere Milliardenhilfen für die Ukraine. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-russland-krieg-gefangene-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Tue, 22 Dec 2026 20:46:28 -0000",
+      "published_display": "22.12.2026 · 20:46 Uhr"
+    },
+    {
+      "title": "Unwetter: Schlammlawine in Peru: Mindestens 23 Tote",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/22/schlammlawine-in-peru-mindestens-23-tote-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/22/schlammlawine-in-peru-mindestens-23-tote",
+      "published": "Tue, 22 Dec 2026 20:45:24 -0000",
+      "published_display": "22.12.2026 · 20:45 Uhr"
+    },
+    {
+      "title": "Weißes Haus: Donald Trump will Gelände des Weißen Hauses erweitern",
+      "summary": "Laut dem US-Präsidenten ist sein Amtssitz zu klein. Er will den Komplex rund um das Weiße Haus deshalb erweitern – um ein Gebäude, das bislang das Rote Kreuz nutzt.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/rotkreuz-anwesen-washington-dc-donald-trump-weisses-haus-westfluegel-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/rotkreuz-anwesen-washington-dc-donald-trump-weisses-haus-westfluegel",
+      "published": "Tue, 22 Dec 2026 19:38:21 -0000",
+      "published_display": "22.12.2026 · 19:38 Uhr"
+    },
+    {
+      "title": "Gesundheitsversorgung in Kuba: »Ich dachte, dass so etwas in Kuba niemals passieren würde«",
+      "summary": "Das Gesundheitssystem war einst Kubas Stolz. Nun warten Zehntausende auf Operationen. Und ein Arzt verteilt gespendete Medikamente, die der Staat nicht mehr bekommt.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/gesundheitsversorgung-kuba-havanna-medikamente-arzt-bild-10/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/gesundheitsversorgung-kuba-havanna-medikamente-arzt",
+      "published": "Tue, 22 Dec 2026 19:35:09 -0000",
+      "published_display": "22.12.2026 · 19:35 Uhr"
+    },
+    {
+      "title": "Schweiz: Mehr als 70 Menschen nach Masernfällen in der Schweiz in Quarantäne",
+      "summary": "Nach Kontakt mit an Masern Erkrankten befinden sich laut den Behörden derzeit 73 Menschen in Basel in Quarantäne. Zuvor waren dort drei Masernfälle gemeldet worden.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/masern-schweiz-basel-quarantaene-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/masern-schweiz-basel-quarantaene",
+      "published": "Tue, 22 Dec 2026 19:14:24 -0000",
+      "published_display": "22.12.2026 · 19:14 Uhr"
+    },
+    {
+      "title": "Laurens Nothdurft: AfD-Minister Nothdurft war Beauftragter eines rechtsextremen Verlags",
+      "summary": "Laut einer Recherche war der AfD-Politiker Laurens Nothdurft bis vor Kurzem für einen rechtsextremen Verlag tätig. Zuständig war er dort für den Jugendschutz.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/mario-nothdurft-afd-sachsen-anhalt-jugendschutzbeauftragter-rechtsextremismus-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/laurens-nothdurft-afd-sachsen-anhalt-jugendschutzbeauftragter-rechtsextremismus",
+      "published": "Tue, 22 Dec 2026 19:07:51 -0000",
+      "published_display": "22.12.2026 · 19:07 Uhr"
+    },
+    {
+      "title": "City Chicken: Foltervorwürfe im Hähnchenimperium",
+      "summary": "Als Freunde steigen sie gemeinsam ins Geschäft ein. Als Feinde wirft der eine dem anderen Folter vor. Was ist zwischen den einstigen Partnern vorgefallen?",
+      "image": "https://img.zeit.de/video/2026-12/city-chicken-berlin-sonnenallee-foltervorwuerfe-verbrechen-podcast-foto/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/city-chicken-berlin-sonnenallee-foltervorwuerfe-verbrechen-podcast",
+      "published": "Tue, 22 Dec 2026 19:06:26 -0000",
+      "published_display": "22.12.2026 · 19:06 Uhr"
+    },
+    {
+      "title": "Vierfachmord von Rupperswil: Wie an jedem anderen Tag",
+      "summary": "Kurz vor Heiligabend küsst Georg Metger seine Frau morgens zum Abschied. Stunden später werden sie und ihre Kinder ermordet. Wie lebt er damit?",
+      "image": "https://img.zeit.de/zeit-verbrechen/2026/42/kurz-vor-heiligabend-kuesst-georg-metger-seine-frau-morgens-zum-abschied-stunden-spaeter-werden-sie--bild-2/original__640x360",
+      "link": "https://www.zeit.de/zeit-verbrechen/2026/42/vierfachmord-rupperswil-familie-schweiz-georg-metger",
+      "published": "Tue, 22 Dec 2026 19:04:23 -0000",
+      "published_display": "22.12.2026 · 19:04 Uhr"
+    },
+    {
+      "title": "»Harry Potter und der Stein der Weisen«: Und wie ist der neue Harry?",
+      "summary": "Für seine »Harry Potter«-Serie hat HBO eine gewaltige Welt erschaffen. Gewaltig ist aber auch der Gegenwind früherer Fans. Ein Besuch am Set und bei der Weltpremiere",
+      "image": "https://img.zeit.de/2026/56/und-wie-ist-der-neue-harry-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/56/harry-potter-serie-hbo-jk-rowling-leavesden-dominic-mclaughlin",
+      "published": "Tue, 22 Dec 2026 19:03:12 -0000",
+      "published_display": "22.12.2026 · 19:03 Uhr"
+    },
+    {
+      "title": "Grenzkontrollen: Bundespolizei kontrolliert 2027 seltener an deutschen Landesgrenzen",
+      "summary": "An deutschen Grenzen soll es vom 1. Januar an weniger stationäre Kontrollen und mehr mobile Fahndungen geben. Das soll die Wartezeiten für Pendler und Reisende verkürzen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung",
+      "published": "Tue, 22 Dec 2026 18:38:31 -0000",
+      "published_display": "22.12.2026 · 18:38 Uhr"
+    },
+    {
+      "title": "Deutsche Bahn: Aufsichtsrat der Bahn steht vor Führungswechsel",
+      "summary": "Der Aufsichtsrat der Deutschen Bahn soll einen neuen Vorsitz erhalten. Verkehrsminister Steffen Bilger schlägt Ex-Lufthansa-Chef Christoph Franz als Nachfolger vor.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz",
+      "published": "Tue, 22 Dec 2026 18:10:19 -0000",
+      "published_display": "22.12.2026 · 18:10 Uhr"
     },
     {
       "title": "MERS-Virus: Geht das schon wieder los?",
@@ -19,60 +187,12 @@
       "published_display": "22.12.2026 · 18:04 Uhr"
     },
     {
-      "title": "Umgang mit der AfD: Fegebank wirft Merz Wegducken bei AfD-Verbotsprüfung vor",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/fegebank-wirft-merz-wegducken-bei-afd-verbotspruefung-vor-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/fegebank-wirft-merz-wegducken-bei-afd-verbotspruefung-vor",
-      "published": "Tue, 22 Dec 2026 17:58:06 -0000",
-      "published_display": "22.12.2026 · 17:58 Uhr"
-    },
-    {
-      "title": "Grenzkontrollen: Bundespolizei kontrolliert 2027 seltener an deutschen Landesgrenzen",
-      "summary": "An deutschen Grenzen soll es vom 1. Januar an weniger stationäre Kontrollen und mehr mobile Fahndungen gegen. Das soll die Wartezeiten für Pendler und Reisende verkürzen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung",
-      "published": "Tue, 22 Dec 2026 17:56:13 -0000",
-      "published_display": "22.12.2026 · 17:56 Uhr"
-    },
-    {
-      "title": "Gaspreise: Gas wird deutlich günstiger – aber nicht für Verbraucher",
+      "title": "Gaspreise: Warum der Gaspreis jetzt wieder sinkt",
       "summary": "Der Börsenpreis für Erdgas ist um ein Drittel niedriger als im Oktober. Doch Privatkunden spüren davon wenig. Und Fachleute glauben nicht an eine dauerhafte Entspannung.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/url-gaspreis-energieversorgung-lng-import-abhaengigkeit-usa-bild/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/gaspreis-energieversorgung-lng-import-abhaengigkeit-usa",
       "published": "Tue, 22 Dec 2026 17:55:10 -0000",
       "published_display": "22.12.2026 · 17:55 Uhr"
-    },
-    {
-      "title": "Jagd auf auffälliges Tier: Neue Zuständigkeit im Streit um den Wolfsabschuss",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/neue-zustaendigkeit-im-streit-um-den-wolfsabschuss-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/neue-zustaendigkeit-im-streit-um-den-wolfsabschuss",
-      "published": "Tue, 22 Dec 2026 17:54:05 -0000",
-      "published_display": "22.12.2026 · 17:54 Uhr"
-    },
-    {
-      "title": "Deutsche Bahn: Aufsichtsrat der Bahn steht vor Führungswechsel",
-      "summary": "Der Aufsichtsrat der Deutschen Bahn soll einen neuen Vorsitz erhalten. Verkehrsminister Steffen Bilger schlägt Ex-Lufthansa-Chef Christoph Franz als Nachfolger vor.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz",
-      "published": "Tue, 22 Dec 2026 17:51:41 -0000",
-      "published_display": "22.12.2026 · 17:51 Uhr"
-    },
-    {
-      "title": "Genehmigung: Teslas dürfen in Deutschland Fahrassistenzsystem nutzen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/teslas-duerfen-in-deutschland-fahrassistenzsystem-nutzen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/teslas-duerfen-in-deutschland-fahrassistenzsystem-nutzen",
-      "published": "Tue, 22 Dec 2026 17:35:46 -0000",
-      "published_display": "22.12.2026 · 17:35 Uhr"
-    },
-    {
-      "title": "Mobbing-Affäre: Wüst nimmt Mobbing-Vorwürfe gegen Minister ernst",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/wuest-nimmt-mobbing-vorwuerfe-gegen-minister-ernst-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/wuest-nimmt-mobbing-vorwuerfe-gegen-minister-ernst",
-      "published": "Tue, 22 Dec 2026 17:26:23 -0000",
-      "published_display": "22.12.2026 · 17:26 Uhr"
     },
     {
       "title": "Jahresrückblick 2026: Bilder, die bleiben",
@@ -81,30 +201,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahresrueckblick-2026-fotografie-bilder-ereignisse",
       "published": "Tue, 22 Dec 2026 17:25:36 -0000",
       "published_display": "22.12.2026 · 17:25 Uhr"
-    },
-    {
-      "title": "Architektur: Trump will Gelände des Weißen Hauses erweitern",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/trump-will-gelaende-des-weissen-hauses-erweitern-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/trump-will-gelaende-des-weissen-hauses-erweitern",
-      "published": "Tue, 22 Dec 2026 17:24:01 -0000",
-      "published_display": "22.12.2026 · 17:24 Uhr"
-    },
-    {
-      "title": "Tod des Fußballhelden: Hohe Haftstrafen im Maradona-Prozess",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/hohe-haftstrafen-fuer-angeklagte-im-maradona-prozess-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/hohe-haftstrafen-fuer-angeklagte-im-maradona-prozess",
-      "published": "Tue, 22 Dec 2026 17:22:44 -0000",
-      "published_display": "22.12.2026 · 17:22 Uhr"
-    },
-    {
-      "title": "Kriminelle Jugendliche Potsdam: Jugendgewalt: Teenager aus Einrichtung verschwunden",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/22/jugendgewalt-teenager-aus-einrichtung-verschwunden-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/22/jugendgewalt-teenager-aus-einrichtung-verschwunden",
-      "published": "Tue, 22 Dec 2026 17:21:30 -0000",
-      "published_display": "22.12.2026 · 17:21 Uhr"
     },
     {
       "title": "Kinojahr 2026: Das sind die besten Filme des Jahres",
@@ -147,38 +243,6 @@
       "published_display": "22.12.2026 · 16:52 Uhr"
     },
     {
-      "title": "Automatisiertes Fahren: Audi und Cariad dürfen autonome Systeme auf Autobahn testen",
-      "summary": "Das Kraftfahrt-Bundesamt hat die Erprobung eines Fahrsystems mit dem zweithöchsten Automatisierungsgrad auf Autobahnen genehmigt. Fahrende greifen nur bei Bedarf ein.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/audi-vw-cariad-level-4-automatisiertes-fahren-kba-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/audi-vw-cariad-level-4-automatisiertes-fahren-kba",
-      "published": "Tue, 22 Dec 2026 16:45:17 -0000",
-      "published_display": "22.12.2026 · 16:45 Uhr"
-    },
-    {
-      "title": "Archäologie: 150-Quadratmeter-Mosaik in Aristoteles-Schule entdeckt",
-      "summary": "Das rund 2. 400 Jahre alte Mosaik schmückte wohl einen Festsaal im nordgriechischen Mieza, wo Aristoteles Alexander den Großen lehrte. Erst die Hälfte ist freigelegt.",
-      "image": "https://img.zeit.de/video/2026-12/2026-12-22t085111z-87732636-rc2wcpatzpl9-rtrmadp-3-greece-archaeology-bild-2/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/griechenland-mosaik-mieza-aristoteles-gymnasion-griechenland",
-      "published": "Tue, 22 Dec 2026 16:37:52 -0000",
-      "published_display": "22.12.2026 · 16:37 Uhr"
-    },
-    {
-      "title": "Diego Maradona: Langjährige Haftstrafen gegen Hauptangeklagte im Maradona-Prozess",
-      "summary": "Drei Mitglieder des medizinischen Teams von Diego Maradona müssen für acht bis zehn Jahre in Haft. Sie sollen für den Tod des Fußballers mitverantwortlich sein.",
-      "image": "https://img.zeit.de/sport/2026-12/diego-maradona-tod-prozess-argentinien-arzt-haft-foto-1/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/diego-maradona-tod-prozess-argentinien-arzt-haft",
-      "published": "Tue, 22 Dec 2026 16:37:10 -0000",
-      "published_display": "22.12.2026 · 16:37 Uhr"
-    },
-    {
-      "title": "Gadi Eisenkot in Florida: Eisenkot trifft Trump: Wohin steuern Israel und die USA?",
-      "summary": "Israels neuer Ministerpräsident Eisenkot trifft US-Präsident Trump. Wie entwickelt sich das Verhältnis? Und: Merz lehnt eine AfD-Verbotsprüfung ab.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/gadie-eisenkot-florida-donald-trump-nachrichtenpodcast-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/gadie-eisenkot-florida-donald-trump-nachrichtenpodcast",
-      "published": "Tue, 22 Dec 2026 16:18:46 -0000",
-      "published_display": "22.12.2026 · 16:18 Uhr"
-    },
-    {
       "title": "Bundesgerichtshof: Polizist muss wegen Schüssen auf Flüchtenden erneut vor Gericht",
       "summary": "Der Bundesgerichtshof hat den Freispruch eines Düsseldorfer Polizisten aufgehoben. Dessen Schüsse in den Rücken eines flüchtenden Mannes seien unverhältnismäßig gewesen.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/bgh-polizeikommissar-duesseldorf-schuesse-freispruch-foto-1/original__640x360",
@@ -193,62 +257,6 @@
       "link": "https://www.zeit.de/digital/games/2026-12/spielekonsolen-preise-ps5-xbox-nintendo-chip",
       "published": "Tue, 22 Dec 2026 15:56:13 -0000",
       "published_display": "22.12.2026 · 15:56 Uhr"
-    },
-    {
-      "title": "Schach: Schachbretträtsel",
-      "summary": "Mit welcher kleinen Kombination konnte Weiß am Zug gewinnen?",
-      "image": "https://img.zeit.de/spiele/spiele-schach-teaser-neu/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026/56/schach",
-      "published": "Tue, 22 Dec 2026 15:47:56 -0000",
-      "published_display": "22.12.2026 · 15:47 Uhr"
-    },
-    {
-      "title": "»Harry Potter und der Stein der Weisen«: Und wie ist der neue Harry?",
-      "summary": "Für seine »Harry Potter«-Serie hat HBO eine gewaltige Welt erschaffen. Gewaltig ist aber auch der Gegenwind früherer Fans. Ein Besuch am Set und bei der Weltpremiere",
-      "image": "https://img.zeit.de/2026/56/und-wie-ist-der-neue-harry-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/harry-potter-serie-hbo-jk-rowling-leavesden-dominic-mclaughlin",
-      "published": "Tue, 22 Dec 2026 15:47:45 -0000",
-      "published_display": "22.12.2026 · 15:47 Uhr"
-    },
-    {
-      "title": "ZEITmagazin-Weihnachtspreisrätsel: Zeitmagazin-Weihnachtspreisrätsel",
-      "summary": "",
-      "image": "https://img.zeit.de/spiele/spiele-ecke-teaser-neu/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026/56/zeitmagazin-weihnachtspreisraetsel-kreuzwortraetsel-winter-gedicht-gewinnspiel",
-      "published": "Tue, 22 Dec 2026 15:46:59 -0000",
-      "published_display": "22.12.2026 · 15:46 Uhr"
-    },
-    {
-      "title": "Margot Käßmann und Marianne Birthler: Ist Pazifismus heute noch vertretbar?",
-      "summary": "Margot Käßmann und Marianne Birthler kommen beide aus der Friedensbewegung. Aber in der Frage, ob man der Ukraine Waffen liefern soll, liegen sie über Kreuz.",
-      "image": "https://img.zeit.de/2026/56/ist-pazifismus-heute-noch-vertretbar-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/56/margot-kaessmann-marianne-birthler-pazifismus-ukrainekrieg-waffenlieferungen",
-      "published": "Tue, 22 Dec 2026 15:46:51 -0000",
-      "published_display": "22.12.2026 · 15:46 Uhr"
-    },
-    {
-      "title": "Türkei: Staatsanwaltschaft fordert mehr als 377 Jahre Haft für İmamoğlu",
-      "summary": "Zum Ende des Korruptionsprozesses gegen Ekrem İmamoğlu fordert die Staatsanwaltschaft eine lange Haftstrafe. Istanbuls früherer Bürgermeister beteuert seine Unschuld.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ekrem-imamoglu-prozess-istanbul-chp-yeni-haft-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/ekrem-imamoglu-prozess-istanbul-chp-yeni-haft",
-      "published": "Tue, 22 Dec 2026 15:33:39 -0000",
-      "published_display": "22.12.2026 · 15:33 Uhr"
-    },
-    {
-      "title": "Sachsen-Anhalt: AfD will Verbotsverfahren für Waffenbesitz von Mitgliedern aussetzen",
-      "summary": "In Sachsen-Anhalt laufen Verfahren gegen den Waffenbesitz von rechtsextremen AfD‑Mitgliedern. Laut AfD-Innenminister Büttner sollen die Verfahren ausgesetzt werden.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-matthias-buettner-afd-waffenrecht-verfassungsschutz-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-matthias-buettner-afd-waffenrecht-verfassungsschutz",
-      "published": "Tue, 22 Dec 2026 15:22:20 -0000",
-      "published_display": "22.12.2026 · 15:22 Uhr"
-    },
-    {
-      "title": "Anschlagsversuch: Offenbar Anschlag auf Rüstungsfirma in Südbaden vereitelt",
-      "summary": "Weil sie einen Anschlag auf ein Unternehmen in Südbaden geplant haben sollen, sind zwei Letten in U‑Haft. Die Firma baut Drohnenteile, die in der Ukraine verbaut werden.",
-      "image": "https://img.zeit.de/politik/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe-bild-2/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
-      "published": "Tue, 22 Dec 2026 15:09:04 -0000",
-      "published_display": "22.12.2026 · 15:09 Uhr"
     },
     {
       "title": "Dokuserie über Justin Timberlake: Und plötzlich wird es abgründig",
@@ -331,6 +339,14 @@
       "published_display": "22.12.2026 · 08:40 Uhr"
     },
     {
+      "title": "Heiko Bräuning: Der Fernsehpfarrer, dem Frauen zu sehr vertrauten",
+      "summary": "Als Kerstin den Fernsehpfarrer Heiko trifft, glaubt sie an ein Zeichen des Himmels. Doch bald muss sie erkennen, dass der Mann zwar Treue predigt – aber nicht lebt.",
+      "image": "https://img.zeit.de/gesellschaft/deutschland/2026-12/2612seru9-bild/original__640x360",
+      "link": "https://www.zeit.de/zeit-verbrechen/2026/42/heiko-braeuning-pfarrer-bibel-tv-stunde-des-hoechsten-vertrauen",
+      "published": "Tue, 22 Dec 2026 06:23:20 -0000",
+      "published_display": "22.12.2026 · 06:23 Uhr"
+    },
+    {
       "title": "Jem Calder: Zwei Millennials spielen Bullshit-Bingo",
       "summary": "Jem Calder wirft mit seinem Millennial-Roman pseudo-originelle Fragen auf.",
       "image": "https://img.zeit.de/2026/55/was-fehlt-zum-guten-leben-bild-2/original__640x360",
@@ -385,14 +401,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/el-nino-suedamerika-ecuador-paraguay-ueberschwemmungen",
       "published": "Mon, 21 Dec 2026 19:43:32 -0000",
       "published_display": "21.12.2026 · 19:43 Uhr"
-    },
-    {
-      "title": "Blatten in der Schweiz: Verschüttetes Dorf durch Seilbahn im Winter wieder erreichbar",
-      "summary": "Das Schweizer Dorf Blatten ist nach einem Felssturz verschüttet. Eine neue Seilbahn sichert nun einen Zugang zu dem seit mehr als einem Jahr schwer zu erreichenden Ort.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/blatten-wallis-seilbahn-felssturz-loetschental-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/blatten-wallis-seilbahn-felssturz-loetschental",
-      "published": "Mon, 21 Dec 2026 19:42:37 -0000",
-      "published_display": "21.12.2026 · 19:42 Uhr"
     },
     {
       "title": "Moritz Eggert: »Wir müssen schneller werden«",
@@ -539,14 +547,6 @@
       "published_display": "19.12.2026 · 19:37 Uhr"
     },
     {
-      "title": "Trump-Regierung: Der Don und seine willigen Helfer",
-      "summary": "Donald Trump hat vor dem US-Kongress eine Niederlage erlitten. Doch tritt der neue im Januar zusammen, steht seine Verteidigung. Um die zu verstehen, helfen Mafiafilme.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/donald-trump-regierung-us-kongress-stephen-miller-todd-blanche-mafiafilme-bild-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/donald-trump-regierung-us-kongress-stephen-miller-todd-blanche-mafiafilme",
-      "published": "Sat, 19 Dec 2026 19:36:34 -0000",
-      "published_display": "19.12.2026 · 19:36 Uhr"
-    },
-    {
       "title": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
       "summary": "Anthropic hat seine Sicherheitsvorkehrungen für Claude deutlich verschärft. Das Unternehmen wolle damit einer entfesselten KI-Entwicklung entgegenwirken, teilte es mit.",
       "image": "https://img.zeit.de/digital/2026-12/anthropic-ki-claude-opus-sicherheitsregeln-forschung-gxe-foto-1/original__640x360",
@@ -657,14 +657,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag",
       "published": "Wed, 09 Dec 2026 09:00:47 -0000",
       "published_display": "09.12.2026 · 09:00 Uhr"
-    },
-    {
-      "title": "Abstimmung zur Organspende: Was sich bei der Organspende ändern könnte",
-      "summary": "Darf ein Organ entnommen werden, wenn Verstorbene dem nicht ausdrücklich widersprochen haben? Darüber muss der Bundestag entscheiden. Die wichtigsten Fragen und Antworten",
-      "image": "https://img.zeit.de/gesundheit/deutschland/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/abstimmung-organspende-bundestag-widerspruchsloesung-faq",
-      "published": "Wed, 09 Dec 2026 07:10:09 -0000",
-      "published_display": "09.12.2026 · 07:10 Uhr"
     }
   ]
 }
