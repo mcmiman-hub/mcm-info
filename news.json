@@ -1,86 +1,246 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-23T10:29:45.106025+00:00",
+  "updated": "2026-12-23T17:30:16.514295+00:00",
   "items": [
     {
-      "title": "Fußball-Bundesliga: Schalker Finn Porath wechselt zum VfL Osnabrück",
+      "title": "Mühlhausen: Mutmaßlicher Gewalttäter von Mühlhausen soll rechtsextrem sein",
+      "summary": "Am Montag wollte ein 17-Jähriger an einer Schule in Thüringen mutmaßlich eine Amoktat begehen. Laut Staatsanwaltschaft führte er ein Messer mit SS-Runen mit sich.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/amok-muehlhausen-schule-messer-rechtsextremismus-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/amok-muehlhausen-schule-messer-rechtsextremismus",
+      "published": "Wed, 23 Dec 2026 17:20:26 -0000",
+      "published_display": "23.12.2026 · 17:20 Uhr"
+    },
+    {
+      "title": "Nach Sturzfluten: Bolivien: 34 Bergarbeiter in Mine eingeschlossen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/schalker-finn-porath-wechselt-zum-vfl-osnabrueck-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/schalker-finn-porath-wechselt-zum-vfl-osnabrueck",
-      "published": "Wed, 23 Dec 2026 10:21:08 -0000",
-      "published_display": "23.12.2026 · 10:21 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/bolivien-34-bergarbeiter-in-mine-eingeschlossen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/bolivien-34-bergarbeiter-in-mine-eingeschlossen",
+      "published": "Wed, 23 Dec 2026 17:13:27 -0000",
+      "published_display": "23.12.2026 · 17:13 Uhr"
     },
     {
-      "title": "Kindergesundheit: Mehr Kinder in Schleswig-Holstein von Adipositas betroffen",
+      "title": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+      "summary": "Weil er nicht zuständig sei, wies der Internationale Sportgerichtshof einen Antrag des russischen Biathlonverbands zurück. Russische Biathleten bleiben weiter gesperrt.",
+      "image": "https://img.zeit.de/sport/2026-12/biathlon-russland-weltcup-ibu-cas-foto-1/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/biathlon-russland-weltcup-ibu-cas",
+      "published": "Wed, 23 Dec 2026 17:02:19 -0000",
+      "published_display": "23.12.2026 · 17:02 Uhr"
+    },
+    {
+      "title": "Weihnachtsansprache: Aigner wirbt für Zuversicht und greift «Radikale» an",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/mehr-kinder-in-schleswig-holstein-von-adipositas-betroffen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/mehr-kinder-in-schleswig-holstein-von-adipositas-betroffen",
-      "published": "Wed, 23 Dec 2026 10:20:13 -0000",
-      "published_display": "23.12.2026 · 10:20 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/aigner-wirbt-fuer-zuversicht-und-greift-radikale-an-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/aigner-wirbt-fuer-zuversicht-und-greift-radikale-an",
+      "published": "Wed, 23 Dec 2026 17:00:06 -0000",
+      "published_display": "23.12.2026 · 17:00 Uhr"
     },
     {
-      "title": "Nach Merz-Absage: AfD kritisiert Schwesig im Streit um Verbotsprüfung",
+      "title": "Cas-Entscheidung: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/afd-kritisiert-schwesig-im-streit-um-verbotspruefung-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/afd-kritisiert-schwesig-im-streit-um-verbotspruefung",
-      "published": "Wed, 23 Dec 2026 10:18:47 -0000",
-      "published_display": "23.12.2026 · 10:18 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen",
+      "published": "Wed, 23 Dec 2026 16:59:11 -0000",
+      "published_display": "23.12.2026 · 16:59 Uhr"
     },
     {
-      "title": "2. Fußball-Bundesliga: Karlsruher SC trennt sich von Coach Senft - Fink soll kommen",
+      "title": "Cyberattacke: Cyberattacke auf Finanzdienstleister Paycenter",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/medien-ksc-trennt-sich-von-trainer-senft-fink-soll-kommen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/medien-ksc-trennt-sich-von-trainer-senft-fink-soll-kommen",
-      "published": "Wed, 23 Dec 2026 10:17:36 -0000",
-      "published_display": "23.12.2026 · 10:17 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/online-dienstleistungen-bei-paycenter-ausser-betrieb-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/online-dienstleistungen-bei-paycenter-ausser-betrieb",
+      "published": "Wed, 23 Dec 2026 16:57:27 -0000",
+      "published_display": "23.12.2026 · 16:57 Uhr"
     },
     {
-      "title": "Jagdwilderei: Illegale Falle verletzt Rehkitz in Mittelfranken schwer",
+      "title": "Kreis Ravensburg: Feuer in Mehrfamilienhaus: Mann wegen Mordversuchs in U-Haft",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/illegale-falle-verletzt-rehkitz-in-mittelfranken-schwer-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/illegale-falle-verletzt-rehkitz-in-mittelfranken-schwer",
-      "published": "Wed, 23 Dec 2026 10:16:24 -0000",
-      "published_display": "23.12.2026 · 10:16 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/feuer-in-mehrfamilienhaus-mann-wegen-mordversuchs-in-u-haft-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/feuer-in-mehrfamilienhaus-mann-wegen-mordversuchs-in-u-haft",
+      "published": "Wed, 23 Dec 2026 16:52:16 -0000",
+      "published_display": "23.12.2026 · 16:52 Uhr"
     },
     {
-      "title": "Spezialkräfte im Einsatz: Polizei mit Armbrust bedroht - SEK erschießt Mann",
+      "title": "Mitgliederbefragung: FDP-Basis stimmt für Mehrheiten mit der AfD",
+      "summary": "Drei Viertel der FDP-Mitglieder haben sich für die Initiative »Rote Linien statt Brandmauern« ausgesprochen. Die Wahlbeteiligung lag allerdings nur bei rund 25 Prozent.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/fdp-mitgliederbefragung-rote-linien-brandmauer-wolfgang-kubicki-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/fdp-mitgliederbefragung-rote-linien-brandmauer-wolfgang-kubicki",
+      "published": "Wed, 23 Dec 2026 16:46:25 -0000",
+      "published_display": "23.12.2026 · 16:46 Uhr"
+    },
+    {
+      "title": "Kriminalität: Motorradfahrer flieht vor Kontrolle und stürzt auf A6",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/polizei-mit-armbrust-bedroht-sek-erschiesst-angreifer-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/polizei-mit-armbrust-bedroht-sek-erschiesst-angreifer",
-      "published": "Wed, 23 Dec 2026 10:14:55 -0000",
-      "published_display": "23.12.2026 · 10:14 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/motorradfahrer-flieht-vor-kontrolle-und-stuerzt-auf-a6-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/motorradfahrer-flieht-vor-kontrolle-und-stuerzt-auf-a6",
+      "published": "Wed, 23 Dec 2026 16:44:31 -0000",
+      "published_display": "23.12.2026 · 16:44 Uhr"
     },
     {
-      "title": "Unfälle: Autobahn Richtung Lindau nach Unfall gesperrt",
+      "title": "Kriminalität: Falsche Bankmitarbeiter: Drei junge Männer festgenommen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/autobahn-bei-lindau-nach-unfall-gesperrt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/autobahn-bei-lindau-nach-unfall-gesperrt",
-      "published": "Wed, 23 Dec 2026 10:14:33 -0000",
-      "published_display": "23.12.2026 · 10:14 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/23/falsche-bankmitarbeiter-drei-junge-maenner-festgenommen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/23/falsche-bankmitarbeiter-drei-junge-maenner-festgenommen",
+      "published": "Wed, 23 Dec 2026 16:36:23 -0000",
+      "published_display": "23.12.2026 · 16:36 Uhr"
     },
     {
-      "title": "Altbundespräsident: Gauck: AfD-Regierung «Herausforderung» - Kritik an Merz",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/23/gauck-afd-regierung-herausforderung-kritik-an-merz-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/23/gauck-afd-regierung-herausforderung-kritik-an-merz",
-      "published": "Wed, 23 Dec 2026 10:13:28 -0000",
-      "published_display": "23.12.2026 · 10:13 Uhr"
+      "title": "AfD in Sachsen-Anhalt: Jetzt muss Geld aus dem Westen helfen",
+      "summary": "Seit die AfD in Sachsen-Anhalt regiert, fürchten viele Vereine um ihre Finanzierung. Nun reisen westdeutsche Stiftungen durchs Land – auch um zu retten.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/afd-sachsen-anhalt-stiftungen-vereine-finanzierung-bild-3/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/afd-sachsen-anhalt-stiftungen-vereine-finanzierung",
+      "published": "Wed, 23 Dec 2026 16:33:21 -0000",
+      "published_display": "23.12.2026 · 16:33 Uhr"
     },
     {
-      "title": "Bahn-Quiz: Wie gut kennen Sie die Deutsche Bahn?",
-      "summary": "Welchen Bremsweg hat ein ICE? Und wie teuer ist das Deutschlandticket 2027? Testen Sie Ihr Wissen und finden Sie heraus, ob Sie ein echter Bahnprofi sind.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/deutsche-bahn-bahnverkehr-quiz-bild/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-bahnverkehr-quiz",
-      "published": "Wed, 23 Dec 2026 10:13:15 -0000",
-      "published_display": "23.12.2026 · 10:13 Uhr"
+      "title": "Ukraine: Mindestens 19 Tote bei russischen Angriffen vor Weihnachtswaffenruhe",
+      "summary": "Wenige Stunden vor Beginn einer vereinbarten Waffenruhe über Weihnachten sind bei russischen Angriffen auf die Ukraine nach Angaben der örtlichen Behörden mindestens 19 Menschen getötet worden.",
+      "image": "https://img.zeit.de/video/2026-12/6410095936112-still/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/ukraine-mindestens-19-tote-bei-russischen-angriffen-vor-weihnachtswaffenruhe",
+      "published": "Wed, 23 Dec 2026 16:25:46 -0000",
+      "published_display": "23.12.2026 · 16:25 Uhr"
     },
     {
-      "title": "Geburtshilfe: Woher weiß das Baby, wann es bereit ist für die Welt?",
-      "summary": "Wolf Lütje war Chefarzt und 40 Jahre Geburtshelfer. Ein Gespräch über das geheimnisvolle Zusammenspiel aus Mutter, Baby und Plazenta. Und natürlich: der Psyche.",
-      "image": "https://img.zeit.de/zeit-magazin/2026-12/mutter-kind-verbindung-bild/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/leben/2026-12/geburtshilfe-frauenarzt-schwangerschaft-baby-wolf-luetje",
-      "published": "Wed, 23 Dec 2026 10:08:07 -0000",
-      "published_display": "23.12.2026 · 10:08 Uhr"
+      "title": "Weißbeerige Mistel: Mistelpflanze hat größtes vollständig entschlüsseltes Erbgut",
+      "summary": "Die Mistel hat kurz vor Weihnachten einen Rekord aufgestellt. Sie hat das größte sequenzierte Genom – und damit den südamerikanischen Lungenfisch auf Platz eins abgelöst.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/weissbeerige-mistel-genom-rekord-dna-kew-gardens-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/weissbeerige-mistel-genom-rekord-dna-kew-gardens",
+      "published": "Wed, 23 Dec 2026 15:55:13 -0000",
+      "published_display": "23.12.2026 · 15:55 Uhr"
+    },
+    {
+      "title": "Peru: Mehr als 30 Menschen sterben durch Erdrutsch in Peru",
+      "summary": "In Peru hat eine Lawine aus Schlamm und Geröll mehrere Fahrzeuge erfasst und in einen Fluss gerissen. Mindestens 32 Menschen starben, mehr als 120 sind verletzt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/schlammlawine-peru-erdrutsch-anden-san-gaban-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/schlammlawine-peru-erdrutsch-anden-san-gaban",
+      "published": "Wed, 23 Dec 2026 15:44:55 -0000",
+      "published_display": "23.12.2026 · 15:44 Uhr"
+    },
+    {
+      "title": "i-Kfz-App: Knapp 800.000 Menschen haben Führerschein bereits in App gespeichert",
+      "summary": "Der Bundesverkehrsminister zeigt sich begeistert von der Resonanz auf die i-Kfz-App. »Deutschland kann Digitalisierung«, sagt Steffen Bilger.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/i-kfz-app-digitaler-fuehrerschein-steffen-bilger-ios-android-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/i-kfz-app-digitaler-fuehrerschein-steffen-bilger-ios-android",
+      "published": "Wed, 23 Dec 2026 15:39:48 -0000",
+      "published_display": "23.12.2026 · 15:39 Uhr"
+    },
+    {
+      "title": "Jahresrückblick: Warum trinkt die Schweiz so wenig?",
+      "summary": "Wie schlimm war Deutschland, mag die Schweiz den SRF und gibt es eine Habsburgerkrise? Wir prüfen unsere Thesen für 2026. Plus: Wie viel Alkohol wir trinken.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/jahresrueckblick-thesen-alkohol-konsum-alpenpodcast-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/jahresrueckblick-thesen-alkohol-konsum-alpenpodcast",
+      "published": "Wed, 23 Dec 2026 15:36:20 -0000",
+      "published_display": "23.12.2026 · 15:36 Uhr"
+    },
+    {
+      "title": "Finnisch-russische Grenze: Finnische Luftwaffe schießt Flugobjekt aus Russland ab",
+      "summary": "Die finnische Luftwaffe hat ein »sehr wahrscheinlich« unbemanntes Flugobjekt abgeschossen. Es soll von Russland aus in den finnischen Luftraum eingedrungen sein.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/drohne-finnland-luftwaffe-havukkamaki-pihtipudas-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/drohne-finnland-luftwaffe-havukkamaki-pihtipudas-gxe",
+      "published": "Wed, 23 Dec 2026 15:35:44 -0000",
+      "published_display": "23.12.2026 · 15:35 Uhr"
+    },
+    {
+      "title": "Raumfahrt: SpaceX fängt erstmals beide Starship-Stufen ein",
+      "summary": "Die Oberstufe setzte 24 Starlink-Satelliten aus und kreiste 22 Stunden um die Erde. Damit ist erstmals eine Orbitalrakete vollständig geborgen worden.",
+      "image": "https://img.zeit.de/video/2026-12/spacex/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/spacex-faengt-erstmals-beide-starship-stufen-ein",
+      "published": "Wed, 23 Dec 2026 15:11:34 -0000",
+      "published_display": "23.12.2026 · 15:11 Uhr"
+    },
+    {
+      "title": "Ausschreitungen nach Gen-Z-Protest: Geschädigte Betriebe in Frankfurt am Main erhalten finanzielle Hilfe",
+      "summary": "Nach den Ausschreitungen am Rande der Proteste vom 31. Oktober erhalten geschädigte Geschäfte Unterstützung. Insgesamt sollen bis zu 600.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/ausschreitungen-frankfurt-gen-z-proteste-hilfefonds-hessen-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/ausschreitungen-frankfurt-gen-z-proteste-hilfefonds-hessen-gxe",
+      "published": "Wed, 23 Dec 2026 15:00:30 -0000",
+      "published_display": "23.12.2026 · 15:00 Uhr"
+    },
+    {
+      "title": "US-Einwanderungsbehörde: ICE-Beamter wird nach tödlichen Schüssen in Maine entlassen",
+      "summary": "Im Juli hatte der ICE-Beamte David B. einen Kolumbianer erschossen, der legal im Land war. Seine Entlassung aber erfolgt wegen der »unzulässigen Nutzung einer Datenbank«.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ice-entlassung-beamter-maine-schuss-kolumbien-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/ice-entlassung-beamter-maine-schuss-kolumbien-gxe",
+      "published": "Wed, 23 Dec 2026 14:57:26 -0000",
+      "published_display": "23.12.2026 · 14:57 Uhr"
+    },
+    {
+      "title": "Quincy Promes: Niederländischer Ex-Fußballprofi muss acht Jahre ins Gefängnis",
+      "summary": "Der frühere niederländische Fußballnationalspieler Quincy Promes war am Schmuggel von Kokain beteiligt. Ein Gericht verurteilte ihn deswegen zu acht Jahren Gefängnis.",
+      "image": "https://img.zeit.de/sport/2026-12/quincy-promes-kokainschmuggel-niederlande-gefaengnis-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/quincy-promes-kokainschmuggel-niederlande-gefaengnis-gxe",
+      "published": "Wed, 23 Dec 2026 14:51:54 -0000",
+      "published_display": "23.12.2026 · 14:51 Uhr"
+    },
+    {
+      "title": "Migration in Thailand: Menschenhändlercamps auf Insel entdeckt",
+      "summary": "Über 120 Migranten aus Bangladesch und Myanmar, darunter Rohingya, hat die thailändische Polizei auf unbewohnten Inseln vor der Küste entdeckt.",
+      "image": "https://img.zeit.de/video/2026-12/261223-migranten-krabi-tn-v2-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/migration-thailand-myanmar-rohingya-bangladesh-menschenhandel",
+      "published": "Wed, 23 Dec 2026 14:47:08 -0000",
+      "published_display": "23.12.2026 · 14:47 Uhr"
+    },
+    {
+      "title": "ESC 2027 in Bulgarien: Spanien boykottiert den ESC 2027 erneut wegen Israel",
+      "summary": "Wegen der Teilnahme Israels am ESC im kommenden Jahr hat Spanien abgesagt. Das Land boykottiert die Veranstaltung wegen des Gazakrieges bereits zum zweiten Mal.",
+      "image": "https://img.zeit.de/feuilleton/musik/2026-12/eurovision-song-contest-esc-spanien-boykott-israel-rtve-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/musik/2026-12/eurovision-song-contest-esc-spanien-boykott-israel-rtve-gxe",
+      "published": "Wed, 23 Dec 2026 14:27:57 -0000",
+      "published_display": "23.12.2026 · 14:27 Uhr"
+    },
+    {
+      "title": "Eingefrorene EU-Hilfen: EU zahlt neun Milliarden Euro an Ungarn aus",
+      "summary": "Nach dem Regierungswechsel in Ungarn hat die EU eingefrorene Mittel freigegeben. Diese waren wegen Verstößen gegen EU-Grundwerte unter Viktor Orbán zurückgehalten worden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/eu-gelder-ungarn-peter-magyar-corona-wiederaufbaufonds-reformen-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/eu-gelder-ungarn-peter-magyar-corona-wiederaufbaufonds-reformen-gxe",
+      "published": "Wed, 23 Dec 2026 13:11:40 -0000",
+      "published_display": "23.12.2026 · 13:11 Uhr"
+    },
+    {
+      "title": "Clint Eastwood : Keiner hielt länger durch",
+      "summary": "Mit Clint Eastwood ist Hollywoods großer Antiheld gestorben. Ein amerikanisches Kinoleben in Bildern",
+      "image": "https://img.zeit.de/kultur/film/2023-09/clint-eastwood-schauspieler-regisseur-usa-teaser/original__640x360",
+      "link": "https://www.zeit.de/kultur/film/2023-09/clint-eastwood-schauspieler-regisseur-usa-fs",
+      "published": "Wed, 23 Dec 2026 12:14:28 -0000",
+      "published_display": "23.12.2026 · 12:14 Uhr"
+    },
+    {
+      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+      "summary": "Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+      "published": "Wed, 23 Dec 2026 12:13:34 -0000",
+      "published_display": "23.12.2026 · 12:13 Uhr"
+    },
+    {
+      "title": "Wohltätigkeit: Hilfsorganisationen melden anhaltende Spendenbereitschaft",
+      "summary": "Trotz Inflation und Energiekrise zeigen sich die Deutschen laut Hilfswerken spendenbereit. Kritik äußern sie an Kürzungen durch Regierungen – auch in Deutschland.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/spenden-hilfsorganisationen-humanitaere-hilfe-entwicklungshilfe-kuerzungen-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/spenden-hilfsorganisationen-humanitaere-hilfe-entwicklungshilfe-kuerzungen-gxe",
+      "published": "Wed, 23 Dec 2026 12:13:28 -0000",
+      "published_display": "23.12.2026 · 12:13 Uhr"
+    },
+    {
+      "title": "Tote im Ukrainekrieg: Das ist unser Dilemma",
+      "summary": "Seit Russland die Ukraine angegriffen hat, sind auch etwa 700. 000 russische Soldaten gestorben. Wie gedenkt man dieser Toten?",
+      "image": "https://img.zeit.de/2026/56/tote-ukraine-krieg-russische-soldaten-wladimir-putin-bild/original__640x360",
+      "link": "https://www.zeit.de/2026/56/tote-ukraine-krieg-russische-soldaten-wladimir-putin",
+      "published": "Wed, 23 Dec 2026 11:46:01 -0000",
+      "published_display": "23.12.2026 · 11:46 Uhr"
+    },
+    {
+      "title": "Glasfaserkabel von Drohnen: Die Drohnen überziehen das Land mit eisigen, seltsam schönen Netzen",
+      "summary": "Hauchzarte Fäden voller Eiskristalle: Darf man diese Bilder überhaupt faszinierend finden? Warum der Frost das wahre Ausmaß des modernen Krieges in der Ukraine zeigt.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/glasfaserkabel-drohnen-steuerung-landschaft-donbass-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/glasfaserkabel-drohnen-steuerung-landschaft-donbass",
+      "published": "Wed, 23 Dec 2026 11:43:27 -0000",
+      "published_display": "23.12.2026 · 11:43 Uhr"
+    },
+    {
+      "title": "Bundeskartellamt: Tesla darf schwäbischen Maschinenbauer Emag kaufen",
+      "summary": "Das Kartellamt hat die Übernahme von Maschinenbauer Emag durch Tesla freigegeben. Der US-Autobauer setzt die Maschinen bereits für die Produktion humanoider Roboter ein.",
+      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe",
+      "published": "Wed, 23 Dec 2026 11:05:29 -0000",
+      "published_display": "23.12.2026 · 11:05 Uhr"
     },
     {
       "title": "Traditionen: Tanzen hier bald alle an Weihnachten zu Reggaeton?",
@@ -91,22 +251,6 @@
       "published_display": "23.12.2026 · 10:05 Uhr"
     },
     {
-      "title": "Sepp Müller: Alles auf Müller",
-      "summary": "Im Wahlkampf hat Sepp Müller die CDU in Sachsen-Anhalt gespalten. Als Landeschef will er die Partei wieder zusammenführen. Als Erstes nimmt er sich die Brandmauer vor.",
-      "image": "https://img.zeit.de/2026/56/alles-auf-mueller-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/sepp-mueller-cdu-sachsen-anhalt-unvereinbarkeitsbeschluss-afd",
-      "published": "Wed, 23 Dec 2026 10:04:57 -0000",
-      "published_display": "23.12.2026 · 10:04 Uhr"
-    },
-    {
-      "title": "Familienkonflikte: Wie Sie Weihnachten mit Ihrer Familie überstehen",
-      "summary": "Nicht jedes Familientreffen ist anstrengend. Aber Heiligabend ist nicht jedes Familientreffen. Der Optimierungspodcast hilft, wenn die Nacht alles andere als still ist.",
-      "image": "https://img.zeit.de/entdecken/2024-07/geht-da-noch-was-podcast-lisa-rose/original__640x360",
-      "link": "https://www.zeit.de/entdecken/2026-12/familie-weihnachten-konflikt-ratgeber-podcast",
-      "published": "Wed, 23 Dec 2026 10:04:10 -0000",
-      "published_display": "23.12.2026 · 10:04 Uhr"
-    },
-    {
       "title": "Ebola: Gesundheitsminister erklärt Kenia für Ebola-frei",
       "summary": "In Kenia wurde seit 42 Tagen kein neuer Ebola-Fall registriert. Das Gesundheitsministerium des Landes gab die »erfolgreiche Eindämmung« des Ausbruchs bekannt.",
       "image": "https://img.zeit.de/gesundheit/2026-12/ebola-kenia-kongo-ausbruch-tote-gxe-foto-1/original__640x360",
@@ -115,60 +259,12 @@
       "published_display": "23.12.2026 · 09:52 Uhr"
     },
     {
-      "title": "Beate Ditzen: Gibt es echte Liebe?",
-      "summary": "Die Psychologin Beate Ditzen spricht im Videopodcast »Nur eine Frage« mit ZEIT-Chefredakteur Jochen Wegner über ein großes Gefühl.",
-      "image": "https://img.zeit.de/video/2026-12/ditzen-1-1-foto-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/n1f-ditzen-cleanfeed",
-      "published": "Wed, 23 Dec 2026 09:49:36 -0000",
-      "published_display": "23.12.2026 · 09:49 Uhr"
-    },
-    {
-      "title": "AfD: SPD prüft gesetzliche Regelung zum Schutz der Justiz in Sachsen-Anhalt",
-      "summary": "Die SPD warnt davor, dass der AfD-Justizminister in Sachsen-Anhalt Einfluss auf die Justiz nehmen könnte. Man prüfe mögliche Beschränkungen, auch Beamte sind Thema.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-justiz-carmen-wegge-bennet-braemer-richtergesetz-verfassungstreue-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-justiz-carmen-wegge-bennet-braemer-richtergesetz-verfassungstreue-gxe",
-      "published": "Wed, 23 Dec 2026 09:48:43 -0000",
-      "published_display": "23.12.2026 · 09:48 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: 300.000 Haushalte in Kyjiw nach russischen Angriffen ohne Strom",
-      "summary": "Kurz vor der Weihnachtswaffenruhe haben nach russischen Angriffen auf Kyjiw Hunderttausende Menschen keinen Strom. Russland meldet Abschuss von 850 Drohnen. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-kyjiw-angriffe-stromausfall-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Wed, 23 Dec 2026 09:29:44 -0000",
-      "published_display": "23.12.2026 · 09:29 Uhr"
-    },
-    {
-      "title": "Chatbots: Verstehen Menschen Maschinen?",
-      "summary": "Moderne Chatbots verhalten sich oft wie menschliche Gesprächspartner. Aber was heißt eigentlich Verstehen? Und welche Rolle spielt dabei die eigene Lebenswirklichkeit?",
-      "image": "https://img.zeit.de/video/2026-12/kru-ger-1-1-foto-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/chatbots-kuenstliche-intelligenz-antonio-krueger-videopodcast",
-      "published": "Wed, 23 Dec 2026 09:20:20 -0000",
-      "published_display": "23.12.2026 · 09:20 Uhr"
-    },
-    {
       "title": "AfD in Sachsen-Anhalt: Der Kampf der AfD gegen Windräder",
       "summary": "Die AfD in Sachsen-Anhalt will den Ausbau der Erneuerbaren stoppen. Wie sie eine der wenigen Wachstumsbranchen des Landes lahmlegen will.",
       "image": "https://img.zeit.de/2026/56/kampf-gegen-windraeder-bild-3/original__640x360",
       "link": "https://www.zeit.de/2026/56/afd-sachsen-anhalt-energiewende-windkraft-photovoltaik",
       "published": "Wed, 23 Dec 2026 09:16:23 -0000",
       "published_display": "23.12.2026 · 09:16 Uhr"
-    },
-    {
-      "title": "Dejan Šoškić: Serbische Studenten benennen Ex-Banker als künftigen Regierungschef",
-      "summary": "Die serbische Studentenbewegung gewann die Parlamentswahl mit absoluter Mehrheit. Zum Ministerpräsidenten will sie bald einen Wirtschaftswissenschaftler wählen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/serbische-studentenbewegung-dejan-soskic-parlamentswahl-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/serbische-studentenbewegung-dejan-soskic-parlamentswahl-gxe",
-      "published": "Wed, 23 Dec 2026 09:02:05 -0000",
-      "published_display": "23.12.2026 · 09:02 Uhr"
-    },
-    {
-      "title": "Operation »Big Bang«: Sprengung auf Helgoland",
-      "summary": "Die Operation »Big Bang« am 18. April 1947 hat die Insel Helgoland für immer verändert.",
-      "image": "https://img.zeit.de/2026-12/google-earth-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/helgoland-nordsee-explosion",
-      "published": "Wed, 23 Dec 2026 09:00:07 -0000",
-      "published_display": "23.12.2026 · 09:00 Uhr"
     },
     {
       "title": "Wohnen: Immobilienpreise sinken erstmals seit zwei Jahren",
@@ -187,22 +283,6 @@
       "published_display": "23.12.2026 · 08:46 Uhr"
     },
     {
-      "title": "Ukrainekarte aktuell: Ukrainische Truppen stoßen in Kostjantyniwka vor",
-      "summary": "Entgegen russischen Behauptungen hält die Ukraine noch eine Präsenz im umkämpften Kostjantyniwka. Russland intensiviert seine Kämpfe auch um Dobropillja.",
-      "image": "https://img.zeit.de/politik/ausland/2023-09/karte-ukraine-krieg-russland-frontverlauf-truppenbewegungen-teaserbild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
-      "published": "Wed, 23 Dec 2026 08:22:36 -0000",
-      "published_display": "23.12.2026 · 08:22 Uhr"
-    },
-    {
-      "title": "Wladimir Klitschko: »Das Leben kann man nicht stoppen«",
-      "summary": "Wladimir Klitschko begegnet täglich dem Tod. Er fragt sich, wo die Grenzen seiner Stärke liegen. Hier erzählt er von Weihnachten in Kyjiw und gibt den Deutschen einen Rat",
-      "image": "https://img.zeit.de/video/2026-12/wladimir-klitschko/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/wladimir-klitschko-ukraine-krieg-boxer-russland",
-      "published": "Wed, 23 Dec 2026 08:03:05 -0000",
-      "published_display": "23.12.2026 · 08:03 Uhr"
-    },
-    {
       "title": "Clint Eastwood: Ein untröstlicher Held",
       "summary": "Clint Eastwood hielt als Schauspieler und Regisseur länger durch als jeder andere. Nachruf auf einen Mann, der das Kino und sich selbst immer wieder neu erfand",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/oscarpreistraeger-clint-eastwood-tot-nachruf-bild/original__640x360",
@@ -217,30 +297,6 @@
       "link": "https://www.zeit.de/geld/2026-12/geschenke-budget-kosten-ueberblick",
       "published": "Wed, 23 Dec 2026 07:17:55 -0000",
       "published_display": "23.12.2026 · 07:17 Uhr"
-    },
-    {
-      "title": "Afghanistan: Afghanistan meldet zwölf Tote nach pakistanischen Luftangriffen",
-      "summary": "Pakistan hat Afghanistan erneut aus der Luft angegriffen. Dabei waren unter den zwölf Toten nach Angaben der Taliban-Regierung in Kabul vor allem Frauen und Kinder.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/pakistan-luftangriffe-afghanistan-provinz-paktika-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/pakistan-luftangriffe-afghanistan-provinz-paktika-gxe",
-      "published": "Wed, 23 Dec 2026 06:32:27 -0000",
-      "published_display": "23.12.2026 · 06:32 Uhr"
-    },
-    {
-      "title": "Supermond: Größter Supermond seit neun Jahren leuchtet zu Weihnachten",
-      "summary": "Am 24. Dezember kommt der Mond der Erde so nah wie lange nicht, der letzte Weihnachtssupermond liegt 239 Jahre zurück. Die Chancen, ihn zu sehen, stehen leider schlecht.",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/supermond-heiligabend-vollmond-mond-perigaeum-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/supermond-heiligabend-vollmond-mond-perigaeum-gxe",
-      "published": "Wed, 23 Dec 2026 06:28:58 -0000",
-      "published_display": "23.12.2026 · 06:28 Uhr"
-    },
-    {
-      "title": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran",
-      "summary": "Der US-Präsident sprach mit Israels Ministerpräsident über den Iran. Militärisches Vorgehen sei derzeit unnötig, sagte Trump. Ein Kriegsende war jedoch kein Thema.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-gadi-eisenkot-treffen-iran-usa-israel-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-gadi-eisenkot-treffen-iran-usa-israel",
-      "published": "Wed, 23 Dec 2026 05:58:24 -0000",
-      "published_display": "23.12.2026 · 05:58 Uhr"
     },
     {
       "title": "Musikjahr 2026: Das sind die besten Alben des Jahres",
@@ -289,14 +345,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-bolivien-el-nino-mapiri-goldminenarbeiter",
       "published": "Wed, 23 Dec 2026 03:03:40 -0000",
       "published_display": "23.12.2026 · 03:03 Uhr"
-    },
-    {
-      "title": "Peru: Mindestens 23 Tote bei Erdrutsch in Peru",
-      "summary": "In Peru hat eine Lawine aus Schlamm und Geröll mehrere Fahrzeuge erfasst und in einen Fluss gerissen. Mindestens 23 Menschen starben, mehr als 120 sind verletzt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/schlammlawine-peru-erdrutsch-anden-san-gaban-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/schlammlawine-peru-erdrutsch-anden-san-gaban",
-      "published": "Tue, 22 Dec 2026 23:15:28 -0000",
-      "published_display": "22.12.2026 · 23:15 Uhr"
     },
     {
       "title": "Hackerangriff: Persönliche Daten Tausender französischer Journalisten gestohlen",
@@ -411,16 +459,16 @@
       "published_display": "22.12.2026 · 15:56 Uhr"
     },
     {
-      "title": "Tote im Ukrainekrieg: Das ist unser Dilemma",
-      "summary": "Seit Russland die Ukraine angegriffen hat, sind auch etwa 700. 000 russische Soldaten gestorben. Wie gedenkt man dieser Toten?",
-      "image": "https://img.zeit.de/2026/56/tote-ukraine-krieg-russische-soldaten-wladimir-putin-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/56/tote-ukraine-krieg-russische-soldaten-wladimir-putin",
-      "published": "Tue, 22 Dec 2026 15:47:40 -0000",
+      "title": "Weihnachtsmarkt: Und die Engel singen: Fürchtet euch!",
+      "summary": "»Hyperbarock« heißt die überladene, abgründige KI-Ästhetik dieser Weihnachtszeit. Eine Stilkritik",
+      "image": "https://img.zeit.de/2026/56/und-die-engel-singen-fuerchtet-euch-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/56/weihnachtsmarkt-ki-bilder-hyperbarock-uncanny-valley",
+      "published": "Tue, 22 Dec 2026 15:47:32 -0000",
       "published_display": "22.12.2026 · 15:47 Uhr"
     },
     {
-      "title": "Goldreserven der Bundesbank: Gold",
-      "summary": "Die Goldreserven der Welt sind in Bewegung geraten. Einige Notenbanken holen ihre mit viel Aufwand nach Hause. Die deutschen lagern etwa in New York.",
+      "title": "Goldreserven der Bundesbank: Sollen wir unser Gold da rausholen?",
+      "summary": "In der Krise sollen uns die Goldreserven der Bundesbank retten. Kleines Problem womöglich: Sie lagern in New York und London. Sie sichern?",
       "image": "https://img.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt-bild/original__640x360",
       "link": "https://www.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt",
       "published": "Tue, 22 Dec 2026 15:47:06 -0000",
@@ -459,14 +507,6 @@
       "published_display": "22.12.2026 · 11:59 Uhr"
     },
     {
-      "title": "»Die Physiker« am Burgtheater: Holy Shit Holy Shit Holy Shit",
-      "summary": "Grandioses Gegengift zur KI-Apokalypse: In Dürrenmatts »Die Physiker« in Wien wärmt der Glaube daran, dass der Weltuntergang vielleicht doch noch verhindert werden kann.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/burg-diephysiker-hp2-tommyhetzel-740-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/die-physiker-burgtheater-wien-wissenschaft",
-      "published": "Tue, 22 Dec 2026 11:45:03 -0000",
-      "published_display": "22.12.2026 · 11:45 Uhr"
-    },
-    {
       "title": "Pferdekauf: Der verschwundene Hund und das verschwiegene Pferd",
       "summary": "Ein verschwiegenes Pferd, ein Hund auf der Flucht, Katzen mit Unterhalt. Amtsrichter Thomas Melzer zeigt, wie viel Gefühl in Tierstreits steckt.",
       "image": "https://img.zeit.de/gesellschaft/2026-12/verbrechen-podcast-weihnachten-spezial-2026/original__640x360",
@@ -483,28 +523,12 @@
       "published_display": "22.12.2026 · 11:02 Uhr"
     },
     {
-      "title": "Bundesverfassungsgericht: Beschwerde gegen Einkommensgrenze bei Elternunterhalt gescheitert",
-      "summary": "Seit 2020 müssen nur Menschen mit hohem Einkommen für ihre pflegebedürftigen Eltern zahlen. Eine Verfassungsbeschwerde mehrerer Städte und Kreise blieb erfolglos.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/elternunterhalt-100000-euro-grenze-bundesverfassungsgericht-nrw-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/elternunterhalt-100000-euro-grenze-bundesverfassungsgericht-nrw-gxe",
-      "published": "Tue, 22 Dec 2026 09:57:43 -0000",
-      "published_display": "22.12.2026 · 09:57 Uhr"
-    },
-    {
       "title": "Veraltete Vorsorgeverträge: So nutzen Sie das AV-Depot mit Riester, Rürup und Co.",
       "summary": "Viele alte Vorsorgeverträge bringen kaum Rendite. Doch manche sind echte Schätze. Zusammen mit einer Expertin klären wir, welche ihr behalten solltet – und welche nicht.",
       "image": "https://img.zeit.de/geld/2026-12/geld-podcast-altersvorsorgedepot-kommt/original__640x360",
       "link": "https://www.zeit.de/geld/2026-12/alte-vorsorgevertraege-rendite-wechsel",
       "published": "Tue, 22 Dec 2026 09:49:54 -0000",
       "published_display": "22.12.2026 · 09:49 Uhr"
-    },
-    {
-      "title": "Jem Calder: Zwei Millennials spielen Bullshit-Bingo",
-      "summary": "Jem Calder wirft mit seinem Millennial-Roman pseudo-originelle Fragen auf.",
-      "image": "https://img.zeit.de/2026/55/was-fehlt-zum-guten-leben-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/55/jem-calder-ich-moechte-dass-du-gluecklich-bist-roman-london",
-      "published": "Tue, 22 Dec 2026 06:20:15 -0000",
-      "published_display": "22.12.2026 · 06:20 Uhr"
     },
     {
       "title": "Altersvorsorgedepot: Wie der Staat die Sparer warten lässt",
@@ -515,52 +539,12 @@
       "published_display": "22.12.2026 · 04:35 Uhr"
     },
     {
-      "title": "Mieten: Mietkosten haben sich einer Studie zufolge stabilisiert",
-      "summary": "Haushalte gaben 2024 im Schnitt anteilig weniger für Miete aus als elf Jahre zuvor. Wer umziehen muss, findet dennoch weniger bezahlbaren Wohnraum, wie eine Studie zeigt.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/mietbelastung-mieten-bestandsmieten-angebotsmieten-einkommen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/mietbelastung-mieten-bestandsmieten-angebotsmieten-einkommen",
-      "published": "Tue, 22 Dec 2026 01:22:35 -0000",
-      "published_display": "22.12.2026 · 01:22 Uhr"
-    },
-    {
-      "title": "Übernahme der Commerzbank: Commerzbank-Vorstände bieten UniCredit ihren Rücktritt an",
-      "summary": "Der Machtkampf zwischen der italienischen UniCredit und der Commerzbank entspannt sich. Vorstandschefin Bettina Orlopp und drei Top-Manager lassen ihre Verträge aufheben.",
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/commerzbank-unicredit-uebernahme-bettina-orlopp-vorstaende-ruecktritt-angeboten-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/commerzbank-unicredit-uebernahme-bettina-orlopp-vorstaende-ruecktritt-angeboten",
-      "published": "Tue, 22 Dec 2026 01:06:46 -0000",
-      "published_display": "22.12.2026 · 01:06 Uhr"
-    },
-    {
       "title": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
       "summary": "Unbekannte sind in Computersysteme des Deutschen Akademischen Austauschdiensts eingedrungen. Es sollen Daten abgeflossen sein, insbesondere E-Mail-Adressen.",
       "image": "https://img.zeit.de/digital/2026-12/cyberangriff-it-systeme-deutscher-austauschdienst/original__640x360",
       "link": "https://www.zeit.de/digital/2026-12/cyberangriff-daad-monitoringtool-lernplattform-datenschutz",
       "published": "Mon, 21 Dec 2026 22:29:08 -0000",
       "published_display": "21.12.2026 · 22:29 Uhr"
-    },
-    {
-      "title": "Moritz Eggert: »Wir müssen schneller werden«",
-      "summary": "Marode Häuser, kein Geld, die politischen Umstände – alles richtig, sagt der Komponist Moritz Eggert. Zum Erhalt von Kunst und Kultur aber braucht es auch Selbstkritik.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/moritz-eggert-buehne-kulturabbau-komponist-bild-2/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/moritz-eggert-buehne-kulturabbau-komponist",
-      "published": "Mon, 21 Dec 2026 19:11:22 -0000",
-      "published_display": "21.12.2026 · 19:11 Uhr"
-    },
-    {
-      "title": "Heinrich Bedford-Strohm: »›Nie wieder‹ gilt natürlich universell«",
-      "summary": "Weihnachten ist das Fest des Friedens. Gerade Christen sollten sich für das Ende der Kriege in Gaza und der Ukraine engagieren, sagt der Theologe Heinrich Bedford-Strohm.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/heinrich-bedford-strohm-weltkirchenrat/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/heinrich-bedford-strohm-weltkirchenrat-weihnachten",
-      "published": "Mon, 21 Dec 2026 19:05:43 -0000",
-      "published_display": "21.12.2026 · 19:05 Uhr"
-    },
-    {
-      "title": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
-      "summary": "Nach langen Verhandlungen hat die Meyer Werft einen Vertrag mit der Reederei MSC Cruises in Milliardenhöhe unterzeichnet. Ab 2030 sollen vier Luxusschiffe gebaut werden.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/meyer-werft-msc-cruises-kreuzfahrtschiffe-milliardenauftrag-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/meyer-werft-msc-cruises-kreuzfahrtschiffe-milliardenauftrag",
-      "published": "Mon, 21 Dec 2026 18:14:49 -0000",
-      "published_display": "21.12.2026 · 18:14 Uhr"
     },
     {
       "title": "Ernährung: »Es ist eine Verkaufsstrategie, den Leuten Angst zu machen«",
