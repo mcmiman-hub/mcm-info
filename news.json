@@ -1,54 +1,166 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-24T16:34:59.565307+00:00",
+  "updated": "2026-12-24T21:26:45.125772+00:00",
   "items": [
+    {
+      "title": "Der Pfarrer und das Feuer: Weihnachtspredigt wartet - Pfarrer löscht brennendes Auto",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/weihnachtspredigt-wartet-pfarrer-loescht-brennendes-auto-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/weihnachtspredigt-wartet-pfarrer-loescht-brennendes-auto",
+      "published": "Thu, 24 Dec 2026 21:04:50 -0000",
+      "published_display": "24.12.2026 · 21:04 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
+      "summary": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als ruhig. Russland meldete geringfügige Verstöße. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-bild-6/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Thu, 24 Dec 2026 20:36:53 -0000",
+      "published_display": "24.12.2026 · 20:36 Uhr"
+    },
     {
       "title": "Unwetter: Starker Wind beeinträchtigt Luftverkehr an US-Ostküste",
       "summary": "",
       "image": "https://img.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste-image-group/original__640x360",
       "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste",
-      "published": "Thu, 24 Dec 2026 16:25:20 -0000",
-      "published_display": "24.12.2026 · 16:25 Uhr"
+      "published": "Thu, 24 Dec 2026 20:24:24 -0000",
+      "published_display": "24.12.2026 · 20:24 Uhr"
     },
     {
-      "title": "Mit Tochter in Transitbereich: UN-Ausschuss: Mutter und Tochter nicht abschieben",
+      "title": "Türkei: Türkisches Gericht entlässt Journalistin und Aktivisten aus Haft",
+      "summary": "Im September ist die türkische Deutsche-Welle-Journalistin Tuğba Tekerek mit Aktivisten eines LGBTQ-Vereins verhaftet worden. Nach über 100 Tagen wurden sie entlassen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/tugba-tekerek-kaos-gl-ankara-lgbt-verhaftung-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/tugba-tekerek-kaos-gl-ankara-lgbt-verhaftung",
+      "published": "Thu, 24 Dec 2026 20:20:04 -0000",
+      "published_display": "24.12.2026 · 20:20 Uhr"
+    },
+    {
+      "title": "Weihnachtsfest: Feier für Wohnungslose: Städtischer Zuschuss soll wegfallen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/un-ausschuss-mutter-soll-flughafen-muenchen-verlassen-duerfen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/un-ausschuss-mutter-soll-flughafen-muenchen-verlassen-duerfen",
-      "published": "Thu, 24 Dec 2026 16:23:48 -0000",
-      "published_display": "24.12.2026 · 16:23 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/24/feier-fuer-wohnungslose-staedtischer-zuschuss-soll-wegfallen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/feier-fuer-wohnungslose-staedtischer-zuschuss-soll-wegfallen",
+      "published": "Thu, 24 Dec 2026 20:07:36 -0000",
+      "published_display": "24.12.2026 · 20:07 Uhr"
     },
     {
-      "title": "Auf Parkplatz: Mann in Braunschweig durch Schuss lebensgefährlich verletzt",
+      "title": "Polizei lobt Helfer: «Weihnachtliche Schutzengel» retten in Fluss gestürzten Mann",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/mann-in-braunschweig-durch-schuss-lebensgefaehrlich-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/mann-in-braunschweig-durch-schuss-lebensgefaehrlich-verletzt",
-      "published": "Thu, 24 Dec 2026 16:12:57 -0000",
-      "published_display": "24.12.2026 · 16:12 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/24/weihnachtliche-schutzengel-retten-in-fluss-gestuerzten-mann-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/weihnachtliche-schutzengel-retten-in-fluss-gestuerzten-mann",
+      "published": "Thu, 24 Dec 2026 20:03:08 -0000",
+      "published_display": "24.12.2026 · 20:03 Uhr"
     },
     {
-      "title": "Rügen: 50-Jährige bei Unfall in Schaprode schwer verletzt",
+      "title": "Großbritannien: Schülerin findet rund 700.000 Jahre alten Mammutzahn",
+      "summary": "An einem Strand in Ostengland entdeckt eine Zwölfjährige einen Zahn, den sie wegwerfen will. Eine Überprüfung ergibt: Der Zahn eines Steppenmammuts ist 700. 000 Jahre alt.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/englisches-maedchen-steppenmammut-zahn-fossilienfund-suffolk-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/englisches-maedchen-steppenmammut-zahn-fossilienfund-suffolk-gxe",
+      "published": "Thu, 24 Dec 2026 19:47:13 -0000",
+      "published_display": "24.12.2026 · 19:47 Uhr"
+    },
+    {
+      "title": "Wetter zu Weihnachten: Weihnachten 2026 wird nass statt weiß",
+      "summary": "Der Deutsche Wetterdienst erwartet an Weihnachten örtlich bis zu 50 Liter pro Quadratmeter. In den USA haben Regen und Wind für mehr als 1. 000 Flugverspätungen gesorgt.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe",
+      "published": "Thu, 24 Dec 2026 19:23:34 -0000",
+      "published_display": "24.12.2026 · 19:23 Uhr"
+    },
+    {
+      "title": "Wintersport: Lawinengefahr steigt - Experten mahnen zu höchster Vorsicht",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/50-jaehrige-bei-unfall-in-schaprode-schwer-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/50-jaehrige-bei-unfall-in-schaprode-schwer-verletzt",
-      "published": "Thu, 24 Dec 2026 16:12:11 -0000",
-      "published_display": "24.12.2026 · 16:12 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/24/lawinengefahr-steigt-experten-mahnen-zu-hoechster-vorsicht-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/lawinengefahr-steigt-experten-mahnen-zu-hoechster-vorsicht",
+      "published": "Thu, 24 Dec 2026 19:22:09 -0000",
+      "published_display": "24.12.2026 · 19:22 Uhr"
     },
     {
-      "title": "Unglücke: Mindestens ein Verletzter bei Explosion in Jülich",
+      "title": "Unglück in Jülich: Frau verletzt bei Explosion an Heiligabend - Person vermisst",
       "summary": "",
       "image": "https://img.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich-image-group/original__640x360",
       "link": "https://www.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich",
-      "published": "Thu, 24 Dec 2026 16:05:15 -0000",
-      "published_display": "24.12.2026 · 16:05 Uhr"
+      "published": "Thu, 24 Dec 2026 19:15:51 -0000",
+      "published_display": "24.12.2026 · 19:15 Uhr"
     },
     {
-      "title": "In Brake: Seeschiff kollidiert nach dem Ablegen mit Pier",
+      "title": "Drohnen an Militärstützpunkten: Großbritannien erweitert Drohnenflugverbot über Militäreinrichtungen",
+      "summary": "Die britische Regierung hat über weiteren Militärstandorten Drohnenflüge verboten, nachdem es zu Vorfällen kam. Im neuen Jahr sollen weitere Beschränkungen folgen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe",
+      "published": "Thu, 24 Dec 2026 19:13:07 -0000",
+      "published_display": "24.12.2026 · 19:13 Uhr"
+    },
+    {
+      "title": "Sportpolitik: Nach EU-Sanktionen: Russen boykottieren Judoturnier in Paris",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/seeschiff-kollidiert-nach-dem-ablegen-mit-pier-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/seeschiff-kollidiert-nach-dem-ablegen-mit-pier",
-      "published": "Thu, 24 Dec 2026 15:42:01 -0000",
-      "published_display": "24.12.2026 · 15:42 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/24/nach-eu-sanktionen-russen-boykottieren-judoturnier-in-paris-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/nach-eu-sanktionen-russen-boykottieren-judoturnier-in-paris",
+      "published": "Thu, 24 Dec 2026 18:55:54 -0000",
+      "published_display": "24.12.2026 · 18:55 Uhr"
+    },
+    {
+      "title": "Extremwetter: Mindestens 115 Tote bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
+      "summary": "Bei Überschwemmungen und Erdrutschen in der Hauptstadt der DR Kongo starben mehr als 110 Menschen. Mehr als 5. 600 Haushalte in Kinshasa sind von dem Unwetter betroffen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kinshasa-erdrutsch-ueberschwemmung-republik-kongo-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kinshasa-erdrutsch-ueberschwemmung-demokratische-republik-kongo-gxe",
+      "published": "Thu, 24 Dec 2026 18:38:26 -0000",
+      "published_display": "24.12.2026 · 18:38 Uhr"
+    },
+    {
+      "title": "Migration: UN-Ausschuss fordert Stopp von Abschiebung an Münchner Flughafen",
+      "summary": "Seit Wochen werden eine Vierjährige aus Syrien und ihre Mutter im Transitbereich des Flughafens München festgehalten. Ein UN-Ausschuss protestiert.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe",
+      "published": "Thu, 24 Dec 2026 18:23:12 -0000",
+      "published_display": "24.12.2026 · 18:23 Uhr"
+    },
+    {
+      "title": "Unfall in Hannover: Achtjähriger von Auto erfasst und schwer verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/achtjaehriger-von-auto-erfasst-und-schwer-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/achtjaehriger-von-auto-erfasst-und-schwer-verletzt",
+      "published": "Thu, 24 Dec 2026 18:15:26 -0000",
+      "published_display": "24.12.2026 · 18:15 Uhr"
+    },
+    {
+      "title": "Erdbeben in der Türkei: 800 Erdbebenopfer nach Protesten in Hotels in der Türkei untergebracht",
+      "summary": "Nach den Erdbeben in der Osttürkei sind mittlerweile 800 Betroffene in Hotels untergekommen. Zuvor protestierten die Menschen für schnellere Hilfen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-afad-unterkunft-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-unterkunft-kaelte",
+      "published": "Thu, 24 Dec 2026 18:07:33 -0000",
+      "published_display": "24.12.2026 · 18:07 Uhr"
+    },
+    {
+      "title": "»The Further Mis-Adventures of Cliff Booth«: Sie waren einmal große Filmemacher",
+      "summary": "David Fincher inszeniert ein Tarantino-Drehbuch – und plötzlich hat der Regisseur eine KI-Debatte am Hals. Die Probleme seines Films liegen allerdings ganz woanders.",
+      "image": "https://img.zeit.de/feuilleton/film/2026-12/the-further-mis-adventures-of-cliff-booth-david-fincher-quentin-tarantino-brad-pitt-netflix-film-ki-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/the-further-mis-adventures-of-cliff-booth-david-fincher-quentin-tarantino-brad-pitt-netflix-film-ki",
+      "published": "Thu, 24 Dec 2026 17:48:17 -0000",
+      "published_display": "24.12.2026 · 17:48 Uhr"
+    },
+    {
+      "title": "Ältester Mensch Deutschlands: »Die Zeit vergeht. Ich auch«",
+      "summary": "Gertrud Oertel ist mit 112 Jahren der älteste Mensch Deutschlands. Sie blickt gerne zurück. Doch sie hadert auch mit ihrem Alter.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/aeltester-mensch-deutschland-bild-01/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/aeltester-mensch-deutschland-gertrud-oertel",
+      "published": "Thu, 24 Dec 2026 17:39:59 -0000",
+      "published_display": "24.12.2026 · 17:39 Uhr"
+    },
+    {
+      "title": "Belgien: Belgiens König mahnt rasches Ende der Regierungskrise an",
+      "summary": "Selten äußert sich der belgische König zur aktuellen Politik. Angesichts der Regierungskrise in seinem Land forderte er an Weihnachten die Parteien zu Lösungen auf.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/belgien-koenig-philippe-politische-krise-bart-de-wever-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/belgien-koenig-philippe-politische-krise-bart-de-wever-gxe",
+      "published": "Thu, 24 Dec 2026 17:02:14 -0000",
+      "published_display": "24.12.2026 · 17:02 Uhr"
+    },
+    {
+      "title": "Astronomie: Supermond begeistert Menschen auf der ganzen Welt",
+      "summary": "In der Nacht zu Heiligabend kam der Mond der Erde so nah wie seit neun Jahren nicht. Teilweise konnte man ihn auch über Deutschland beobachten. Der Supermond in Bildern",
+      "image": "https://img.zeit.de/foto/2026-12/supermond-norddeutschland-hamburg-nordseekueste-deutscher-wetterdienst-biga-bilder/supermond-norddeutschland-hamburg-nordseekueste-deutscher-wetterdienst-biga-bild-4/original__640x360",
+      "link": "https://www.zeit.de/foto/2026-12/supermond-norddeutschland-hamburg-nordseekueste-deutscher-wetterdienst-biga",
+      "published": "Thu, 24 Dec 2026 16:40:43 -0000",
+      "published_display": "24.12.2026 · 16:40 Uhr"
     },
     {
       "title": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
@@ -57,22 +169,6 @@
       "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-feuerpause-gxe",
       "published": "Thu, 24 Dec 2026 15:41:13 -0000",
       "published_display": "24.12.2026 · 15:41 Uhr"
-    },
-    {
-      "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew",
-      "published": "Thu, 24 Dec 2026 15:28:00 -0000",
-      "published_display": "24.12.2026 · 15:28 Uhr"
-    },
-    {
-      "title": "Pulverdampf statt stille Nacht: Traditionelles Christkindlanschießen in München",
-      "summary": "Erst stopfen, dann feuern. Mit lauten Böllerschüssen und traditioneller Blasmusik wird der Heiligabend eingeläutet.",
-      "image": "https://img.zeit.de/video/2026-12/6410149013112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/pulverdampf-statt-stille-nacht-traditionelles-christkindlanschiessen-in-muenchen",
-      "published": "Thu, 24 Dec 2026 15:27:27 -0000",
-      "published_display": "24.12.2026 · 15:27 Uhr"
     },
     {
       "title": "Krankengeld: Verbände kritisieren aufdringliche Anrufe bei Krankengeldbeziehern",
@@ -115,14 +211,6 @@
       "published_display": "24.12.2026 · 15:14 Uhr"
     },
     {
-      "title": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj weitgehend",
-      "summary": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als weitgehend ruhig. Russland meldete Verstöße. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-bild-6/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Thu, 24 Dec 2026 14:39:54 -0000",
-      "published_display": "24.12.2026 · 14:39 Uhr"
-    },
-    {
       "title": "US-Kongress: Demokraten planen Untersuchung der Trump-Kryptogeschäfte",
       "summary": "Im US-Kongress wollen die Demokraten Geschäfte eines von der Trump-Familie kontrollierten Kryptounternehmens prüfen. Emiratische Investoren ziehen sich zurück.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-familiengeschaefte-world-liberty-financial-vae-gxe-foto-1/original__640x360",
@@ -155,36 +243,12 @@
       "published_display": "24.12.2026 · 12:21 Uhr"
     },
     {
-      "title": "Ukrainekrieg: Tote vor 48-stündiger Waffenruhe zwischen Russland und der Ukraine",
-      "summary": "Die Waffenruhe gilt seit Mittwochabend. Zuvor hatte Russland mindestens 19 Menschen in der Ukraine getötet. Insgesamt sind drei Feuerpausen an den Feiertagen geplant.",
-      "image": "https://img.zeit.de/video/2026-12/weihnachten-ukraine/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/waffenruhe-weihnachten-russland-ukraine-feuerpause",
-      "published": "Thu, 24 Dec 2026 12:08:09 -0000",
-      "published_display": "24.12.2026 · 12:08 Uhr"
-    },
-    {
       "title": "Monika Schnitzer: Wirtschaftsweise hält Hausverkauf im Pflegefall für zumutbar",
       "summary": "Zur Finanzierung der Pflege sollte auch das Eigenheim herangezogen werden, sagt Monika Schnitzer. Die Pflegeversicherung sei »kein Programm zum Erbenschutz«.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe",
       "published": "Thu, 24 Dec 2026 12:03:40 -0000",
       "published_display": "24.12.2026 · 12:03 Uhr"
-    },
-    {
-      "title": "US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick",
-      "summary": "Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america-bild-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america",
-      "published": "Thu, 24 Dec 2026 11:27:10 -0000",
-      "published_display": "24.12.2026 · 11:27 Uhr"
-    },
-    {
-      "title": "Ukrainekrieg: EU-Regierungschefs fordern Ausdehnung der Waffenruhe",
-      "summary": "Die Feuerpause im Ukrainekrieg sollte nach Ansicht mehrerer EU-Staatschefs verlängert werden. Die Ukraine fordert das ebenfalls, Russland äußert sich zurückhaltend.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-feuerpause-weihnachten-neujahr-wolodymyr-selenskyj-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-feuerpause-weihnachten-neujahr-wolodymyr-selenskyj-gxe",
-      "published": "Thu, 24 Dec 2026 09:59:28 -0000",
-      "published_display": "24.12.2026 · 09:59 Uhr"
     },
     {
       "title": "Kama Muta: Und plötzlich verbindet uns was",
@@ -209,30 +273,6 @@
       "link": "https://www.zeit.de/digital/2026-12/sam-altman-openai-ki-regulierung-usa-hugging-face-gxe",
       "published": "Thu, 24 Dec 2026 08:59:43 -0000",
       "published_display": "24.12.2026 · 08:59 Uhr"
-    },
-    {
-      "title": "Nachrichtenpodcast: Wie wir auf das Jahr 2026 zurückblicken",
-      "summary": "US-Geopolitik, folgenreiche Wahlergebnisse, künstliche Intelligenz: Das »Was jetzt? «-Team hat sich zu den großen Themen des Jahres zur Plätzchen-Runde getroffen.",
-      "image": "https://img.zeit.de/politik/2026-12/jahresrueckblick-2026-nachrichten-podcast-was-jetzt-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/jahresrueckblick-2026-nachrichten-podcast-was-jetzt",
-      "published": "Thu, 24 Dec 2026 08:40:47 -0000",
-      "published_display": "24.12.2026 · 08:40 Uhr"
-    },
-    {
-      "title": "Ukrainekarte aktuell: Ukrainische Kämpfer befreien strategisch wichtige Ortschaft",
-      "summary": "Die Ukraine hat die Siedlung Komyschuwacha zurückerobert. Damit vereitelte sie russische Pläne, die Ortschaft als Sammelpunkt für einen weiteren Vorstoß zu nutzen.",
-      "image": "https://img.zeit.de/politik/ausland/2023-09/karte-ukraine-krieg-russland-frontverlauf-truppenbewegungen-teaserbild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
-      "published": "Thu, 24 Dec 2026 08:27:47 -0000",
-      "published_display": "24.12.2026 · 08:27 Uhr"
-    },
-    {
-      "title": "Irankrieg: US-Geheimdienste entdecken offenbar Nvidia-Chips in iranischen Drohnen",
-      "summary": "In Drohnen, die bei Angriffen auf US-Stützpunkte im Nahen Osten abgefangen wurden, waren laut einem Bericht Nvidia-Chips. Sie sollen über China geschmuggelt worden sein.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/nvidia-chips-iran-drohnen-angriffe-usa-halbleiter-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/nvidia-chips-iran-drohnen-angriffe-usa-halbleiter-gxe",
-      "published": "Thu, 24 Dec 2026 08:13:11 -0000",
-      "published_display": "24.12.2026 · 08:13 Uhr"
     },
     {
       "title": "USA: Schnee und Stürme erschweren Weihnachtsreisen in den USA",
@@ -355,14 +395,6 @@
       "published_display": "23.12.2026 · 16:33 Uhr"
     },
     {
-      "title": "Jahresrückblick: Warum trinkt die Schweiz so wenig?",
-      "summary": "Wie schlimm war Deutschland, mag die Schweiz den SRF und gibt es eine Habsburgerkrise? Wir prüfen unsere Thesen für 2026. Plus: Wie viel Alkohol wir trinken.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/jahresrueckblick-thesen-alkohol-konsum-alpenpodcast-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/jahresrueckblick-thesen-alkohol-konsum-alpenpodcast",
-      "published": "Wed, 23 Dec 2026 15:36:20 -0000",
-      "published_display": "23.12.2026 · 15:36 Uhr"
-    },
-    {
       "title": "ESC 2027 in Bulgarien: Spanien boykottiert den ESC 2027 erneut wegen Israel",
       "summary": "Wegen der Teilnahme Israels am ESC im kommenden Jahr hat Spanien abgesagt. Das Land boykottiert die Veranstaltung wegen des Gazakrieges bereits zum zweiten Mal.",
       "image": "https://img.zeit.de/feuilleton/musik/2026-12/eurovision-song-contest-esc-spanien-boykott-israel-rtve-gxe-foto-1/original__640x360",
@@ -384,14 +416,6 @@
       "image": "https://img.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
       "published": "Wed, 23 Dec 2026 12:13:34 -0000",
-      "published_display": "23.12.2026 · 12:13 Uhr"
-    },
-    {
-      "title": "Wohltätigkeit: Hilfsorganisationen melden anhaltende Spendenbereitschaft",
-      "summary": "Trotz Inflation und Energiekrise zeigen sich die Deutschen laut Hilfswerken spendenbereit. Kritik äußern sie an Kürzungen durch Regierungen – auch in Deutschland.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/spenden-hilfsorganisationen-humanitaere-hilfe-entwicklungshilfe-kuerzungen-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/spenden-hilfsorganisationen-humanitaere-hilfe-entwicklungshilfe-kuerzungen-gxe",
-      "published": "Wed, 23 Dec 2026 12:13:28 -0000",
       "published_display": "23.12.2026 · 12:13 Uhr"
     },
     {
@@ -475,14 +499,6 @@
       "published_display": "23.12.2026 · 05:11 Uhr"
     },
     {
-      "title": "Macht in der Familie: Die familiären Machtfallen – und wie man ihnen entkommt",
-      "summary": "Weihnachten, das Fest der Liebe – und der Machtspiele. Da fühlen sich selbst souveräne Menschen, als wären sie wieder 9. Wie man gegen Familiendynamiken resilient wird.",
-      "image": "https://img.zeit.de/familie/2026-12/weihnachten-familie-macht-dynamik-esstisch-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/weihnachten-familie-macht-dynamik-esstisch",
-      "published": "Wed, 23 Dec 2026 04:35:20 -0000",
-      "published_display": "23.12.2026 · 04:35 Uhr"
-    },
-    {
       "title": "Soziale Medien: Vier von fünf Erwachsenen unterstützen Social-Media-Verbot für Kinder",
       "summary": "Eine Mehrheit hält ein Verbot sozialer Medien für Kinder unter 13 Jahren für sinnvoll. Jeder Dritte findet einer Studie zufolge auch Einschränkungen für Teenager richtig.",
       "image": "https://img.zeit.de/digital/internet/2026-12/social-media-verbot-kinder-iw-umfrage-13-foto-1/original__640x360",
@@ -491,20 +507,12 @@
       "published_display": "23.12.2026 · 04:12 Uhr"
     },
     {
-      "title": "Überschwemmungen: 35 Bergleute in Goldmine in Bolivien eingeschlossen",
-      "summary": "Heftige Regenfälle haben in mehreren Ländern Südamerikas für Extremsituationen gesorgt. Im Osten Boliviens wurden durch die Überschwemmungen Bergarbeiter eingeschlossen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-bolivien-el-nino-mapiri-goldminenarbeiter-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-bolivien-el-nino-mapiri-goldminenarbeiter",
-      "published": "Wed, 23 Dec 2026 03:03:40 -0000",
-      "published_display": "23.12.2026 · 03:03 Uhr"
-    },
-    {
-      "title": "Hackerangriff: Persönliche Daten Tausender französischer Journalisten gestohlen",
-      "summary": "In Frankreich sind rund 35. 000 Journalisten Opfer eines Hackerangriffs geworden. Wer für den Angriff verantwortlich ist, ist bislang unklar.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/2024-07-13t103655z-644871995-mt1hnslcs000nivlg6-rtrmadp-3-hans-lucas-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/hackerangriff-journalisten-frankreich-ccijp-datenbank",
-      "published": "Tue, 22 Dec 2026 22:06:57 -0000",
-      "published_display": "22.12.2026 · 22:06 Uhr"
+      "title": "Zendaya: Ganze Filme passen in ihr Gesicht",
+      "summary": "»Euphoria«, »Spider-Man«, »Die Odyssee«, »Dune«: 2026 war zweifellos das Zendajahr. Wer aber ist die Schauspielerin überhaupt? Und wie verdient ist ihr Erfolg?",
+      "image": "https://img.zeit.de/feuilleton/film/2026-12/zendaya-schauspielerin-dune-euphoria-odyssee-bilder/france-entertainment-cinema-premiere-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/zendaya-schauspielerin-dune-euphoria-odyssee",
+      "published": "Tue, 22 Dec 2026 22:29:27 -0000",
+      "published_display": "22.12.2026 · 22:29 Uhr"
     },
     {
       "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
@@ -523,36 +531,12 @@
       "published_display": "22.12.2026 · 19:14 Uhr"
     },
     {
-      "title": "Vierfachmord von Rupperswil: Wie an jedem anderen Tag",
-      "summary": "Kurz vor Heiligabend küsst Georg Metger seine Frau morgens zum Abschied. Stunden später werden sie und ihre Kinder ermordet. Wie lebt er damit?",
-      "image": "https://img.zeit.de/zeit-verbrechen/2026/42/kurz-vor-heiligabend-kuesst-georg-metger-seine-frau-morgens-zum-abschied-stunden-spaeter-werden-sie--bild-2/original__640x360",
-      "link": "https://www.zeit.de/zeit-verbrechen/2026/42/vierfachmord-rupperswil-familie-schweiz-georg-metger",
-      "published": "Tue, 22 Dec 2026 19:04:23 -0000",
-      "published_display": "22.12.2026 · 19:04 Uhr"
-    },
-    {
-      "title": "»Harry Potter und der Stein der Weisen«: Und wie ist der neue Harry?",
-      "summary": "Für seine »Harry Potter«-Serie hat HBO eine gewaltige Welt erschaffen. Gewaltig ist aber auch der Gegenwind früherer Fans. Ein Besuch am Set und bei der Weltpremiere",
-      "image": "https://img.zeit.de/2026/56/und-wie-ist-der-neue-harry-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/harry-potter-serie-hbo-jk-rowling-leavesden-dominic-mclaughlin",
-      "published": "Tue, 22 Dec 2026 19:03:12 -0000",
-      "published_display": "22.12.2026 · 19:03 Uhr"
-    },
-    {
       "title": "MERS-Virus: Geht das schon wieder los?",
       "summary": "In China haben sich drei Menschen mit dem MERS-Virus infiziert, einem Erreger, dem die WHO Pandemiepotenzial bescheinigt. Wie Experten die Lage einschätzen.",
       "image": "https://img.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus-bild/original__640x360",
       "link": "https://www.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus",
       "published": "Tue, 22 Dec 2026 18:04:04 -0000",
       "published_display": "22.12.2026 · 18:04 Uhr"
-    },
-    {
-      "title": "Jahresrückblick 2026: Bilder, die bleiben",
-      "summary": "Krieg gegen den Iran, historische Wahlentscheidungen und Proteste, die viel in Bewegung bringen: Wir zeigen unsere besten Fotos von prägenden Ereignissen in diesem Jahr.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahresrueckblick-2026-fotografie-bilder-ereignisse-bild-65/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahresrueckblick-2026-fotografie-bilder-ereignisse",
-      "published": "Tue, 22 Dec 2026 17:25:36 -0000",
-      "published_display": "22.12.2026 · 17:25 Uhr"
     },
     {
       "title": "Twitch: Bundesnetzagentur fordert Streamingplattform Twitch zu Änderungen auf",
