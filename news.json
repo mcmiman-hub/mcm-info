@@ -1,86 +1,214 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-24T09:13:34.916688+00:00",
+  "updated": "2026-12-24T16:34:59.565307+00:00",
   "items": [
     {
-      "title": "Andauernde Ermittlungen: Busfahrer in Nieder-Olm mit Pfefferspray angegriffen",
+      "title": "Unwetter: Starker Wind beeinträchtigt Luftverkehr an US-Ostküste",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/busfahrer-in-nieder-olm-mit-pfefferspray-angegriffen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/busfahrer-in-nieder-olm-mit-pfefferspray-angegriffen",
-      "published": "Thu, 24 Dec 2026 09:05:08 -0000",
-      "published_display": "24.12.2026 · 09:05 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste",
+      "published": "Thu, 24 Dec 2026 16:25:20 -0000",
+      "published_display": "24.12.2026 · 16:25 Uhr"
     },
     {
-      "title": "Künstliche Intelligenz: OpenAI-Chef Sam Altman schlägt Behörde für KI-Reguliergung vor",
-      "summary": "Angesichts der drohenden Gefahren durch KI pädiert der Chef des ChatGPT-Entwicklers OpenAI für eine Bundesbehörde zur Überwachung. Es sei »ein entscheidender Moment«.",
+      "title": "Mit Tochter in Transitbereich: UN-Ausschuss: Mutter und Tochter nicht abschieben",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/un-ausschuss-mutter-soll-flughafen-muenchen-verlassen-duerfen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/un-ausschuss-mutter-soll-flughafen-muenchen-verlassen-duerfen",
+      "published": "Thu, 24 Dec 2026 16:23:48 -0000",
+      "published_display": "24.12.2026 · 16:23 Uhr"
+    },
+    {
+      "title": "Auf Parkplatz: Mann in Braunschweig durch Schuss lebensgefährlich verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/mann-in-braunschweig-durch-schuss-lebensgefaehrlich-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/mann-in-braunschweig-durch-schuss-lebensgefaehrlich-verletzt",
+      "published": "Thu, 24 Dec 2026 16:12:57 -0000",
+      "published_display": "24.12.2026 · 16:12 Uhr"
+    },
+    {
+      "title": "Rügen: 50-Jährige bei Unfall in Schaprode schwer verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/50-jaehrige-bei-unfall-in-schaprode-schwer-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/50-jaehrige-bei-unfall-in-schaprode-schwer-verletzt",
+      "published": "Thu, 24 Dec 2026 16:12:11 -0000",
+      "published_display": "24.12.2026 · 16:12 Uhr"
+    },
+    {
+      "title": "Unglücke: Mindestens ein Verletzter bei Explosion in Jülich",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich",
+      "published": "Thu, 24 Dec 2026 16:05:15 -0000",
+      "published_display": "24.12.2026 · 16:05 Uhr"
+    },
+    {
+      "title": "In Brake: Seeschiff kollidiert nach dem Ablegen mit Pier",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/seeschiff-kollidiert-nach-dem-ablegen-mit-pier-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/seeschiff-kollidiert-nach-dem-ablegen-mit-pier",
+      "published": "Thu, 24 Dec 2026 15:42:01 -0000",
+      "published_display": "24.12.2026 · 15:42 Uhr"
+    },
+    {
+      "title": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+      "summary": "Trotz der Waffenruhe für die Feiertage berichten die Ukraine und Russland von gegenseitigen Angriffen. Selenskyj bezeichnet die Lage an der Front dennoch als »ruhig«.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-feuerpause-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-feuerpause-gxe",
+      "published": "Thu, 24 Dec 2026 15:41:13 -0000",
+      "published_display": "24.12.2026 · 15:41 Uhr"
+    },
+    {
+      "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/24/48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew",
+      "published": "Thu, 24 Dec 2026 15:28:00 -0000",
+      "published_display": "24.12.2026 · 15:28 Uhr"
+    },
+    {
+      "title": "Pulverdampf statt stille Nacht: Traditionelles Christkindlanschießen in München",
+      "summary": "Erst stopfen, dann feuern. Mit lauten Böllerschüssen und traditioneller Blasmusik wird der Heiligabend eingeläutet.",
+      "image": "https://img.zeit.de/video/2026-12/6410149013112-still/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/pulverdampf-statt-stille-nacht-traditionelles-christkindlanschiessen-in-muenchen",
+      "published": "Thu, 24 Dec 2026 15:27:27 -0000",
+      "published_display": "24.12.2026 · 15:27 Uhr"
+    },
+    {
+      "title": "Krankengeld: Verbände kritisieren aufdringliche Anrufe bei Krankengeldbeziehern",
+      "summary": "Laut dem Hausärzteverband berichten Bezieher von Krankengeld zunehmend von Anrufen ihrer Krankenkassen. Der Verband fordert ein Verbot, auch der Sozialverband kritisiert.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/krankengeld-hausarztverband-sovd-krankenkassen-anrufe-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/krankengeld-hausarztverband-sovd-krankenkassen-anrufe-gxe",
+      "published": "Thu, 24 Dec 2026 15:27:18 -0000",
+      "published_display": "24.12.2026 · 15:27 Uhr"
+    },
+    {
+      "title": "Christkind: Wer ist eigentlich dieses Christkind?",
+      "summary": "Unser Autor kommt aus einer gottlosen Gegend Deutschlands und fragt sich: Was soll das Christkind denn sein? Er findet paradoxe Antworten und eine ganz krumme Geschichte.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/christkind-kulturgeschichte-martin-luther-nikolaus-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/christkind-kulturgeschichte-martin-luther-nikolaus",
+      "published": "Thu, 24 Dec 2026 15:18:26 -0000",
+      "published_display": "24.12.2026 · 15:18 Uhr"
+    },
+    {
+      "title": "Weihnachtsbaum: Treffen sich zwei Tannen",
+      "summary": "Zwei Nadelbäume begegnen sich im Wald. Der eine war gerade noch ein Weihnachtsbaum und erzählt von diesen seltsamen Menschen. Eine Weihnachtsgeschichte",
+      "image": "https://img.zeit.de/2026/52/nadelgefluester-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/52/weihnachtsbaum-oh-tannenbaum-weihnachten-geschichte-geschenke",
+      "published": "Thu, 24 Dec 2026 15:15:37 -0000",
+      "published_display": "24.12.2026 · 15:15 Uhr"
+    },
+    {
+      "title": "Weihnachten im Zug: Wie Sie Weihnachten im Zug feiern",
+      "summary": "Der ICE hält für Stunden auf freier Strecke oder verspätet sich so sehr, dass Sie Heiligabend im Zug verbringen? Mit diesen Tipps feiern Sie trotzdem ein schönes Fest.",
+      "image": "https://img.zeit.de/2026/56/wie-sie-weihnachten-im-stehen-gebliebenen-zug-feiern-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/56/weihnachten-zug-heiligabend-verspaetung-feier-personal",
+      "published": "Thu, 24 Dec 2026 15:15:09 -0000",
+      "published_display": "24.12.2026 · 15:15 Uhr"
+    },
+    {
+      "title": "Geschenk mit tödlichen Folgen: Giftige Gaben",
+      "summary": "Eigentlich sollen Geschenke anderen eine Freude bereiten. Doch in diesen Fällen brachten sie Tod und Verwüstung: über verhängnisvolles Parfum und verseuchte Schokolade.",
+      "image": "https://img.zeit.de/zeit-verbrechen/2026/42/giftige-gaben-bild-1/original__640x360",
+      "link": "https://www.zeit.de/zeit-verbrechen/2026/42/geschenk-gift-tod-geschichte-legende",
+      "published": "Thu, 24 Dec 2026 15:14:38 -0000",
+      "published_display": "24.12.2026 · 15:14 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj weitgehend",
+      "summary": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als weitgehend ruhig. Russland meldete Verstöße. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-bild-6/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Thu, 24 Dec 2026 14:39:54 -0000",
+      "published_display": "24.12.2026 · 14:39 Uhr"
+    },
+    {
+      "title": "US-Kongress: Demokraten planen Untersuchung der Trump-Kryptogeschäfte",
+      "summary": "Im US-Kongress wollen die Demokraten Geschäfte eines von der Trump-Familie kontrollierten Kryptounternehmens prüfen. Emiratische Investoren ziehen sich zurück.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-familiengeschaefte-world-liberty-financial-vae-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-familiengeschaefte-world-liberty-financial-vae-gxe",
+      "published": "Thu, 24 Dec 2026 14:19:21 -0000",
+      "published_display": "24.12.2026 · 14:19 Uhr"
+    },
+    {
+      "title": "Jahresrückblick des Alpenpodcast: Trinkt die Schweiz wirklich so wenig?",
+      "summary": "Das Jahr ist fast rum und Florian Gasser, Lenz Jacobsen und Matthias Daum prüfen im Alpenpodcast ihre Thesen für 2026.",
+      "image": "https://img.zeit.de/2026-12/raw-114-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/jahresrueckblick-alpenpodcast-servus-gruezi-hallo-alkohol",
+      "published": "Thu, 24 Dec 2026 12:51:55 -0000",
+      "published_display": "24.12.2026 · 12:51 Uhr"
+    },
+    {
+      "title": "US-Jahresrückblick 2026: Was waren die viralsten Momente des Jahres in den USA?",
+      "summary": "In der letzten Folge des Jahres blicken Rieke Havertz und Klaus Brinkbäumer im US-Podcast zurück auf die prägenden Momente in den Vereinigten Staaten 2026.",
+      "image": "https://img.zeit.de/2026-12/gettyimages-chris-graythen-getty-images-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/was-waren-die-viralsten-momente-des-jahres-in-den-usa",
+      "published": "Thu, 24 Dec 2026 12:45:03 -0000",
+      "published_display": "24.12.2026 · 12:45 Uhr"
+    },
+    {
+      "title": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+      "summary": "KI-Brillen seien eine »unzumutbare Bedrohung für die Privatsphäre«, urteilt ein niederländisches Gericht. Sollte Meta sie trotzdem verkaufen, droht ein hohes Bußgeld.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe",
+      "published": "Thu, 24 Dec 2026 12:21:21 -0000",
+      "published_display": "24.12.2026 · 12:21 Uhr"
+    },
+    {
+      "title": "Ukrainekrieg: Tote vor 48-stündiger Waffenruhe zwischen Russland und der Ukraine",
+      "summary": "Die Waffenruhe gilt seit Mittwochabend. Zuvor hatte Russland mindestens 19 Menschen in der Ukraine getötet. Insgesamt sind drei Feuerpausen an den Feiertagen geplant.",
+      "image": "https://img.zeit.de/video/2026-12/weihnachten-ukraine/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/waffenruhe-weihnachten-russland-ukraine-feuerpause",
+      "published": "Thu, 24 Dec 2026 12:08:09 -0000",
+      "published_display": "24.12.2026 · 12:08 Uhr"
+    },
+    {
+      "title": "Monika Schnitzer: Wirtschaftsweise hält Hausverkauf im Pflegefall für zumutbar",
+      "summary": "Zur Finanzierung der Pflege sollte auch das Eigenheim herangezogen werden, sagt Monika Schnitzer. Die Pflegeversicherung sei »kein Programm zum Erbenschutz«.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe",
+      "published": "Thu, 24 Dec 2026 12:03:40 -0000",
+      "published_display": "24.12.2026 · 12:03 Uhr"
+    },
+    {
+      "title": "US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick",
+      "summary": "Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america-bild-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america",
+      "published": "Thu, 24 Dec 2026 11:27:10 -0000",
+      "published_display": "24.12.2026 · 11:27 Uhr"
+    },
+    {
+      "title": "Ukrainekrieg: EU-Regierungschefs fordern Ausdehnung der Waffenruhe",
+      "summary": "Die Feuerpause im Ukrainekrieg sollte nach Ansicht mehrerer EU-Staatschefs verlängert werden. Die Ukraine fordert das ebenfalls, Russland äußert sich zurückhaltend.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-feuerpause-weihnachten-neujahr-wolodymyr-selenskyj-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-feuerpause-weihnachten-neujahr-wolodymyr-selenskyj-gxe",
+      "published": "Thu, 24 Dec 2026 09:59:28 -0000",
+      "published_display": "24.12.2026 · 09:59 Uhr"
+    },
+    {
+      "title": "Kama Muta: Und plötzlich verbindet uns was",
+      "summary": "Kama Muta ist eine spontane tiefe Ergriffenheit, die wir erleben. Psychologen sehen darin sogar eine eigene Emotion. Und die kann Menschen auf besondere Weise verbinden.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/kama-muta-psychologie-verhalten-emotionen-bindungen-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/kama-muta-psychologie-verhalten-emotionen-bindungen",
+      "published": "Thu, 24 Dec 2026 09:57:18 -0000",
+      "published_display": "24.12.2026 · 09:57 Uhr"
+    },
+    {
+      "title": "Weihnachen auf TikTok: Ein weihnachtliches Antibrot (äh, Antidot)",
+      "summary": "Unsere Kolumnistin sucht bei TikTok nach Weihnachtsstimmung. Als sie schon aufgeben will, findet sie einen Mann, der das Christstollen-Schneiden perfektioniert.",
+      "image": "https://img.zeit.de/digital/2026-12/internet-kolumne-rose-weihnachten-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/weihnachten-tiktok-christstollen-internetkolumne",
+      "published": "Thu, 24 Dec 2026 09:51:17 -0000",
+      "published_display": "24.12.2026 · 09:51 Uhr"
+    },
+    {
+      "title": "Künstliche Intelligenz: OpenAI-Chef Sam Altman schlägt Behörde für KI-Regulierung vor",
+      "summary": "Angesichts der drohenden Gefahren durch KI plädiert der Chef des ChatGPT-Entwicklers OpenAI für eine Bundesbehörde zur Überwachung. Es sei »ein entscheidender Moment«.",
       "image": "https://img.zeit.de/digital/2026-12/sam-altman-openai-ki-regulierung-usa-hugging-face-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/digital/2026-12/sam-altman-openai-ki-regulierung-usa-hugging-face-gxe",
       "published": "Thu, 24 Dec 2026 08:59:43 -0000",
       "published_display": "24.12.2026 · 08:59 Uhr"
-    },
-    {
-      "title": "Notfall im Landkreis Osnabrück: Mehrere Personen durch Kohlenmonoxid schwer verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/mehrere-personen-durch-kohlenmonoxid-schwer-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/mehrere-personen-durch-kohlenmonoxid-schwer-verletzt",
-      "published": "Thu, 24 Dec 2026 08:59:38 -0000",
-      "published_display": "24.12.2026 · 08:59 Uhr"
-    },
-    {
-      "title": "Kriminalität: Renitenter Mann verletzt Polizisten",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/renitenter-mann-verletzt-polizisten-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/renitenter-mann-verletzt-polizisten",
-      "published": "Thu, 24 Dec 2026 08:58:09 -0000",
-      "published_display": "24.12.2026 · 08:58 Uhr"
-    },
-    {
-      "title": "Fotografie: Bilder des Tages",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/bilder-des-tages-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/bilder-des-tages",
-      "published": "Thu, 24 Dec 2026 08:58:07 -0000",
-      "published_display": "24.12.2026 · 08:58 Uhr"
-    },
-    {
-      "title": "Feuer: Sporthallendach in Metelen brennt in der Nacht",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/sporthallendach-in-metelen-brennt-in-der-nacht-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/sporthallendach-in-metelen-brennt-in-der-nacht",
-      "published": "Thu, 24 Dec 2026 08:57:11 -0000",
-      "published_display": "24.12.2026 · 08:57 Uhr"
-    },
-    {
-      "title": "Erinnerungen an die Kindheit: »Wenn sich eine Erinnerung formt, entsteht im Gehirn eine Spur«",
-      "summary": "Was bleibt Kindern von einem Weihnachten, an das sie sich später nicht erinnern? Die Neurowissenschaftlerin Sarah Power spricht über das Rätsel der infantilen Amnesie.",
-      "image": "https://img.zeit.de/zeit-magazin/2026-12/weihnachten-fruehkindlich-erinnerung-bild/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/leben/2026-12/erinnerungen-kindheit-gehirn-infantile-amnesie-sarah-power",
-      "published": "Thu, 24 Dec 2026 08:55:38 -0000",
-      "published_display": "24.12.2026 · 08:55 Uhr"
-    },
-    {
-      "title": "Drogen: Polizei stellt rund 500 Gramm Crystal in Naumburg sicher",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/polizei-stellt-rund-500-gramm-crystal-in-naumburg-sicher-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/polizei-stellt-rund-500-gramm-crystal-in-naumburg-sicher",
-      "published": "Thu, 24 Dec 2026 08:50:32 -0000",
-      "published_display": "24.12.2026 · 08:50 Uhr"
-    },
-    {
-      "title": "Super: Der Mond ist aufgegangen",
-      "summary": "Der letzte Supermond des Jahres 2026 ist am Mittwoch über Orange County in Kalifornien aufgegangen und erhellte den Nachthimmel über einem Teil des Bundesstaates.",
-      "image": "https://img.zeit.de/video/2026-12/6410124192112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/super-der-mond-ist-aufgegangen",
-      "published": "Thu, 24 Dec 2026 08:46:49 -0000",
-      "published_display": "24.12.2026 · 08:46 Uhr"
-    },
-    {
-      "title": "Weihnachten ohne Schnee: Mild, windig und regnerisch an Heiligabend",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/mild-windig-und-regnerisch-an-heiligabend-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/mild-windig-und-regnerisch-an-heiligabend",
-      "published": "Thu, 24 Dec 2026 08:43:22 -0000",
-      "published_display": "24.12.2026 · 08:43 Uhr"
     },
     {
       "title": "Nachrichtenpodcast: Wie wir auf das Jahr 2026 zurückblicken",
@@ -89,14 +217,6 @@
       "link": "https://www.zeit.de/politik/2026-12/jahresrueckblick-2026-nachrichten-podcast-was-jetzt",
       "published": "Thu, 24 Dec 2026 08:40:47 -0000",
       "published_display": "24.12.2026 · 08:40 Uhr"
-    },
-    {
-      "title": "Homann-Saucenwerk in Rogätz: Von wegen Müller!",
-      "summary": "Ministerpräsident Ulrich Siegmund kündigte an, eine Saucenfabrik in Rogätz vor der Schließung zu bewahren. Klappt wohl nicht. Was sagen seine Wähler dazu?",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/homann-saucenwerk-rogaetz-schliessung-ulrich-siegmund-afd-theo-mueller-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/56/homann-saucenwerk-rogaetz-schliessung-ulrich-siegmund-afd-theo-mueller",
-      "published": "Thu, 24 Dec 2026 08:38:10 -0000",
-      "published_display": "24.12.2026 · 08:38 Uhr"
     },
     {
       "title": "Ukrainekarte aktuell: Ukrainische Kämpfer befreien strategisch wichtige Ortschaft",
@@ -123,14 +243,6 @@
       "published_display": "24.12.2026 · 08:04 Uhr"
     },
     {
-      "title": "Rosenkohl-Gratin: So verhelfen Sie dem Rosenkohl zur Bestleistung",
-      "summary": "Ganz allein macht der Brüsseler Kohl meist nicht viel her. Pancetta, Macadamianüsse und Parmesan eilen zur Hilfe! Fertig ist eine Beilage mit richtig Wucht.",
-      "image": "https://img.zeit.de/zeit-magazin/wochenmarkt/2026-12/rosenkohl-gratin-macadamia-parmesan-rezept-wochenmarkt-bild/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/wochenmarkt/2026-12/rosenkohl-gratin-macadamia-parmesan-rezept-wochenmarkt",
-      "published": "Thu, 24 Dec 2026 07:55:02 -0000",
-      "published_display": "24.12.2026 · 07:55 Uhr"
-    },
-    {
       "title": "Weihnachtsmarkt: Und die Engel singen: Fürchtet euch!",
       "summary": "»Hyperbarock« heißt die überladene, abgründige KI-Ästhetik dieser Weihnachtszeit. Eine Stilkritik",
       "image": "https://img.zeit.de/2026/56/und-die-engel-singen-fuerchtet-euch-bild-2/original__640x360",
@@ -145,70 +257,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/wein-investment-geldanlage-sommelier-rotwein-wert",
       "published": "Thu, 24 Dec 2026 07:48:35 -0000",
       "published_display": "24.12.2026 · 07:48 Uhr"
-    },
-    {
-      "title": "Horst Seehofer: Ex-CSU-Chef Seehofer wirft Kanzler Merz »Wortbrüche« vor",
-      "summary": "Horst Seehofer hat sich enttäuscht von der Politik von Bundeskanzler Merz gezeigt. »Es wurde viel geredet, aber wenig getan«, sagte der frühere Bundesinnenminister.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/horst-seehofer-friedrich-merz-cdu-kanzler-kritik-podcast-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/horst-seehofer-friedrich-merz-cdu-kanzler-kritik-podcast-gxe",
-      "published": "Thu, 24 Dec 2026 07:29:12 -0000",
-      "published_display": "24.12.2026 · 07:29 Uhr"
-    },
-    {
-      "title": "Maria im Christentum: Die Mutter aller Supermütter",
-      "summary": "Maria wurde lange unterschätzt, auch von ihrem Sohn Jesus. Forscher meinen, sie war wahrscheinlich sehr jung, sehr tough – und die beste Mom der Welt.",
-      "image": "https://img.zeit.de/2026/56/maria-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/maria-christentum-jungfrauengeburt-kirche",
-      "published": "Thu, 24 Dec 2026 06:59:00 -0000",
-      "published_display": "24.12.2026 · 06:59 Uhr"
-    },
-    {
-      "title": "Migration: Verfahren zu Asylklagen dauern immer länger",
-      "summary": "Die Zahl von Klagen gegen Asylentscheide hat zugenommen, Gerichtsverfahren dauern immer länger. Die veränderte Lage in Syrien könnte die Situation weiter verschärfen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/asyl-klageverfahren-dauer-verwaltungsgerichte-bamf-gxe-foto-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/asyl-klageverfahren-dauer-verwaltungsgerichte-bamf-gxe",
-      "published": "Thu, 24 Dec 2026 06:46:48 -0000",
-      "published_display": "24.12.2026 · 06:46 Uhr"
-    },
-    {
-      "title": "Bundesamt für Migration und Flüchtlinge: Bamf zieht »Spickzettel« für Migrationsdiskussionen zurück",
-      "summary": "Vor Weihnachten veröffentlichte das Bundesamt für Migration und Flüchtlinge Tipps für politische Diskussionen. Nach teils deutlicher Kritik wurde der Beitrag gelöscht.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/bamf-instagram-spickzettel-weihnachtsgespraeche-asylant-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/bamf-instagram-spickzettel-weihnachtsgespraeche-asylant-gxe",
-      "published": "Thu, 24 Dec 2026 06:36:49 -0000",
-      "published_display": "24.12.2026 · 06:36 Uhr"
-    },
-    {
-      "title": "Angriffe auf Zugbegleiter: Polizei verzeichnet mehr als 3.000 Angriffe auf Bahnbeschäftigte",
-      "summary": "Bis Oktober hat es rund 3. 100 Angriffe auf Mitarbeiter der Bahn gegeben – deutlich mehr als im Vorjahreszeitraum. Die Eisenbahngewerkschaft fordert mehr Schutzmaßnahmen.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/bahnen-gewalt-angriffe-zugpersonal-deutsche-bahn-evg-gxe-bild/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/bahnen-gewalt-angriffe-zugpersonal-deutsche-bahn-evg-gxe",
-      "published": "Thu, 24 Dec 2026 06:08:15 -0000",
-      "published_display": "24.12.2026 · 06:08 Uhr"
-    },
-    {
-      "title": "Gedicht von Mascha Kaléko: Nina Kunzendorf spricht »So um Dezember«",
-      "summary": "»Weißt du noch? « Mascha Kalékos »So um Dezember« erzählt von Schnee, Marzipan und Tee mit Rum. Nina Kunzendorf hat es für uns vorgetragen.",
-      "image": "https://img.zeit.de/video/2026-12/nina-kunzendorf-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/weihnachten-gedicht-lernen-mascha-kaleko",
-      "published": "Thu, 24 Dec 2026 05:18:48 -0000",
-      "published_display": "24.12.2026 · 05:18 Uhr"
-    },
-    {
-      "title": "Krieg in der Ukraine: SpaceX hebt Tempobegrenzung von Starlink in der Ukraine teilweise auf",
-      "summary": "SpaceX hat erstmals zugegeben, die Geschwindigkeit von Starlink in der Ukraine gedrosselt zu haben. Teilweise sei das nun aufgehoben, teilte das Unternehmen mit.",
-      "image": "https://img.zeit.de/politik/2026-12/starlink-antenne-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/spacex-starlink-drosselung-ukraine-drohnen-russland",
-      "published": "Thu, 24 Dec 2026 05:15:31 -0000",
-      "published_display": "24.12.2026 · 05:15 Uhr"
-    },
-    {
-      "title": "US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick",
-      "summary": "Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america-bild-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america",
-      "published": "Thu, 24 Dec 2026 05:05:06 -0000",
-      "published_display": "24.12.2026 · 05:05 Uhr"
     },
     {
       "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
@@ -233,22 +281,6 @@
       "link": "https://www.zeit.de/geld/2026-12/anlegen-kinder-finanzen-geld-sparen",
       "published": "Thu, 24 Dec 2026 04:31:37 -0000",
       "published_display": "24.12.2026 · 04:31 Uhr"
-    },
-    {
-      "title": "SUV-Boom in Deutschland: Mehr als eine Million neue SUVs sind 2026 auf die Straßen gekommen",
-      "summary": "Allein im November wurden laut Kraftfahrt-Bundesamt fast 100. 000 SUVs in Deutschland zugelassen. Das liegt auch am Trend zur Elektromobilität.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/suv-neuzulassungen-auto-kompaktklasse-elektroautos-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/suv-neuzulassungen-auto-kompaktklasse-elektroautos",
-      "published": "Thu, 24 Dec 2026 04:28:06 -0000",
-      "published_display": "24.12.2026 · 04:28 Uhr"
-    },
-    {
-      "title": "Ukrainekrieg: Drohnenangriff trifft Büro vom Internationalen Roten Kreuz in Kyjiw",
-      "summary": "Das Gebäude des IKRK in Kyjiw hat nach einem russischen Angriff Feuer gefangen. Die Ukraine nennt den Vorfall »zynisch«. Auch Frankreich und Kanada kritisieren Russland.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/russland-drohnenangriff-kyjiw-ikrk-waffenruhe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/russland-drohnenangriff-kyjiw-ikrk-rotes-kreuz-waffenruhe",
-      "published": "Thu, 24 Dec 2026 03:38:32 -0000",
-      "published_display": "24.12.2026 · 03:38 Uhr"
     },
     {
       "title": "Überschwemmung in Bolivien: Armee rettet Bergleute aus überfluteter Goldmine in Bolivien",
@@ -276,7 +308,7 @@
     },
     {
       "title": "Cyberattacke: Finanzdienstleister Paycenter von Cyberangriff betroffen",
-      "summary": "Paycenter stellt in Bayern und Österreich Bezahlkarten für Geflüchtete aus. Der Dienstleister wurde von einer Cyberattacke getroffem. Daten sollen nicht abgeflossen sein.",
+      "summary": "Paycenter stellt in Bayern und Österreich Bezahlkarten für Geflüchtete aus. Der Dienstleister wurde von einer Cyberattacke getroffen. Daten sollen nicht abgeflossen sein.",
       "image": "https://img.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern-foto-1/original__640x360",
       "link": "https://www.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern",
       "published": "Wed, 23 Dec 2026 19:14:38 -0000",
@@ -411,14 +443,6 @@
       "published_display": "23.12.2026 · 09:16 Uhr"
     },
     {
-      "title": "Wohnen: Immobilienpreise sinken erstmals seit zwei Jahren",
-      "summary": "Die Preise für Häuser und Wohnungen sind leicht zurückgegangen. Im dritten Quartal 2026 kosteten Immobilien 0,3 Prozent weniger als im Vorjahreszeitraum.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/wohnimmobilienpreise-deutschland-staedte-eigentumswohnungen-bauzinsen-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/wohnimmobilienpreise-deutschland-staedte-eigentumswohnungen-bauzinsen-gxe",
-      "published": "Wed, 23 Dec 2026 08:58:56 -0000",
-      "published_display": "23.12.2026 · 08:58 Uhr"
-    },
-    {
       "title": "Social Media: Weimer fordert Einstieg europäischer Investoren bei TikTok",
       "summary": "Kulturstaatsminister Wolfram Weimer will europäische Investoren an TikTok beteiligen. Andernfalls will er dem chinesischen Unternehmen sein Europageschäft erschweren.",
       "image": "https://img.zeit.de/digital/internet/2026-12/wolfram-weimer-tiktok-investoren-europa-gxe-foto-1/original__640x360",
@@ -433,14 +457,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/clint-eastwood-tod-nachruf",
       "published": "Wed, 23 Dec 2026 07:35:47 -0000",
       "published_display": "23.12.2026 · 07:35 Uhr"
-    },
-    {
-      "title": "Geschenke: »Wir planen mittlerweile 1.800 Euro im Jahr für Geschenke ein«",
-      "summary": "Babyparty, Arbeitsjubiläum, Junggesellenabschiede. Sprengen Geschenke auch Ihr Budget? Wie Sie dabei den Überblick behalten – und warum ein Geschenkedeckel helfen kann.",
-      "image": "https://img.zeit.de/geld/2026-12/geschenke-budget-kosten-ueberblick-bild/original__640x360",
-      "link": "https://www.zeit.de/geld/2026-12/geschenke-budget-kosten-ueberblick",
-      "published": "Wed, 23 Dec 2026 07:17:55 -0000",
-      "published_display": "23.12.2026 · 07:17 Uhr"
     },
     {
       "title": "Musikjahr 2026: Das sind die besten Alben des Jahres",
@@ -523,14 +539,6 @@
       "published_display": "22.12.2026 · 19:03 Uhr"
     },
     {
-      "title": "Deutsche Bahn: Aufsichtsrat der Bahn steht vor Führungswechsel",
-      "summary": "Der Aufsichtsrat der Deutschen Bahn soll einen neuen Vorsitz erhalten. Verkehrsminister Steffen Bilger schlägt Ex-Lufthansa-Chef Christoph Franz als Nachfolger vor.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz",
-      "published": "Tue, 22 Dec 2026 18:10:19 -0000",
-      "published_display": "22.12.2026 · 18:10 Uhr"
-    },
-    {
       "title": "MERS-Virus: Geht das schon wieder los?",
       "summary": "In China haben sich drei Menschen mit dem MERS-Virus infiziert, einem Erreger, dem die WHO Pandemiepotenzial bescheinigt. Wie Experten die Lage einschätzen.",
       "image": "https://img.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus-bild/original__640x360",
@@ -545,14 +553,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahresrueckblick-2026-fotografie-bilder-ereignisse",
       "published": "Tue, 22 Dec 2026 17:25:36 -0000",
       "published_display": "22.12.2026 · 17:25 Uhr"
-    },
-    {
-      "title": "Kinojahr 2026: Das sind die besten Filme des Jahres",
-      "summary": "Tischtennis, Thomas Mann und eine Überraschung aus Südkorea: 2026 war ein großartiges Jahr für Kinogänger. Diese Filme sind uns besonders im Gedächtnis geblieben.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/film/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino",
-      "published": "Tue, 22 Dec 2026 17:07:26 -0000",
-      "published_display": "22.12.2026 · 17:07 Uhr"
     },
     {
       "title": "Twitch: Bundesnetzagentur fordert Streamingplattform Twitch zu Änderungen auf",
@@ -673,22 +673,6 @@
       "link": "https://www.zeit.de/2026/54/medizinnobelpreis-peter-hegemann-georg-nagel-optogenetik",
       "published": "Thu, 10 Dec 2026 11:32:50 -0000",
       "published_display": "10.12.2026 · 11:32 Uhr"
-    },
-    {
-      "title": "Organspende: Sie hoffen auf ein neues Organ. Und dass sie die Warteliste überleben",
-      "summary": "Tausende Menschen warten in Deutschland auf eine neue Niere, Lunge oder Herz. Doch die Spenderorgane sind knapp. Exklusive Daten zeigen, welche Auswirkungen das hat.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesun-teaserbild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesung",
-      "published": "Thu, 10 Dec 2026 07:31:21 -0000",
-      "published_display": "10.12.2026 · 07:31 Uhr"
-    },
-    {
-      "title": "Widerspruchslösung bei der Organspende: Verehrte Abgeordnete, stimmen Sie für dieses Gesetz",
-      "summary": "Zu viele Menschen sterben, während sie auf ein Organ warten. Heute muss der Bundestag das System dahinter grundsätzlich umstellen. Alles andere wäre verantwortungslos.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/widerspruchsloesung-organspende-regeln-transplantation-bundestag",
-      "published": "Wed, 09 Dec 2026 09:00:47 -0000",
-      "published_display": "09.12.2026 · 09:00 Uhr"
     }
   ]
 }
