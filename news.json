@@ -1,30 +1,102 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-24T21:26:45.125772+00:00",
+  "updated": "2026-12-25T01:40:43.586360+00:00",
   "items": [
     {
-      "title": "Der Pfarrer und das Feuer: Weihnachtspredigt wartet - Pfarrer löscht brennendes Auto",
+      "title": "Katastrophe in den Anden: Schlammlawine in Peru: Zahl der Toten steigt auf 64",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/weihnachtspredigt-wartet-pfarrer-loescht-brennendes-auto-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/weihnachtspredigt-wartet-pfarrer-loescht-brennendes-auto",
-      "published": "Thu, 24 Dec 2026 21:04:50 -0000",
-      "published_display": "24.12.2026 · 21:04 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64",
+      "published": "Fri, 25 Dec 2026 01:33:16 -0000",
+      "published_display": "25.12.2026 · 01:33 Uhr"
+    },
+    {
+      "title": "Vorwurf von Bedrohung: Keine Anklage gegen Kiefer Sutherland wegen Straftat",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/keine-anklage-gegen-kiefer-sutherland-wegen-straftat-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/keine-anklage-gegen-kiefer-sutherland-wegen-straftat",
+      "published": "Fri, 25 Dec 2026 01:31:53 -0000",
+      "published_display": "25.12.2026 · 01:31 Uhr"
+    },
+    {
+      "title": "Unfall im Kreis Reutlingen: Motorradfahrer stirbt bei Kollision mit Auto",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/motorradfahrer-stirbt-bei-kollision-mit-auto-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/motorradfahrer-stirbt-bei-kollision-mit-auto",
+      "published": "Fri, 25 Dec 2026 01:12:12 -0000",
+      "published_display": "25.12.2026 · 01:12 Uhr"
+    },
+    {
+      "title": "Gewalttat: Mann auf offener Straße in Laatzen erschossen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/mann-auf-offener-strasse-in-laatzen-erschossen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/mann-auf-offener-strasse-in-laatzen-erschossen",
+      "published": "Fri, 25 Dec 2026 01:11:26 -0000",
+      "published_display": "25.12.2026 · 01:11 Uhr"
+    },
+    {
+      "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten",
+      "published": "Fri, 25 Dec 2026 01:08:34 -0000",
+      "published_display": "25.12.2026 · 01:08 Uhr"
+    },
+    {
+      "title": "Unwetter: Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste",
+      "published": "Fri, 25 Dec 2026 01:04:32 -0000",
+      "published_display": "25.12.2026 · 01:04 Uhr"
+    },
+    {
+      "title": "Jahresausblick: Diese Kultur-Events gibt es 2027 in Hessen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/diese-kultur-events-gibt-es-2027-in-hessen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/diese-kultur-events-gibt-es-2027-in-hessen",
+      "published": "Fri, 25 Dec 2026 01:03:05 -0000",
+      "published_display": "25.12.2026 · 01:03 Uhr"
+    },
+    {
+      "title": "Abgeordnetenhaus: Zahl der Ordnungsrufe im Parlament weiter hoch",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/zahl-der-ordnungsrufe-im-parlament-weiter-hoch-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/zahl-der-ordnungsrufe-im-parlament-weiter-hoch",
+      "published": "Fri, 25 Dec 2026 01:01:04 -0000",
+      "published_display": "25.12.2026 · 01:01 Uhr"
+    },
+    {
+      "title": "Sachsen-Anhalt: AfD-Justizministerium bestreitet Einflussnahme auf Justiz",
+      "summary": "Richter in Sachsen-Anhalt fürchten, dass Posten in der Justiz künftig verstärkt an AfD-Treue gehen könnten. Das Justizministerium schließt »politischen Druck« aus.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/justizministerium-sachsen-anhalt-afd-bennet-braemer-richterbund-felix-alexander-cassel-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/justizministerium-sachsen-anhalt-afd-bennet-braemer-richterbund-felix-alexander-cassel-bestenauslese",
+      "published": "Fri, 25 Dec 2026 00:29:18 -0000",
+      "published_display": "25.12.2026 · 00:29 Uhr"
     },
     {
       "title": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
       "summary": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als ruhig. Russland meldete geringfügige Verstöße. Das Liveblog",
       "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-bild-6/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Thu, 24 Dec 2026 20:36:53 -0000",
-      "published_display": "24.12.2026 · 20:36 Uhr"
+      "published": "Thu, 24 Dec 2026 23:24:43 -0000",
+      "published_display": "24.12.2026 · 23:24 Uhr"
     },
     {
-      "title": "Unwetter: Starker Wind beeinträchtigt Luftverkehr an US-Ostküste",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste",
-      "published": "Thu, 24 Dec 2026 20:24:24 -0000",
-      "published_display": "24.12.2026 · 20:24 Uhr"
+      "title": "Weihnachten im Vatikan: Papst Leo XIV. ermutigt zu Hoffnung auf Frieden in schwierigen Zeiten",
+      "summary": "Das Oberhaupt der katholischen Kirche hat in der Christmette im Vatikan zu Nächstenliebe, Demut und Hingabe aufgerufen. Jeder Mensch solle als Geschenk gesehen werden.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi",
+      "published": "Thu, 24 Dec 2026 23:19:27 -0000",
+      "published_display": "24.12.2026 · 23:19 Uhr"
+    },
+    {
+      "title": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
+      "summary": "Nach dem Nvidia-Skandal hatte der US-Kongress Gesetze bewilligt, um KI-Chipexporte nach China zu erschweren. US-Präsident Trump ist skeptisch – will aber unterschreiben.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
+      "published": "Thu, 24 Dec 2026 23:11:53 -0000",
+      "published_display": "24.12.2026 · 23:11 Uhr"
     },
     {
       "title": "Türkei: Türkisches Gericht entlässt Journalistin und Aktivisten aus Haft",
@@ -33,22 +105,6 @@
       "link": "https://www.zeit.de/politik/ausland/2026-12/tugba-tekerek-kaos-gl-ankara-lgbt-verhaftung",
       "published": "Thu, 24 Dec 2026 20:20:04 -0000",
       "published_display": "24.12.2026 · 20:20 Uhr"
-    },
-    {
-      "title": "Weihnachtsfest: Feier für Wohnungslose: Städtischer Zuschuss soll wegfallen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/feier-fuer-wohnungslose-staedtischer-zuschuss-soll-wegfallen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/feier-fuer-wohnungslose-staedtischer-zuschuss-soll-wegfallen",
-      "published": "Thu, 24 Dec 2026 20:07:36 -0000",
-      "published_display": "24.12.2026 · 20:07 Uhr"
-    },
-    {
-      "title": "Polizei lobt Helfer: «Weihnachtliche Schutzengel» retten in Fluss gestürzten Mann",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/weihnachtliche-schutzengel-retten-in-fluss-gestuerzten-mann-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/weihnachtliche-schutzengel-retten-in-fluss-gestuerzten-mann",
-      "published": "Thu, 24 Dec 2026 20:03:08 -0000",
-      "published_display": "24.12.2026 · 20:03 Uhr"
     },
     {
       "title": "Großbritannien: Schülerin findet rund 700.000 Jahre alten Mammutzahn",
@@ -67,36 +123,12 @@
       "published_display": "24.12.2026 · 19:23 Uhr"
     },
     {
-      "title": "Wintersport: Lawinengefahr steigt - Experten mahnen zu höchster Vorsicht",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/lawinengefahr-steigt-experten-mahnen-zu-hoechster-vorsicht-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/lawinengefahr-steigt-experten-mahnen-zu-hoechster-vorsicht",
-      "published": "Thu, 24 Dec 2026 19:22:09 -0000",
-      "published_display": "24.12.2026 · 19:22 Uhr"
-    },
-    {
-      "title": "Unglück in Jülich: Frau verletzt bei Explosion an Heiligabend - Person vermisst",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich",
-      "published": "Thu, 24 Dec 2026 19:15:51 -0000",
-      "published_display": "24.12.2026 · 19:15 Uhr"
-    },
-    {
       "title": "Drohnen an Militärstützpunkten: Großbritannien erweitert Drohnenflugverbot über Militäreinrichtungen",
       "summary": "Die britische Regierung hat über weiteren Militärstandorten Drohnenflüge verboten, nachdem es zu Vorfällen kam. Im neuen Jahr sollen weitere Beschränkungen folgen.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe",
       "published": "Thu, 24 Dec 2026 19:13:07 -0000",
       "published_display": "24.12.2026 · 19:13 Uhr"
-    },
-    {
-      "title": "Sportpolitik: Nach EU-Sanktionen: Russen boykottieren Judoturnier in Paris",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/nach-eu-sanktionen-russen-boykottieren-judoturnier-in-paris-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/nach-eu-sanktionen-russen-boykottieren-judoturnier-in-paris",
-      "published": "Thu, 24 Dec 2026 18:55:54 -0000",
-      "published_display": "24.12.2026 · 18:55 Uhr"
     },
     {
       "title": "Extremwetter: Mindestens 115 Tote bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
@@ -113,14 +145,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe",
       "published": "Thu, 24 Dec 2026 18:23:12 -0000",
       "published_display": "24.12.2026 · 18:23 Uhr"
-    },
-    {
-      "title": "Unfall in Hannover: Achtjähriger von Auto erfasst und schwer verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/24/achtjaehriger-von-auto-erfasst-und-schwer-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/achtjaehriger-von-auto-erfasst-und-schwer-verletzt",
-      "published": "Thu, 24 Dec 2026 18:15:26 -0000",
-      "published_display": "24.12.2026 · 18:15 Uhr"
     },
     {
       "title": "Erdbeben in der Türkei: 800 Erdbebenopfer nach Protesten in Hotels in der Türkei untergebracht",
@@ -209,30 +233,6 @@
       "link": "https://www.zeit.de/zeit-verbrechen/2026/42/geschenk-gift-tod-geschichte-legende",
       "published": "Thu, 24 Dec 2026 15:14:38 -0000",
       "published_display": "24.12.2026 · 15:14 Uhr"
-    },
-    {
-      "title": "US-Kongress: Demokraten planen Untersuchung der Trump-Kryptogeschäfte",
-      "summary": "Im US-Kongress wollen die Demokraten Geschäfte eines von der Trump-Familie kontrollierten Kryptounternehmens prüfen. Emiratische Investoren ziehen sich zurück.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-familiengeschaefte-world-liberty-financial-vae-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-familiengeschaefte-world-liberty-financial-vae-gxe",
-      "published": "Thu, 24 Dec 2026 14:19:21 -0000",
-      "published_display": "24.12.2026 · 14:19 Uhr"
-    },
-    {
-      "title": "Jahresrückblick des Alpenpodcast: Trinkt die Schweiz wirklich so wenig?",
-      "summary": "Das Jahr ist fast rum und Florian Gasser, Lenz Jacobsen und Matthias Daum prüfen im Alpenpodcast ihre Thesen für 2026.",
-      "image": "https://img.zeit.de/2026-12/raw-114-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/jahresrueckblick-alpenpodcast-servus-gruezi-hallo-alkohol",
-      "published": "Thu, 24 Dec 2026 12:51:55 -0000",
-      "published_display": "24.12.2026 · 12:51 Uhr"
-    },
-    {
-      "title": "US-Jahresrückblick 2026: Was waren die viralsten Momente des Jahres in den USA?",
-      "summary": "In der letzten Folge des Jahres blicken Rieke Havertz und Klaus Brinkbäumer im US-Podcast zurück auf die prägenden Momente in den Vereinigten Staaten 2026.",
-      "image": "https://img.zeit.de/2026-12/gettyimages-chris-graythen-getty-images-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/was-waren-die-viralsten-momente-des-jahres-in-den-usa",
-      "published": "Thu, 24 Dec 2026 12:45:03 -0000",
-      "published_display": "24.12.2026 · 12:45 Uhr"
     },
     {
       "title": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
@@ -363,28 +363,12 @@
       "published_display": "23.12.2026 · 19:07 Uhr"
     },
     {
-      "title": "Peru: Mehr als 50 Menschen sterben durch Erdrutsch in Peru",
-      "summary": "In Peru hat eine Lawine aus Schlamm und Geröll mehrere Fahrzeuge erfasst und in einen Fluss gerissen. Mindestens 54 Menschen starben, mehr als 120 sind verletzt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/schlammlawine-peru-erdrutsch-anden-san-gaban-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/schlammlawine-peru-erdrutsch-anden-san-gaban",
-      "published": "Wed, 23 Dec 2026 18:17:21 -0000",
-      "published_display": "23.12.2026 · 18:17 Uhr"
-    },
-    {
       "title": "Erkältungswelle: Ist es mit den Viren gerade besonders schlimm?",
       "summary": "Daten des RKI zeigen: Überdurchschnittlich viele Menschen sind derzeit krank. Was kursiert da? Laut TikTok: ein Mystery-Virus.",
       "image": "https://img.zeit.de/gesundheit/2026-12/erkaeltungswelle-viren-symptome-zyklus-grippe-bild/original__640x360",
       "link": "https://www.zeit.de/gesundheit/2026-12/erkaeltungswelle-viren-symptome-zyklus-grippe",
       "published": "Wed, 23 Dec 2026 17:47:39 -0000",
       "published_display": "23.12.2026 · 17:47 Uhr"
-    },
-    {
-      "title": "Mühlhausen: Mutmaßlicher Gewalttäter von Mühlhausen soll rechtsextrem sein",
-      "summary": "Am Montag wollte ein 17-Jähriger an einer Schule in Thüringen mutmaßlich eine Amoktat begehen. Laut Staatsanwaltschaft führte er ein Messer mit SS-Runen mit sich.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/amok-muehlhausen-schule-messer-rechtsextremismus-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/amok-muehlhausen-schule-messer-rechtsextremismus",
-      "published": "Wed, 23 Dec 2026 17:20:26 -0000",
-      "published_display": "23.12.2026 · 17:20 Uhr"
     },
     {
       "title": "AfD in Sachsen-Anhalt: Jetzt muss Geld aus dem Westen helfen",
@@ -585,14 +569,6 @@
       "link": "https://www.zeit.de/digital/2026-12/deutsche-telekom-bayern-ki-gigafactory-schweinfurt-gxe",
       "published": "Mon, 21 Dec 2026 10:00:08 -0000",
       "published_display": "21.12.2026 · 10:00 Uhr"
-    },
-    {
-      "title": "OpenAI: OpenAI stoppt KI, die ihre Wartezeit kreativ nutzte",
-      "summary": "Eine KI von OpenAI sollte eigentlich Chips optimieren. Stattdessen schrieb sie Gedichte und komponierte Lieder. Am Ende organisierte sie sogar eine »Gruppenhochzeit«.",
-      "image": "https://img.zeit.de/digital/2026-12/openai-eim1-ki-modell-agenten-internet-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/openai-eim1-ki-modell-agenten-internet-gxe",
-      "published": "Mon, 21 Dec 2026 05:58:45 -0000",
-      "published_display": "21.12.2026 · 05:58 Uhr"
     },
     {
       "title": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
