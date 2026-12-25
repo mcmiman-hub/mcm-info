@@ -1,38 +1,150 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-25T15:46:59.578901+00:00",
+  "updated": "2026-12-25T20:55:17.512815+00:00",
   "items": [
     {
+      "title": "Erdrutsch in Peru: Zahl der Toten nach Lawine in Peru auf mindestens 73 gestiegen",
+      "summary": "Im Südosten Perus hat eine Schlamm- und Gerölllawine Menschen, Fahrzeuge und Häuser mitgerissen. Viele Personen werden vermisst, der Tod von 73 Personen ist bestätigt.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe",
+      "published": "Fri, 25 Dec 2026 20:21:06 -0000",
+      "published_display": "25.12.2026 · 20:21 Uhr"
+    },
+    {
+      "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
+      "summary": "Israels Ministerpräsident Eisenkot will Informationsgespräche mit dem Oppositionsführer wieder einführen. Den Anfang machte ein erstes Gespräch mit Benjamin Netanjahu.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/israel-gadi-eisenkot-benjamin-netanjahu-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-benjamin-netanjahu-treffen",
+      "published": "Fri, 25 Dec 2026 20:12:40 -0000",
+      "published_display": "25.12.2026 · 20:12 Uhr"
+    },
+    {
+      "title": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
+      "summary": "Bei einem über Finnland abgeschossenen Flugobjekt soll es sich um einen russischen Marschflugkörper handeln. Die russische Flugsicherung schickte vorab eine Warnung.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
+      "published": "Fri, 25 Dec 2026 19:36:31 -0000",
+      "published_display": "25.12.2026 · 19:36 Uhr"
+    },
+    {
+      "title": "Geiseltalsee: Auto von Familie landet im See – ein Toter und Verletzte",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte",
+      "published": "Fri, 25 Dec 2026 19:15:10 -0000",
+      "published_display": "25.12.2026 · 19:15 Uhr"
+    },
+    {
+      "title": "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
+      "summary": "Ski Aggu hatte Jens Spahn auf Twitch mit Drogenkonsum in Verbindung gebracht. Spahn stellte einen Strafantrag. Nun sollen sich die beiden außergerichtlich geeinigt haben.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/jens-spahn-ski-aggu-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jens-spahn-ski-aggu-strafantrag-zurueckgezogen",
+      "published": "Fri, 25 Dec 2026 19:08:58 -0000",
+      "published_display": "25.12.2026 · 19:08 Uhr"
+    },
+    {
+      "title": "Katastrophe in den Anden: Schlammlawine in Peru: Zahl der Toten steigt auf 70",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64",
+      "published": "Fri, 25 Dec 2026 19:05:37 -0000",
+      "published_display": "25.12.2026 · 19:05 Uhr"
+    },
+    {
+      "title": "Weihnachen auf TikTok: Ein weihnachtliches Antibrot (äh, Antidot)",
+      "summary": "Unsere Kolumnistin sucht bei TikTok nach Weihnachtsstimmung. Als sie schon aufgeben will, findet sie einen Mann, der das Christstollen-Schneiden perfektioniert.",
+      "image": "https://img.zeit.de/digital/2026-12/internet-kolumne-rose-weihnachten-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/weihnachten-tiktok-christstollen-internetkolumne",
+      "published": "Fri, 25 Dec 2026 18:44:12 -0000",
+      "published_display": "25.12.2026 · 18:44 Uhr"
+    },
+    {
+      "title": "»Dune: Part Three«: Der falsche Messias",
+      "summary": "Der dritte Teil der »Dune«-Reihe sollte in Peking Premiere feiern, doch daraus wird vorerst nichts. Das hat auch etwas mit einem tibetanischen Mönch zu tun.",
+      "image": "https://img.zeit.de/2026/56/der-falsche-messias-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/56/dune-part-three-premiere-china-absage-dalai-lama-jacqueline-west",
+      "published": "Fri, 25 Dec 2026 18:43:23 -0000",
+      "published_display": "25.12.2026 · 18:43 Uhr"
+    },
+    {
+      "title": "IS-Verwaltungsakten: Terrorist Nr. 1170021900",
+      "summary": "Der »Islamische Staat« erfasste seine Kämpfer mit Personalnummer und Gehaltsliste. Jetzt überführen deutsche Ermittler mit diesen Akten Ex-Mitglieder.",
+      "image": "https://img.zeit.de/2026/56/terrorist-nr-1170021900-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/56/is-verwaltungsakten-battlefield-evidence-unitad-deutschland",
+      "published": "Fri, 25 Dec 2026 18:42:47 -0000",
+      "published_display": "25.12.2026 · 18:42 Uhr"
+    },
+    {
+      "title": "Ausgesetzte Kinder: »Vor dem Eingang stand eine Sporttasche. Darin lag ich«",
+      "summary": "Kinder auszusetzen, ist eine schwere Straftat. Was das mit Menschen macht, erzählen Erwachsene, die als Babys schutzlos sich selbst überlassen wurden.",
+      "image": "https://img.zeit.de/zeit-verbrechen/2026/42/ausgesetzte-kinder-eltern-adoption-erfahrungen-bild-1/original__640x360",
+      "link": "https://www.zeit.de/zeit-verbrechen/2026/42/ausgesetzte-kinder-eltern-adoption-erfahrungen",
+      "published": "Fri, 25 Dec 2026 18:29:14 -0000",
+      "published_display": "25.12.2026 · 18:29 Uhr"
+    },
+    {
+      "title": "Fernsehkoch: Johann Lafer träumt von eigener Beerdigung",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/johann-lafer-traeumt-von-eigener-beerdigung-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/johann-lafer-traeumt-von-eigener-beerdigung",
+      "published": "Fri, 25 Dec 2026 18:14:39 -0000",
+      "published_display": "25.12.2026 · 18:14 Uhr"
+    },
+    {
+      "title": "Notfall am Bahnhof: Unfall mit Flixtrain: Frau verliert beide Unterschenkel",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel",
+      "published": "Fri, 25 Dec 2026 17:58:47 -0000",
+      "published_display": "25.12.2026 · 17:58 Uhr"
+    },
+    {
+      "title": "Kind mit Behinderung: Manchmal denke ich, dass Friedrich wie ein Therapeut ist",
+      "summary": "Wie soll man mit seinem schwerstbehinderten Sohn umgehen, wird der Vater oft gefragt. Er sagt: Berühren und ansprechen tun ihm gut. So kann man mit ihm zur Ruhe kommen.",
+      "image": "https://img.zeit.de/zeit-magazin/2026/56/von-florian-jaenicke-bild-1/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026/56/kind-behinderung-sohn-schwerstbehindert-sauerstoffmangel-reinhold-messner",
+      "published": "Fri, 25 Dec 2026 17:58:14 -0000",
+      "published_display": "25.12.2026 · 17:58 Uhr"
+    },
+    {
+      "title": "Unfall an Heiligabend: Drei Verletzte bei Autounfall – Hund aus Auto geschleudert",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/drei-verletzte-bei-autounfall-hund-aus-auto-geschleudert-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/drei-verletzte-bei-autounfall-hund-aus-auto-geschleudert",
+      "published": "Fri, 25 Dec 2026 17:50:10 -0000",
+      "published_display": "25.12.2026 · 17:50 Uhr"
+    },
+    {
+      "title": "Massenpanik in Nigeria: 19 Tote nach Panik bei Spendenaktion in Nigeria",
+      "summary": "In Nigeria sind bei der Verteilung von Lebensmitteln mindestens 19 Menschen gestorben. Ursache war nach Angaben der Polizei eine Massenpanik.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/nigeria-massenpanik-calabar-cross-river-gedraenge-reisverteilung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/nigeria-massenpanik-calabar-cross-river-gedraenge-reisverteilung-gxe",
+      "published": "Fri, 25 Dec 2026 17:47:17 -0000",
+      "published_display": "25.12.2026 · 17:47 Uhr"
+    },
+    {
       "title": "Bangladesch: Ex-Regierungschefin von Bangladesch kündigt zeitnahe Rückkehr an",
-      "summary": "Sheikh Hasina wurde 2024 ins Exil nach Indien gezwungen. Nun will die ehemalige Ministerpräsidentin am Montag zurück nach Bangladesch, wo ihr die Todesstrafe droht.",
+      "summary": "Scheich Hasina wurde 2024 ins Exil nach Indien gezwungen. Nun will die ehemalige Ministerpräsidentin am Montag zurück nach Bangladesch, wo ihr die Todesstrafe droht.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/sheikh-hasina-rueckkehr-bangladesch-bild/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/bangladesch-sheikh-hasina-rueckkehr-exil-todesurteil",
-      "published": "Fri, 25 Dec 2026 15:37:33 -0000",
-      "published_display": "25.12.2026 · 15:37 Uhr"
+      "published": "Fri, 25 Dec 2026 17:40:28 -0000",
+      "published_display": "25.12.2026 · 17:40 Uhr"
     },
     {
-      "title": "Tiere: Neues Pinguinweibchen im Zoo Neuwied",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/neues-pinguinweibchen-im-zoo-neuwied-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/neues-pinguinweibchen-im-zoo-neuwied",
-      "published": "Fri, 25 Dec 2026 15:23:36 -0000",
-      "published_display": "25.12.2026 · 15:23 Uhr"
+      "title": "Kriminalität: Grüne und Linke kritisieren öffentliche Fahndung bei Bagatelldelikten",
+      "summary": "Abgeordnete der Opposition fordern die Abschaffung der Praxis, Fotos von Kleinkriminellen zu veröffentlichen. Diese könnten zu einem »lebenslangen Pranger« werden.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/oeffentliche-fahndung-kleinkriminelle-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/oeffentlichkeitsfahndung-kleinkriminelle-ueberwachungskameras",
+      "published": "Fri, 25 Dec 2026 17:26:05 -0000",
+      "published_display": "25.12.2026 · 17:26 Uhr"
     },
     {
-      "title": "Botschaften zum Fest: Bischöfe erinnern an politische Deutung von Weihnachten",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/marx-weihnachten-eint-menschen-ueber-grenzen-hinweg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/marx-weihnachten-eint-menschen-ueber-grenzen-hinweg",
-      "published": "Fri, 25 Dec 2026 15:10:06 -0000",
-      "published_display": "25.12.2026 · 15:10 Uhr"
-    },
-    {
-      "title": "Wetter: Bis zu 14 Grad und Regen – wo trotzdem Schnee fallen kann",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/bis-zu-14-grad-und-regen-wo-trotzdem-schnee-fallen-kann-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/bis-zu-14-grad-und-regen-wo-trotzdem-schnee-fallen-kann",
-      "published": "Fri, 25 Dec 2026 15:01:19 -0000",
-      "published_display": "25.12.2026 · 15:01 Uhr"
+      "title": "Goldreserven der Bundesbank: Sollen wir unser Gold da rausholen?",
+      "summary": "In der Krise sollen uns die Goldreserven der Bundesbank retten. Kleines Problem womöglich: Sie lagern in New York und London. Sie sichern?",
+      "image": "https://img.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt-bild/original__640x360",
+      "link": "https://www.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt",
+      "published": "Fri, 25 Dec 2026 17:05:45 -0000",
+      "published_display": "25.12.2026 · 17:05 Uhr"
     },
     {
       "title": "Luftangriff im Jemen: Saudische Militärkoaltion beschießt Schiff in Huthi-Gebiet im Jemen",
@@ -41,38 +153,6 @@
       "link": "https://www.zeit.de/politik/ausland/2026-12/luftangriff-jemen-huthi-hafen-ras-isa-hodeida-saudi-arabien-gxe",
       "published": "Fri, 25 Dec 2026 14:59:04 -0000",
       "published_display": "25.12.2026 · 14:59 Uhr"
-    },
-    {
-      "title": "Unglück in Jülich: Explosion an Heiligabend: Junger Mann vermisst",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/explosion-an-heiligabend-person-weiter-vermisst-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/explosion-an-heiligabend-person-weiter-vermisst",
-      "published": "Fri, 25 Dec 2026 14:50:18 -0000",
-      "published_display": "25.12.2026 · 14:50 Uhr"
-    },
-    {
-      "title": "Wochenlang am Flughafen: Syrische Mutter mit Tochter weiter am Airport?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/syrische-mutter-mit-tochter-weiter-am-airport-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/syrische-mutter-mit-tochter-weiter-am-airport",
-      "published": "Fri, 25 Dec 2026 14:48:44 -0000",
-      "published_display": "25.12.2026 · 14:48 Uhr"
-    },
-    {
-      "title": "Lebensphasen: Bei jedem gibt es diese eine, sehr besondere Zeit im Leben",
-      "summary": "Wann war das Leben besonders frei, glücklich oder aufregend? Wir haben Menschen zwischen 21 und 86 Jahren gefragt, welches Alter für sie das beste war – und warum.",
-      "image": "https://img.zeit.de/zeit-magazin/2026-12/lebensphasen-wunsch-alter-erinnerung-bild-15/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026-12/lebensphasen-wunsch-alter-erinnerung",
-      "published": "Fri, 25 Dec 2026 14:32:53 -0000",
-      "published_display": "25.12.2026 · 14:32 Uhr"
-    },
-    {
-      "title": "Stefanie Reinsperger: »Die Welt liebt es, einer schönen Frau beim Leiden zuzuschauen«",
-      "summary": "Die Schauspielerin Stefanie Reinsperger liebt die Filme über Kaiserin Elisabeth mit Romy Schneider – und entzaubert Sisi auf der Bühne des Burgtheaters.",
-      "image": "https://img.zeit.de/2026/56/die-welt-liebt-es-einer-schoenen-frau-beim-leiden-zuzuschauen-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/56/stefanie-reinsperger-elisabeth-burgtheater-sisi-romy-schneider",
-      "published": "Fri, 25 Dec 2026 14:32:24 -0000",
-      "published_display": "25.12.2026 · 14:32 Uhr"
     },
     {
       "title": "Verschwörungstheorien: Mein Vater, der Superverschwörer",
@@ -89,38 +169,6 @@
       "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/bayer-roundup-usa-vergleich-klagen-glyphosat-gxe",
       "published": "Fri, 25 Dec 2026 14:26:56 -0000",
       "published_display": "25.12.2026 · 14:26 Uhr"
-    },
-    {
-      "title": "Gleichstellung: Ministerin Müller: Mehr Frauen braucht das Land",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/ministerin-mueller-mehr-frauen-braucht-das-land-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/ministerin-mueller-mehr-frauen-braucht-das-land",
-      "published": "Fri, 25 Dec 2026 14:19:24 -0000",
-      "published_display": "25.12.2026 · 14:19 Uhr"
-    },
-    {
-      "title": "Marschflugkörper aus Russland: Finnland geht nach Abschuss von russischem Marschflugkörper aus",
-      "summary": "Bei einem abgeschossenen Flugobjekt in Finnland handelt es sich wohl um einen russischen Marschflugkörper. Die russische Flugsicherung schickte vorab eine Warnung.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
-      "published": "Fri, 25 Dec 2026 14:12:07 -0000",
-      "published_display": "25.12.2026 · 14:12 Uhr"
-    },
-    {
-      "title": "3,6 Grad Wassertemperatur: \"Berliner Seehunde\" stürzen sich in See",
-      "summary": "Mutig voran! Für Dutzende Winterschwimmerinnen und Schwimmer in Berlin hat der erste Weihnachtsfeiertag mit einer frostigen Tradition begonnen.",
-      "image": "https://img.zeit.de/video/2026-12/6410187363112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/3-6-grad-wassertemperatur-berliner-seehunde-stuerzen-sich-in-see",
-      "published": "Fri, 25 Dec 2026 14:08:32 -0000",
-      "published_display": "25.12.2026 · 14:08 Uhr"
-    },
-    {
-      "title": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/wadephul-zu-abschuss-in-finnland-zeigt-wachsamkeit-der-nato-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/wadephul-zu-abschuss-in-finnland-zeigt-wachsamkeit-der-nato",
-      "published": "Fri, 25 Dec 2026 14:06:30 -0000",
-      "published_display": "25.12.2026 · 14:06 Uhr"
     },
     {
       "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
@@ -171,14 +219,6 @@
       "published_display": "25.12.2026 · 09:24 Uhr"
     },
     {
-      "title": "Ukrainekrieg: Ukraine und Russland werfen sich Verstöße gegen Waffenruhe vor",
-      "summary": "Trotz der geltenden Weihnachtswaffenruhe kam es in der Ukraine weiter zu Gefechten. Ukraine und Russland werfen sich gegenseitig Angriffe vor.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-charkiw-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-charkiw-gxe",
-      "published": "Fri, 25 Dec 2026 09:20:12 -0000",
-      "published_display": "25.12.2026 · 09:20 Uhr"
-    },
-    {
       "title": "Caroline Wahl: Ciao, Chatti",
       "summary": "Natürlich hat auch die Schriftstellerin Caroline Wahl die KI mit Fragen überhäuft. Aber jetzt reicht’s. Ein radikaler Abschied",
       "image": "https://img.zeit.de/2026/56/caroline-wahl-chatgpt-kuenstliche-intelligenz-alltag-bild/original__640x360",
@@ -209,22 +249,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wintersturm-usa-verkehr-new-york-flugausfaelle-stromausfaelle-gxe",
       "published": "Fri, 25 Dec 2026 08:01:49 -0000",
       "published_display": "25.12.2026 · 08:01 Uhr"
-    },
-    {
-      "title": "Mondlandefähre Lanyue 1: China will 2027 neue Mondlandefähre testen",
-      "summary": "China will im kommenden Jahr die Mondlandefähre Lanyue 1 auf dem Mond testen – zunächst ohne Crew. Damit soll die erste bemannte Mondlandung vorbereitet werden.",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/china-mondlandung-lanyue-1-raumfahrt-cmsa-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/china-mondlandung-lanyue-1-raumfahrt-cmsa-gxe",
-      "published": "Fri, 25 Dec 2026 07:35:28 -0000",
-      "published_display": "25.12.2026 · 07:35 Uhr"
-    },
-    {
-      "title": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
-      "summary": "Nach dem Nvidia-Skandal hatte der US-Kongress Gesetze bewilligt, um KI-Chipexporte nach China zu erschweren. US-Präsident Trump ist skeptisch – will aber unterschreiben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
-      "published": "Fri, 25 Dec 2026 06:16:41 -0000",
-      "published_display": "25.12.2026 · 06:16 Uhr"
     },
     {
       "title": "Syrien: Tote bei mutmaßlichem Autobombenanschlag in Damaskus",
@@ -323,14 +347,6 @@
       "published_display": "24.12.2026 · 18:23 Uhr"
     },
     {
-      "title": "Erdbeben in der Türkei: 800 Erdbebenopfer nach Protesten in Hotels in der Türkei untergebracht",
-      "summary": "Nach den Erdbeben in der Osttürkei sind mittlerweile 800 Betroffene in Hotels untergekommen. Zuvor protestierten die Menschen für schnellere Hilfen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-afad-unterkunft-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-unterkunft-kaelte",
-      "published": "Thu, 24 Dec 2026 18:07:33 -0000",
-      "published_display": "24.12.2026 · 18:07 Uhr"
-    },
-    {
       "title": "»The Further Mis-Adventures of Cliff Booth«: Sie waren einmal große Filmemacher",
       "summary": "David Fincher inszeniert ein Tarantino-Drehbuch – und plötzlich hat der Regisseur eine KI-Debatte am Hals. Die Probleme seines Films liegen allerdings ganz woanders.",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/the-further-mis-adventures-of-cliff-booth-david-fincher-quentin-tarantino-brad-pitt-netflix-film-ki-bild/original__640x360",
@@ -395,14 +411,6 @@
       "published_display": "24.12.2026 · 09:57 Uhr"
     },
     {
-      "title": "Weihnachen auf TikTok: Ein weihnachtliches Antibrot (äh, Antidot)",
-      "summary": "Unsere Kolumnistin sucht bei TikTok nach Weihnachtsstimmung. Als sie schon aufgeben will, findet sie einen Mann, der das Christstollen-Schneiden perfektioniert.",
-      "image": "https://img.zeit.de/digital/2026-12/internet-kolumne-rose-weihnachten-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/internet/2026-12/weihnachten-tiktok-christstollen-internetkolumne",
-      "published": "Thu, 24 Dec 2026 09:51:17 -0000",
-      "published_display": "24.12.2026 · 09:51 Uhr"
-    },
-    {
       "title": "Künstliche Intelligenz: OpenAI-Chef Sam Altman schlägt Behörde für KI-Regulierung vor",
       "summary": "Angesichts der drohenden Gefahren durch KI plädiert der Chef des ChatGPT-Entwicklers OpenAI für eine Bundesbehörde zur Überwachung. Es sei »ein entscheidender Moment«.",
       "image": "https://img.zeit.de/digital/2026-12/sam-altman-openai-ki-regulierung-usa-hugging-face-gxe-foto-1/original__640x360",
@@ -443,14 +451,6 @@
       "published_display": "24.12.2026 · 04:31 Uhr"
     },
     {
-      "title": "Energiekrise: Chefin der Wirtschaftsweisen erwartet steigende Spritpreise",
-      "summary": "Zum Jahreswechsel läuft der Tankrabatt aus. Wirtschaftsweise Schnitzer warnt davor, dass die Preise an den Tankstellen trotz Spritpreisdeckel »kräftig steigen« werden.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/spritpreise-monika-schnitzer-tankrabatt-spritpreisdeckel-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/spritpreise-monika-schnitzer-tankrabatt-spritpreisdeckel",
-      "published": "Thu, 24 Dec 2026 00:48:28 -0000",
-      "published_display": "24.12.2026 · 00:48 Uhr"
-    },
-    {
       "title": "Frankreich: Verdächtiger nach Hackerangriff in Frankreich festgenommen",
       "summary": "Bei einem Cyberangriff wurden persönliche Daten Tausender Journalisten in Frankreich abgegriffen. Die Behörden haben offenbar einen 19-jährigen Verdächtigen festgenommen.",
       "image": "https://img.zeit.de/digital/2026-12/2026-12-14t093642z-25610377-mt1hnslcs000tz4joq-rtrmadp-3-hans-lucas-bild/original__640x360",
@@ -489,22 +489,6 @@
       "link": "https://www.zeit.de/kultur/film/2023-09/clint-eastwood-schauspieler-regisseur-usa-fs",
       "published": "Wed, 23 Dec 2026 12:14:28 -0000",
       "published_display": "23.12.2026 · 12:14 Uhr"
-    },
-    {
-      "title": "Tote im Ukrainekrieg: Das ist unser Dilemma",
-      "summary": "Seit Russland die Ukraine angegriffen hat, sind auch etwa 700. 000 russische Soldaten gestorben. Wie gedenkt man dieser Toten?",
-      "image": "https://img.zeit.de/2026/56/tote-ukraine-krieg-russische-soldaten-wladimir-putin-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/56/tote-ukraine-krieg-russische-soldaten-wladimir-putin",
-      "published": "Wed, 23 Dec 2026 11:46:01 -0000",
-      "published_display": "23.12.2026 · 11:46 Uhr"
-    },
-    {
-      "title": "Glasfaserkabel von Drohnen: Die Drohnen überziehen das Land mit eisigen, seltsam schönen Netzen",
-      "summary": "Hauchzarte Fäden voller Eiskristalle: Darf man diese Bilder überhaupt faszinierend finden? Warum der Frost das wahre Ausmaß des modernen Krieges in der Ukraine zeigt.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/glasfaserkabel-drohnen-steuerung-landschaft-donbass-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/glasfaserkabel-drohnen-steuerung-landschaft-donbass",
-      "published": "Wed, 23 Dec 2026 11:43:27 -0000",
-      "published_display": "23.12.2026 · 11:43 Uhr"
     },
     {
       "title": "Ebola: Gesundheitsminister erklärt Kenia für Ebola-frei",
