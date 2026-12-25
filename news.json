@@ -1,70 +1,198 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-25T01:40:43.586360+00:00",
+  "updated": "2026-12-25T08:09:21.510510+00:00",
   "items": [
     {
-      "title": "Katastrophe in den Anden: Schlammlawine in Peru: Zahl der Toten steigt auf 64",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64",
-      "published": "Fri, 25 Dec 2026 01:33:16 -0000",
-      "published_display": "25.12.2026 · 01:33 Uhr"
+      "title": "Wintersturm in den USA: Reiseverkehr in den USA durch heftigen Sturm gestört",
+      "summary": "Gerade zur Hauptreisezeit in den USA sorgt ein heftiger Sturm für viele Flugausfälle und erschwert den Verkehr. In New Jersey wurde vorsorglich der Notstand ausgerufen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/wintersturm-usa-verkehr-new-york-flugausfaelle-stromausfaelle-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wintersturm-usa-verkehr-new-york-flugausfaelle-stromausfaelle-gxe",
+      "published": "Fri, 25 Dec 2026 08:01:49 -0000",
+      "published_display": "25.12.2026 · 08:01 Uhr"
     },
     {
-      "title": "Vorwurf von Bedrohung: Keine Anklage gegen Kiefer Sutherland wegen Straftat",
+      "title": "Verkehrssicherheit: China setzt Touchscreens im Auto Grenzen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/keine-anklage-gegen-kiefer-sutherland-wegen-straftat-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/keine-anklage-gegen-kiefer-sutherland-wegen-straftat",
-      "published": "Fri, 25 Dec 2026 01:31:53 -0000",
-      "published_display": "25.12.2026 · 01:31 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/china-setzt-touchscreens-im-auto-grenzen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/china-setzt-touchscreens-im-auto-grenzen",
+      "published": "Fri, 25 Dec 2026 08:01:17 -0000",
+      "published_display": "25.12.2026 · 08:01 Uhr"
     },
     {
-      "title": "Unfall im Kreis Reutlingen: Motorradfahrer stirbt bei Kollision mit Auto",
+      "title": "Serienstart bei HBO Max: Die neue «Harry Potter»-Serie verzaubert mit viel Herz",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/motorradfahrer-stirbt-bei-kollision-mit-auto-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/motorradfahrer-stirbt-bei-kollision-mit-auto",
-      "published": "Fri, 25 Dec 2026 01:12:12 -0000",
-      "published_display": "25.12.2026 · 01:12 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/die-neue-harry-potter-serie-verzaubert-mit-viel-herz-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/die-neue-harry-potter-serie-verzaubert-mit-viel-herz",
+      "published": "Fri, 25 Dec 2026 08:01:05 -0000",
+      "published_display": "25.12.2026 · 08:01 Uhr"
     },
     {
-      "title": "Gewalttat: Mann auf offener Straße in Laatzen erschossen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/mann-auf-offener-strasse-in-laatzen-erschossen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/mann-auf-offener-strasse-in-laatzen-erschossen",
-      "published": "Fri, 25 Dec 2026 01:11:26 -0000",
-      "published_display": "25.12.2026 · 01:11 Uhr"
+      "title": "Elif Eralp: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
+      "summary": "Linke, Grüne und SPD verhandeln weiter über eine mögliche Regierungskoalition in Berlin. Laut Elif Eralp gibt es noch keine Einigung über einen Haushalt.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe",
+      "published": "Fri, 25 Dec 2026 07:56:40 -0000",
+      "published_display": "25.12.2026 · 07:56 Uhr"
     },
     {
-      "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "title": "Kriminalität: Mann soll 19-Jährigen mit Reizgas angegriffen haben",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten",
-      "published": "Fri, 25 Dec 2026 01:08:34 -0000",
-      "published_display": "25.12.2026 · 01:08 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/mann-soll-19-jaehrigen-mit-reizgas-angegriffen-haben-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/mann-soll-19-jaehrigen-mit-reizgas-angegriffen-haben",
+      "published": "Fri, 25 Dec 2026 07:54:08 -0000",
+      "published_display": "25.12.2026 · 07:54 Uhr"
     },
     {
-      "title": "Unwetter: Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
+      "title": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste",
-      "published": "Fri, 25 Dec 2026 01:04:32 -0000",
-      "published_display": "25.12.2026 · 01:04 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen",
+      "published": "Fri, 25 Dec 2026 07:51:33 -0000",
+      "published_display": "25.12.2026 · 07:51 Uhr"
     },
     {
-      "title": "Jahresausblick: Diese Kultur-Events gibt es 2027 in Hessen",
+      "title": "Sprachkritische Aktion: Mehr als 1.300 Vorschläge für «Unwort des Jahres»",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/diese-kultur-events-gibt-es-2027-in-hessen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/diese-kultur-events-gibt-es-2027-in-hessen",
-      "published": "Fri, 25 Dec 2026 01:03:05 -0000",
-      "published_display": "25.12.2026 · 01:03 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/mehr-als-1-300-vorschlaege-fuer-unwort-des-jahres-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/mehr-als-1-300-vorschlaege-fuer-unwort-des-jahres",
+      "published": "Fri, 25 Dec 2026 07:48:29 -0000",
+      "published_display": "25.12.2026 · 07:48 Uhr"
     },
     {
-      "title": "Abgeordnetenhaus: Zahl der Ordnungsrufe im Parlament weiter hoch",
+      "title": "Mondlandefähre Lanyue 1: China will 2027 neue Mondlandefähre testen",
+      "summary": "China will im kommenden Jahr die Mondlandefähre Lanyue 1 auf dem Mond testen – zunächst ohne Crew. Damit soll die erste bemannte Mondlandung vorbereitet werden.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/china-mondlandung-lanyue-1-raumfahrt-cmsa-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/china-mondlandung-lanyue-1-raumfahrt-cmsa-gxe",
+      "published": "Fri, 25 Dec 2026 07:35:28 -0000",
+      "published_display": "25.12.2026 · 07:35 Uhr"
+    },
+    {
+      "title": "Schwerer Unfall: Auto prallt gegen zwei Bäume – Fahrerin schwer verletzt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/zahl-der-ordnungsrufe-im-parlament-weiter-hoch-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/zahl-der-ordnungsrufe-im-parlament-weiter-hoch",
-      "published": "Fri, 25 Dec 2026 01:01:04 -0000",
-      "published_display": "25.12.2026 · 01:01 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/25/auto-prallt-gegen-zwei-baeume-fahrerin-schwer-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/auto-prallt-gegen-zwei-baeume-fahrerin-schwer-verletzt",
+      "published": "Fri, 25 Dec 2026 07:22:48 -0000",
+      "published_display": "25.12.2026 · 07:22 Uhr"
+    },
+    {
+      "title": "American Football: Rippe gebrochen - NFL-Profi St. Brown will trotzdem spielen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/rippe-gebrochen-nfl-profi-st-brown-will-trotzdem-spielen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/rippe-gebrochen-nfl-profi-st-brown-will-trotzdem-spielen",
+      "published": "Fri, 25 Dec 2026 07:22:34 -0000",
+      "published_display": "25.12.2026 · 07:22 Uhr"
+    },
+    {
+      "title": "Vierschanzentournee: Zu früh abgereist und mehr: Besondere Tournee-Geschichten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/zu-frueh-abgereist-und-mehr-besondere-tournee-geschichten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/zu-frueh-abgereist-und-mehr-besondere-tournee-geschichten",
+      "published": "Fri, 25 Dec 2026 07:10:59 -0000",
+      "published_display": "25.12.2026 · 07:10 Uhr"
+    },
+    {
+      "title": "E-Auto in der Stadt: Ich wohne in einer Mietwohnung ohne Wallbox. Lohnt sich ein E-Auto?",
+      "summary": "Die meisten E-Auto-Besitzer laden vor ihrem Haus oder bei der Arbeit. Wer das nicht kann, hat’s schwerer. Unser Autor hat getestet, ob ein E-Auto dennoch eine Option ist.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/e-auto-laden-ladeinfrastruktur-oeffentliche-ladestation-bild/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-11/e-auto-laden-ladeinfrastruktur-oeffentliche-ladestation",
+      "published": "Fri, 25 Dec 2026 06:29:29 -0000",
+      "published_display": "25.12.2026 · 06:29 Uhr"
+    },
+    {
+      "title": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
+      "summary": "Nach dem Nvidia-Skandal hatte der US-Kongress Gesetze bewilligt, um KI-Chipexporte nach China zu erschweren. US-Präsident Trump ist skeptisch – will aber unterschreiben.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
+      "published": "Fri, 25 Dec 2026 06:16:41 -0000",
+      "published_display": "25.12.2026 · 06:16 Uhr"
+    },
+    {
+      "title": "Syrien: Tote bei mutmaßlichem Autobombenanschlag in Damaskus",
+      "summary": "In der syrischen Hauptstadt Damaskus ist ein Taxi explodiert. Die staatliche Nachrichtenagentur spricht von mindestens drei Toten, sieben Menschen wurden verletzt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/anschlag-damaskus-autobombe-explosion-syrien/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/anschlag-damaskus-autobombe-explosion-syrien-gxe",
+      "published": "Fri, 25 Dec 2026 05:52:13 -0000",
+      "published_display": "25.12.2026 · 05:52 Uhr"
+    },
+    {
+      "title": "Friederike Kempter: »Das Wichtigste beim Käsebrot ist der Senf«",
+      "summary": "Schauspielerin Friederike Kempter erzählt im Wochenendpodcast vom perfekten Freitag (mit Pizza). Dem perfekten Sonntag (im Kino). Und dem perfekten Käsebrot (mit Senf).",
+      "image": "https://img.zeit.de/entdecken/2026-12/friederike-kempter-schauspiel-wochenende-tipps-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/entdecken/2026-12/friederike-kempter-schauspiel-wochenende-tipps-podcast",
+      "published": "Fri, 25 Dec 2026 05:00:27 -0000",
+      "published_display": "25.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Online-Betrug: Klick, Konto, Fanta",
+      "summary": "Ein falscher Testjob, ein Bankkonto für Betrüger, 24 Dosen Fanta. Amtsrichter Thomas Melzer zeigt, wie schnell ein Klick vor Gericht landet.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/online-betrug-bankkonto-webseiten-verbrechen-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/online-betrug-bankkonto-webseiten-verbrechen-podcast",
+      "published": "Fri, 25 Dec 2026 05:00:16 -0000",
+      "published_display": "25.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Weihnachtswetter: Warndienste melden erhöhte Lawinengefahr in den Alpen",
+      "summary": "Experten erwarten große Mengen Neuschnee oberhalb von 1. 600 Metern in Bayern. Sie mahnen Wintersportler, auf den Pisten zu bleiben.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-alpen-bayern-oesterreich-neuschnee-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-alpen-wetter-weihnachten-bayern-oesterreich-neuschnee-tirol",
+      "published": "Fri, 25 Dec 2026 04:40:11 -0000",
+      "published_display": "25.12.2026 · 04:40 Uhr"
+    },
+    {
+      "title": "Harry Potter: Ich war noch nie in Hogwarts",
+      "summary": "Zum ersten Mal »Harry Potter« lesen – ist es dafür nicht längst zu spät? Wir haben es zum Start der neuen Serie ausprobiert.",
+      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/harry-potter-j-k-rowling-buecher-lektuere-bild-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/harry-potter-j-k-rowling-buecher-lektuere",
+      "published": "Fri, 25 Dec 2026 04:34:59 -0000",
+      "published_display": "25.12.2026 · 04:34 Uhr"
+    },
+    {
+      "title": "El Niño: In Südamerika spitzt sich die Lage durch Überschwemmungen zu",
+      "summary": "Nach dem Erdrutsch in Peru steigt die Zahl der Toten auf 64. In Südamerika wird weiter mit extremen Niederschlägen gerechnet. Dramatisch bleibt die Lage in Paraguay.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-anden-san-gaban-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/el-nino-erdrutsch-peru-suedamerika-unwetter",
+      "published": "Fri, 25 Dec 2026 04:30:40 -0000",
+      "published_display": "25.12.2026 · 04:30 Uhr"
+    },
+    {
+      "title": "Bouldern in Innsbruck: In dieser Kirche können Sie bouldern – während der Messe",
+      "summary": "Die Gotteshäuser werden leerer, ein österreichischer Pfarrer funktionierte daher seine Kirche zu einer Kletterhalle um. Auch nichtreligiöse Leute finden das interessant.",
+      "image": "https://img.zeit.de/2026/56/kraxeln-hinterm-kruzifix-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/56/bouldern-innsbruck-kirche-messen-petrus-canisius",
+      "published": "Fri, 25 Dec 2026 04:28:03 -0000",
+      "published_display": "25.12.2026 · 04:28 Uhr"
+    },
+    {
+      "title": "Mutter-Kind-Beziehung: Mama, wer bist DU eigentlich?",
+      "summary": "Lange arbeitet man sich an der Mutter als Mutterfigur ab – doch wer ist die Frau dahinter? Wenn man es schafft, den Menschen zu erkennen, profitieren am Ende alle davon.",
+      "image": "https://img.zeit.de/familie/2026-12/mutter-tochter-beziehung-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/mutter-tochter-beziehung-erwachsene-persoenlichkeit",
+      "published": "Fri, 25 Dec 2026 04:26:31 -0000",
+      "published_display": "25.12.2026 · 04:26 Uhr"
+    },
+    {
+      "title": "Spendenbereitschaft: Die Vermögenden könnten noch mehr tun",
+      "summary": "Es ist eine schöne Nachricht zum Jahresende: Die Menschen spenden deutlich mehr als früher – und das trotz Krise. Aber ausgerechnet viele Wohlhabende halten sich zurück.",
+      "image": "https://img.zeit.de/wirtschaft/deutschland/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt",
+      "published": "Fri, 25 Dec 2026 04:25:45 -0000",
+      "published_display": "25.12.2026 · 04:25 Uhr"
+    },
+    {
+      "title": "Internationale Raumstation: ISS-Astronauten verbringen Heiligabend mit Außenreparatur",
+      "summary": "Ein Kühlkreislauf der Internationalen Raumstation ist defekt. Zwei Astronauten arbeiteten mehr als sechs Stunden im Weltraum außerhalb der ISS, um das Problem zu lösen.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-anil-menon-joshua-kutryk-nasa-reparatur-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-anil-menon-joshua-kutryk-nasa-reparatur",
+      "published": "Fri, 25 Dec 2026 02:42:01 -0000",
+      "published_display": "25.12.2026 · 02:42 Uhr"
+    },
+    {
+      "title": "Regimekonflikt: USA wollen binnen Wochen über Militäreinsatz in Kuba entscheiden",
+      "summary": "Die US-Regierung erwägt laut US-Präsident Donald Trump noch, ob sie einen Regimewechsel auf Kuba mit Gewalt herbeiführen soll. Außenminister Marco Rubio führe Gespräche.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-kuba-militaereinsatz-marco-rubio-donald-trump-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/militaereinsatz-kuba-usa-donald-trump-marco-rubio",
+      "published": "Fri, 25 Dec 2026 02:21:36 -0000",
+      "published_display": "25.12.2026 · 02:21 Uhr"
     },
     {
       "title": "Sachsen-Anhalt: AfD-Justizministerium bestreitet Einflussnahme auf Justiz",
@@ -91,14 +219,6 @@
       "published_display": "24.12.2026 · 23:19 Uhr"
     },
     {
-      "title": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
-      "summary": "Nach dem Nvidia-Skandal hatte der US-Kongress Gesetze bewilligt, um KI-Chipexporte nach China zu erschweren. US-Präsident Trump ist skeptisch – will aber unterschreiben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
-      "published": "Thu, 24 Dec 2026 23:11:53 -0000",
-      "published_display": "24.12.2026 · 23:11 Uhr"
-    },
-    {
       "title": "Türkei: Türkisches Gericht entlässt Journalistin und Aktivisten aus Haft",
       "summary": "Im September ist die türkische Deutsche-Welle-Journalistin Tuğba Tekerek mit Aktivisten eines LGBTQ-Vereins verhaftet worden. Nach über 100 Tagen wurden sie entlassen.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/tugba-tekerek-kaos-gl-ankara-lgbt-verhaftung-foto-1/original__640x360",
@@ -107,28 +227,12 @@
       "published_display": "24.12.2026 · 20:20 Uhr"
     },
     {
-      "title": "Großbritannien: Schülerin findet rund 700.000 Jahre alten Mammutzahn",
-      "summary": "An einem Strand in Ostengland entdeckt eine Zwölfjährige einen Zahn, den sie wegwerfen will. Eine Überprüfung ergibt: Der Zahn eines Steppenmammuts ist 700. 000 Jahre alt.",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/englisches-maedchen-steppenmammut-zahn-fossilienfund-suffolk-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/englisches-maedchen-steppenmammut-zahn-fossilienfund-suffolk-gxe",
-      "published": "Thu, 24 Dec 2026 19:47:13 -0000",
-      "published_display": "24.12.2026 · 19:47 Uhr"
-    },
-    {
       "title": "Wetter zu Weihnachten: Weihnachten 2026 wird nass statt weiß",
       "summary": "Der Deutsche Wetterdienst erwartet an Weihnachten örtlich bis zu 50 Liter pro Quadratmeter. In den USA haben Regen und Wind für mehr als 1. 000 Flugverspätungen gesorgt.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe",
       "published": "Thu, 24 Dec 2026 19:23:34 -0000",
       "published_display": "24.12.2026 · 19:23 Uhr"
-    },
-    {
-      "title": "Drohnen an Militärstützpunkten: Großbritannien erweitert Drohnenflugverbot über Militäreinrichtungen",
-      "summary": "Die britische Regierung hat über weiteren Militärstandorten Drohnenflüge verboten, nachdem es zu Vorfällen kam. Im neuen Jahr sollen weitere Beschränkungen folgen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe",
-      "published": "Thu, 24 Dec 2026 19:13:07 -0000",
-      "published_display": "24.12.2026 · 19:13 Uhr"
     },
     {
       "title": "Extremwetter: Mindestens 115 Tote bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
@@ -171,30 +275,6 @@
       "published_display": "24.12.2026 · 17:39 Uhr"
     },
     {
-      "title": "Belgien: Belgiens König mahnt rasches Ende der Regierungskrise an",
-      "summary": "Selten äußert sich der belgische König zur aktuellen Politik. Angesichts der Regierungskrise in seinem Land forderte er an Weihnachten die Parteien zu Lösungen auf.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/belgien-koenig-philippe-politische-krise-bart-de-wever-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/belgien-koenig-philippe-politische-krise-bart-de-wever-gxe",
-      "published": "Thu, 24 Dec 2026 17:02:14 -0000",
-      "published_display": "24.12.2026 · 17:02 Uhr"
-    },
-    {
-      "title": "Astronomie: Supermond begeistert Menschen auf der ganzen Welt",
-      "summary": "In der Nacht zu Heiligabend kam der Mond der Erde so nah wie seit neun Jahren nicht. Teilweise konnte man ihn auch über Deutschland beobachten. Der Supermond in Bildern",
-      "image": "https://img.zeit.de/foto/2026-12/supermond-norddeutschland-hamburg-nordseekueste-deutscher-wetterdienst-biga-bilder/supermond-norddeutschland-hamburg-nordseekueste-deutscher-wetterdienst-biga-bild-4/original__640x360",
-      "link": "https://www.zeit.de/foto/2026-12/supermond-norddeutschland-hamburg-nordseekueste-deutscher-wetterdienst-biga",
-      "published": "Thu, 24 Dec 2026 16:40:43 -0000",
-      "published_display": "24.12.2026 · 16:40 Uhr"
-    },
-    {
-      "title": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
-      "summary": "Trotz der Waffenruhe für die Feiertage berichten die Ukraine und Russland von gegenseitigen Angriffen. Selenskyj bezeichnet die Lage an der Front dennoch als »ruhig«.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-feuerpause-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-feuerpause-gxe",
-      "published": "Thu, 24 Dec 2026 15:41:13 -0000",
-      "published_display": "24.12.2026 · 15:41 Uhr"
-    },
-    {
       "title": "Krankengeld: Verbände kritisieren aufdringliche Anrufe bei Krankengeldbeziehern",
       "summary": "Laut dem Hausärzteverband berichten Bezieher von Krankengeld zunehmend von Anrufen ihrer Krankenkassen. Der Verband fordert ein Verbot, auch der Sozialverband kritisiert.",
       "image": "https://img.zeit.de/gesundheit/2026-12/krankengeld-hausarztverband-sovd-krankenkassen-anrufe-gxe-foto-1/original__640x360",
@@ -225,14 +305,6 @@
       "link": "https://www.zeit.de/2026/56/weihnachten-zug-heiligabend-verspaetung-feier-personal",
       "published": "Thu, 24 Dec 2026 15:15:09 -0000",
       "published_display": "24.12.2026 · 15:15 Uhr"
-    },
-    {
-      "title": "Geschenk mit tödlichen Folgen: Giftige Gaben",
-      "summary": "Eigentlich sollen Geschenke anderen eine Freude bereiten. Doch in diesen Fällen brachten sie Tod und Verwüstung: über verhängnisvolles Parfum und verseuchte Schokolade.",
-      "image": "https://img.zeit.de/zeit-verbrechen/2026/42/giftige-gaben-bild-1/original__640x360",
-      "link": "https://www.zeit.de/zeit-verbrechen/2026/42/geschenk-gift-tod-geschichte-legende",
-      "published": "Thu, 24 Dec 2026 15:14:38 -0000",
-      "published_display": "24.12.2026 · 15:14 Uhr"
     },
     {
       "title": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
@@ -275,14 +347,6 @@
       "published_display": "24.12.2026 · 08:59 Uhr"
     },
     {
-      "title": "USA: Schnee und Stürme erschweren Weihnachtsreisen in den USA",
-      "summary": "In den USA durchkreuzen Winterstürme weihnachtliche Reisepläne. Im Bundesstaat New Jersey wurde wegen potenzieller Überschwemmungen der Notstand ausgerufen.",
-      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/wintersturm-usa-schnee-chaos-flugausfaelle-reiseverkehr-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wintersturm-usa-schnee-chaos-flugausfaelle-reiseverkehr-gxe",
-      "published": "Thu, 24 Dec 2026 08:04:12 -0000",
-      "published_display": "24.12.2026 · 08:04 Uhr"
-    },
-    {
       "title": "Weihnachtsmarkt: Und die Engel singen: Fürchtet euch!",
       "summary": "»Hyperbarock« heißt die überladene, abgründige KI-Ästhetik dieser Weihnachtszeit. Eine Stilkritik",
       "image": "https://img.zeit.de/2026/56/und-die-engel-singen-fuerchtet-euch-bild-2/original__640x360",
@@ -307,28 +371,12 @@
       "published_display": "24.12.2026 · 05:05 Uhr"
     },
     {
-      "title": "Weihnachtsmarkt: Wenn die Feiertage entgleisen",
-      "summary": "Geburtstag im Ferienhaus, Kokain, Musikbox – dann eskaliert die Party. Dazu ein Glühwein, der auf dem Weihnachtsmarkt in einer Schlägerei endet.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/weihnachtsmarkt-schlaegerei-alkohol-vergehen-verbrechen-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/weihnachtsmarkt-schlaegerei-alkohol-vergehen-verbrechen-podcast",
-      "published": "Thu, 24 Dec 2026 05:00:17 -0000",
-      "published_display": "24.12.2026 · 05:00 Uhr"
-    },
-    {
       "title": "Anlegen für Kinder: Wie Sie für Ihre Kinder ein Vermögen aufbauen",
       "summary": "Wer ein Geldpolster für den Nachwuchs ansparen will, kommt an der Börse nicht vorbei. Und: an der Frühstartrente des Staats. Welche Strategien Eltern kennen sollten.",
       "image": "https://img.zeit.de/geld/2026-12/aktien-kinder-geldanlage-vorsorge-bild/original__640x360",
       "link": "https://www.zeit.de/geld/2026-12/anlegen-kinder-finanzen-geld-sparen",
       "published": "Thu, 24 Dec 2026 04:31:37 -0000",
       "published_display": "24.12.2026 · 04:31 Uhr"
-    },
-    {
-      "title": "Überschwemmung in Bolivien: Armee rettet Bergleute aus überfluteter Goldmine in Bolivien",
-      "summary": "Soldaten in Bolivien haben 26 Bergleute lebend gerettet, die nach heftigen Regenfällen in einer Mine eingeschlossen waren. Ein weiterer Minenarbeiter ist tot.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmung-bolivien-goldmine-el-nino-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmung-bolivien-goldmine-el-nino",
-      "published": "Thu, 24 Dec 2026 03:08:17 -0000",
-      "published_display": "24.12.2026 · 03:08 Uhr"
     },
     {
       "title": "Energiekrise: Chefin der Wirtschaftsweisen erwartet steigende Spritpreise",
@@ -353,14 +401,6 @@
       "link": "https://www.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern",
       "published": "Wed, 23 Dec 2026 19:14:38 -0000",
       "published_display": "23.12.2026 · 19:14 Uhr"
-    },
-    {
-      "title": "Morbus Wilson: Eine Frage der Gnade",
-      "summary": "Ein kranker Mann, ein verweigertes Medikament, ein Paar im Dealergeschäft. Amtsrichter Thomas Melzer erzählt, wie Not zu Verbrechen wird.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/morbus-wilson-cannabis-medikament-drogenhandel-verbrechen-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/morbus-wilson-cannabis-medikament-drogenhandel-verbrechen-podcast",
-      "published": "Wed, 23 Dec 2026 19:07:27 -0000",
-      "published_display": "23.12.2026 · 19:07 Uhr"
     },
     {
       "title": "Erkältungswelle: Ist es mit den Viren gerade besonders schlimm?",
@@ -419,14 +459,6 @@
       "published_display": "23.12.2026 · 11:43 Uhr"
     },
     {
-      "title": "Bundeskartellamt: Tesla darf schwäbischen Maschinenbauer Emag kaufen",
-      "summary": "Das Kartellamt hat die Übernahme von Maschinenbauer Emag durch Tesla freigegeben. Der US-Autobauer setzt die Maschinen bereits für die Produktion humanoider Roboter ein.",
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe",
-      "published": "Wed, 23 Dec 2026 11:05:29 -0000",
-      "published_display": "23.12.2026 · 11:05 Uhr"
-    },
-    {
       "title": "Traditionen: Tanzen hier bald alle an Weihnachten zu Reggaeton?",
       "summary": "Die Klimakrise verändert auch die Traditionen, statt kaminwarmer Behaglichkeit droht der Frühling im Winter. Wie verunsichernd! Aber eine Chance für Konservative.",
       "image": "https://img.zeit.de/feuilleton/2026-12/traditionen-weihnachten-einfluss-klimakrise/original__640x360",
@@ -441,14 +473,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/ebola-kenia-kongo-ausbruch-tote-gxe",
       "published": "Wed, 23 Dec 2026 09:52:26 -0000",
       "published_display": "23.12.2026 · 09:52 Uhr"
-    },
-    {
-      "title": "AfD in Sachsen-Anhalt: Der Kampf der AfD gegen Windräder",
-      "summary": "Die AfD in Sachsen-Anhalt will den Ausbau der Erneuerbaren stoppen. Wie sie eine der wenigen Wachstumsbranchen des Landes lahmlegen will.",
-      "image": "https://img.zeit.de/2026/56/kampf-gegen-windraeder-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/56/afd-sachsen-anhalt-energiewende-windkraft-photovoltaik",
-      "published": "Wed, 23 Dec 2026 09:16:23 -0000",
-      "published_display": "23.12.2026 · 09:16 Uhr"
     },
     {
       "title": "Social Media: Weimer fordert Einstieg europäischer Investoren bei TikTok",
@@ -489,14 +513,6 @@
       "link": "https://www.zeit.de/digital/internet/2026-12/social-media-verbot-kinder-iw-umfrage",
       "published": "Wed, 23 Dec 2026 04:12:59 -0000",
       "published_display": "23.12.2026 · 04:12 Uhr"
-    },
-    {
-      "title": "Zendaya: Ganze Filme passen in ihr Gesicht",
-      "summary": "»Euphoria«, »Spider-Man«, »Die Odyssee«, »Dune«: 2026 war zweifellos das Zendajahr. Wer aber ist die Schauspielerin überhaupt? Und wie verdient ist ihr Erfolg?",
-      "image": "https://img.zeit.de/feuilleton/film/2026-12/zendaya-schauspielerin-dune-euphoria-odyssee-bilder/france-entertainment-cinema-premiere-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/film/2026-12/zendaya-schauspielerin-dune-euphoria-odyssee",
-      "published": "Tue, 22 Dec 2026 22:29:27 -0000",
-      "published_display": "22.12.2026 · 22:29 Uhr"
     },
     {
       "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
