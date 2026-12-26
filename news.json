@@ -1,30 +1,166 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-26T01:01:39.255619+00:00",
+  "updated": "2026-12-26T07:08:01.133624+00:00",
   "items": [
+    {
+      "title": "Filmfestspiele: Berlinale hält an Ticketpreisen fest",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/berlinale-haelt-an-ticketpreisen-fest-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/berlinale-haelt-an-ticketpreisen-fest",
+      "published": "Sat, 26 Dec 2026 07:00:05 -0000",
+      "published_display": "26.12.2026 · 07:00 Uhr"
+    },
+    {
+      "title": "TV-Ausblick: «Harter Brocken»: Koops muss seinen Freund retten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/harter-brocken-koops-muss-seinen-freund-retten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/harter-brocken-koops-muss-seinen-freund-retten",
+      "published": "Sat, 26 Dec 2026 07:00:04 -0000",
+      "published_display": "26.12.2026 · 07:00 Uhr"
+    },
+    {
+      "title": "Weihnachtswetter: Es bleibt trüb - aber kurze Wetterberuhigung",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/es-bleibt-trueb-aber-kurze-wetterberuhigung-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/es-bleibt-trueb-aber-kurze-wetterberuhigung",
+      "published": "Sat, 26 Dec 2026 06:50:40 -0000",
+      "published_display": "26.12.2026 · 06:50 Uhr"
+    },
+    {
+      "title": "Fotografie: Bilder des Tages",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/bilder-des-tages-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/bilder-des-tages",
+      "published": "Sat, 26 Dec 2026 06:41:58 -0000",
+      "published_display": "26.12.2026 · 06:41 Uhr"
+    },
+    {
+      "title": "Familie Paul in Dresden: Sie hatten keinen anderen Raum",
+      "summary": "Eine Familie wollte sich vom Staat abmelden. Jetzt lebt sie unter einer Brücke. Musste das sein?",
+      "image": "https://img.zeit.de/2026/56/sie-hatten-keinen-anderen-raum-bild-1/original__640x360",
+      "link": "https://www.zeit.de/2026/56/familie-paul-dresden-abmeldung-staat-obdachlosigkeit-zwangsversteigerung",
+      "published": "Sat, 26 Dec 2026 06:30:52 -0000",
+      "published_display": "26.12.2026 · 06:30 Uhr"
+    },
+    {
+      "title": "Wetter: Milde Feiertage im Südwesten – hier soll es noch schneien",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/milde-feiertage-im-suedwesten-hier-soll-es-noch-schneien-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/milde-feiertage-im-suedwesten-hier-soll-es-noch-schneien",
+      "published": "Sat, 26 Dec 2026 06:27:45 -0000",
+      "published_display": "26.12.2026 · 06:27 Uhr"
+    },
+    {
+      "title": "Basketball: Rückkehr nach LA: LeBron James gewinnt gegen Sohn Bronny",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/rueckkehr-nach-la-lebron-james-gewinnt-gegen-sohn-bronny-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/rueckkehr-nach-la-lebron-james-gewinnt-gegen-sohn-bronny",
+      "published": "Sat, 26 Dec 2026 06:18:19 -0000",
+      "published_display": "26.12.2026 · 06:18 Uhr"
+    },
+    {
+      "title": "Skispringen: Premiere, Favoriten, Prämien: Alles zur Vierschanzentournee",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/premiere-favoriten-praemien-alles-zur-vierschanzentournee-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/premiere-favoriten-praemien-alles-zur-vierschanzentournee",
+      "published": "Sat, 26 Dec 2026 06:04:06 -0000",
+      "published_display": "26.12.2026 · 06:04 Uhr"
+    },
+    {
+      "title": "Erhebung geplant: Wer hilft im Katastrophenfall? Feuerwehr droht Engpässe",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/wer-hilft-im-katastrophenfall-feuerwehr-droht-engpaesse-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/wer-hilft-im-katastrophenfall-feuerwehr-droht-engpaesse",
+      "published": "Sat, 26 Dec 2026 05:45:04 -0000",
+      "published_display": "26.12.2026 · 05:45 Uhr"
+    },
     {
       "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
       "summary": "Aus der ukrainischen Hauptstadt werden nach Ende der Waffenruhe Explosionen gemeldet. UN-Botschafter Andrij Melnyk zufolge unterstützt die AfD Putins Ziele. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/ukraine-krieg-news-liveblog-waffenruhe-ende-2/original__640x360",
+      "image": "https://img.zeit.de/politik/ausland/ukraine-krieg-news-liveblog-luftalarm-waffenruhe-ende-2/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Sat, 26 Dec 2026 00:45:53 -0000",
-      "published_display": "26.12.2026 · 00:45 Uhr"
+      "published": "Sat, 26 Dec 2026 05:07:12 -0000",
+      "published_display": "26.12.2026 · 05:07 Uhr"
     },
     {
-      "title": "Pyrotechnik: Wohl selbstgebauter Böller: Zwölfjähriger schwer verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/wohl-selbstgebauter-boeller-zwoelfjaehriger-schwer-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/wohl-selbstgebauter-boeller-zwoelfjaehriger-schwer-verletzt",
-      "published": "Sat, 26 Dec 2026 00:29:43 -0000",
-      "published_display": "26.12.2026 · 00:29 Uhr"
+      "title": "Bücherpodcast: Feministische Tradwives, Fitnessmänner und Nazis in der Familie",
+      "summary": "Was waren die Sachbuchtrends 2026? Welche Themen und Thesen durfte man nicht verpassen? Ein »Was liest du gerade?",
+      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/sachbuch-jahresrueckblick-2026-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/sachbuch-trend-feminismus-fitness-buecherpodcast",
+      "published": "Sat, 26 Dec 2026 05:00:17 -0000",
+      "published_display": "26.12.2026 · 05:00 Uhr"
     },
     {
-      "title": "Geiseltalsee: Auto von Familie landet im See – zwei Tote",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte",
-      "published": "Sat, 26 Dec 2026 00:13:42 -0000",
-      "published_display": "26.12.2026 · 00:13 Uhr"
+      "title": "Britische Monarchie: Deutsche auf dem britischen Thron: Sophie von Hannover",
+      "summary": "Bloß kein Katholik! Nach 1688 sucht Großbritannien einen Monarchen und wird ausgerechnet in Norddeutschland fündig. Wie das Haus Hannover auf den britischen Thron kam.",
+      "image": "https://img.zeit.de/wissenschaft/geschichte/2026-12/britische-monarchie-deutschland-thronfolge-geschichte-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/britische-monarchie-deutschland-thronfolge-geschichte-podcast",
+      "published": "Sat, 26 Dec 2026 05:00:15 -0000",
+      "published_display": "26.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Nachbarschaftsstreit: Der falsche Verdacht und das Gartenhaus auf Sand",
+      "summary": "Ein Gartenhaus, das wegmuss, und eine Käuferin, die alles verliert. Dazu ein Nachbarschaftsstreit mit Dieselkanistern im Keller.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/nachbarschaftsstreit-kleingarten-gartenhaus-benzinkanister-verbrechen-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/nachbarschaftsstreit-kleingarten-gartenhaus-benzinkanister-verbrechen-podcast",
+      "published": "Sat, 26 Dec 2026 05:00:12 -0000",
+      "published_display": "26.12.2026 · 05:00 Uhr"
+    },
+    {
+      "title": "Geisteswissenschaften: Liebe Mama, lieber Papa, macht euch keine Sorgen!",
+      "summary": "Damals hielten meine Eltern mein Philosophiestudium für eine riskante Entscheidung. Brotlose Kunst. Heute könnte ausgerechnet KI zeigen, wie richtig ich damit lag.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/pablo-merchan-montes-qythuamq2d4-unsplash-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/geisteswissenschaften-studium-ki-eltern-brief",
+      "published": "Sat, 26 Dec 2026 04:53:01 -0000",
+      "published_display": "26.12.2026 · 04:53 Uhr"
+    },
+    {
+      "title": "Großbritannien: König Charles III. nutzt Weihnachtsansprache für Warnung vor KI",
+      "summary": "Großbritanniens König hat den technologischen Wandel zum Thema seiner Ansprache gemacht. Er plädierte dafür, sich auf das zu besinnen, was den Menschen ausmacht.",
+      "image": "https://img.zeit.de/politik/2026-12/royal-family-attends-church-on-christmas-morning-in-norfolk-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/koenig-charles-iii-weihnachtsansprache-kuenstliche-intelligenz-technologie",
+      "published": "Sat, 26 Dec 2026 04:33:02 -0000",
+      "published_display": "26.12.2026 · 04:33 Uhr"
+    },
+    {
+      "title": "Angststörung: Die gute Nachricht: Es gibt ein Mittel gegen die Angst",
+      "summary": "Die schlechte: Es wird zu selten genutzt. Dabei sind Angststörungen die häufigste psychische Krankheit. Nur verlangt diese Therapie Patienten und Behandlern viel ab.",
+      "image": "https://img.zeit.de/2025/49/angst-bild-7/original__640x360",
+      "link": "https://www.zeit.de/2025/49/angststoerung-psychische-krankheit-therapie-anwendung",
+      "published": "Sat, 26 Dec 2026 04:28:36 -0000",
+      "published_display": "26.12.2026 · 04:28 Uhr"
+    },
+    {
+      "title": "Geldanlage in Krisenzeiten: Die nächste Krise kommt gewiss. So wappnen Sie Ihre Finanzen dafür",
+      "summary": "Der Aktienmarkt könnte einbrechen, KI Jobs vernichten, ein Virus das Land lahmlegen. Reicht da der MSCI World? Fünf Ideen, um die Finanzen für unsichere Zeiten zu rüsten.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/geldanlage-klimakriese-kriege-kuenstliche-intelligenz-finanzen-unsicherheit-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/geldanlage-klimakriese-kriege-kuenstliche-intelligenz-finanzen-unsicherheit",
+      "published": "Sat, 26 Dec 2026 04:22:28 -0000",
+      "published_display": "26.12.2026 · 04:22 Uhr"
+    },
+    {
+      "title": "Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe",
+      "summary": "Kurz nach Ende der ersten Waffenruhe hat Russland die ukrainische Hauptstadt mit Raketen angegriffen. Ein Wohnblock wurde getroffen und die Wasserversorgung unterbrochen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe",
+      "published": "Sat, 26 Dec 2026 03:47:58 -0000",
+      "published_display": "26.12.2026 · 03:47 Uhr"
+    },
+    {
+      "title": "USA: Unwetter und Schneefall stören US-Flugverkehr und Feiertagspläne",
+      "summary": "Vor allem an der Ostküste der USA haben Stürme Stromausfälle verursacht. Mehr als tausend Flüge wurden gestrichen. Einer Kaltfront folgt ein neues Tiefdruckgebiet.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-stromausfaelle-flugausfaelle-maine-nordosten-buffalo-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-stromausfaelle-flugausfaelle-maine-nordosten-buffalo",
+      "published": "Sat, 26 Dec 2026 01:46:56 -0000",
+      "published_display": "26.12.2026 · 01:46 Uhr"
+    },
+    {
+      "title": "Finnland: Russisches Militärflugzeug drang offenbar in Finnlands Luftraum ein",
+      "summary": "Erst am Mittwoch wurde ein russischer Marschflugkörper über finnischem Gebiet abgeschossen. Nun meldet Finnland eine mutmaßliche weitere Luftraumverletzung.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen",
+      "published": "Sat, 26 Dec 2026 01:18:15 -0000",
+      "published_display": "26.12.2026 · 01:18 Uhr"
     },
     {
       "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
@@ -35,35 +171,11 @@
       "published_display": "26.12.2026 · 00:05 Uhr"
     },
     {
-      "title": "Zugstrecke gesperrt: Regionalbahn schleift Auto knapp 100 Meter weit mit",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/regionalbahn-schleift-auto-knapp-100-meter-weit-mit-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/regionalbahn-schleift-auto-knapp-100-meter-weit-mit",
-      "published": "Fri, 25 Dec 2026 23:53:54 -0000",
-      "published_display": "25.12.2026 · 23:53 Uhr"
-    },
-    {
-      "title": "Sturzfluten und starker Wind: Unwetter in USA: Viele Haushalte zu Weihnachten ohne Strom",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/unwetter-in-usa-viele-haushalte-zu-weihnachten-ohne-strom-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/unwetter-in-usa-viele-haushalte-zu-weihnachten-ohne-strom",
-      "published": "Fri, 25 Dec 2026 23:48:18 -0000",
-      "published_display": "25.12.2026 · 23:48 Uhr"
-    },
-    {
       "title": "Andrij Melnyk: Andrij Melnyk sieht AfD als strategische Unterstützerin Putins",
       "summary": "Russland habe entscheidend zum Aufstieg der AfD beigetragen, sagt der UN-Botschafter der Ukraine. Eine Regierungsbeteiligung der Partei im Bund wäre »ein Albtraum«.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/andrij-melnyk-afd-russland-wladimir-putin-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/andrij-melnyk-afd-russland-wladimir-putin-gxe",
       "published": "Fri, 25 Dec 2026 23:39:39 -0000",
-      "published_display": "25.12.2026 · 23:39 Uhr"
-    },
-    {
-      "title": "Freizeit: Premiere im Circus Krone: Promis, Artisten und Protest",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/premiere-im-circus-krone-promis-artisten-und-protest-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/premiere-im-circus-krone-promis-artisten-und-protest",
-      "published": "Fri, 25 Dec 2026 23:39:05 -0000",
       "published_display": "25.12.2026 · 23:39 Uhr"
     },
     {
@@ -75,44 +187,12 @@
       "published_display": "25.12.2026 · 23:29 Uhr"
     },
     {
-      "title": "Berlin: Fußfessel schlägt Alarm – Polizei überprüft Gefährderin",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/fussfessel-schlaegt-alarm-polizei-ueberprueft-gefaehrderin-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/fussfessel-schlaegt-alarm-polizei-ueberprueft-gefaehrderin",
-      "published": "Fri, 25 Dec 2026 23:25:30 -0000",
-      "published_display": "25.12.2026 · 23:25 Uhr"
-    },
-    {
-      "title": "Musik: Broilers lassen Weihnachtstradition aufleben",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/broilers-lassen-weihnachtstradition-aufleben-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/broilers-lassen-weihnachtstradition-aufleben",
-      "published": "Fri, 25 Dec 2026 23:23:54 -0000",
-      "published_display": "25.12.2026 · 23:23 Uhr"
-    },
-    {
       "title": "Explosion in Serbien: Wahlfavorit in Serbien stellt Vorwürfe gegen Russland infrage",
       "summary": "Der serbische Präsidentschaftskandidat Radomir Saičić hat vor Anschuldigungen gegen Russland nach der tödlichen Explosion gewarnt. Donald Trump kündigt »Enthüllungen« an.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru",
       "published": "Fri, 25 Dec 2026 23:01:20 -0000",
       "published_display": "25.12.2026 · 23:01 Uhr"
-    },
-    {
-      "title": "Kalenderblatt: Was geschah am 26. Dezember?",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/was-geschah-am-26-dezember-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/was-geschah-am-26-dezember",
-      "published": "Fri, 25 Dec 2026 22:55:04 -0000",
-      "published_display": "25.12.2026 · 22:55 Uhr"
-    },
-    {
-      "title": "Finnland: Russisches Militärflugzeug offenbar in Finnlands Luftraum eingedrungen",
-      "summary": "Erst am Mittwoch wurde ein russischer Marschflugkörper über finnischem Gebiet abgeschossen. Nun meldet Finnland eine mutmaßliche weitere Luftraumverletzung.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen",
-      "published": "Fri, 25 Dec 2026 22:27:42 -0000",
-      "published_display": "25.12.2026 · 22:27 Uhr"
     },
     {
       "title": "Neuer Dokupodcast: Trailer: »Was ich dir noch sagen wollte«",
@@ -171,44 +251,12 @@
       "published_display": "25.12.2026 · 18:29 Uhr"
     },
     {
-      "title": "Massenpanik in Nigeria: 19 Tote nach Panik bei Spendenaktion in Nigeria",
-      "summary": "In Nigeria sind bei der Verteilung von Lebensmitteln mindestens 19 Menschen gestorben. Ursache war nach Angaben der Polizei eine Massenpanik.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/nigeria-massenpanik-calabar-cross-river-gedraenge-reisverteilung-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/nigeria-massenpanik-calabar-cross-river-gedraenge-reisverteilung-gxe",
-      "published": "Fri, 25 Dec 2026 17:47:17 -0000",
-      "published_display": "25.12.2026 · 17:47 Uhr"
-    },
-    {
-      "title": "Bangladesch: Ex-Regierungschefin von Bangladesch kündigt zeitnahe Rückkehr an",
-      "summary": "Scheich Hasina wurde 2024 ins Exil nach Indien gezwungen. Nun will die ehemalige Ministerpräsidentin am Montag zurück nach Bangladesch, wo ihr die Todesstrafe droht.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/sheikh-hasina-rueckkehr-bangladesch-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/bangladesch-sheikh-hasina-rueckkehr-exil-todesurteil",
-      "published": "Fri, 25 Dec 2026 17:40:28 -0000",
-      "published_display": "25.12.2026 · 17:40 Uhr"
-    },
-    {
-      "title": "Kriminalität: Grüne und Linke kritisieren öffentliche Fahndung bei Bagatelldelikten",
-      "summary": "Abgeordnete der Opposition fordern die Abschaffung der Praxis, Fotos von Kleinkriminellen zu veröffentlichen. Diese könnten zu einem »lebenslangen Pranger« werden.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/oeffentliche-fahndung-kleinkriminelle-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/oeffentlichkeitsfahndung-kleinkriminelle-ueberwachungskameras",
-      "published": "Fri, 25 Dec 2026 17:26:05 -0000",
-      "published_display": "25.12.2026 · 17:26 Uhr"
-    },
-    {
       "title": "Goldreserven der Bundesbank: Sollen wir unser Gold da rausholen?",
       "summary": "In der Krise sollen uns die Goldreserven der Bundesbank retten. Kleines Problem womöglich: Sie lagern in New York und London. Sie sichern?",
       "image": "https://img.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt-bild/original__640x360",
       "link": "https://www.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt",
       "published": "Fri, 25 Dec 2026 17:05:45 -0000",
       "published_display": "25.12.2026 · 17:05 Uhr"
-    },
-    {
-      "title": "Luftangriff im Jemen: Saudische Militärkoaltion beschießt Schiff in Huthi-Gebiet im Jemen",
-      "summary": "Auf einen Hafen im Jemen hat die von Saudi-Arabien geführte Militärkoalition einen Luftangriff geflogen. Ein Fernsehsender der Huthis berichtet, es habe Tote gegeben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/luftangriff-jemen-huthi-hafen-ras-isa-hodeida-saudi-arabien-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/luftangriff-jemen-huthi-hafen-ras-isa-hodeida-saudi-arabien-gxe",
-      "published": "Fri, 25 Dec 2026 14:59:04 -0000",
-      "published_display": "25.12.2026 · 14:59 Uhr"
     },
     {
       "title": "Verschwörungstheorien: Mein Vater, der Superverschwörer",
@@ -323,28 +371,12 @@
       "published_display": "25.12.2026 · 04:28 Uhr"
     },
     {
-      "title": "Mutter-Kind-Beziehung: Mama, wer bist DU eigentlich?",
-      "summary": "Lange arbeitet man sich an der Mutter als Mutterfigur ab – doch wer ist die Frau dahinter? Wenn man es schafft, den Menschen zu erkennen, profitieren am Ende alle davon.",
-      "image": "https://img.zeit.de/familie/2026-12/mutter-tochter-beziehung-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/mutter-tochter-beziehung-erwachsene-persoenlichkeit",
-      "published": "Fri, 25 Dec 2026 04:26:31 -0000",
-      "published_display": "25.12.2026 · 04:26 Uhr"
-    },
-    {
       "title": "Spendenbereitschaft: Die Vermögenden könnten noch mehr tun",
       "summary": "Es ist eine schöne Nachricht zum Jahresende: Die Menschen spenden deutlich mehr als früher – und das trotz Krise. Aber ausgerechnet viele Wohlhabende halten sich zurück.",
       "image": "https://img.zeit.de/wirtschaft/deutschland/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt-bild/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt",
       "published": "Fri, 25 Dec 2026 04:25:45 -0000",
       "published_display": "25.12.2026 · 04:25 Uhr"
-    },
-    {
-      "title": "Weihnachten im Vatikan: Papst Leo XIV. ermutigt zu Hoffnung auf Frieden in schwierigen Zeiten",
-      "summary": "Das Oberhaupt der katholischen Kirche hat in der Christmette im Vatikan zu Nächstenliebe, Demut und Hingabe aufgerufen. Jeder Mensch solle als Geschenk gesehen werden.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi",
-      "published": "Thu, 24 Dec 2026 23:19:27 -0000",
-      "published_display": "24.12.2026 · 23:19 Uhr"
     },
     {
       "title": "»The Further Mis-Adventures of Cliff Booth«: Sie waren einmal große Filmemacher",
@@ -427,14 +459,6 @@
       "published_display": "24.12.2026 · 07:49 Uhr"
     },
     {
-      "title": "Wein als Investment: Lohnt es sich, in Wein zu investieren?",
-      "summary": "Für manche Spitzenweine zahlen Sammler Zehntausende Euro. Wie man geeignete Flaschen findet, was die Lagerung kostet und warum der Wiederverkauf Geduld verlangt",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/wein-investment-geldanlage-sommelier-rotwein-wert-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/wein-investment-geldanlage-sommelier-rotwein-wert",
-      "published": "Thu, 24 Dec 2026 07:48:35 -0000",
-      "published_display": "24.12.2026 · 07:48 Uhr"
-    },
-    {
       "title": "Frankreich: Verdächtiger nach Hackerangriff in Frankreich festgenommen",
       "summary": "Bei einem Cyberangriff wurden persönliche Daten Tausender Journalisten in Frankreich abgegriffen. Die Behörden haben offenbar einen 19-jährigen Verdächtigen festgenommen.",
       "image": "https://img.zeit.de/digital/2026-12/2026-12-14t093642z-25610377-mt1hnslcs000tz4joq-rtrmadp-3-hans-lucas-bild/original__640x360",
@@ -457,22 +481,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/erkaeltungswelle-viren-symptome-zyklus-grippe",
       "published": "Wed, 23 Dec 2026 17:47:39 -0000",
       "published_display": "23.12.2026 · 17:47 Uhr"
-    },
-    {
-      "title": "ESC 2027 in Bulgarien: Spanien boykottiert den ESC 2027 erneut wegen Israel",
-      "summary": "Wegen der Teilnahme Israels am ESC im kommenden Jahr hat Spanien abgesagt. Das Land boykottiert die Veranstaltung wegen des Gazakrieges bereits zum zweiten Mal.",
-      "image": "https://img.zeit.de/feuilleton/musik/2026-12/eurovision-song-contest-esc-spanien-boykott-israel-rtve-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/musik/2026-12/eurovision-song-contest-esc-spanien-boykott-israel-rtve-gxe",
-      "published": "Wed, 23 Dec 2026 14:27:57 -0000",
-      "published_display": "23.12.2026 · 14:27 Uhr"
-    },
-    {
-      "title": "Clint Eastwood : Keiner hielt länger durch",
-      "summary": "Mit Clint Eastwood ist Hollywoods großer Antiheld gestorben. Ein amerikanisches Kinoleben in Bildern",
-      "image": "https://img.zeit.de/kultur/film/2023-09/clint-eastwood-schauspieler-regisseur-usa-teaser/original__640x360",
-      "link": "https://www.zeit.de/kultur/film/2023-09/clint-eastwood-schauspieler-regisseur-usa-fs",
-      "published": "Wed, 23 Dec 2026 12:14:28 -0000",
-      "published_display": "23.12.2026 · 12:14 Uhr"
     },
     {
       "title": "Ebola: Gesundheitsminister erklärt Kenia für Ebola-frei",
@@ -617,14 +625,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/erkaeltung-hausmittel-laender-suppe-getraenke",
       "published": "Sat, 12 Dec 2026 16:21:03 -0000",
       "published_display": "12.12.2026 · 16:21 Uhr"
-    },
-    {
-      "title": "Medizinnobelpreis: »Mittlerweile können wir wieder ganz gut miteinander reden«",
-      "summary": "Peter Hegemann und Georg Nagel erhalten heute den Medizinnobelpreis. Hier erzählen sie in ihrem ersten gemeinsamen Interview über ihr Leben in der Wissenschaft.",
-      "image": "https://img.zeit.de/2026/54/mittlerweile-koennen-wir-wieder-ganz-gut-miteinander-reden-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/54/medizinnobelpreis-peter-hegemann-georg-nagel-optogenetik",
-      "published": "Thu, 10 Dec 2026 11:32:50 -0000",
-      "published_display": "10.12.2026 · 11:32 Uhr"
     }
   ]
 }
