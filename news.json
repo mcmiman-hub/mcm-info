@@ -1,7 +1,103 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-26T18:55:22.218358+00:00",
+  "updated": "2026-12-26T22:41:34.320407+00:00",
   "items": [
+    {
+      "title": "Polizeieinsatz: Schussgeräusch in München - ein Verletzter",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter",
+      "published": "Sat, 26 Dec 2026 22:13:35 -0000",
+      "published_display": "26.12.2026 · 22:13 Uhr"
+    },
+    {
+      "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf",
+      "published": "Sat, 26 Dec 2026 22:13:19 -0000",
+      "published_display": "26.12.2026 · 22:13 Uhr"
+    },
+    {
+      "title": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa",
+      "published": "Sat, 26 Dec 2026 22:00:19 -0000",
+      "published_display": "26.12.2026 · 22:00 Uhr"
+    },
+    {
+      "title": "Libanon: Israel fliegt erstmals seit Monaten wieder Angriff nahe Beirut",
+      "summary": "Das israelische Militär gibt an, den Generalstabschef der Hisbollah im Großraum Beirut angegriffen zu haben. Über mögliche Verletzte gab es zunächst keine Angaben.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+      "published": "Sat, 26 Dec 2026 21:59:47 -0000",
+      "published_display": "26.12.2026 · 21:59 Uhr"
+    },
+    {
+      "title": "Konflikt im Libanon: Hisbollah-Proteste im Libanon - Flüge werden gestrichen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/nach-kurzer-pause-hisbollah-im-libanon-protestiert-weiter-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/nach-kurzer-pause-hisbollah-im-libanon-protestiert-weiter",
+      "published": "Sat, 26 Dec 2026 21:59:01 -0000",
+      "published_display": "26.12.2026 · 21:59 Uhr"
+    },
+    {
+      "title": "Israel-Hisbollah-Konflikt: Erstmals seit Monaten greift Israel wieder nahe Beirut an",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet",
+      "published": "Sat, 26 Dec 2026 21:54:23 -0000",
+      "published_display": "26.12.2026 · 21:54 Uhr"
+    },
+    {
+      "title": "Transfer im Winter?: Berichte: FC Bayern mit Interesse an Engländer Rashford",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/berichte-fc-bayern-mit-interesse-an-englaender-rashford-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/berichte-fc-bayern-mit-interesse-an-englaender-rashford",
+      "published": "Sat, 26 Dec 2026 21:51:52 -0000",
+      "published_display": "26.12.2026 · 21:51 Uhr"
+    },
+    {
+      "title": "»Tatort« Köln: Alles mit der Brechstange",
+      "summary": "Im Kölner Weihnachts-»Tatort« wird zwischen Mehl und Milch ein Bäckergeselle erschlagen. So recht mag hier nichts aufgehen.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/tatort-koeln-ard-die-guten-leute-baeckerei-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/tatort-koeln-ard-die-guten-leute-baeckerei",
+      "published": "Sat, 26 Dec 2026 21:10:10 -0000",
+      "published_display": "26.12.2026 · 21:10 Uhr"
+    },
+    {
+      "title": "Basketball-Bundesliga: Chemnitz bleibt Angstgegner des MBC",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/chemnitz-bleibt-angstgegner-des-mbc-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/chemnitz-bleibt-angstgegner-des-mbc",
+      "published": "Sat, 26 Dec 2026 21:09:47 -0000",
+      "published_display": "26.12.2026 · 21:09 Uhr"
+    },
+    {
+      "title": "Kriminalität: Tödliche Schüsse vor Imbiss in Dresden - Festnahme",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei",
+      "published": "Sat, 26 Dec 2026 21:07:20 -0000",
+      "published_display": "26.12.2026 · 21:07 Uhr"
+    },
+    {
+      "title": "Tel Aviv: Erneute Auseinandersetzungen bei Protesten gegen israelische Regierung",
+      "summary": "Ein großes Polizeiaufgebot begleitet neue Proteste gegen die Regierung unter Ministerpräsident Gadi Eisenkot in Tel Aviv. Wieder kommt es zu Ausschreitungen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/rechte-demonstranten-blockieren-autobahn-bei-protest-gegen-regierung-von-ministerpraesident-gadi-eisenkot/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
+      "published": "Sat, 26 Dec 2026 20:35:56 -0000",
+      "published_display": "26.12.2026 · 20:35 Uhr"
+    },
+    {
+      "title": "Shishas: Der Mercedes unter den Wasserpfeifen?",
+      "summary": "Eine Firma aus Unterfranken hat sich auf dem internationalen Shisha-Markt etabliert und verkauft Wasserpfeifen bis nach Dubai. Was macht die Produkte so erfolgreich?",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/elektronische-shishas-wasserpfeifen-industrie/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/elektronische-shishas-wasserpfeifen-industrie-deutschland",
+      "published": "Sat, 26 Dec 2026 18:54:54 -0000",
+      "published_display": "26.12.2026 · 18:54 Uhr"
+    },
     {
       "title": "Psychische Krankheiten: »Ich habe selbst mit meinem Mann nicht darüber gesprochen«",
       "summary": "Psychisch krank zu sein, macht oft einsam. Noch immer kämpfen Betroffene mit Vorurteilen. Fünf Menschen berichten, wie sie sich schützen – und wem sie vertrauen.",
@@ -19,36 +115,12 @@
       "published_display": "26.12.2026 · 18:53 Uhr"
     },
     {
-      "title": "Demonstrationen: Polizei stockt Einsatzkräfte vor Protest in Tel Aviv auf",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf",
-      "published": "Sat, 26 Dec 2026 18:30:22 -0000",
-      "published_display": "26.12.2026 · 18:30 Uhr"
-    },
-    {
       "title": "Tod der Mutter: Was ich dir noch sagen wollte",
       "summary": "Nach dem Tod meiner Mutter gibt es jeden Tag Kleinigkeiten, Alltäglichkeiten, die ich ihr gerne erzählen würde. Geht es anderen auch so? Eine Suche nach ungesagten Sätzen",
       "image": "https://img.zeit.de/zeit-magazin/2026/56/6410035215112-still/original__640x360",
       "link": "https://www.zeit.de/zeit-magazin/2026/56/tod-mutter-trauer-alltag-abschied",
       "published": "Sat, 26 Dec 2026 17:57:27 -0000",
       "published_display": "26.12.2026 · 17:57 Uhr"
-    },
-    {
-      "title": "Retter vergeblich im Einsatz: Mann kommt im Landkreis Darmstadt-Dieburg ums Leben",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/mann-kommt-im-landkreis-darmstadt-dieburg-ums-leben-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/mann-kommt-im-landkreis-darmstadt-dieburg-ums-leben",
-      "published": "Sat, 26 Dec 2026 17:53:58 -0000",
-      "published_display": "26.12.2026 · 17:53 Uhr"
-    },
-    {
-      "title": "Unfall an Weihnachten: Auto überschlägt sich mehrfach - drei Leichtverletzte",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/auto-ueberschlaegt-sich-mehrfach-drei-leichtverletzte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/auto-ueberschlaegt-sich-mehrfach-drei-leichtverletzte",
-      "published": "Sat, 26 Dec 2026 17:30:07 -0000",
-      "published_display": "26.12.2026 · 17:30 Uhr"
     },
     {
       "title": "Internationale Raumstation ISS: ISS-Astronauten müssen weiteren Außeneinsatz durchführen",
@@ -59,59 +131,11 @@
       "published_display": "26.12.2026 · 17:14 Uhr"
     },
     {
-      "title": "Zeugen gesucht: Mann bringt E-Scooter-Fahrerin zu Fall und belästigt sie",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/mann-bringt-e-scooter-fahrerin-zu-fall-und-belaestigt-sie-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/mann-bringt-e-scooter-fahrerin-zu-fall-und-belaestigt-sie",
-      "published": "Sat, 26 Dec 2026 17:02:11 -0000",
-      "published_display": "26.12.2026 · 17:02 Uhr"
-    },
-    {
-      "title": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa",
-      "published": "Sat, 26 Dec 2026 16:56:39 -0000",
-      "published_display": "26.12.2026 · 16:56 Uhr"
-    },
-    {
-      "title": "Suche nach Ursache: Explosion in Bockau - Polizei: kein technischer Defekt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/explosion-in-bockau-polizei-kein-technischer-defekt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/explosion-in-bockau-polizei-kein-technischer-defekt",
-      "published": "Sat, 26 Dec 2026 16:43:55 -0000",
-      "published_display": "26.12.2026 · 16:43 Uhr"
-    },
-    {
-      "title": "Fotografie: Bilder des Tages",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/bilder-des-tages-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/bilder-des-tages",
-      "published": "Sat, 26 Dec 2026 16:43:09 -0000",
-      "published_display": "26.12.2026 · 16:43 Uhr"
-    },
-    {
-      "title": "Bundesliga: Bayern-Basketballer patzen überraschend in Hagen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/bayern-basketballer-patzen-ueberraschend-in-hagen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/bayern-basketballer-patzen-ueberraschend-in-hagen",
-      "published": "Sat, 26 Dec 2026 16:39:44 -0000",
-      "published_display": "26.12.2026 · 16:39 Uhr"
-    },
-    {
       "title": "Akkus im Alltag: Wird geladen",
       "summary": "Pfeffermühlen, Brillen, sogar Jacken – wirklich alles hat heute einen Akku. Schleichend werden wir auch selbst zur Batterie.",
       "image": "https://img.zeit.de/feuilleton/2026-12/dinge-akkus-aufladen-ausgepowert-saft-batterien/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/akkus-alltag-geraete-batterie-energie-weihnachten-geschenke",
       "published": "Sat, 26 Dec 2026 16:27:24 -0000",
-      "published_display": "26.12.2026 · 16:27 Uhr"
-    },
-    {
-      "title": "Mathias Allemand: Wie schafft man es, Verletzungen zu verzeihen?",
-      "summary": "In Familien häufen sich über Jahre oft viele Kränkungen an. Wer verzeihen will, sollte nicht auf Entschuldigungen warten. Er muss sich entscheiden.",
-      "image": "https://img.zeit.de/bildung/2026-12/mathias-allemand-psychologie-universitaet-zuerich-bild/original__640x360",
-      "link": "https://www.zeit.de/bildung/2026-12/mathias-allemand-psychologie-universitaet-zuerich",
-      "published": "Sat, 26 Dec 2026 16:27:04 -0000",
       "published_display": "26.12.2026 · 16:27 Uhr"
     },
     {
@@ -233,14 +257,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe",
       "published": "Sat, 26 Dec 2026 12:02:17 -0000",
       "published_display": "26.12.2026 · 12:02 Uhr"
-    },
-    {
-      "title": "Flughafen Düsseldorf: Wartechaos am Düsseldorfer Flughafen nach Störung der Gepäckaufgabe",
-      "summary": "Eine Panne bei der Gepäckbeförderung hat am Flughafen Düsseldorf zu erheblichen Verzögerungen geführt. Viele Passagiere mussten ihren Flug ohne Gepäck antreten.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/flughafen-duesseldorf-stoerung-gepaeck-check-in-bundespolizei-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/flughafen-duesseldorf-stoerung-gepaeck-check-in-bundespolizei-gxe",
-      "published": "Sat, 26 Dec 2026 11:58:02 -0000",
-      "published_display": "26.12.2026 · 11:58 Uhr"
     },
     {
       "title": "Videospiele: Zusammen zocken! Aber was? Wir haben da einige Empfehlungen",
@@ -467,22 +483,6 @@
       "published_display": "25.12.2026 · 04:34 Uhr"
     },
     {
-      "title": "Bouldern in Innsbruck: In dieser Kirche können Sie bouldern – während der Messe",
-      "summary": "Die Gotteshäuser werden leerer, ein österreichischer Pfarrer funktionierte daher seine Kirche zu einer Kletterhalle um. Auch nichtreligiöse Leute finden das interessant.",
-      "image": "https://img.zeit.de/2026/56/kraxeln-hinterm-kruzifix-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/bouldern-innsbruck-kirche-messen-petrus-canisius",
-      "published": "Fri, 25 Dec 2026 04:28:03 -0000",
-      "published_display": "25.12.2026 · 04:28 Uhr"
-    },
-    {
-      "title": "Spendenbereitschaft: Die Vermögenden könnten noch mehr tun",
-      "summary": "Es ist eine schöne Nachricht zum Jahresende: Die Menschen spenden deutlich mehr als früher – und das trotz Krise. Aber ausgerechnet viele Wohlhabende halten sich zurück.",
-      "image": "https://img.zeit.de/wirtschaft/deutschland/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt-bild/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt",
-      "published": "Fri, 25 Dec 2026 04:25:45 -0000",
-      "published_display": "25.12.2026 · 04:25 Uhr"
-    },
-    {
       "title": "»The Further Mis-Adventures of Cliff Booth«: Sie waren einmal große Filmemacher",
       "summary": "David Fincher inszeniert ein Tarantino-Drehbuch – und plötzlich hat der Regisseur eine KI-Debatte am Hals. Die Probleme seines Films liegen allerdings ganz woanders.",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/the-further-mis-adventures-of-cliff-booth-david-fincher-quentin-tarantino-brad-pitt-netflix-film-ki-bild/original__640x360",
@@ -649,14 +649,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/bluttests-blutprobe-medizinische-forschung-theranos-elizabeth-holmes",
       "published": "Wed, 16 Dec 2026 07:49:19 -0000",
       "published_display": "16.12.2026 · 07:49 Uhr"
-    },
-    {
-      "title": "Alkohol: Eine kleine Geste kann verändern, was Kinder über Alkohol denken",
-      "summary": "Viele Eltern glauben: Wenn sie das erste Glas Alkohol ihrer Kinder begleiten, beugen sie späteren Exzessen vor. Neue Studien legen nahe: Das Gegenteil ist der Fall.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/alkohol-kinder-konsum-eltern-studie-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/alkohol-kinder-konsum-eltern-studie",
-      "published": "Tue, 15 Dec 2026 06:34:15 -0000",
-      "published_display": "15.12.2026 · 06:34 Uhr"
     }
   ]
 }
