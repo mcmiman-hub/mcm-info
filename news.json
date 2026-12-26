@@ -1,7 +1,127 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-25T20:55:17.512815+00:00",
+  "updated": "2026-12-26T01:01:39.255619+00:00",
   "items": [
+    {
+      "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
+      "summary": "Aus der ukrainischen Hauptstadt werden nach Ende der Waffenruhe Explosionen gemeldet. UN-Botschafter Andrij Melnyk zufolge unterstützt die AfD Putins Ziele. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/ukraine-krieg-news-liveblog-waffenruhe-ende-2/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "published": "Sat, 26 Dec 2026 00:45:53 -0000",
+      "published_display": "26.12.2026 · 00:45 Uhr"
+    },
+    {
+      "title": "Pyrotechnik: Wohl selbstgebauter Böller: Zwölfjähriger schwer verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/wohl-selbstgebauter-boeller-zwoelfjaehriger-schwer-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/wohl-selbstgebauter-boeller-zwoelfjaehriger-schwer-verletzt",
+      "published": "Sat, 26 Dec 2026 00:29:43 -0000",
+      "published_display": "26.12.2026 · 00:29 Uhr"
+    },
+    {
+      "title": "Geiseltalsee: Auto von Familie landet im See – zwei Tote",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte",
+      "published": "Sat, 26 Dec 2026 00:13:42 -0000",
+      "published_display": "26.12.2026 · 00:13 Uhr"
+    },
+    {
+      "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
+      "summary": "Israels Ministerpräsident Eisenkot will Informationsgespräche mit dem Oppositionsführer wieder einführen. Den Anfang machte ein erstes Gespräch mit Benjamin Netanjahu.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/israel-gadi-eisenkot-benjamin-netanjahu-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-benjamin-netanjahu-treffen",
+      "published": "Sat, 26 Dec 2026 00:05:43 -0000",
+      "published_display": "26.12.2026 · 00:05 Uhr"
+    },
+    {
+      "title": "Zugstrecke gesperrt: Regionalbahn schleift Auto knapp 100 Meter weit mit",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/regionalbahn-schleift-auto-knapp-100-meter-weit-mit-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/regionalbahn-schleift-auto-knapp-100-meter-weit-mit",
+      "published": "Fri, 25 Dec 2026 23:53:54 -0000",
+      "published_display": "25.12.2026 · 23:53 Uhr"
+    },
+    {
+      "title": "Sturzfluten und starker Wind: Unwetter in USA: Viele Haushalte zu Weihnachten ohne Strom",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/unwetter-in-usa-viele-haushalte-zu-weihnachten-ohne-strom-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/unwetter-in-usa-viele-haushalte-zu-weihnachten-ohne-strom",
+      "published": "Fri, 25 Dec 2026 23:48:18 -0000",
+      "published_display": "25.12.2026 · 23:48 Uhr"
+    },
+    {
+      "title": "Andrij Melnyk: Andrij Melnyk sieht AfD als strategische Unterstützerin Putins",
+      "summary": "Russland habe entscheidend zum Aufstieg der AfD beigetragen, sagt der UN-Botschafter der Ukraine. Eine Regierungsbeteiligung der Partei im Bund wäre »ein Albtraum«.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/andrij-melnyk-afd-russland-wladimir-putin-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/andrij-melnyk-afd-russland-wladimir-putin-gxe",
+      "published": "Fri, 25 Dec 2026 23:39:39 -0000",
+      "published_display": "25.12.2026 · 23:39 Uhr"
+    },
+    {
+      "title": "Freizeit: Premiere im Circus Krone: Promis, Artisten und Protest",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/premiere-im-circus-krone-promis-artisten-und-protest-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/premiere-im-circus-krone-promis-artisten-und-protest",
+      "published": "Fri, 25 Dec 2026 23:39:05 -0000",
+      "published_display": "25.12.2026 · 23:39 Uhr"
+    },
+    {
+      "title": "Schneefälle: Warndienst rechnet mit weiteren Lawinen in Österreich",
+      "summary": "Starke Schneefälle haben in Österreich mehrere Orte von der Außenwelt abgeschnitten. Am Dachstein wurden zwei Skifahrer teilverschüttet. Weitere Lawinen werden erwartet.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/schneefaelle-lawinengefahr-tirol-osttirol-dachstein-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/schneefaelle-lawinengefahr-tirol-osttirol-dachstein",
+      "published": "Fri, 25 Dec 2026 23:29:11 -0000",
+      "published_display": "25.12.2026 · 23:29 Uhr"
+    },
+    {
+      "title": "Berlin: Fußfessel schlägt Alarm – Polizei überprüft Gefährderin",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/fussfessel-schlaegt-alarm-polizei-ueberprueft-gefaehrderin-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/fussfessel-schlaegt-alarm-polizei-ueberprueft-gefaehrderin",
+      "published": "Fri, 25 Dec 2026 23:25:30 -0000",
+      "published_display": "25.12.2026 · 23:25 Uhr"
+    },
+    {
+      "title": "Musik: Broilers lassen Weihnachtstradition aufleben",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/26/broilers-lassen-weihnachtstradition-aufleben-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/broilers-lassen-weihnachtstradition-aufleben",
+      "published": "Fri, 25 Dec 2026 23:23:54 -0000",
+      "published_display": "25.12.2026 · 23:23 Uhr"
+    },
+    {
+      "title": "Explosion in Serbien: Wahlfavorit in Serbien stellt Vorwürfe gegen Russland infrage",
+      "summary": "Der serbische Präsidentschaftskandidat Radomir Saičić hat vor Anschuldigungen gegen Russland nach der tödlichen Explosion gewarnt. Donald Trump kündigt »Enthüllungen« an.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru",
+      "published": "Fri, 25 Dec 2026 23:01:20 -0000",
+      "published_display": "25.12.2026 · 23:01 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 26. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/25/was-geschah-am-26-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/25/was-geschah-am-26-dezember",
+      "published": "Fri, 25 Dec 2026 22:55:04 -0000",
+      "published_display": "25.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Finnland: Russisches Militärflugzeug offenbar in Finnlands Luftraum eingedrungen",
+      "summary": "Erst am Mittwoch wurde ein russischer Marschflugkörper über finnischem Gebiet abgeschossen. Nun meldet Finnland eine mutmaßliche weitere Luftraumverletzung.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen",
+      "published": "Fri, 25 Dec 2026 22:27:42 -0000",
+      "published_display": "25.12.2026 · 22:27 Uhr"
+    },
+    {
+      "title": "Neuer Dokupodcast: Trailer: »Was ich dir noch sagen wollte«",
+      "summary": "Wenn Eltern wissen, dass sie bald sterben werden – welche Botschaften hinterlassen sie dann ihren Kindern? Hören Sie unseren neuen Doku-Podcast ab dem 27. Dezember.",
+      "image": "https://img.zeit.de/familie/2026-12/logo-was-ich-dir-noch-sagen-wollte-padding/original__03cf93__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/was-ich-dir-noch-sagen-wollte-podcast-trailer",
+      "published": "Fri, 25 Dec 2026 21:41:01 -0000",
+      "published_display": "25.12.2026 · 21:41 Uhr"
+    },
     {
       "title": "Erdrutsch in Peru: Zahl der Toten nach Lawine in Peru auf mindestens 73 gestiegen",
       "summary": "Im Südosten Perus hat eine Schlamm- und Gerölllawine Menschen, Fahrzeuge und Häuser mitgerissen. Viele Personen werden vermisst, der Tod von 73 Personen ist bestätigt.",
@@ -9,14 +129,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe",
       "published": "Fri, 25 Dec 2026 20:21:06 -0000",
       "published_display": "25.12.2026 · 20:21 Uhr"
-    },
-    {
-      "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
-      "summary": "Israels Ministerpräsident Eisenkot will Informationsgespräche mit dem Oppositionsführer wieder einführen. Den Anfang machte ein erstes Gespräch mit Benjamin Netanjahu.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/israel-gadi-eisenkot-benjamin-netanjahu-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-benjamin-netanjahu-treffen",
-      "published": "Fri, 25 Dec 2026 20:12:40 -0000",
-      "published_display": "25.12.2026 · 20:12 Uhr"
     },
     {
       "title": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
@@ -27,28 +139,12 @@
       "published_display": "25.12.2026 · 19:36 Uhr"
     },
     {
-      "title": "Geiseltalsee: Auto von Familie landet im See – ein Toter und Verletzte",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte",
-      "published": "Fri, 25 Dec 2026 19:15:10 -0000",
-      "published_display": "25.12.2026 · 19:15 Uhr"
-    },
-    {
       "title": "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
       "summary": "Ski Aggu hatte Jens Spahn auf Twitch mit Drogenkonsum in Verbindung gebracht. Spahn stellte einen Strafantrag. Nun sollen sich die beiden außergerichtlich geeinigt haben.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/jens-spahn-ski-aggu-bild/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jens-spahn-ski-aggu-strafantrag-zurueckgezogen",
       "published": "Fri, 25 Dec 2026 19:08:58 -0000",
       "published_display": "25.12.2026 · 19:08 Uhr"
-    },
-    {
-      "title": "Katastrophe in den Anden: Schlammlawine in Peru: Zahl der Toten steigt auf 70",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64",
-      "published": "Fri, 25 Dec 2026 19:05:37 -0000",
-      "published_display": "25.12.2026 · 19:05 Uhr"
     },
     {
       "title": "Weihnachen auf TikTok: Ein weihnachtliches Antibrot (äh, Antidot)",
@@ -67,52 +163,12 @@
       "published_display": "25.12.2026 · 18:43 Uhr"
     },
     {
-      "title": "IS-Verwaltungsakten: Terrorist Nr. 1170021900",
-      "summary": "Der »Islamische Staat« erfasste seine Kämpfer mit Personalnummer und Gehaltsliste. Jetzt überführen deutsche Ermittler mit diesen Akten Ex-Mitglieder.",
-      "image": "https://img.zeit.de/2026/56/terrorist-nr-1170021900-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/is-verwaltungsakten-battlefield-evidence-unitad-deutschland",
-      "published": "Fri, 25 Dec 2026 18:42:47 -0000",
-      "published_display": "25.12.2026 · 18:42 Uhr"
-    },
-    {
       "title": "Ausgesetzte Kinder: »Vor dem Eingang stand eine Sporttasche. Darin lag ich«",
       "summary": "Kinder auszusetzen, ist eine schwere Straftat. Was das mit Menschen macht, erzählen Erwachsene, die als Babys schutzlos sich selbst überlassen wurden.",
       "image": "https://img.zeit.de/zeit-verbrechen/2026/42/ausgesetzte-kinder-eltern-adoption-erfahrungen-bild-1/original__640x360",
       "link": "https://www.zeit.de/zeit-verbrechen/2026/42/ausgesetzte-kinder-eltern-adoption-erfahrungen",
       "published": "Fri, 25 Dec 2026 18:29:14 -0000",
       "published_display": "25.12.2026 · 18:29 Uhr"
-    },
-    {
-      "title": "Fernsehkoch: Johann Lafer träumt von eigener Beerdigung",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/johann-lafer-traeumt-von-eigener-beerdigung-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/johann-lafer-traeumt-von-eigener-beerdigung",
-      "published": "Fri, 25 Dec 2026 18:14:39 -0000",
-      "published_display": "25.12.2026 · 18:14 Uhr"
-    },
-    {
-      "title": "Notfall am Bahnhof: Unfall mit Flixtrain: Frau verliert beide Unterschenkel",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel",
-      "published": "Fri, 25 Dec 2026 17:58:47 -0000",
-      "published_display": "25.12.2026 · 17:58 Uhr"
-    },
-    {
-      "title": "Kind mit Behinderung: Manchmal denke ich, dass Friedrich wie ein Therapeut ist",
-      "summary": "Wie soll man mit seinem schwerstbehinderten Sohn umgehen, wird der Vater oft gefragt. Er sagt: Berühren und ansprechen tun ihm gut. So kann man mit ihm zur Ruhe kommen.",
-      "image": "https://img.zeit.de/zeit-magazin/2026/56/von-florian-jaenicke-bild-1/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026/56/kind-behinderung-sohn-schwerstbehindert-sauerstoffmangel-reinhold-messner",
-      "published": "Fri, 25 Dec 2026 17:58:14 -0000",
-      "published_display": "25.12.2026 · 17:58 Uhr"
-    },
-    {
-      "title": "Unfall an Heiligabend: Drei Verletzte bei Autounfall – Hund aus Auto geschleudert",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/25/drei-verletzte-bei-autounfall-hund-aus-auto-geschleudert-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/25/drei-verletzte-bei-autounfall-hund-aus-auto-geschleudert",
-      "published": "Fri, 25 Dec 2026 17:50:10 -0000",
-      "published_display": "25.12.2026 · 17:50 Uhr"
     },
     {
       "title": "Massenpanik in Nigeria: 19 Tote nach Panik bei Spendenaktion in Nigeria",
@@ -179,44 +235,12 @@
       "published_display": "25.12.2026 · 12:39 Uhr"
     },
     {
-      "title": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
-      "summary": "Linke, Grüne und SPD verhandeln weiter über eine mögliche Regierungskoalition in Berlin. Laut Elif Eralp gibt es noch keine Einigung über einen Haushalt.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe",
-      "published": "Fri, 25 Dec 2026 11:40:29 -0000",
-      "published_display": "25.12.2026 · 11:40 Uhr"
-    },
-    {
-      "title": "Urlaubsplanung: Mehr als doppelt so viel Urlaub in 2027",
-      "summary": "Im nächsten Jahr kannst du deine Urlaubstage geschickt mit den Feiertagen kombinieren und so deutlich mehr freie Zeit herausholen.",
-      "image": "https://img.zeit.de/video/2026-12/2612xx-urlaubsmaxxing-02-insta-00-00-03-16-standbild003-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/urlaub-planung-brueckentage-feiertage-urlaubstage",
-      "published": "Fri, 25 Dec 2026 11:00:08 -0000",
-      "published_display": "25.12.2026 · 11:00 Uhr"
-    },
-    {
       "title": "Handelskonflikt mit China: KfW-Chefvolkswirt fordert härteres Vorgehen der EU gegen China",
       "summary": "China überschwemme den Weltmarkt mit seinen Produkten, sagt KfW-Chefvolkswirt Dirk Schumacher. Neben Zöllen sprach er sich für Importquoten auf chinesische Produkte aus.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/handelskonflikt-china-eu-dirk-schumacher-kfw-zoelle-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/handelskonflikt-china-eu-dirk-schumacher-kfw-zoelle-gxe",
       "published": "Fri, 25 Dec 2026 10:53:45 -0000",
       "published_display": "25.12.2026 · 10:53 Uhr"
-    },
-    {
-      "title": "Haushaltsentwurf: Japan plant Ausgaben in Rekordhöhe für Verteidigung",
-      "summary": "Japan hat den größten Haushaltsentwurf in der Geschichte des Landes beschlossen. Im kommenden Jahr will das Land vor allem deutlich mehr für Verteidigung ausgeben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/japan-haushalt-2027-sanae-takaichi-verteidigungsausgaben-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/japan-haushalt-2027-sanae-takaichi-verteidigungsausgaben-gxe",
-      "published": "Fri, 25 Dec 2026 10:14:21 -0000",
-      "published_display": "25.12.2026 · 10:14 Uhr"
-    },
-    {
-      "title": "Geschützte Herkunftsbezeichnungen: EU-Agrarvertreter warnen vor US-Gesetz zu Namen von EU-Spezialitäten",
-      "summary": "Das US-Agrargesetz könnte geschützte Herkunftsbezeichnungen gefährden. Hersteller könnten irreführend werben – zum Beispiel für Schwarzwälder Schinken aus den USA.",
-      "image": "https://img.zeit.de/politik/2026-12/us-agrargesetz-donald-trump-herkunftsbezeichnungen-lebensmittel-eu-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/us-agrargesetz-donald-trump-herkunftsbezeichnungen-lebensmittel-eu-gxe",
-      "published": "Fri, 25 Dec 2026 09:24:26 -0000",
-      "published_display": "25.12.2026 · 09:24 Uhr"
     },
     {
       "title": "Caroline Wahl: Ciao, Chatti",
@@ -323,30 +347,6 @@
       "published_display": "24.12.2026 · 23:19 Uhr"
     },
     {
-      "title": "Wetter zu Weihnachten: Weihnachten 2026 wird nass statt weiß",
-      "summary": "Der Deutsche Wetterdienst erwartet an Weihnachten örtlich bis zu 50 Liter pro Quadratmeter. In den USA haben Regen und Wind für mehr als 1. 000 Flugverspätungen gesorgt.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wetter-weihnachten-2026-deutschland-sturm-regen-usa-gxe",
-      "published": "Thu, 24 Dec 2026 19:23:34 -0000",
-      "published_display": "24.12.2026 · 19:23 Uhr"
-    },
-    {
-      "title": "Extremwetter: Mindestens 115 Tote bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
-      "summary": "Bei Überschwemmungen und Erdrutschen in der Hauptstadt der DR Kongo starben mehr als 110 Menschen. Mehr als 5. 600 Haushalte in Kinshasa sind von dem Unwetter betroffen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kinshasa-erdrutsch-ueberschwemmung-republik-kongo-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kinshasa-erdrutsch-ueberschwemmung-demokratische-republik-kongo-gxe",
-      "published": "Thu, 24 Dec 2026 18:38:26 -0000",
-      "published_display": "24.12.2026 · 18:38 Uhr"
-    },
-    {
-      "title": "Migration: UN-Ausschuss fordert Stopp von Abschiebung an Münchner Flughafen",
-      "summary": "Seit Wochen werden eine Vierjährige aus Syrien und ihre Mutter im Transitbereich des Flughafens München festgehalten. Ein UN-Ausschuss protestiert.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe",
-      "published": "Thu, 24 Dec 2026 18:23:12 -0000",
-      "published_display": "24.12.2026 · 18:23 Uhr"
-    },
-    {
       "title": "»The Further Mis-Adventures of Cliff Booth«: Sie waren einmal große Filmemacher",
       "summary": "David Fincher inszeniert ein Tarantino-Drehbuch – und plötzlich hat der Regisseur eine KI-Debatte am Hals. Die Probleme seines Films liegen allerdings ganz woanders.",
       "image": "https://img.zeit.de/feuilleton/film/2026-12/the-further-mis-adventures-of-cliff-booth-david-fincher-quentin-tarantino-brad-pitt-netflix-film-ki-bild/original__640x360",
@@ -433,22 +433,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/wein-investment-geldanlage-sommelier-rotwein-wert",
       "published": "Thu, 24 Dec 2026 07:48:35 -0000",
       "published_display": "24.12.2026 · 07:48 Uhr"
-    },
-    {
-      "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
-      "summary": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/handelsfrieden-usa-china-zollstreit-donald-trump-xi-jinping-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
-      "published": "Thu, 24 Dec 2026 05:05:04 -0000",
-      "published_display": "24.12.2026 · 05:05 Uhr"
-    },
-    {
-      "title": "Anlegen für Kinder: Wie Sie für Ihre Kinder ein Vermögen aufbauen",
-      "summary": "Wer ein Geldpolster für den Nachwuchs ansparen will, kommt an der Börse nicht vorbei. Und: an der Frühstartrente des Staats. Welche Strategien Eltern kennen sollten.",
-      "image": "https://img.zeit.de/geld/2026-12/aktien-kinder-geldanlage-vorsorge-bild/original__640x360",
-      "link": "https://www.zeit.de/geld/2026-12/anlegen-kinder-finanzen-geld-sparen",
-      "published": "Thu, 24 Dec 2026 04:31:37 -0000",
-      "published_display": "24.12.2026 · 04:31 Uhr"
     },
     {
       "title": "Frankreich: Verdächtiger nach Hackerangriff in Frankreich festgenommen",
@@ -577,14 +561,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst",
       "published": "Mon, 21 Dec 2026 13:22:11 -0000",
       "published_display": "21.12.2026 · 13:22 Uhr"
-    },
-    {
-      "title": "Künstliche Intelligenz: Telekom kündigt großes KI-Rechenzentrum in Bayern an",
-      "summary": "Der Freistaat Bayern und die Telekom wollen den Ausbau von KI-Infrastruktur beschleunigen. Teil einer Absichtserklärung ist der Bau eines Rechenzentrums in Schweinfurt.",
-      "image": "https://img.zeit.de/digital/2026-12/deutsche-telekom-bayern-ki-gigafactory-schweinfurt-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/deutsche-telekom-bayern-ki-gigafactory-schweinfurt-gxe",
-      "published": "Mon, 21 Dec 2026 10:00:08 -0000",
-      "published_display": "21.12.2026 · 10:00 Uhr"
     },
     {
       "title": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
