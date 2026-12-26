@@ -1,86 +1,278 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-26T07:08:01.133624+00:00",
+  "updated": "2026-12-26T14:14:54.716917+00:00",
   "items": [
     {
-      "title": "Filmfestspiele: Berlinale hält an Ticketpreisen fest",
+      "title": "Ostasien: Südkorea beginnt Bau seines ersten Atom-U-Boots",
+      "summary": "Südkoreas Präsident hat den Baubeginn eines Atom-U-Boots angekündigt. Mit den USA würden Gespräche über Lieferungen des als Treibstoff benötigten Urans geführt.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/suedkorea-atom-u-boote-usa-verteidigung-donald-trump-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/suedkorea-atom-u-boote-usa-verteidigung-donald-trump",
+      "published": "Sat, 26 Dec 2026 14:04:41 -0000",
+      "published_display": "26.12.2026 · 14:04 Uhr"
+    },
+    {
+      "title": "Regierungsbildung: Sarrazin fordert Haushaltssperre und Einstellungsstopp",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/berlinale-haelt-an-ticketpreisen-fest-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/berlinale-haelt-an-ticketpreisen-fest",
-      "published": "Sat, 26 Dec 2026 07:00:05 -0000",
-      "published_display": "26.12.2026 · 07:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/sarrazin-fordert-haushaltssperre-und-einstellungsstopp-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/sarrazin-fordert-haushaltssperre-und-einstellungsstopp",
+      "published": "Sat, 26 Dec 2026 14:04:26 -0000",
+      "published_display": "26.12.2026 · 14:04 Uhr"
     },
     {
-      "title": "TV-Ausblick: «Harter Brocken»: Koops muss seinen Freund retten",
+      "title": "Haus unbewohnbar: Brennender Windfang - Feuer in Haus legt Bahnstrecke lahm",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/harter-brocken-koops-muss-seinen-freund-retten-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/harter-brocken-koops-muss-seinen-freund-retten",
-      "published": "Sat, 26 Dec 2026 07:00:04 -0000",
-      "published_display": "26.12.2026 · 07:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/brand-an-bahnstrecke-zugverkehr-eingestellt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/brand-an-bahnstrecke-zugverkehr-eingestellt",
+      "published": "Sat, 26 Dec 2026 14:02:43 -0000",
+      "published_display": "26.12.2026 · 14:02 Uhr"
     },
     {
-      "title": "Weihnachtswetter: Es bleibt trüb - aber kurze Wetterberuhigung",
+      "title": "An Krebs erkrankt: Patrice Aminati: «Ich habe nur noch wenige Asse im Ärmel»",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/es-bleibt-trueb-aber-kurze-wetterberuhigung-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/es-bleibt-trueb-aber-kurze-wetterberuhigung",
-      "published": "Sat, 26 Dec 2026 06:50:40 -0000",
-      "published_display": "26.12.2026 · 06:50 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/patrice-aminati-ich-habe-nur-noch-wenige-asse-im-aermel-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/patrice-aminati-ich-habe-nur-noch-wenige-asse-im-aermel",
+      "published": "Sat, 26 Dec 2026 13:57:52 -0000",
+      "published_display": "26.12.2026 · 13:57 Uhr"
     },
     {
-      "title": "Fotografie: Bilder des Tages",
+      "title": "Mehrere Waffen zu Hause: Mann hantiert an Heiligabend mit Waffe – SEK rückt an",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/bilder-des-tages-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/bilder-des-tages",
-      "published": "Sat, 26 Dec 2026 06:41:58 -0000",
-      "published_display": "26.12.2026 · 06:41 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/mann-hantiert-an-heiligabend-mit-waffe-sek-rueckt-an-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/mann-hantiert-an-heiligabend-mit-waffe-sek-rueckt-an",
+      "published": "Sat, 26 Dec 2026 13:56:29 -0000",
+      "published_display": "26.12.2026 · 13:56 Uhr"
     },
     {
-      "title": "Familie Paul in Dresden: Sie hatten keinen anderen Raum",
-      "summary": "Eine Familie wollte sich vom Staat abmelden. Jetzt lebt sie unter einer Brücke. Musste das sein?",
-      "image": "https://img.zeit.de/2026/56/sie-hatten-keinen-anderen-raum-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2026/56/familie-paul-dresden-abmeldung-staat-obdachlosigkeit-zwangsversteigerung",
-      "published": "Sat, 26 Dec 2026 06:30:52 -0000",
-      "published_display": "26.12.2026 · 06:30 Uhr"
-    },
-    {
-      "title": "Wetter: Milde Feiertage im Südwesten – hier soll es noch schneien",
+      "title": "Notfälle: Angebliche Bedrohung führt zu Großeinsatz im Saarland",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/milde-feiertage-im-suedwesten-hier-soll-es-noch-schneien-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/milde-feiertage-im-suedwesten-hier-soll-es-noch-schneien",
-      "published": "Sat, 26 Dec 2026 06:27:45 -0000",
-      "published_display": "26.12.2026 · 06:27 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/angebliche-bedrohung-fuehrt-zu-grosseinsatz-im-saarland-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/angebliche-bedrohung-fuehrt-zu-grosseinsatz-im-saarland",
+      "published": "Sat, 26 Dec 2026 13:45:52 -0000",
+      "published_display": "26.12.2026 · 13:45 Uhr"
     },
     {
-      "title": "Basketball: Rückkehr nach LA: LeBron James gewinnt gegen Sohn Bronny",
+      "title": "Angelusgebet: Papst Leo XIV. prangert Christenverfolgung an",
+      "summary": "Am zweiten Weihnachtsfeiertag hat Papst Leo XIV. über die »Heiligkeit der Märtyrer« gesprochen. Gläubige seien im Einsatz für Frieden »Hass und Verleumdung« ausgesetzt.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-xiv-ansprache-christen-verfolgung-heiliger-stephanus-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-xiv-ansprache-christen-verfolgung-heiliger-stephanus",
+      "published": "Sat, 26 Dec 2026 13:40:35 -0000",
+      "published_display": "26.12.2026 · 13:40 Uhr"
+    },
+    {
+      "title": "Nach Leukämieerkrankung: Heidenheims DKMS-Aktion bringt zwei Stammzellspender hervor",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/rueckkehr-nach-la-lebron-james-gewinnt-gegen-sohn-bronny-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/rueckkehr-nach-la-lebron-james-gewinnt-gegen-sohn-bronny",
-      "published": "Sat, 26 Dec 2026 06:18:19 -0000",
-      "published_display": "26.12.2026 · 06:18 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/heidenheims-dkms-aktion-bringt-zwei-stammzellspender-hervor-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/heidenheims-dkms-aktion-bringt-zwei-stammzellspender-hervor",
+      "published": "Sat, 26 Dec 2026 13:38:50 -0000",
+      "published_display": "26.12.2026 · 13:38 Uhr"
     },
     {
-      "title": "Skispringen: Premiere, Favoriten, Prämien: Alles zur Vierschanzentournee",
+      "title": "Reiterin und Tier verletzt: Reiterin von Pferd abgeworfen und verletzt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/premiere-favoriten-praemien-alles-zur-vierschanzentournee-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/premiere-favoriten-praemien-alles-zur-vierschanzentournee",
-      "published": "Sat, 26 Dec 2026 06:04:06 -0000",
-      "published_display": "26.12.2026 · 06:04 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/reiterin-von-pferd-abgeworfen-und-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/reiterin-von-pferd-abgeworfen-und-verletzt",
+      "published": "Sat, 26 Dec 2026 13:32:19 -0000",
+      "published_display": "26.12.2026 · 13:32 Uhr"
     },
     {
-      "title": "Erhebung geplant: Wer hilft im Katastrophenfall? Feuerwehr droht Engpässe",
+      "title": "Maronensuppe: Eine vorbildliche Suppe",
+      "summary": "Das Rezept für diese Maronensuppe verdankt unsere Köchin einer frühen Mentorin. Die hat nicht nur ihren Geschmack geprägt, sondern auch ihre Lebenseinstellung.",
+      "image": "https://img.zeit.de/zeit-magazin/wochenmarkt/2026-12/maronensuppe-cappuccino-trueffeloel-rezept-wochenmarkt-bild/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/wochenmarkt/2026-12/maronensuppe-cappuccino-trueffeloel-rezept-wochenmarkt",
+      "published": "Sat, 26 Dec 2026 13:31:50 -0000",
+      "published_display": "26.12.2026 · 13:31 Uhr"
+    },
+    {
+      "title": "Autofarben: Wie anders Leute reagieren, wenn dein Auto bunt ist",
+      "summary": "Karosserien waren mal rot, blau, grün. Heute tragen sie »Unfarben«. Ein Spiegel unseres Gemüts.",
+      "image": "https://img.zeit.de/2026/56/ente-l-orange-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/56/autofarben-neuwagen-bunte-farben",
+      "published": "Sat, 26 Dec 2026 13:31:28 -0000",
+      "published_display": "26.12.2026 · 13:31 Uhr"
+    },
+    {
+      "title": "Kinderwunsch: »Im ersten Lebensjahr haben wir 15.000 Euro Erspartes aufgebraucht«",
+      "summary": "Sie wünschen sich ein zweites Kind – aber können es sich nicht leisten. Trotz gut bezahlter Jobs. Wie kann das sein?",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten",
+      "published": "Sat, 26 Dec 2026 13:31:03 -0000",
+      "published_display": "26.12.2026 · 13:31 Uhr"
+    },
+    {
+      "title": "Zwickau: Einbruch in Apotheke - Verdächtige nach Verfolgung gestellt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/wer-hilft-im-katastrophenfall-feuerwehr-droht-engpaesse-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/wer-hilft-im-katastrophenfall-feuerwehr-droht-engpaesse",
-      "published": "Sat, 26 Dec 2026 05:45:04 -0000",
-      "published_display": "26.12.2026 · 05:45 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/26/einbruch-in-apotheke-verdaechtige-fahren-gegen-polizeiauto-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/26/einbruch-in-apotheke-verdaechtige-fahren-gegen-polizeiauto",
+      "published": "Sat, 26 Dec 2026 13:30:34 -0000",
+      "published_display": "26.12.2026 · 13:30 Uhr"
     },
     {
-      "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
-      "summary": "Aus der ukrainischen Hauptstadt werden nach Ende der Waffenruhe Explosionen gemeldet. UN-Botschafter Andrij Melnyk zufolge unterstützt die AfD Putins Ziele. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/ukraine-krieg-news-liveblog-luftalarm-waffenruhe-ende-2/original__640x360",
+      "title": "Abnehmspritzen und Essstörungen: Abnehmspritze und Essstörung? Das kann gefährlich werden",
+      "summary": "Mit GLP-1-Medikamenten kann man rasch abnehmen. Für Menschen mit gestörtem Körperbild birgt das Gefahren, so Fachleute. Doch bei manchen Essstörungen sehen sie Chancen.",
+      "image": "https://img.zeit.de/gesundheit/2026-11/abnehmspritzen-essstoerungen-anorexie-binge-eating-glp1-wirkstoff-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/abnehmspritzen-essstoerungen-anorexie-binge-eating-glp1-wirkstoff",
+      "published": "Sat, 26 Dec 2026 13:30:17 -0000",
+      "published_display": "26.12.2026 · 13:30 Uhr"
+    },
+    {
+      "title": "Irankrieg: Irakische Miliz droht mit Angriffen auf US-Botschaft in Bagdad",
+      "summary": "Die Miliz Kataib Hisbollah hat Anwohner der US-Botschaft in Bagdad dazu aufgefordert, die Gegend zu verlassen. Zuvor attackierte sie eine US-Basis in Kuwait. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/iran-krieg-donald-trump-hormus-live-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "published": "Sat, 26 Dec 2026 13:01:44 -0000",
+      "published_display": "26.12.2026 · 13:01 Uhr"
+    },
+    {
+      "title": "Israel: Israelische Polizei bereitet sich auf neue Ausschreitungen vor",
+      "summary": "Anhänger von Benjamin Netanjahu wollen erneut gegen die neue Regierung protestieren. Vor einer Woche hatte es am Rande von Protesten schwere Ausschreitungen gegeben.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/proteste-israel-tel-aviv-gadi-eisenkot-benjamin-netanjahu-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-tel-aviv-gadi-eisenkot-benjamin-netanjahu-gxe",
+      "published": "Sat, 26 Dec 2026 12:52:45 -0000",
+      "published_display": "26.12.2026 · 12:52 Uhr"
+    },
+    {
+      "title": "Sheikh Hasina: Bangladeschs Ex-Regierungschefin plant Heimkehr trotz Todesurteils",
+      "summary": "Sheikh Hasina wurde in ihrer Heimat zum Tode verurteilt. Dennoch will Bangladeschs ehemalige Regierungschefin in wenigen Tagen aus dem indischen Exil zurückkehren.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-indien-todesurteil-rueckkehr-grenze-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-indien-todesurteil-rueckkehr-grenze-gxe",
+      "published": "Sat, 26 Dec 2026 12:40:47 -0000",
+      "published_display": "26.12.2026 · 12:40 Uhr"
+    },
+    {
+      "title": "Islamismus : Islamistischer Gefährder in Berlin wieder frei",
+      "summary": "Ein in Präventivhaft genommener islamistischer Gefährder ist in Berlin wieder freigekommen. Er wird weiterhin überwacht. Trotz Verbots hatte er Weihnachtsmärkte betreten.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/islamistischer-gefaehrder-berlin-polizei-unterbindungsgewahrsam-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/islamistischer-gefaehrder-berlin-polizei-unterbindungsgewahrsam-gxe",
+      "published": "Sat, 26 Dec 2026 12:37:36 -0000",
+      "published_display": "26.12.2026 · 12:37 Uhr"
+    },
+    {
+      "title": "Deutscher Wetterdienst: Wetterdienst rechnet vor Jahreswechsel mit viel Regen und Wind",
+      "summary": "In der nachweihnachtlichen Woche ziehen neue Regengebiete über Deutschland. Besonders in höheren Lagen und an der Küste wird es laut Wetterdienst windig bis stürmisch.",
+      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/wetter-deutschland-sturm-wind-redeutsch-wetterdienst-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/umwelt/2026-12/wetter-deutschland-sturm-wind-redeutsch-wetterdienst-gxe",
+      "published": "Sat, 26 Dec 2026 12:18:59 -0000",
+      "published_display": "26.12.2026 · 12:18 Uhr"
+    },
+    {
+      "title": "Irankrieg: Irakische Miliz reklamiert Angriff auf US-Basis in Kuwait für sich",
+      "summary": "Eine mit dem Iran verbündete Miliz im Irak hat nach eigenen Angaben einen US-Stützpunkt in Kuwait angegriffen. Zudem droht sie mit weiteren Attacken in Bagdad.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe",
+      "published": "Sat, 26 Dec 2026 12:16:46 -0000",
+      "published_display": "26.12.2026 · 12:16 Uhr"
+    },
+    {
+      "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
+      "summary": "Inmitten der Spannungen zwischen den USA und Kuba haben Touristen ein US-Kriegsschiff vor der kubanischen Küste gesichtet. Zu den Gründen schweigt das US-Militär.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
+      "published": "Sat, 26 Dec 2026 12:03:26 -0000",
+      "published_display": "26.12.2026 · 12:03 Uhr"
+    },
+    {
+      "title": "Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben",
+      "summary": "Nach sechs Wochen am Flughafen München sind eine syrische Mutter und ihre Tochter wohl aus Deutschland ausgewiesen worden. SPD und Linke kritisieren die Abschiebung.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe",
+      "published": "Sat, 26 Dec 2026 12:02:17 -0000",
+      "published_display": "26.12.2026 · 12:02 Uhr"
+    },
+    {
+      "title": "Flughafen Düsseldorf: Wartechaos am Düsseldorfer Flughafen nach Störung der Gepäckaufgabe",
+      "summary": "Eine Panne bei der Gepäckbeförderung hat am Flughafen Düsseldorf zu erheblichen Verzögerungen geführt. Viele Passagiere mussten ihren Flug ohne Gepäck antreten.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/flughafen-duesseldorf-stoerung-gepaeck-check-in-bundespolizei-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/flughafen-duesseldorf-stoerung-gepaeck-check-in-bundespolizei-gxe",
+      "published": "Sat, 26 Dec 2026 11:58:02 -0000",
+      "published_display": "26.12.2026 · 11:58 Uhr"
+    },
+    {
+      "title": "Videospiele: Zusammen zocken! Aber was? Wir haben da einige Empfehlungen",
+      "summary": "Von Partyspielen bis zu komplexen Zwei-Personen-Abenteuern: Hier kommen Videospiele-Tipps für Anfänger und erfahrene Spielerinnen, für Kinder und für Erwachsene.",
+      "image": "https://img.zeit.de/digital/games/2026-12/big-walk-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/games/2026-12/videospiele-weihnachten-kinder-familie-orbitals-hela",
+      "published": "Sat, 26 Dec 2026 11:53:43 -0000",
+      "published_display": "26.12.2026 · 11:53 Uhr"
+    },
+    {
+      "title": "Brandenburg: Mann in Therme angeschossen und schwer verletzt",
+      "summary": "In einer Therme in Brandenburg ist ein Mann durch mehrere Schüsse schwer verletzt worden. Mehrere Männer in Bademänteln seien geflüchtet. Laut Polizei läuft die Fahndung.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/schuesse-bad-saarow-therme-brandenburg-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/schuesse-bad-saarow-therme-brandenburg-gxe",
+      "published": "Sat, 26 Dec 2026 11:20:46 -0000",
+      "published_display": "26.12.2026 · 11:20 Uhr"
+    },
+    {
+      "title": "Karsten Wildberger: Bundesdigitalminister rät jungen Menschen zu handwerklichen Berufen",
+      "summary": "Jungen Menschen empfiehlt Karsten Wildberger angesichts Künstlicher Intelligenz, ein Handwerk zu lernen. Zugleich wünscht er sich mehr Experimentierfreude an Schulen.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/karsten-wildberger-digitalminister-cdu-ki-arbeitsmarkt-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/arbeit/2026-12/karsten-wildberger-digitalminister-cdu-ki-arbeitsmarkt-gxe",
+      "published": "Sat, 26 Dec 2026 11:05:38 -0000",
+      "published_display": "26.12.2026 · 11:05 Uhr"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur",
+      "summary": "Unmittelbar nach Ende einer zweitägigen Waffenruhe greift Russland erneut die Ukraine an. In Kyjiw wurde ein Heizkraftwerk zum Ziel russischer Raketen. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-bild-7/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Sat, 26 Dec 2026 05:07:12 -0000",
-      "published_display": "26.12.2026 · 05:07 Uhr"
+      "published": "Sat, 26 Dec 2026 10:46:10 -0000",
+      "published_display": "26.12.2026 · 10:46 Uhr"
+    },
+    {
+      "title": "Ebola-Epidemie: Zahl der Ebola-Toten in der DR Kongo steigt auf mehr als 7.000",
+      "summary": "In der Demokratischen Republik Kongo haben sich bereits mehr als 13. 000 Menschen mit dem Ebolavirus infiziert. Etwa jeder zweite Erkrankte ist gestorben.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/ebola-ausbruch-kongo-demokratische-republik-nord-kivu-todesopfer-sterblichkeitsrate-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/ebola-ausbruch-kongo-demokratische-republik-nord-kivu-todesopfer-sterblichkeitsrate-gxe",
+      "published": "Sat, 26 Dec 2026 10:13:13 -0000",
+      "published_display": "26.12.2026 · 10:13 Uhr"
+    },
+    {
+      "title": "Schokolade: Und ab wann verzichten Sie auf Schokolade?",
+      "summary": "Lindt, Ritter Sport und Milka haben die Preise so stark erhöht, dass viele Kunden nicht mehr mitmachen. Nun sollen Sonderangebote helfen. Dabei steht mehr auf dem Spiel.",
+      "image": "https://img.zeit.de/2026/56/schokierend-teuer-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao",
+      "published": "Sat, 26 Dec 2026 09:34:26 -0000",
+      "published_display": "26.12.2026 · 09:34 Uhr"
+    },
+    {
+      "title": "Silvesterfeuerwerk: Polizeigewerkschaft fordert bundesweites Böllerverbot",
+      "summary": "Die Innenminister haben auf ein Böllerverbot verzichtet. »Ein Menschenleben muss immer mehr wert sein, als das Privileg, ein Feuerwerk zu zünden«, warnt die GdP.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/silvesterfeuerwerk-verbot-gdp-boeller-einsatzkraefte-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/silvesterfeuerwerk-verbot-gdp-boeller-einsatzkraefte-gxe",
+      "published": "Sat, 26 Dec 2026 09:23:34 -0000",
+      "published_display": "26.12.2026 · 09:23 Uhr"
+    },
+    {
+      "title": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
+      "summary": "»Einmal verlorene Produktion kommt nicht mehr zurück«: Der BDI sieht die deutsche Industrie in einer Existenzkrise. Die Produktion ging das fünfte Mal in Folge zurück.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
+      "published": "Sat, 26 Dec 2026 09:20:21 -0000",
+      "published_display": "26.12.2026 · 09:20 Uhr"
+    },
+    {
+      "title": "Gewalthilfegesetz: Kann ein Gesetz Frauen vor Gewalt schützen?",
+      "summary": "Ein neues Gewalthilfegesetz soll helfen, Frauen besser zu schützen. Erste Neuerungen treten zum 1. Januar in Kraft.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/gewalthilfegesetz-laender-haeusliche-gewalt-frauen-beratung-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/gewalthilfegesetz-laender-haeusliche-gewalt-frauen-beratung-gxe",
+      "published": "Sat, 26 Dec 2026 09:15:20 -0000",
+      "published_display": "26.12.2026 · 09:15 Uhr"
+    },
+    {
+      "title": "El Niño: 17 Tote durch Hochwasser und Erdrutsche in Ecuador",
+      "summary": "Bei ​Erdrutschen im Norden Ecuadors sind Häuser mitgerissen und Straßen zerstört worden. Die schweren Regenfälle hängen mit dem Wetterphänomen El Niño zusammen.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/ueberschwemmungen-ecuador-el-nino-erdrutsch-esmeraldas-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-ecuador-el-nino-erdrutsch-esmeraldas-gxe",
+      "published": "Sat, 26 Dec 2026 07:29:18 -0000",
+      "published_display": "26.12.2026 · 07:29 Uhr"
+    },
+    {
+      "title": "Energiepreise: »Leider wird auch 2027 ein teures Jahr für Verbraucher«",
+      "summary": "Mieter könnten ihr »blaues Wunder erleben«, wenn sie nächstes Jahr die Heizkostenabrechnung erhalten, warnt die Verbraucherzentrale. Sie fordert bessere Auskunftsrechte.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/energiepreise-heizkosten-gaspreise-strompreise-ramona-pop-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/energiepreise-heizkosten-gaspreise-strompreise-ramona-pop-gxe",
+      "published": "Sat, 26 Dec 2026 07:14:26 -0000",
+      "published_display": "26.12.2026 · 07:14 Uhr"
     },
     {
       "title": "Bücherpodcast: Feministische Tradwives, Fitnessmänner und Nazis in der Familie",
@@ -88,14 +280,6 @@
       "image": "https://img.zeit.de/feuilleton/literatur/2026-12/sachbuch-jahresrueckblick-2026-podcast-bild/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/sachbuch-trend-feminismus-fitness-buecherpodcast",
       "published": "Sat, 26 Dec 2026 05:00:17 -0000",
-      "published_display": "26.12.2026 · 05:00 Uhr"
-    },
-    {
-      "title": "Britische Monarchie: Deutsche auf dem britischen Thron: Sophie von Hannover",
-      "summary": "Bloß kein Katholik! Nach 1688 sucht Großbritannien einen Monarchen und wird ausgerechnet in Norddeutschland fündig. Wie das Haus Hannover auf den britischen Thron kam.",
-      "image": "https://img.zeit.de/wissenschaft/geschichte/2026-12/britische-monarchie-deutschland-thronfolge-geschichte-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/britische-monarchie-deutschland-thronfolge-geschichte-podcast",
-      "published": "Sat, 26 Dec 2026 05:00:15 -0000",
       "published_display": "26.12.2026 · 05:00 Uhr"
     },
     {
@@ -115,14 +299,6 @@
       "published_display": "26.12.2026 · 04:53 Uhr"
     },
     {
-      "title": "Großbritannien: König Charles III. nutzt Weihnachtsansprache für Warnung vor KI",
-      "summary": "Großbritanniens König hat den technologischen Wandel zum Thema seiner Ansprache gemacht. Er plädierte dafür, sich auf das zu besinnen, was den Menschen ausmacht.",
-      "image": "https://img.zeit.de/politik/2026-12/royal-family-attends-church-on-christmas-morning-in-norfolk-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/koenig-charles-iii-weihnachtsansprache-kuenstliche-intelligenz-technologie",
-      "published": "Sat, 26 Dec 2026 04:33:02 -0000",
-      "published_display": "26.12.2026 · 04:33 Uhr"
-    },
-    {
       "title": "Angststörung: Die gute Nachricht: Es gibt ein Mittel gegen die Angst",
       "summary": "Die schlechte: Es wird zu selten genutzt. Dabei sind Angststörungen die häufigste psychische Krankheit. Nur verlangt diese Therapie Patienten und Behandlern viel ab.",
       "image": "https://img.zeit.de/2025/49/angst-bild-7/original__640x360",
@@ -139,44 +315,12 @@
       "published_display": "26.12.2026 · 04:22 Uhr"
     },
     {
-      "title": "Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe",
-      "summary": "Kurz nach Ende der ersten Waffenruhe hat Russland die ukrainische Hauptstadt mit Raketen angegriffen. Ein Wohnblock wurde getroffen und die Wasserversorgung unterbrochen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe",
-      "published": "Sat, 26 Dec 2026 03:47:58 -0000",
-      "published_display": "26.12.2026 · 03:47 Uhr"
-    },
-    {
       "title": "USA: Unwetter und Schneefall stören US-Flugverkehr und Feiertagspläne",
       "summary": "Vor allem an der Ostküste der USA haben Stürme Stromausfälle verursacht. Mehr als tausend Flüge wurden gestrichen. Einer Kaltfront folgt ein neues Tiefdruckgebiet.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-stromausfaelle-flugausfaelle-maine-nordosten-buffalo-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-stromausfaelle-flugausfaelle-maine-nordosten-buffalo",
       "published": "Sat, 26 Dec 2026 01:46:56 -0000",
       "published_display": "26.12.2026 · 01:46 Uhr"
-    },
-    {
-      "title": "Finnland: Russisches Militärflugzeug drang offenbar in Finnlands Luftraum ein",
-      "summary": "Erst am Mittwoch wurde ein russischer Marschflugkörper über finnischem Gebiet abgeschossen. Nun meldet Finnland eine mutmaßliche weitere Luftraumverletzung.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen",
-      "published": "Sat, 26 Dec 2026 01:18:15 -0000",
-      "published_display": "26.12.2026 · 01:18 Uhr"
-    },
-    {
-      "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
-      "summary": "Israels Ministerpräsident Eisenkot will Informationsgespräche mit dem Oppositionsführer wieder einführen. Den Anfang machte ein erstes Gespräch mit Benjamin Netanjahu.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/israel-gadi-eisenkot-benjamin-netanjahu-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-benjamin-netanjahu-treffen",
-      "published": "Sat, 26 Dec 2026 00:05:43 -0000",
-      "published_display": "26.12.2026 · 00:05 Uhr"
-    },
-    {
-      "title": "Andrij Melnyk: Andrij Melnyk sieht AfD als strategische Unterstützerin Putins",
-      "summary": "Russland habe entscheidend zum Aufstieg der AfD beigetragen, sagt der UN-Botschafter der Ukraine. Eine Regierungsbeteiligung der Partei im Bund wäre »ein Albtraum«.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/andrij-melnyk-afd-russland-wladimir-putin-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/andrij-melnyk-afd-russland-wladimir-putin-gxe",
-      "published": "Fri, 25 Dec 2026 23:39:39 -0000",
-      "published_display": "25.12.2026 · 23:39 Uhr"
     },
     {
       "title": "Schneefälle: Warndienst rechnet mit weiteren Lawinen in Österreich",
@@ -187,36 +331,12 @@
       "published_display": "25.12.2026 · 23:29 Uhr"
     },
     {
-      "title": "Explosion in Serbien: Wahlfavorit in Serbien stellt Vorwürfe gegen Russland infrage",
-      "summary": "Der serbische Präsidentschaftskandidat Radomir Saičić hat vor Anschuldigungen gegen Russland nach der tödlichen Explosion gewarnt. Donald Trump kündigt »Enthüllungen« an.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru",
-      "published": "Fri, 25 Dec 2026 23:01:20 -0000",
-      "published_display": "25.12.2026 · 23:01 Uhr"
-    },
-    {
-      "title": "Neuer Dokupodcast: Trailer: »Was ich dir noch sagen wollte«",
-      "summary": "Wenn Eltern wissen, dass sie bald sterben werden – welche Botschaften hinterlassen sie dann ihren Kindern? Hören Sie unseren neuen Doku-Podcast ab dem 27. Dezember.",
-      "image": "https://img.zeit.de/familie/2026-12/logo-was-ich-dir-noch-sagen-wollte-padding/original__03cf93__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/was-ich-dir-noch-sagen-wollte-podcast-trailer",
-      "published": "Fri, 25 Dec 2026 21:41:01 -0000",
-      "published_display": "25.12.2026 · 21:41 Uhr"
-    },
-    {
       "title": "Erdrutsch in Peru: Zahl der Toten nach Lawine in Peru auf mindestens 73 gestiegen",
       "summary": "Im Südosten Perus hat eine Schlamm- und Gerölllawine Menschen, Fahrzeuge und Häuser mitgerissen. Viele Personen werden vermisst, der Tod von 73 Personen ist bestätigt.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe",
       "published": "Fri, 25 Dec 2026 20:21:06 -0000",
       "published_display": "25.12.2026 · 20:21 Uhr"
-    },
-    {
-      "title": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
-      "summary": "Bei einem über Finnland abgeschossenen Flugobjekt soll es sich um einen russischen Marschflugkörper handeln. Die russische Flugsicherung schickte vorab eine Warnung.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
-      "published": "Fri, 25 Dec 2026 19:36:31 -0000",
-      "published_display": "25.12.2026 · 19:36 Uhr"
     },
     {
       "title": "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
@@ -275,14 +395,6 @@
       "published_display": "25.12.2026 · 14:26 Uhr"
     },
     {
-      "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
-      "summary": "Im Petersdom hat Papst Leo in seiner Weihnachtspredigt erneut vor KI gewarnt. Menschliches Leben dürfe nicht wirtschaftlichen Interessen untergeordnet werden.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe",
-      "published": "Fri, 25 Dec 2026 12:39:49 -0000",
-      "published_display": "25.12.2026 · 12:39 Uhr"
-    },
-    {
       "title": "Handelskonflikt mit China: KfW-Chefvolkswirt fordert härteres Vorgehen der EU gegen China",
       "summary": "China überschwemme den Weltmarkt mit seinen Produkten, sagt KfW-Chefvolkswirt Dirk Schumacher. Neben Zöllen sprach er sich für Importquoten auf chinesische Produkte aus.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/handelskonflikt-china-eu-dirk-schumacher-kfw-zoelle-gxe-foto-1/original__640x360",
@@ -315,52 +427,12 @@
       "published_display": "25.12.2026 · 08:52 Uhr"
     },
     {
-      "title": "Wintersturm in den USA: Reiseverkehr in den USA durch heftigen Sturm gestört",
-      "summary": "Gerade zur Hauptreisezeit in den USA sorgt ein heftiger Sturm für viele Flugausfälle und erschwert den Verkehr. In New Jersey wurde vorsorglich der Notstand ausgerufen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/wintersturm-usa-verkehr-new-york-flugausfaelle-stromausfaelle-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/wintersturm-usa-verkehr-new-york-flugausfaelle-stromausfaelle-gxe",
-      "published": "Fri, 25 Dec 2026 08:01:49 -0000",
-      "published_display": "25.12.2026 · 08:01 Uhr"
-    },
-    {
-      "title": "Syrien: Tote bei mutmaßlichem Autobombenanschlag in Damaskus",
-      "summary": "In der syrischen Hauptstadt Damaskus ist ein Taxi explodiert. Die staatliche Nachrichtenagentur spricht von mindestens drei Toten, sieben Menschen wurden verletzt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/anschlag-damaskus-autobombe-explosion-syrien/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/anschlag-damaskus-autobombe-explosion-syrien-gxe",
-      "published": "Fri, 25 Dec 2026 05:52:13 -0000",
-      "published_display": "25.12.2026 · 05:52 Uhr"
-    },
-    {
-      "title": "Online-Betrug: Klick, Konto, Fanta",
-      "summary": "Ein falscher Testjob, ein Bankkonto für Betrüger, 24 Dosen Fanta. Amtsrichter Thomas Melzer zeigt, wie schnell ein Klick vor Gericht landet.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/online-betrug-bankkonto-webseiten-verbrechen-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/online-betrug-bankkonto-webseiten-verbrechen-podcast",
-      "published": "Fri, 25 Dec 2026 05:00:16 -0000",
-      "published_display": "25.12.2026 · 05:00 Uhr"
-    },
-    {
-      "title": "Weihnachtswetter: Warndienste melden erhöhte Lawinengefahr in den Alpen",
-      "summary": "Experten erwarten große Mengen Neuschnee oberhalb von 1. 600 Metern in Bayern. Sie mahnen Wintersportler, auf den Pisten zu bleiben.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-alpen-bayern-oesterreich-neuschnee-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-alpen-wetter-weihnachten-bayern-oesterreich-neuschnee-tirol",
-      "published": "Fri, 25 Dec 2026 04:40:11 -0000",
-      "published_display": "25.12.2026 · 04:40 Uhr"
-    },
-    {
       "title": "Harry Potter: Ich war noch nie in Hogwarts",
       "summary": "Zum ersten Mal »Harry Potter« lesen – ist es dafür nicht längst zu spät? Wir haben es zum Start der neuen Serie ausprobiert.",
       "image": "https://img.zeit.de/feuilleton/literatur/2026-12/harry-potter-j-k-rowling-buecher-lektuere-bild-1/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-12/harry-potter-j-k-rowling-buecher-lektuere",
       "published": "Fri, 25 Dec 2026 04:34:59 -0000",
       "published_display": "25.12.2026 · 04:34 Uhr"
-    },
-    {
-      "title": "El Niño: In Südamerika spitzt sich die Lage durch Überschwemmungen zu",
-      "summary": "Nach dem Erdrutsch in Peru steigt die Zahl der Toten auf 64. In Südamerika wird weiter mit extremen Niederschlägen gerechnet. Dramatisch bleibt die Lage in Paraguay.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-anden-san-gaban-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/el-nino-erdrutsch-peru-suedamerika-unwetter",
-      "published": "Fri, 25 Dec 2026 04:30:40 -0000",
-      "published_display": "25.12.2026 · 04:30 Uhr"
     },
     {
       "title": "Bouldern in Innsbruck: In dieser Kirche können Sie bouldern – während der Messe",
@@ -411,28 +483,12 @@
       "published_display": "24.12.2026 · 15:15 Uhr"
     },
     {
-      "title": "Weihnachten im Zug: Wie Sie Weihnachten im Zug feiern",
-      "summary": "Der ICE hält für Stunden auf freier Strecke oder verspätet sich so sehr, dass Sie Heiligabend im Zug verbringen? Mit diesen Tipps feiern Sie trotzdem ein schönes Fest.",
-      "image": "https://img.zeit.de/2026/56/wie-sie-weihnachten-im-stehen-gebliebenen-zug-feiern-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/56/weihnachten-zug-heiligabend-verspaetung-feier-personal",
-      "published": "Thu, 24 Dec 2026 15:15:09 -0000",
-      "published_display": "24.12.2026 · 15:15 Uhr"
-    },
-    {
       "title": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
       "summary": "KI-Brillen seien eine »unzumutbare Bedrohung für die Privatsphäre«, urteilt ein niederländisches Gericht. Sollte Meta sie trotzdem verkaufen, droht ein hohes Bußgeld.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe",
       "published": "Thu, 24 Dec 2026 12:21:21 -0000",
       "published_display": "24.12.2026 · 12:21 Uhr"
-    },
-    {
-      "title": "Monika Schnitzer: Wirtschaftsweise hält Hausverkauf im Pflegefall für zumutbar",
-      "summary": "Zur Finanzierung der Pflege sollte auch das Eigenheim herangezogen werden, sagt Monika Schnitzer. Die Pflegeversicherung sei »kein Programm zum Erbenschutz«.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe",
-      "published": "Thu, 24 Dec 2026 12:03:40 -0000",
-      "published_display": "24.12.2026 · 12:03 Uhr"
     },
     {
       "title": "Kama Muta: Und plötzlich verbindet uns was",
@@ -449,14 +505,6 @@
       "link": "https://www.zeit.de/digital/2026-12/sam-altman-openai-ki-regulierung-usa-hugging-face-gxe",
       "published": "Thu, 24 Dec 2026 08:59:43 -0000",
       "published_display": "24.12.2026 · 08:59 Uhr"
-    },
-    {
-      "title": "Weihnachtsmarkt: Und die Engel singen: Fürchtet euch!",
-      "summary": "»Hyperbarock« heißt die überladene, abgründige KI-Ästhetik dieser Weihnachtszeit. Eine Stilkritik",
-      "image": "https://img.zeit.de/2026/56/und-die-engel-singen-fuerchtet-euch-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/56/weihnachtsmarkt-ki-bilder-hyperbarock-uncanny-valley",
-      "published": "Thu, 24 Dec 2026 07:49:23 -0000",
-      "published_display": "24.12.2026 · 07:49 Uhr"
     },
     {
       "title": "Frankreich: Verdächtiger nach Hackerangriff in Frankreich festgenommen",
@@ -547,22 +595,6 @@
       "published_display": "22.12.2026 · 15:56 Uhr"
     },
     {
-      "title": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
-      "summary": "Pigment bietet KI-Simulationen zur Unternehmensplanung an. Zu seinen Kunden zählen große Firmen wie Anthropic. 2027 könnte SAP das französische Start-up übernehmen.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung",
-      "published": "Tue, 22 Dec 2026 11:59:02 -0000",
-      "published_display": "22.12.2026 · 11:59 Uhr"
-    },
-    {
-      "title": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
-      "summary": "Unbekannte sind in Computersysteme des Deutschen Akademischen Austauschdiensts eingedrungen. Es sollen Daten abgeflossen sein, insbesondere E-Mail-Adressen.",
-      "image": "https://img.zeit.de/digital/2026-12/cyberangriff-it-systeme-deutscher-austauschdienst/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/cyberangriff-daad-monitoringtool-lernplattform-datenschutz",
-      "published": "Mon, 21 Dec 2026 22:29:08 -0000",
-      "published_display": "21.12.2026 · 22:29 Uhr"
-    },
-    {
       "title": "Ernährung: »Es ist eine Verkaufsstrategie, den Leuten Angst zu machen«",
       "summary": "Eine Studie zeigt: Das allermeiste, was Influencer über Ernährung erzählen, ist falsch. Die meisten wollen einfach Nahrungsergänzungsmittel verkaufen – mit Fearmongering.",
       "image": "https://img.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst-bild/original__640x360",
@@ -609,22 +641,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/alkohol-kinder-konsum-eltern-studie",
       "published": "Tue, 15 Dec 2026 06:34:15 -0000",
       "published_display": "15.12.2026 · 06:34 Uhr"
-    },
-    {
-      "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein",
-      "summary": "Viele Medikamente gelangen in die Umwelt und schaden ihr. Diclofenac, Wirkstoff im Voltaren-Gel, ist besonders schlimm. Wie sich die Umweltschäden verhindern lassen.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/umweltfolgen-medikamenten-wirkstoff-diclofenac-gewaesser-bild-2/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/umweltfolgen-medikamenten-wirkstoff-diclofenac-gewaesser",
-      "published": "Mon, 14 Dec 2026 15:36:33 -0000",
-      "published_display": "14.12.2026 · 15:36 Uhr"
-    },
-    {
-      "title": "Erkältung: Hausmittel gegen Erkältung? Das bringen sie wirklich",
-      "summary": "Milch mit Knoblauch, Senfwickel, Quittenschleim und heißer Pflaumenschnaps: In anderen Ländern bekämpfen Menschen damit ihre Erkältung. Was hilft – und vor allem warum?",
-      "image": "https://img.zeit.de/gesundheit/2026-12/erkaeltung-hausmittel-laender-suppe-getraenke-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/erkaeltung-hausmittel-laender-suppe-getraenke",
-      "published": "Sat, 12 Dec 2026 16:21:03 -0000",
-      "published_display": "12.12.2026 · 16:21 Uhr"
     }
   ]
 }
