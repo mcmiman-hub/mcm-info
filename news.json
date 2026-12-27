@@ -1,9 +1,169 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-27T01:57:17.876805+00:00",
+  "updated": "2026-12-27T08:37:27.924933+00:00",
   "items": [
     {
-      "title": "SPD: Tim Klüssendorf kündigt außenpolitische Wende in der SPD an",
+      "title": "Verkehr: Ein Toter und mehrere Verletzte bei Unfall auf A8",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/mehrere-menschen-bei-unfall-auf-a8-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/mehrere-menschen-bei-unfall-auf-a8-verletzt",
+      "published": "Sun, 27 Dec 2026 08:09:28 -0000",
+      "published_display": "27.12.2026 · 08:09 Uhr"
+    },
+    {
+      "title": "Brände: Einfamilienhaus brennt in Eutin - keine Verletzten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/einfamilienhaus-brennt-in-eutin-keine-verletzten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/einfamilienhaus-brennt-in-eutin-keine-verletzten",
+      "published": "Sun, 27 Dec 2026 08:09:09 -0000",
+      "published_display": "27.12.2026 · 08:09 Uhr"
+    },
+    {
+      "title": "Wetterphänomen : El Niño führt weltweit zu extremem Wetter",
+      "summary": "So stark wie aktuell waren die Folgen von El Niño noch nie. In Brasilien werden Temperaturen von mehr als 40 Grad Celsius erwartet, in Paraguay gibt es Überschwemmungen.",
+      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/el-nino-extremwetter-klimawandel-pazifik-rekord-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/umwelt/2026-12/el-nino-extremwetter-klimawandel-pazifik-rekord-gxe",
+      "published": "Sun, 27 Dec 2026 08:07:52 -0000",
+      "published_display": "27.12.2026 · 08:07 Uhr"
+    },
+    {
+      "title": "Montagespezialist: Würth rechnet mit Umsatzrekord von fast 22 Milliarden Euro",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/wuerth-rechnet-mit-umsatzrekord-von-fast-22-milliarden-euro-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/wuerth-rechnet-mit-umsatzrekord-von-fast-22-milliarden-euro",
+      "published": "Sun, 27 Dec 2026 08:05:14 -0000",
+      "published_display": "27.12.2026 · 08:05 Uhr"
+    },
+    {
+      "title": "Wetter zwischen den Jahren: Trüber Wochenstart in Berlin und Brandenburg",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/trueber-wochenstart-in-berlin-und-brandenburg-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/trueber-wochenstart-in-berlin-und-brandenburg",
+      "published": "Sun, 27 Dec 2026 07:59:33 -0000",
+      "published_display": "27.12.2026 · 07:59 Uhr"
+    },
+    {
+      "title": "US-Angriff auf Kuba: USA könnten laut Berichten Drohnenflotte Kubas angreifen",
+      "summary": "US-Planungen für mögliche militärische und verdeckte Angriffe auf Kuba nehmen laut Medienberichten offenbar Gestalt an. Ein Ziel könnte die Drohnenflotte des Landes sein.",
+      "image": "https://img.zeit.de/politik/2026-12/us-angriff-kuba-drohnenflotte-guantanamo-bay-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/us-angriff-kuba-drohnenflotte-guantanamo-bay-gxe",
+      "published": "Sun, 27 Dec 2026 07:54:06 -0000",
+      "published_display": "27.12.2026 · 07:54 Uhr"
+    },
+    {
+      "title": "Unfälle: Auto prallt gegen Straßenbaum - vier junge Menschen verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/auto-prallt-gegen-strassenbaum-vier-junge-menschen-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/auto-prallt-gegen-strassenbaum-vier-junge-menschen-verletzt",
+      "published": "Sun, 27 Dec 2026 07:50:40 -0000",
+      "published_display": "27.12.2026 · 07:50 Uhr"
+    },
+    {
+      "title": "Brand in der Innenstadt: Drei Verletzte nach Brand in Mehrfamilienhaus",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/drei-verletzte-nach-brand-in-mehrfamilienhaus-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/drei-verletzte-nach-brand-in-mehrfamilienhaus",
+      "published": "Sun, 27 Dec 2026 07:41:43 -0000",
+      "published_display": "27.12.2026 · 07:41 Uhr"
+    },
+    {
+      "title": "Regenschauer: Letzte Wetterwoche des Jahres wird mild, nass und windig",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/letzte-wetterwoche-des-jahres-wird-mild-nass-und-windig-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/letzte-wetterwoche-des-jahres-wird-mild-nass-und-windig",
+      "published": "Sun, 27 Dec 2026 07:33:45 -0000",
+      "published_display": "27.12.2026 · 07:33 Uhr"
+    },
+    {
+      "title": "Bis zu 1,73 Promille: Polizei stoppt drei betrunkene Autofahrer in Thüringen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/polizei-stoppt-drei-betrunkene-autofahrer-in-thueringen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/polizei-stoppt-drei-betrunkene-autofahrer-in-thueringen",
+      "published": "Sun, 27 Dec 2026 07:28:33 -0000",
+      "published_display": "27.12.2026 · 07:28 Uhr"
+    },
+    {
+      "title": "Serbien: Serbien wählt neuen Staatspräsidenten",
+      "summary": "Nach der Parlamentswahl könnte mit der Präsidentenwahl der Machtwechsel in Serbien gefestigt werden. Der Kandidat der Studentenbewegung gilt als klarer Favorit.",
+      "image": "https://img.zeit.de/politik/2026-12/radomir-saicic-serbien-wahl/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/praesidentschaftswahl-serbien-radomir-saicic-studentenbewegung-aleksandar-vucic",
+      "published": "Sun, 27 Dec 2026 07:15:19 -0000",
+      "published_display": "27.12.2026 · 07:15 Uhr"
+    },
+    {
+      "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
+      "summary": "Israels Militär hat bei einem Luftangriff nahe Beirut einen ranghohen Hisbollah-Kommandeur getötet. Es war der erste derartige Angriff unter Israels neuer Regierung.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+      "published": "Sun, 27 Dec 2026 06:42:33 -0000",
+      "published_display": "27.12.2026 · 06:42 Uhr"
+    },
+    {
+      "title": "Psychologie: »Unsere Kindheit prägt uns – aber sie bestimmt nicht unser Leben«",
+      "summary": "Das innere Kind heilen? Für Psychotherapeut Tobias Glück klingt das manchmal wie eine Ausrede. Wenn wir zufrieden sein wollen, müssen wir eines: endlich erwachsen werden.",
+      "image": "https://img.zeit.de/zeit-magazin/2026-12/psychologie-erwachsen-kind-verhalten-leben-glueck-bild/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026-12/psychologie-erwachsen-kind-verhalten-leben-glueck",
+      "published": "Sun, 27 Dec 2026 06:34:37 -0000",
+      "published_display": "27.12.2026 · 06:34 Uhr"
+    },
+    {
+      "title": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+      "summary": "Der Bundesrat fordert eine Bund-Länder-Gruppe zur AfD, die Bundesregierung sträubt sich. Die Grünen planen nun einen Gruppenantrag zur fraktionsübergreifenden Abstimmung.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbot-bundestag-gruppenantrag-katharina-droege-gruene/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag-bundesrat-parteienfinanzierung-gxe",
+      "published": "Sun, 27 Dec 2026 06:25:41 -0000",
+      "published_display": "27.12.2026 · 06:25 Uhr"
+    },
+    {
+      "title": "Stromausfall in Berlin: Kai Wegner sieht kritische Infrastruktur besser geschützt",
+      "summary": "Vor einem Jahr waren Teile Berlins nach einem Brandanschlag tagelang ohne Strom. Jetzt sei die kritische Infrastruktur sicherer, sagt Berlins Regierender Bürgermeister.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/tischrede-fuer-wolf-biermann-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/stromausfall-berlin-kritische-infrastruktur-kai-wegner",
+      "published": "Sun, 27 Dec 2026 05:15:04 -0000",
+      "published_display": "27.12.2026 · 05:15 Uhr"
+    },
+    {
+      "title": "Unser Personal Trainer: Die Planke mit Tennisball",
+      "summary": "Normale Liegestütze oder Planks werden mit der Zeit langweilig. Diese Übung für die Stabilität nicht! Aber Vorsicht: Sie hat es in sich.",
+      "image": "https://img.zeit.de/sport/2026-12/plank-mit-ball-fitnessuebung-personal-trainer-teaserfoto/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/plank-mit-ball-fitnessuebung-personal-trainer",
+      "published": "Sun, 27 Dec 2026 04:16:00 -0000",
+      "published_display": "27.12.2026 · 04:16 Uhr"
+    },
+    {
+      "title": "Kirche in der Schweiz: Mehr Haus, weniger Gott",
+      "summary": "Die Einnahmen der Kirchen sinken, das Geld für den Erhalt der schlecht besuchten Gotteshäuser ist knapp. Und jetzt? Die Schweizer entdecken Kirchen als Immobilienanlage.",
+      "image": "https://img.zeit.de/2026/56/mehr-haus-weniger-gott-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/56/kirche-schweiz-mitgliedschaft-gottesdienst-immobilien-anlage",
+      "published": "Sun, 27 Dec 2026 04:14:57 -0000",
+      "published_display": "27.12.2026 · 04:14 Uhr"
+    },
+    {
+      "title": "Schöffenwahl: Stefanie Hubig kündigt Unterstützung für Länder bei Schöffenwahl an",
+      "summary": "Das Bundesjustizministerium will die Auswahl ehrenamtlicher Richter stärker begleiten. Neue gesetzliche Regeln unter anderem gegen extremistische Schöffen sind geplant.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/schoeffenwahl-stefanie-hubig-spd-ehrenamtliche-richter-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/schoeffenwahl-stefanie-hubig-spd-ehrenamtliche-richter",
+      "published": "Sun, 27 Dec 2026 04:14:39 -0000",
+      "published_display": "27.12.2026 · 04:14 Uhr"
+    },
+    {
+      "title": "Immobilienkauf als Paar: Das Haus ist fertig! Die Beziehung auch?",
+      "summary": "Bauen? Eine verdammt teure Entscheidung. Neun Tipps, wie Paare diese Phase überstehen, ohne sich zu trennen.",
+      "image": "https://img.zeit.de/geld/2026-12/immobilien-hauskauf-eigenheim-beziehung-trennung-bild/original__640x360",
+      "link": "https://www.zeit.de/geld/2026-12/immobilienkauf-paar-beziehung-trennung-wohnen-eigenheim",
+      "published": "Sun, 27 Dec 2026 04:13:48 -0000",
+      "published_display": "27.12.2026 · 04:13 Uhr"
+    },
+    {
+      "title": "Staatsverschuldung in Frankreich: Müssen die Deutschen bald für Frankreich zahlen?",
+      "summary": "In Paris hoffen Politiker, dass Europa dem Land hilft, seine Schulden loszuwerden. Der Ex-Chef der französischen Notenbank jedoch hält das für keine gute Idee.",
+      "image": "https://img.zeit.de/2026/56/muessen-die-deutschen-bald-fuer-frankreich-zahlen-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/56/staatsverschuldung-frankreich-emmanuel-macron-francois-villeroy-de-galhau",
+      "published": "Sun, 27 Dec 2026 04:12:22 -0000",
+      "published_display": "27.12.2026 · 04:12 Uhr"
+    },
+    {
+      "title": "SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD",
       "summary": "Der SPD‑Generalsekretär stellt Änderungen bei der Außenpolitik seiner Partei in Aussicht. Man wolle wieder mehr »über Friedensperspektiven und Diplomatie« diskutieren.",
       "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-generalsekretaer-tim-kluessendorf-bild-2/original__640x360",
       "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-aussenpolitik-sicherheitspolitik-rit-muetzenich-ralf-stegner-ukraine-leitantrag",
@@ -19,14 +179,6 @@
       "published_display": "27.12.2026 · 01:10 Uhr"
     },
     {
-      "title": "Kriminalität: Bluttat in Florida: Drei Kinder und eine Frau erstochen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/bluttat-in-florida-drei-kinder-und-eine-frau-erstochen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/bluttat-in-florida-drei-kinder-und-eine-frau-erstochen",
-      "published": "Sun, 27 Dec 2026 00:32:44 -0000",
-      "published_display": "27.12.2026 · 00:32 Uhr"
-    },
-    {
       "title": "Deutsche Bahn: Netzagentur-Chef kritisiert Baustellen-Management der Bahn",
       "summary": "Die Bahn informiere nicht rechtzeitig über Baustellen, sagt der Chef der Bundesnetzagentur. Verkehrsunternehmen und Fahrgäste könnten so nicht angemessen reagieren.",
       "image": "https://img.zeit.de/mobilitaet/2026-12/bauarbeiten-auf-der-ice-strecke-berlin-hannover-bild/original__640x360",
@@ -35,60 +187,12 @@
       "published_display": "27.12.2026 · 00:21 Uhr"
     },
     {
-      "title": "Verkehr: Mehrere Menschen bei Unfall auf A8 verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/mehrere-menschen-bei-unfall-auf-a8-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/mehrere-menschen-bei-unfall-auf-a8-verletzt",
-      "published": "Sun, 27 Dec 2026 00:13:10 -0000",
-      "published_display": "27.12.2026 · 00:13 Uhr"
-    },
-    {
-      "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/ausschreitungen-bei-protesten-gegen-regierung-in-israel-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/ausschreitungen-bei-protesten-gegen-regierung-in-israel",
-      "published": "Sun, 27 Dec 2026 00:09:24 -0000",
-      "published_display": "27.12.2026 · 00:09 Uhr"
-    },
-    {
-      "title": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/kretschmer-koalitionsbruch-im-bund-waere-harakiri-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/kretschmer-koalitionsbruch-im-bund-waere-harakiri",
-      "published": "Sun, 27 Dec 2026 00:00:05 -0000",
-      "published_display": "27.12.2026 · 00:00 Uhr"
-    },
-    {
-      "title": "Polizeieinsatz: Schussgeräusch in München - ein Verletzter",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter",
-      "published": "Sat, 26 Dec 2026 23:40:17 -0000",
-      "published_display": "26.12.2026 · 23:40 Uhr"
-    },
-    {
-      "title": "Spannungen mit Kuba: US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/us-luftwaffe-verlegt-tankflugzeuge-nach-florida-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/us-luftwaffe-verlegt-tankflugzeuge-nach-florida",
-      "published": "Sat, 26 Dec 2026 23:39:04 -0000",
-      "published_display": "26.12.2026 · 23:39 Uhr"
-    },
-    {
       "title": "El Niño: Tausende müssen in Paraguay wegen El Niño ihr Zuhause verlassen",
-      "summary": "Hunderttausende sind in Paraguay von Überschwemmungen und starken Regenfällen betroffen. Die 7. 500-Einwohner-Stadt Alberdi in Paraguay soll vollständig evakuiert werden.",
+      "summary": "Hunderttausende sind in Paraguay infolge des Klimaphänomens El Niño von Überschwemmungen betroffen. Bolivien und Brasilien leiden derweil unter extremen Hitzewellen.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/paraguay-urges-preventive-evacuation-in-flood-threatened-alberdi-bild/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/alberdi-paraguay-evakuierung-fluss-el-nino",
       "published": "Sat, 26 Dec 2026 23:17:05 -0000",
       "published_display": "26.12.2026 · 23:17 Uhr"
-    },
-    {
-      "title": "Wetter: Hitzewelle in Brasilien mit Temperaturen über 40 Grad",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/hitzewelle-in-brasilien-mit-temperaturen-ueber-40-grad-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/hitzewelle-in-brasilien-mit-temperaturen-ueber-40-grad",
-      "published": "Sat, 26 Dec 2026 23:11:04 -0000",
-      "published_display": "26.12.2026 · 23:11 Uhr"
     },
     {
       "title": "Gesundheitsreform: Krankenkassen kritisieren 7-Tage-Garantie für Facharzttermine",
@@ -107,22 +211,6 @@
       "published_display": "26.12.2026 · 23:05 Uhr"
     },
     {
-      "title": "Unterstützung für AfD-Vorhaben: SPD-Generalsekretär warnt CDU in Sachsen-Anhalt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/spd-generalsekretaer-warnt-cdu-in-sachsen-anhalt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/spd-generalsekretaer-warnt-cdu-in-sachsen-anhalt",
-      "published": "Sat, 26 Dec 2026 23:01:04 -0000",
-      "published_display": "26.12.2026 · 23:01 Uhr"
-    },
-    {
-      "title": "Libanon: Israel fliegt erstmals seit Monaten wieder Angriff nahe Beirut",
-      "summary": "Das israelische Militär gibt an, den Generalstabschef der Hisbollah im Großraum Beirut angegriffen zu haben. Über mögliche Verletzte gab es zunächst keine Angaben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
-      "published": "Sat, 26 Dec 2026 21:59:47 -0000",
-      "published_display": "26.12.2026 · 21:59 Uhr"
-    },
-    {
       "title": "»Tatort« Köln: Alles mit der Brechstange",
       "summary": "Im Kölner Weihnachts-»Tatort« wird zwischen Mehl und Milch ein Bäckergeselle erschlagen. So recht mag hier nichts aufgehen.",
       "image": "https://img.zeit.de/feuilleton/2026-12/tatort-koeln-ard-die-guten-leute-baeckerei-bild/original__640x360",
@@ -132,7 +220,7 @@
     },
     {
       "title": "Tel Aviv: Zusammenstöße bei erneuten Protesten gegen israelische Regierung",
-      "summary": "Bei neuerlichen Protesten gegen die Regierung von Ministerpräsident Gadi Eisenkot wurden mehrere Polizisten verletzt. Ex-Premier Netanjahu hatte zu den Demos aufgerufen.",
+      "summary": "Bei neuerlichen Protesten gegen die Regierung von Gadi Eisenkot wurden mehrere Polizisten verletzt. Ex-Premier Benjamin Netanjahu hatte zu den Demos aufgerufen.",
       "image": "https://img.zeit.de/politik/2026-12/tel-aviv-protest-regierung/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
       "published": "Sat, 26 Dec 2026 20:35:56 -0000",
@@ -153,14 +241,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/psychische-krankheiten-gesellschaft-reaktion-sozial-leben",
       "published": "Sat, 26 Dec 2026 18:54:32 -0000",
       "published_display": "26.12.2026 · 18:54 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Polnische Luftwaffe fängt russischen Aufklärungsflieger ab",
-      "summary": "Über der Ostsee hat das polnische Militär ein russisches Aufklärungsflugzeug abgefangen. Selenskyj erwartet einen neuen Großangriff Russlands vor Jahresende. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-polen-russisches-aufklaerungsflug-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Sat, 26 Dec 2026 18:53:40 -0000",
-      "published_display": "26.12.2026 · 18:53 Uhr"
     },
     {
       "title": "Internationale Raumstation ISS: ISS-Astronauten müssen weiteren Außeneinsatz durchführen",
@@ -187,30 +267,6 @@
       "published_display": "26.12.2026 · 16:26 Uhr"
     },
     {
-      "title": "Flughafen München: Bundesinnenministerium bestätigt Abschiebung nach Syrien",
-      "summary": "Zwei Personen am Münchner Flughafen sind nach Syrien ausgewiesen worden, bestätigt das Bundesinnenministerium. Dabei dürfte es sich um eine Frau und ihre Tochter handeln.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl",
-      "published": "Sat, 26 Dec 2026 16:12:36 -0000",
-      "published_display": "26.12.2026 · 16:12 Uhr"
-    },
-    {
-      "title": "Kataib Hisbollah: Irak erhöht nach Hisbollah-Warnung Sicherheitsmaßnahmen in Bagdad",
-      "summary": "Die Kataib Hisbollah hat die Menschen in Bagdad davor gewarnt, am Abend in der Nähe der US-Botschaft zu sein. Die irakische Regierung erhöhte die Sicherheitsvorkehrungen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/kataib-hisbollah-irak-milizen-bagdad-sicherheitskraefte-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-irak-milizen-bagdad-sicherheitskraefte",
-      "published": "Sat, 26 Dec 2026 14:20:42 -0000",
-      "published_display": "26.12.2026 · 14:20 Uhr"
-    },
-    {
-      "title": "Ostasien: Südkorea beginnt Bau seines ersten Atom-U-Boots",
-      "summary": "Südkoreas Präsident hat den Baubeginn eines Atom-U-Boots angekündigt. Mit den USA würden Gespräche über Lieferungen des als Treibstoff benötigten Urans geführt.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/suedkorea-atom-u-boote-usa-verteidigung-donald-trump-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/suedkorea-atom-u-boote-usa-verteidigung-donald-trump",
-      "published": "Sat, 26 Dec 2026 14:04:41 -0000",
-      "published_display": "26.12.2026 · 14:04 Uhr"
-    },
-    {
       "title": "Angelusgebet: Papst Leo XIV. prangert Christenverfolgung an",
       "summary": "Am zweiten Weihnachtsfeiertag hat Papst Leo XIV. über die »Heiligkeit der Märtyrer« gesprochen. Gläubige seien im Einsatz für Frieden »Hass und Verleumdung« ausgesetzt.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-xiv-ansprache-christen-verfolgung-heiliger-stephanus-foto-1/original__640x360",
@@ -233,14 +289,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/abnehmspritzen-essstoerungen-anorexie-binge-eating-glp1-wirkstoff",
       "published": "Sat, 26 Dec 2026 13:30:17 -0000",
       "published_display": "26.12.2026 · 13:30 Uhr"
-    },
-    {
-      "title": "Irankrieg: Irakische Miliz droht mit Angriffen auf US-Botschaft in Bagdad",
-      "summary": "Die Miliz Kataib Hisbollah hat Anwohner der US-Botschaft in Bagdad dazu aufgefordert, die Gegend zu verlassen. Zuvor attackierte sie eine US-Basis in Kuwait. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/iran-krieg-donald-trump-hormus-live-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-      "published": "Sat, 26 Dec 2026 13:01:44 -0000",
-      "published_display": "26.12.2026 · 13:01 Uhr"
     },
     {
       "title": "Islamismus : Islamistischer Gefährder in Berlin wieder frei",
@@ -411,36 +459,12 @@
       "published_display": "25.12.2026 · 18:43 Uhr"
     },
     {
-      "title": "Goldreserven der Bundesbank: Sollen wir unser Gold da rausholen?",
-      "summary": "In der Krise sollen uns die Goldreserven der Bundesbank retten. Kleines Problem womöglich: Sie lagern in New York und London. Sie sichern?",
-      "image": "https://img.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/56/goldreserven-bundesbank-lagerorte-usa-london-frankfurt",
-      "published": "Fri, 25 Dec 2026 17:05:45 -0000",
-      "published_display": "25.12.2026 · 17:05 Uhr"
-    },
-    {
       "title": "Verschwörungstheorien: Mein Vater, der Superverschwörer",
       "summary": "Er sagt, Hitler hat nichts Böses gewollt. Und dass Taylor Swift ein Reptiloid ist. Vater und Sohn verstehen sich null, aber wollen verbunden bleiben.",
       "image": "https://img.zeit.de/feuilleton/2026-10/verschwoerungstheorien-vater-familie/original__640x360",
       "link": "https://www.zeit.de/feuilleton/2026-10/verschwoerungstheorien-vater-familie-umgang",
       "published": "Fri, 25 Dec 2026 14:31:53 -0000",
       "published_display": "25.12.2026 · 14:31 Uhr"
-    },
-    {
-      "title": "Unkrautvernichter Roundup: Kläger in den USA gehen gegen Vergleich im Glyphosatstreit vor",
-      "summary": "Der Rechtsstreit um den Unkrauvernichter Roundup in den USA geht weiter. Eine Gruppe von etwa 50 Klägern will den milliardenschweren Vergleich nicht akzeptieren.",
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/bayer-roundup-usa-vergleich-klagen-glyphosat-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/bayer-roundup-usa-vergleich-klagen-glyphosat-gxe",
-      "published": "Fri, 25 Dec 2026 14:26:56 -0000",
-      "published_display": "25.12.2026 · 14:26 Uhr"
-    },
-    {
-      "title": "Handelskonflikt mit China: KfW-Chefvolkswirt fordert härteres Vorgehen der EU gegen China",
-      "summary": "China überschwemme den Weltmarkt mit seinen Produkten, sagt KfW-Chefvolkswirt Dirk Schumacher. Neben Zöllen sprach er sich für Importquoten auf chinesische Produkte aus.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/handelskonflikt-china-eu-dirk-schumacher-kfw-zoelle-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/handelskonflikt-china-eu-dirk-schumacher-kfw-zoelle-gxe",
-      "published": "Fri, 25 Dec 2026 10:53:45 -0000",
-      "published_display": "25.12.2026 · 10:53 Uhr"
     },
     {
       "title": "Caroline Wahl: Ciao, Chatti",
