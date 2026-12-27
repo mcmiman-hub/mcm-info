@@ -1,7 +1,127 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-27T20:08:00.270004+00:00",
+  "updated": "2026-12-27T23:59:08.497368+00:00",
   "items": [
+    {
+      "title": "KI-Chips: Trump will Gesetz für Exportkontrollen von Chips nicht unterzeichnen",
+      "summary": "Donald Trump will das Gesetz für Exportkontrollen nach China in Kraft treten lassen – ohne Unterschrift. Es gebe genug Regeln zum Schutz von Chips, sagt der US-Präsident.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/file-photo-g20-leaders-summit-in-florida-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-usa-china-donald-trump-nvidia-jensen-huang",
+      "published": "Sun, 27 Dec 2026 23:41:34 -0000",
+      "published_display": "27.12.2026 · 23:41 Uhr"
+    },
+    {
+      "title": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet",
+      "summary": "Ein interner Bericht stellt Versäumnisse der US-Luftwaffe in den ersten Wochen des Irankriegs fest. Neben technischen Problemen soll es auch an Personal gemangelt haben.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-luftwaffe-iran-internen-bericht-krieg-vorbereitung-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-luftwaffe-iran-bericht-krieg-munition-personalmangel",
+      "published": "Sun, 27 Dec 2026 23:34:29 -0000",
+      "published_display": "27.12.2026 · 23:34 Uhr"
+    },
+    {
+      "title": "Spannungen mit Kuba: Trump warnt vor Kubas Raketen und Drohnen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/28/trump-warnt-vor-kubas-raketen-und-drohnen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/trump-warnt-vor-kubas-raketen-und-drohnen",
+      "published": "Sun, 27 Dec 2026 23:29:45 -0000",
+      "published_display": "27.12.2026 · 23:29 Uhr"
+    },
+    {
+      "title": "Darts-WM: Historischer Neun-Darter: Schindler steht im WM-Achtelfinale",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/historischer-neun-darter-schindler-steht-im-wm-achtelfinale-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/historischer-neun-darter-schindler-steht-im-wm-achtelfinale",
+      "published": "Sun, 27 Dec 2026 23:24:30 -0000",
+      "published_display": "27.12.2026 · 23:24 Uhr"
+    },
+    {
+      "title": "Mehrere Verletzte: Doppelter Auffahrunfall auf A42: Beifahrerin schwer verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/28/doppelter-auffahrunfall-auf-a42-beifahrerin-schwer-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/doppelter-auffahrunfall-auf-a42-beifahrerin-schwer-verletzt",
+      "published": "Sun, 27 Dec 2026 23:01:58 -0000",
+      "published_display": "27.12.2026 · 23:01 Uhr"
+    },
+    {
+      "title": "Unwetter: Heftiger Wintersturm zieht auf US-Ostküste zu",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/28/heftiger-wintersturm-zieht-auf-us-ostkueste-zu-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/heftiger-wintersturm-zieht-auf-us-ostkueste-zu",
+      "published": "Sun, 27 Dec 2026 23:01:06 -0000",
+      "published_display": "27.12.2026 · 23:01 Uhr"
+    },
+    {
+      "title": "Spanisches Modell: Zwei Jahre neue Fußfessel - In Hessen 81 Menschen geschützt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/28/zwei-jahre-neue-fussfessel-in-hessen-81-menschen-geschuetzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/zwei-jahre-neue-fussfessel-in-hessen-81-menschen-geschuetzt",
+      "published": "Sun, 27 Dec 2026 23:01:06 -0000",
+      "published_display": "27.12.2026 · 23:01 Uhr"
+    },
+    {
+      "title": "Kalenderblatt: Was geschah am 28. Dezember?",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/was-geschah-am-28-dezember-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/was-geschah-am-28-dezember",
+      "published": "Sun, 27 Dec 2026 22:55:04 -0000",
+      "published_display": "27.12.2026 · 22:55 Uhr"
+    },
+    {
+      "title": "Huthi-Miliz: Mindestens 18 Tote bei Luftangriff auf Markt im Jemen",
+      "summary": "In der seit Monaten belagerten Stadt Tais schlägt eine Rakete in einem Markt ein. Die Huthis machen Saudi-Arabien verantwortlich, Jemens Armee beschuldigt die Miliz.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/mideast-wars-yemen-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jemen-tais-markt-luftangriff-huthis-saudi-arabien",
+      "published": "Sun, 27 Dec 2026 22:00:05 -0000",
+      "published_display": "27.12.2026 · 22:00 Uhr"
+    },
+    {
+      "title": "Unfall: Ein Verletzter bei Zusammenstoß mit Bremer Straßenbahn",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/ein-verletzter-bei-zusammenstoss-mit-bremer-strassenbahn-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/ein-verletzter-bei-zusammenstoss-mit-bremer-strassenbahn",
+      "published": "Sun, 27 Dec 2026 21:48:53 -0000",
+      "published_display": "27.12.2026 · 21:48 Uhr"
+    },
+    {
+      "title": "Präsidentenwahl: Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/prognose-saicic-siegt-in-serbien-klar-bei-praesidentenwahl-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/prognose-saicic-siegt-in-serbien-klar-bei-praesidentenwahl",
+      "published": "Sun, 27 Dec 2026 21:48:21 -0000",
+      "published_display": "27.12.2026 · 21:48 Uhr"
+    },
+    {
+      "title": "Serbien: Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
+      "summary": "Nach ihrem Wahlsieg kann die Studentenbewegung den nächsten Erfolg feiern. Ihr Kandidat, der Chemieprofessor Radomir Saičić, wird wohl neuer Staatspräsident von Serbien.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/radomir-saicic-serbien-wahl/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung",
+      "published": "Sun, 27 Dec 2026 21:42:32 -0000",
+      "published_display": "27.12.2026 · 21:42 Uhr"
+    },
+    {
+      "title": "Finnland: Über Finnland abgeschossener Marschflugkörper kam aus Russland",
+      "summary": "Ein über Finnland abgeschossenes Flugobjekt war ein russischer Marschflugkörper vom Typ Ch-101. Die Ermittler suchen nun nach Hinweisen auf das Ziel des Flugobjekts.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/finnische-luftwaffe-faengt-mutmassliche-drohne-ab-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/russland-finnland-marschflugkoerper-ch-101-ermittlungen",
+      "published": "Sun, 27 Dec 2026 21:15:36 -0000",
+      "published_display": "27.12.2026 · 21:15 Uhr"
+    },
+    {
+      "title": "»Tatort« Wien: Das war’s eigentlich schon",
+      "summary": "Der Eisner und die Bibi räumen das Feld. Nach 15 Jahren »Tatort« hätte man dem Wiener Duo etwas mehr Schmäh und etwas weniger Schwermut gegönnt.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/tatort-wien-ard-dann-sind-wir-helden-krassnitzer-neuhauser-abschied-bild-2/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/tatort-wien-ard-dann-sind-wir-helden-krassnitzer-neuhauser-abschied",
+      "published": "Sun, 27 Dec 2026 20:46:34 -0000",
+      "published_display": "27.12.2026 · 20:46 Uhr"
+    },
+    {
+      "title": "Bangladesch: Ausschreitungen vor angekündigter Rückkehr von Hasina nach Bangladesch",
+      "summary": "Die zum Tode verurteilte Ex-Regierungschefin Scheich Hasina will aus dem Exil in ihr Heimatland zurückkehren. Bei Demonstrationen ihrer Anhänger gab es Verletzte.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-ausschreitungen-awami-liga-dhaka-jessore-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-ausschreitungen-awami-liga-dhaka-jessore-gxe",
+      "published": "Sun, 27 Dec 2026 20:19:15 -0000",
+      "published_display": "27.12.2026 · 20:19 Uhr"
+    },
     {
       "title": "US-Präsident: Donald Trump will Überweisungen nach Somalia per Dekret verbieten",
       "summary": "Donald Trump beschuldigt Somalier, in den USA Sozialleistungen zu plündern und in ihre Heimat zu überweisen. Der US-Präsident will Geldtransfers nach Somalia unterbinden.",
@@ -9,14 +129,6 @@
       "link": "https://www.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier",
       "published": "Sun, 27 Dec 2026 19:59:37 -0000",
       "published_display": "27.12.2026 · 19:59 Uhr"
-    },
-    {
-      "title": "Unfallverursacher gesucht: Unfall auf A61: 65-Jähriger schwer verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/schwerer-verkehrsunfall-auf-a61-fahrbahn-gesperrt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/schwerer-verkehrsunfall-auf-a61-fahrbahn-gesperrt",
-      "published": "Sun, 27 Dec 2026 19:44:39 -0000",
-      "published_display": "27.12.2026 · 19:44 Uhr"
     },
     {
       "title": "Kontaktabbruch zum Vater: Ich möchte meinen Namen mögen, statt ihn nur auszuhalten",
@@ -35,22 +147,6 @@
       "published_display": "27.12.2026 · 19:02 Uhr"
     },
     {
-      "title": "New-Adult-Romane: »Das nennt man die heilige Dreifaltigkeit der Sexszene«",
-      "summary": "Millionen feiern New-Adult-Romane, Kritiker nennen sie »Hirnpest«. Wie schreibt man in zwei Monaten einen Bestseller – und über Sex, ohne dass es schwülstig ist?",
-      "image": "https://img.zeit.de/campus/2027/01/sex-gehoert-zum-leben-also-wird-sex-auch-in-unseren-buechern-erzaehlt-bild-1/original__640x360",
-      "link": "https://www.zeit.de/campus/2027/01/new-adult-romane-bianca-iosivoni-sarah-sprinz-ava-reed-buecher",
-      "published": "Sun, 27 Dec 2026 19:00:47 -0000",
-      "published_display": "27.12.2026 · 19:00 Uhr"
-    },
-    {
-      "title": "Kuba: »Ein Krieg wäre eine Katastrophe«",
-      "summary": "Die Sorge vor einem Militäreinsatz der USA in Kuba wächst. Viele Menschen in Havanna wünschen sich Veränderung, aber fürchten die Folgen eines Kriegs.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/kuba-usa-angriff-plaene-militaereinsatz-donald-trump-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-angriff-plaene-militaereinsatz-donald-trump",
-      "published": "Sun, 27 Dec 2026 18:59:15 -0000",
-      "published_display": "27.12.2026 · 18:59 Uhr"
-    },
-    {
       "title": "Karibik-Staaten: Staatenbund Caricom will zwischen Kuba und den USA vermitteln",
       "summary": "Der Karibik-Staatenbund Caricom bietet sich als Vermittler zwischen Kuba und den USA an. Er forderte »äußere Kräfte« auf, die Region nicht zu destabilisieren.",
       "image": "https://img.zeit.de/politik/ausland/2026-12/caricom-kuba-usa-vermittlung-trump-bild/original__640x360",
@@ -59,76 +155,12 @@
       "published_display": "27.12.2026 · 18:46 Uhr"
     },
     {
-      "title": "Landkreis Diepholz: 15-Jähriger findet Panzermine in Wald",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/15-jaehriger-findet-panzermine-in-wald-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/15-jaehriger-findet-panzermine-in-wald",
-      "published": "Sun, 27 Dec 2026 18:28:41 -0000",
-      "published_display": "27.12.2026 · 18:28 Uhr"
-    },
-    {
-      "title": "Premier League: Manchester United siegt und verlässt das Tabellenende",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/manchester-united-siegt-und-verlaesst-das-tabellenende-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/manchester-united-siegt-und-verlaesst-das-tabellenende",
-      "published": "Sun, 27 Dec 2026 18:26:28 -0000",
-      "published_display": "27.12.2026 · 18:26 Uhr"
-    },
-    {
-      "title": "Trauer: Eiskunstlauf-Trainerlegende Tatjana Tarassowa ist tot",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/eiskunstlauf-trainerlegende-tatjana-tarassowa-ist-tot-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/eiskunstlauf-trainerlegende-tatjana-tarassowa-ist-tot",
-      "published": "Sun, 27 Dec 2026 18:26:00 -0000",
-      "published_display": "27.12.2026 · 18:26 Uhr"
-    },
-    {
       "title": "Nigeria: Mindestens 51 Tote nach mehreren Massenpaniken in Nigeria",
       "summary": "Mindestens 12 Menschen sterben bei einem Gedränge vor dem Anwesen eines nigerianischen Prominenten. Es ist bereits die dritte tödliche Massenpanik in zwei Tagen.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/massenpanik-nigeria-ebonyi-francis-ogbonna-nwifuru-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/massenpanik-nigeria-ebonyi-francis-ogbonna-nwifuru-gxe",
       "published": "Sun, 27 Dec 2026 18:11:51 -0000",
       "published_display": "27.12.2026 · 18:11 Uhr"
-    },
-    {
-      "title": "Heimsieg gegen Oldenburg: Jena gelingt Befreiungsschlag in der Basketball-Bundesliga",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/jena-gelingt-befreiungsschlag-in-der-basketball-bundesliga-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/jena-gelingt-befreiungsschlag-in-der-basketball-bundesliga",
-      "published": "Sun, 27 Dec 2026 18:03:09 -0000",
-      "published_display": "27.12.2026 · 18:03 Uhr"
-    },
-    {
-      "title": "Polizei: Polizei-Jahr 2026: Landtagswahl und gestrandeter Wal",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/polizei-jahr-2026-landtagswahl-und-gestrandeter-wal-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/polizei-jahr-2026-landtagswahl-und-gestrandeter-wal",
-      "published": "Sun, 27 Dec 2026 17:18:41 -0000",
-      "published_display": "27.12.2026 · 17:18 Uhr"
-    },
-    {
-      "title": "Kriminalität: Diebe stehlen Kreuze und Figuren von Friedhöfen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/diebe-stehlen-kreuze-und-figuren-von-friedhoefen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/diebe-stehlen-kreuze-und-figuren-von-friedhoefen",
-      "published": "Sun, 27 Dec 2026 17:18:27 -0000",
-      "published_display": "27.12.2026 · 17:18 Uhr"
-    },
-    {
-      "title": "Besucher niedergetrampelt: Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun",
-      "published": "Sun, 27 Dec 2026 17:10:53 -0000",
-      "published_display": "27.12.2026 · 17:10 Uhr"
-    },
-    {
-      "title": "Farbenfrohe Mode: »Kinder nur in Beige? Das ist so dumm«",
-      "summary": "Dunkle, unauffällige Farben dominieren die Mode. Warum? Designerin Rianna Kounou glaubt: Wir wollen wenig über uns verraten.",
-      "image": "https://img.zeit.de/2026/56/kinder-nur-in-beige-das-ist-so-dumm-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/56/farbenfrohe-mode-rianna-kounou-beige-schwarz-normcore-quiet-luxury",
-      "published": "Sun, 27 Dec 2026 17:05:31 -0000",
-      "published_display": "27.12.2026 · 17:05 Uhr"
     },
     {
       "title": "Stille: Und wenn der Lärm weg wäre, könnten wir die Stille überhaupt ertragen?",
@@ -187,38 +219,6 @@
       "published_display": "27.12.2026 · 15:09 Uhr"
     },
     {
-      "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
-      "summary": "Israels Militär hat bei einem Luftangriff nahe Beirut einen ranghohen Hisbollah-Kommandeur getötet. Libanesische Medien melden weitere israelische Angriffe.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
-      "published": "Sun, 27 Dec 2026 14:53:53 -0000",
-      "published_display": "27.12.2026 · 14:53 Uhr"
-    },
-    {
-      "title": "Ukrainekrieg: Ukraine setzt erstmals eigene ballistische Rakete in Russland ein",
-      "summary": "Zum ersten Mal hat die Ukraine offenbar eine ballistische Rakete aus eigener Produktion auf ein Ziel in Russland gelenkt. Eine Rüstungsfabrik soll getroffen worden sein.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-ballistische-waffe-fire-point-brjansk-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-ballistische-waffe-fire-point-brjansk-gxe",
-      "published": "Sun, 27 Dec 2026 14:49:09 -0000",
-      "published_display": "27.12.2026 · 14:49 Uhr"
-    },
-    {
-      "title": "Tatjana Tarassowa: Legendäre Eiskunstlauf-Trainerin Tarassowa ist gestorben",
-      "summary": "Sie trainierte zahlreiche Olympiasieger und Weltmeister im Eiskunstlauf: Jetzt ist die Russin Tatjana Tarassowa im Alter von 79 Jahren gestorben.",
-      "image": "https://img.zeit.de/sport/2026-12/tatjana-tarassowa-eiskunstlauf-trainerin-gestorben-bild/original__640x360",
-      "link": "https://www.zeit.de/sport/2026-12/tatjana-tarassowa-eiskunstlauf-trainerin-gestorben",
-      "published": "Sun, 27 Dec 2026 14:40:46 -0000",
-      "published_display": "27.12.2026 · 14:40 Uhr"
-    },
-    {
-      "title": "Möglicher US-Angriff auf Kuba: US-Abgeordnete kritisieren Pläne für möglichen Angriff auf Kuba",
-      "summary": "Das US-Militär nährt mit mehreren Aktionen Spekulationen über eine mögliche Intervention in Kuba. Im Kongress gibt es deutliche Kritik – auch von Republikanern.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/us-praeventivschlag-kuba-bill-cassidy-jerry-moran-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/us-praeventivschlag-kuba-bill-cassidy-jerry-moran-gxe",
-      "published": "Sun, 27 Dec 2026 14:00:47 -0000",
-      "published_display": "27.12.2026 · 14:00 Uhr"
-    },
-    {
       "title": "40C3: Der Kongress über die kaputten Dinge",
       "summary": "Der Chaos Computer Club erklärt uns gern, warum unsere Technik kaputt ist. Nun muss er nicht mehr mahnen: Dank KI ist die Kaputtheit überall in den News. Tja.",
       "image": "https://img.zeit.de/digital/2026-12/ccc-congress-chaos-computer-club-hamburg-ki-bild/original__640x360",
@@ -233,14 +233,6 @@
       "link": "https://www.zeit.de/2026/53/taschen-trend-mode-accessoire-statussymbol",
       "published": "Sun, 27 Dec 2026 13:45:40 -0000",
       "published_display": "27.12.2026 · 13:45 Uhr"
-    },
-    {
-      "title": "Jahresrückblick: Warum trinkt die Schweiz so wenig?",
-      "summary": "Wie schlimm war Deutschland, mag die Schweiz das SRF, und gibt es eine Habsburgerkrise? Wir prüfen unsere Thesen für 2026. Plus: Wie viel Alkohol wir trinken.",
-      "image": "https://img.zeit.de/video/2026-08/servus-gruezi-hallo-bymarzenaskubatz-61a5746-1-bild-3/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/jahresrueckblick-thesen-alkohol-konsum-alpenpodcast-videopodcast",
-      "published": "Sun, 27 Dec 2026 13:38:56 -0000",
-      "published_display": "27.12.2026 · 13:38 Uhr"
     },
     {
       "title": "Kamerun: 21 Tote bei Massenpanik vor Konzert des Rappers Tiakola in Kamerun",
@@ -443,14 +435,6 @@
       "published_display": "26.12.2026 · 12:37 Uhr"
     },
     {
-      "title": "Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben",
-      "summary": "Nach sechs Wochen am Flughafen München sind eine syrische Mutter und ihre Tochter wohl aus Deutschland ausgewiesen worden. SPD und Linke kritisieren die Abschiebung.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe",
-      "published": "Sat, 26 Dec 2026 12:02:17 -0000",
-      "published_display": "26.12.2026 · 12:02 Uhr"
-    },
-    {
       "title": "Videospiele: Zusammen zocken! Aber was? Wir haben da einige Empfehlungen",
       "summary": "Von Partyspielen bis zu komplexen Zwei-Personen-Abenteuern: Hier kommen Videospiele-Tipps für Anfänger und erfahrene Spielerinnen, für Kinder und für Erwachsene.",
       "image": "https://img.zeit.de/digital/games/2026-12/big-walk-bild/original__640x360",
@@ -561,14 +545,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/grippe-welle-erkrankung-symptome-influenza",
       "published": "Fri, 25 Dec 2026 10:51:29 -0000",
       "published_display": "25.12.2026 · 10:51 Uhr"
-    },
-    {
-      "title": "Caroline Wahl: Ciao, Chatti",
-      "summary": "Natürlich hat auch die Schriftstellerin Caroline Wahl die KI mit Fragen überhäuft. Aber jetzt reicht’s. Ein radikaler Abschied",
-      "image": "https://img.zeit.de/2026/56/caroline-wahl-chatgpt-kuenstliche-intelligenz-alltag-bild/original__640x360",
-      "link": "https://www.zeit.de/2026/56/caroline-wahl-chatgpt-kuenstliche-intelligenz-alltag",
-      "published": "Fri, 25 Dec 2026 08:55:13 -0000",
-      "published_display": "25.12.2026 · 08:55 Uhr"
     },
     {
       "title": "Krankengeld: Verbände kritisieren aufdringliche Anrufe bei Krankengeldbeziehern",
