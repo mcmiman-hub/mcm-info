@@ -1,30 +1,118 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-26T22:41:34.320407+00:00",
+  "updated": "2026-12-27T01:57:17.876805+00:00",
   "items": [
+    {
+      "title": "SPD: Tim Klüssendorf kündigt außenpolitische Wende in der SPD an",
+      "summary": "Der SPD‑Generalsekretär stellt Änderungen bei der Außenpolitik seiner Partei in Aussicht. Man wolle wieder mehr »über Friedensperspektiven und Diplomatie« diskutieren.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-generalsekretaer-tim-kluessendorf-bild-2/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/spd-aussenpolitik-sicherheitspolitik-rit-muetzenich-ralf-stegner-ukraine-leitantrag",
+      "published": "Sun, 27 Dec 2026 01:16:07 -0000",
+      "published_display": "27.12.2026 · 01:16 Uhr"
+    },
+    {
+      "title": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
+      "summary": "Die USA haben mehrere Maschinen an den südlichen Zipfel des Landes verlegt. Mit der Stationierung in der Nähe Kubas steigen Sorgen vor einem Militäreinsatz auf der Insel.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe",
+      "published": "Sun, 27 Dec 2026 01:10:21 -0000",
+      "published_display": "27.12.2026 · 01:10 Uhr"
+    },
+    {
+      "title": "Kriminalität: Bluttat in Florida: Drei Kinder und eine Frau erstochen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/bluttat-in-florida-drei-kinder-und-eine-frau-erstochen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/bluttat-in-florida-drei-kinder-und-eine-frau-erstochen",
+      "published": "Sun, 27 Dec 2026 00:32:44 -0000",
+      "published_display": "27.12.2026 · 00:32 Uhr"
+    },
+    {
+      "title": "Deutsche Bahn: Netzagentur-Chef kritisiert Baustellen-Management der Bahn",
+      "summary": "Die Bahn informiere nicht rechtzeitig über Baustellen, sagt der Chef der Bundesnetzagentur. Verkehrsunternehmen und Fahrgäste könnten so nicht angemessen reagieren.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/bauarbeiten-auf-der-ice-strecke-berlin-hannover-bild/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme",
+      "published": "Sun, 27 Dec 2026 00:21:42 -0000",
+      "published_display": "27.12.2026 · 00:21 Uhr"
+    },
+    {
+      "title": "Verkehr: Mehrere Menschen bei Unfall auf A8 verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/mehrere-menschen-bei-unfall-auf-a8-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/mehrere-menschen-bei-unfall-auf-a8-verletzt",
+      "published": "Sun, 27 Dec 2026 00:13:10 -0000",
+      "published_display": "27.12.2026 · 00:13 Uhr"
+    },
+    {
+      "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/ausschreitungen-bei-protesten-gegen-regierung-in-israel-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/ausschreitungen-bei-protesten-gegen-regierung-in-israel",
+      "published": "Sun, 27 Dec 2026 00:09:24 -0000",
+      "published_display": "27.12.2026 · 00:09 Uhr"
+    },
+    {
+      "title": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/kretschmer-koalitionsbruch-im-bund-waere-harakiri-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/kretschmer-koalitionsbruch-im-bund-waere-harakiri",
+      "published": "Sun, 27 Dec 2026 00:00:05 -0000",
+      "published_display": "27.12.2026 · 00:00 Uhr"
+    },
     {
       "title": "Polizeieinsatz: Schussgeräusch in München - ein Verletzter",
       "summary": "",
       "image": "https://img.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter-image-group/original__640x360",
       "link": "https://www.zeit.de/news/2026-12/26/schussgeraeusch-in-muenchen-ein-verletzter",
-      "published": "Sat, 26 Dec 2026 22:13:35 -0000",
-      "published_display": "26.12.2026 · 22:13 Uhr"
+      "published": "Sat, 26 Dec 2026 23:40:17 -0000",
+      "published_display": "26.12.2026 · 23:40 Uhr"
     },
     {
-      "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
+      "title": "Spannungen mit Kuba: US-Luftwaffe verlegt Tankflugzeuge nach Florida",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/polizei-stockt-einsatzkraefte-vor-protest-in-tel-aviv-auf",
-      "published": "Sat, 26 Dec 2026 22:13:19 -0000",
-      "published_display": "26.12.2026 · 22:13 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/27/us-luftwaffe-verlegt-tankflugzeuge-nach-florida-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/us-luftwaffe-verlegt-tankflugzeuge-nach-florida",
+      "published": "Sat, 26 Dec 2026 23:39:04 -0000",
+      "published_display": "26.12.2026 · 23:39 Uhr"
     },
     {
-      "title": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
+      "title": "El Niño: Tausende müssen in Paraguay wegen El Niño ihr Zuhause verlassen",
+      "summary": "Hunderttausende sind in Paraguay von Überschwemmungen und starken Regenfällen betroffen. Die 7. 500-Einwohner-Stadt Alberdi in Paraguay soll vollständig evakuiert werden.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/paraguay-urges-preventive-evacuation-in-flood-threatened-alberdi-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/alberdi-paraguay-evakuierung-fluss-el-nino",
+      "published": "Sat, 26 Dec 2026 23:17:05 -0000",
+      "published_display": "26.12.2026 · 23:17 Uhr"
+    },
+    {
+      "title": "Wetter: Hitzewelle in Brasilien mit Temperaturen über 40 Grad",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa",
-      "published": "Sat, 26 Dec 2026 22:00:19 -0000",
-      "published_display": "26.12.2026 · 22:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/27/hitzewelle-in-brasilien-mit-temperaturen-ueber-40-grad-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/hitzewelle-in-brasilien-mit-temperaturen-ueber-40-grad",
+      "published": "Sat, 26 Dec 2026 23:11:04 -0000",
+      "published_display": "26.12.2026 · 23:11 Uhr"
+    },
+    {
+      "title": "Gesundheitsreform: Krankenkassen kritisieren 7-Tage-Garantie für Facharzttermine",
+      "summary": "Der Bundesgesundheitsminister strebt für dringende Facharzttermine eine Vergabezeit von sieben Tagen an. Die Krankenkassen fordern Fristen, die dem Bedarf gerecht werden.",
+      "image": "https://img.zeit.de/gesundheit/2026-12/facharzttermine-carsten-linnemann-cdu-krankenkassen-7-tage-garantie-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/facharzttermine-carsten-linnemann-cdu-krankenkassen-7-tage-garantie",
+      "published": "Sat, 26 Dec 2026 23:10:55 -0000",
+      "published_display": "26.12.2026 · 23:10 Uhr"
+    },
+    {
+      "title": "OSZE: OSZE einigt sich auf Vorsitzstaaten für die nächsten vier Jahre",
+      "summary": "Der OSZE ist in letzter Minute ein diplomatischer Durchbruch gelungen. Norwegen, Aserbaidschan, Österreich und Armenien übernehmen den Vorsitz in den nächsten Jahren.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/ignazio-cassis-verlaesst-den-nationalratsaal-in-bern-nach-der-wahl-zum-bundespraesidenten-2027/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/osze-vorsitz-norwegen-aserbaidschan-oesterreich-armenien",
+      "published": "Sat, 26 Dec 2026 23:05:48 -0000",
+      "published_display": "26.12.2026 · 23:05 Uhr"
+    },
+    {
+      "title": "Unterstützung für AfD-Vorhaben: SPD-Generalsekretär warnt CDU in Sachsen-Anhalt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/spd-generalsekretaer-warnt-cdu-in-sachsen-anhalt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/spd-generalsekretaer-warnt-cdu-in-sachsen-anhalt",
+      "published": "Sat, 26 Dec 2026 23:01:04 -0000",
+      "published_display": "26.12.2026 · 23:01 Uhr"
     },
     {
       "title": "Libanon: Israel fliegt erstmals seit Monaten wieder Angriff nahe Beirut",
@@ -35,30 +123,6 @@
       "published_display": "26.12.2026 · 21:59 Uhr"
     },
     {
-      "title": "Konflikt im Libanon: Hisbollah-Proteste im Libanon - Flüge werden gestrichen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/nach-kurzer-pause-hisbollah-im-libanon-protestiert-weiter-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/nach-kurzer-pause-hisbollah-im-libanon-protestiert-weiter",
-      "published": "Sat, 26 Dec 2026 21:59:01 -0000",
-      "published_display": "26.12.2026 · 21:59 Uhr"
-    },
-    {
-      "title": "Israel-Hisbollah-Konflikt: Erstmals seit Monaten greift Israel wieder nahe Beirut an",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet",
-      "published": "Sat, 26 Dec 2026 21:54:23 -0000",
-      "published_display": "26.12.2026 · 21:54 Uhr"
-    },
-    {
-      "title": "Transfer im Winter?: Berichte: FC Bayern mit Interesse an Engländer Rashford",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/berichte-fc-bayern-mit-interesse-an-englaender-rashford-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/berichte-fc-bayern-mit-interesse-an-englaender-rashford",
-      "published": "Sat, 26 Dec 2026 21:51:52 -0000",
-      "published_display": "26.12.2026 · 21:51 Uhr"
-    },
-    {
       "title": "»Tatort« Köln: Alles mit der Brechstange",
       "summary": "Im Kölner Weihnachts-»Tatort« wird zwischen Mehl und Milch ein Bäckergeselle erschlagen. So recht mag hier nichts aufgehen.",
       "image": "https://img.zeit.de/feuilleton/2026-12/tatort-koeln-ard-die-guten-leute-baeckerei-bild/original__640x360",
@@ -67,25 +131,9 @@
       "published_display": "26.12.2026 · 21:10 Uhr"
     },
     {
-      "title": "Basketball-Bundesliga: Chemnitz bleibt Angstgegner des MBC",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/chemnitz-bleibt-angstgegner-des-mbc-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/chemnitz-bleibt-angstgegner-des-mbc",
-      "published": "Sat, 26 Dec 2026 21:09:47 -0000",
-      "published_display": "26.12.2026 · 21:09 Uhr"
-    },
-    {
-      "title": "Kriminalität: Tödliche Schüsse vor Imbiss in Dresden - Festnahme",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei",
-      "published": "Sat, 26 Dec 2026 21:07:20 -0000",
-      "published_display": "26.12.2026 · 21:07 Uhr"
-    },
-    {
-      "title": "Tel Aviv: Erneute Auseinandersetzungen bei Protesten gegen israelische Regierung",
-      "summary": "Ein großes Polizeiaufgebot begleitet neue Proteste gegen die Regierung unter Ministerpräsident Gadi Eisenkot in Tel Aviv. Wieder kommt es zu Ausschreitungen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/rechte-demonstranten-blockieren-autobahn-bei-protest-gegen-regierung-von-ministerpraesident-gadi-eisenkot/original__640x360",
+      "title": "Tel Aviv: Zusammenstöße bei erneuten Protesten gegen israelische Regierung",
+      "summary": "Bei neuerlichen Protesten gegen die Regierung von Ministerpräsident Gadi Eisenkot wurden mehrere Polizisten verletzt. Ex-Premier Netanjahu hatte zu den Demos aufgerufen.",
+      "image": "https://img.zeit.de/politik/2026-12/tel-aviv-protest-regierung/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
       "published": "Sat, 26 Dec 2026 20:35:56 -0000",
       "published_display": "26.12.2026 · 20:35 Uhr"
@@ -113,14 +161,6 @@
       "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
       "published": "Sat, 26 Dec 2026 18:53:40 -0000",
       "published_display": "26.12.2026 · 18:53 Uhr"
-    },
-    {
-      "title": "Tod der Mutter: Was ich dir noch sagen wollte",
-      "summary": "Nach dem Tod meiner Mutter gibt es jeden Tag Kleinigkeiten, Alltäglichkeiten, die ich ihr gerne erzählen würde. Geht es anderen auch so? Eine Suche nach ungesagten Sätzen",
-      "image": "https://img.zeit.de/zeit-magazin/2026/56/6410035215112-still/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026/56/tod-mutter-trauer-alltag-abschied",
-      "published": "Sat, 26 Dec 2026 17:57:27 -0000",
-      "published_display": "26.12.2026 · 17:57 Uhr"
     },
     {
       "title": "Internationale Raumstation ISS: ISS-Astronauten müssen weiteren Außeneinsatz durchführen",
@@ -203,52 +243,12 @@
       "published_display": "26.12.2026 · 13:01 Uhr"
     },
     {
-      "title": "Israel: Israelische Polizei bereitet sich auf neue Ausschreitungen vor",
-      "summary": "Anhänger von Benjamin Netanjahu wollen erneut gegen die neue Regierung protestieren. Vor einer Woche hatte es am Rande von Protesten schwere Ausschreitungen gegeben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/proteste-israel-tel-aviv-gadi-eisenkot-benjamin-netanjahu-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-tel-aviv-gadi-eisenkot-benjamin-netanjahu-gxe",
-      "published": "Sat, 26 Dec 2026 12:52:45 -0000",
-      "published_display": "26.12.2026 · 12:52 Uhr"
-    },
-    {
-      "title": "Sheikh Hasina: Bangladeschs Ex-Regierungschefin plant Heimkehr trotz Todesurteils",
-      "summary": "Sheikh Hasina wurde in ihrer Heimat zum Tode verurteilt. Dennoch will Bangladeschs ehemalige Regierungschefin in wenigen Tagen aus dem indischen Exil zurückkehren.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-indien-todesurteil-rueckkehr-grenze-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-indien-todesurteil-rueckkehr-grenze-gxe",
-      "published": "Sat, 26 Dec 2026 12:40:47 -0000",
-      "published_display": "26.12.2026 · 12:40 Uhr"
-    },
-    {
       "title": "Islamismus : Islamistischer Gefährder in Berlin wieder frei",
       "summary": "Ein in Präventivhaft genommener islamistischer Gefährder ist in Berlin wieder freigekommen. Er wird weiterhin überwacht. Trotz Verbots hatte er Weihnachtsmärkte betreten.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/islamistischer-gefaehrder-berlin-polizei-unterbindungsgewahrsam-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/islamistischer-gefaehrder-berlin-polizei-unterbindungsgewahrsam-gxe",
       "published": "Sat, 26 Dec 2026 12:37:36 -0000",
       "published_display": "26.12.2026 · 12:37 Uhr"
-    },
-    {
-      "title": "Deutscher Wetterdienst: Wetterdienst rechnet vor Jahreswechsel mit viel Regen und Wind",
-      "summary": "In der nachweihnachtlichen Woche ziehen neue Regengebiete über Deutschland. Besonders in höheren Lagen und an der Küste wird es laut Wetterdienst windig bis stürmisch.",
-      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/wetter-deutschland-sturm-wind-redeutsch-wetterdienst-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/umwelt/2026-12/wetter-deutschland-sturm-wind-redeutsch-wetterdienst-gxe",
-      "published": "Sat, 26 Dec 2026 12:18:59 -0000",
-      "published_display": "26.12.2026 · 12:18 Uhr"
-    },
-    {
-      "title": "Irankrieg: Irakische Miliz reklamiert Angriff auf US-Basis in Kuwait für sich",
-      "summary": "Eine mit dem Iran verbündete Miliz im Irak hat nach eigenen Angaben einen US-Stützpunkt in Kuwait angegriffen. Zudem droht sie mit weiteren Attacken in Bagdad.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe",
-      "published": "Sat, 26 Dec 2026 12:16:46 -0000",
-      "published_display": "26.12.2026 · 12:16 Uhr"
-    },
-    {
-      "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
-      "summary": "Inmitten der Spannungen zwischen den USA und Kuba haben Touristen ein US-Kriegsschiff vor der kubanischen Küste gesichtet. Zu den Gründen schweigt das US-Militär.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
-      "published": "Sat, 26 Dec 2026 12:03:26 -0000",
-      "published_display": "26.12.2026 · 12:03 Uhr"
     },
     {
       "title": "Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben",
@@ -395,14 +395,6 @@
       "published_display": "25.12.2026 · 23:29 Uhr"
     },
     {
-      "title": "Erdrutsch in Peru: Zahl der Toten nach Lawine in Peru auf mindestens 73 gestiegen",
-      "summary": "Im Südosten Perus hat eine Schlamm- und Gerölllawine Menschen, Fahrzeuge und Häuser mitgerissen. Viele Personen werden vermisst, der Tod von 73 Personen ist bestätigt.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdrutsch-peru-san-gaban-schlammlawine-keiko-fujimori-el-nino-gxe",
-      "published": "Fri, 25 Dec 2026 20:21:06 -0000",
-      "published_display": "25.12.2026 · 20:21 Uhr"
-    },
-    {
       "title": "Weihnachen auf TikTok: Ein weihnachtliches Antibrot (äh, Antidot)",
       "summary": "Unsere Kolumnistin sucht bei TikTok nach Weihnachtsstimmung. Als sie schon aufgeben will, findet sie einen Mann, der das Christstollen-Schneiden perfektioniert.",
       "image": "https://img.zeit.de/digital/2026-12/internet-kolumne-rose-weihnachten-bild/original__640x360",
@@ -465,14 +457,6 @@
       "link": "https://www.zeit.de/2026/56/bergkristall-adalbert-stifter-erzaehlung-weihnachten-alpen",
       "published": "Fri, 25 Dec 2026 08:54:10 -0000",
       "published_display": "25.12.2026 · 08:54 Uhr"
-    },
-    {
-      "title": "Scheidungskosten: Das kostet die Scheidung wirklich",
-      "summary": "Ein Ehepaar hat für uns aufgeschlüsselt, wie viel Geld es durch die Trennung verloren hat. Welche Möglichkeiten Paare haben und was Getrennte beachten sollten.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/scheidung-kosten-kinder-eigentumswohnung-anwalt-unterhalt-bild-2/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/scheidung-kosten-kinder-eigentumswohnung-anwalt-unterhalt",
-      "published": "Fri, 25 Dec 2026 08:52:33 -0000",
-      "published_display": "25.12.2026 · 08:52 Uhr"
     },
     {
       "title": "Harry Potter: Ich war noch nie in Hogwarts",
@@ -641,14 +625,6 @@
       "link": "https://www.zeit.de/zeit-wissen/2026/06/tourettesyndrom-tics-fluchen-zuckungen-neurologie",
       "published": "Thu, 17 Dec 2026 09:55:10 -0000",
       "published_display": "17.12.2026 · 09:55 Uhr"
-    },
-    {
-      "title": "Bluttests: Gib mir einen Tropfen Blut, und ich sag dir, ob du krank wirst",
-      "summary": "Zehn Jahre nach dem Theranos-Skandal versprechen Start-ups wieder, aus winzigen Proben Krankheiten vorherzusagen. Aber ist die Wissenschaft wirklich so weit?",
-      "image": "https://img.zeit.de/gesundheit/2026-12/bluttests-blutprobe-medizinische-forschung-theranos-elizabeth-holmes-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/bluttests-blutprobe-medizinische-forschung-theranos-elizabeth-holmes",
-      "published": "Wed, 16 Dec 2026 07:49:19 -0000",
-      "published_display": "16.12.2026 · 07:49 Uhr"
     }
   ]
 }
