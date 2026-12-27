@@ -1,78 +1,182 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-27T15:42:25.365778+00:00",
+  "updated": "2026-12-27T20:08:00.270004+00:00",
   "items": [
     {
-      "title": "Vergesellschaftung: Vonovia-Chef will nicht mehr mit Linke sprechen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/bericht-vonovia-chef-will-nicht-mehr-mit-linke-sprechen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/bericht-vonovia-chef-will-nicht-mehr-mit-linke-sprechen",
-      "published": "Sun, 27 Dec 2026 15:36:36 -0000",
-      "published_display": "27.12.2026 · 15:36 Uhr"
+      "title": "US-Präsident: Donald Trump will Überweisungen nach Somalia per Dekret verbieten",
+      "summary": "Donald Trump beschuldigt Somalier, in den USA Sozialleistungen zu plündern und in ihre Heimat zu überweisen. Der US-Präsident will Geldtransfers nach Somalia unterbinden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier",
+      "published": "Sun, 27 Dec 2026 19:59:37 -0000",
+      "published_display": "27.12.2026 · 19:59 Uhr"
     },
     {
-      "title": "Deutsche Eishockey Liga: 12-Tore-Spektakel: Eisbären Berlin gewinnen in Wolfsburg",
+      "title": "Unfallverursacher gesucht: Unfall auf A61: 65-Jähriger schwer verletzt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/12-tore-spektakel-eisbaeren-berlin-gewinnen-in-wolfsburg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/12-tore-spektakel-eisbaeren-berlin-gewinnen-in-wolfsburg",
-      "published": "Sun, 27 Dec 2026 15:30:54 -0000",
-      "published_display": "27.12.2026 · 15:30 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/27/schwerer-verkehrsunfall-auf-a61-fahrbahn-gesperrt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/schwerer-verkehrsunfall-auf-a61-fahrbahn-gesperrt",
+      "published": "Sun, 27 Dec 2026 19:44:39 -0000",
+      "published_display": "27.12.2026 · 19:44 Uhr"
+    },
+    {
+      "title": "Kontaktabbruch zum Vater: Ich möchte meinen Namen mögen, statt ihn nur auszuhalten",
+      "summary": "Unsere Autorin hat keinen Kontakt zu ihrem Vater. Nun soll sein Nachname endlich aus ihrem Leben verschwinden. Denn ein Name hält ein Leben wie eine Klammer zusammen.",
+      "image": "https://img.zeit.de/familie/2026-12/kontaktabbruch-vater-namensaenderung-namensrecht-bild-2/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/kontaktabbruch-vater-namensaenderung-namensrecht",
+      "published": "Sun, 27 Dec 2026 19:02:17 -0000",
+      "published_display": "27.12.2026 · 19:02 Uhr"
+    },
+    {
+      "title": "Gaza: Israel fliegt neue Welle von Luftangriffen im Libanon",
+      "summary": "Unter dem neuen Ministerpräsidenten Eisenkot weitet Israel seine Angriffe auf den Libanon wieder aus. Der libanesische Zivilschutz meldet zwei Verletzte. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/krieg-gaza-israel-hamas-libanon/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2025-10/krieg-gaza-israel-hamas-liveblog",
+      "published": "Sun, 27 Dec 2026 19:02:09 -0000",
+      "published_display": "27.12.2026 · 19:02 Uhr"
+    },
+    {
+      "title": "New-Adult-Romane: »Das nennt man die heilige Dreifaltigkeit der Sexszene«",
+      "summary": "Millionen feiern New-Adult-Romane, Kritiker nennen sie »Hirnpest«. Wie schreibt man in zwei Monaten einen Bestseller – und über Sex, ohne dass es schwülstig ist?",
+      "image": "https://img.zeit.de/campus/2027/01/sex-gehoert-zum-leben-also-wird-sex-auch-in-unseren-buechern-erzaehlt-bild-1/original__640x360",
+      "link": "https://www.zeit.de/campus/2027/01/new-adult-romane-bianca-iosivoni-sarah-sprinz-ava-reed-buecher",
+      "published": "Sun, 27 Dec 2026 19:00:47 -0000",
+      "published_display": "27.12.2026 · 19:00 Uhr"
+    },
+    {
+      "title": "Kuba: »Ein Krieg wäre eine Katastrophe«",
+      "summary": "Die Sorge vor einem Militäreinsatz der USA in Kuba wächst. Viele Menschen in Havanna wünschen sich Veränderung, aber fürchten die Folgen eines Kriegs.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/kuba-usa-angriff-plaene-militaereinsatz-donald-trump-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-angriff-plaene-militaereinsatz-donald-trump",
+      "published": "Sun, 27 Dec 2026 18:59:15 -0000",
+      "published_display": "27.12.2026 · 18:59 Uhr"
+    },
+    {
+      "title": "Karibik-Staaten: Staatenbund Caricom will zwischen Kuba und den USA vermitteln",
+      "summary": "Der Karibik-Staatenbund Caricom bietet sich als Vermittler zwischen Kuba und den USA an. Er forderte »äußere Kräfte« auf, die Region nicht zu destabilisieren.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/caricom-kuba-usa-vermittlung-trump-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/caricom-kuba-usa-vermittlung-trump",
+      "published": "Sun, 27 Dec 2026 18:46:36 -0000",
+      "published_display": "27.12.2026 · 18:46 Uhr"
+    },
+    {
+      "title": "Landkreis Diepholz: 15-Jähriger findet Panzermine in Wald",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/15-jaehriger-findet-panzermine-in-wald-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/15-jaehriger-findet-panzermine-in-wald",
+      "published": "Sun, 27 Dec 2026 18:28:41 -0000",
+      "published_display": "27.12.2026 · 18:28 Uhr"
+    },
+    {
+      "title": "Premier League: Manchester United siegt und verlässt das Tabellenende",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/manchester-united-siegt-und-verlaesst-das-tabellenende-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/manchester-united-siegt-und-verlaesst-das-tabellenende",
+      "published": "Sun, 27 Dec 2026 18:26:28 -0000",
+      "published_display": "27.12.2026 · 18:26 Uhr"
+    },
+    {
+      "title": "Trauer: Eiskunstlauf-Trainerlegende Tatjana Tarassowa ist tot",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/eiskunstlauf-trainerlegende-tatjana-tarassowa-ist-tot-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/eiskunstlauf-trainerlegende-tatjana-tarassowa-ist-tot",
+      "published": "Sun, 27 Dec 2026 18:26:00 -0000",
+      "published_display": "27.12.2026 · 18:26 Uhr"
+    },
+    {
+      "title": "Nigeria: Mindestens 51 Tote nach mehreren Massenpaniken in Nigeria",
+      "summary": "Mindestens 12 Menschen sterben bei einem Gedränge vor dem Anwesen eines nigerianischen Prominenten. Es ist bereits die dritte tödliche Massenpanik in zwei Tagen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/massenpanik-nigeria-ebonyi-francis-ogbonna-nwifuru-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/massenpanik-nigeria-ebonyi-francis-ogbonna-nwifuru-gxe",
+      "published": "Sun, 27 Dec 2026 18:11:51 -0000",
+      "published_display": "27.12.2026 · 18:11 Uhr"
+    },
+    {
+      "title": "Heimsieg gegen Oldenburg: Jena gelingt Befreiungsschlag in der Basketball-Bundesliga",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/jena-gelingt-befreiungsschlag-in-der-basketball-bundesliga-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/jena-gelingt-befreiungsschlag-in-der-basketball-bundesliga",
+      "published": "Sun, 27 Dec 2026 18:03:09 -0000",
+      "published_display": "27.12.2026 · 18:03 Uhr"
+    },
+    {
+      "title": "Polizei: Polizei-Jahr 2026: Landtagswahl und gestrandeter Wal",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/polizei-jahr-2026-landtagswahl-und-gestrandeter-wal-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/polizei-jahr-2026-landtagswahl-und-gestrandeter-wal",
+      "published": "Sun, 27 Dec 2026 17:18:41 -0000",
+      "published_display": "27.12.2026 · 17:18 Uhr"
+    },
+    {
+      "title": "Kriminalität: Diebe stehlen Kreuze und Figuren von Friedhöfen",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/diebe-stehlen-kreuze-und-figuren-von-friedhoefen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/diebe-stehlen-kreuze-und-figuren-von-friedhoefen",
+      "published": "Sun, 27 Dec 2026 17:18:27 -0000",
+      "published_display": "27.12.2026 · 17:18 Uhr"
+    },
+    {
+      "title": "Besucher niedergetrampelt: Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/27/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/27/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun",
+      "published": "Sun, 27 Dec 2026 17:10:53 -0000",
+      "published_display": "27.12.2026 · 17:10 Uhr"
+    },
+    {
+      "title": "Farbenfrohe Mode: »Kinder nur in Beige? Das ist so dumm«",
+      "summary": "Dunkle, unauffällige Farben dominieren die Mode. Warum? Designerin Rianna Kounou glaubt: Wir wollen wenig über uns verraten.",
+      "image": "https://img.zeit.de/2026/56/kinder-nur-in-beige-das-ist-so-dumm-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/56/farbenfrohe-mode-rianna-kounou-beige-schwarz-normcore-quiet-luxury",
+      "published": "Sun, 27 Dec 2026 17:05:31 -0000",
+      "published_display": "27.12.2026 · 17:05 Uhr"
+    },
+    {
+      "title": "Stille: Und wenn der Lärm weg wäre, könnten wir die Stille überhaupt ertragen?",
+      "summary": "Die Welt ist laut und lauter geworden. Oder sind wir nur empfindlicher? Am leisesten Ort des Kontinents lernt man die Stille anders verstehen.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/stille-grossstadtlaerm-manchester-anechoic-chamber-salford-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/stille-grossstadtlaerm-manchester-anechoic-chamber-salford",
+      "published": "Sun, 27 Dec 2026 17:03:18 -0000",
+      "published_display": "27.12.2026 · 17:03 Uhr"
+    },
+    {
+      "title": "Feuerwerk und Böller: Bundespolizei verschärft Grenzkontrollen vor Silvester",
+      "summary": "Kurz vor dem Jahreswechsel ist die Polizei auf der Suche nach illegalem Feuerwerk. Die Gewerkschaft der Polizei kritisiert die vertagte Entscheidung zum Böllerverbot.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/grenzkontrollen-silvester-bundespolizei-illegale-boeller-andreas-rosskopf-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/grenzkontrollen-silvester-bundespolizei-illegale-boeller-andreas-rosskopf-gxe",
+      "published": "Sun, 27 Dec 2026 16:46:41 -0000",
+      "published_display": "27.12.2026 · 16:46 Uhr"
+    },
+    {
+      "title": "Luka Mucic: Vonovia-Chef Mucic lehnt Gespräch mit der Linken ab",
+      "summary": "Der Chef des Immobilienkonzerns Vonovia wirft der Linken »eine diffamierende Sprache« vor. Zu einem Gespräch über die Wohnungspolitik ist Luka Mucic nicht mehr bereit.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/vonovia-luka-mucic-berlin-linke-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/vonovia-luka-mucic-linke-berlin",
+      "published": "Sun, 27 Dec 2026 16:36:27 -0000",
+      "published_display": "27.12.2026 · 16:36 Uhr"
     },
     {
       "title": "Verbraucherumfrage: Mehrheit der Deutschen blickt pessimistisch in die Zukunft",
       "summary": "Wirtschaftskrisen und Inflation belasten deutsche Haushalte. Einer Verbraucherumfrage zufolge sorgt sich mehr als die Hälfte der Deutschen um die eigene Zukunft.",
-      "image": "",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/pessimismus-deutschland-umfrage-ey-zukunft-finanzielle-lage-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/pessimismus-deutschland-umfrage-ey-zukunft-finanzielle-lage-gxe",
-      "published": "Sun, 27 Dec 2026 15:30:41 -0000",
-      "published_display": "27.12.2026 · 15:30 Uhr"
+      "published": "Sun, 27 Dec 2026 16:03:06 -0000",
+      "published_display": "27.12.2026 · 16:03 Uhr"
     },
     {
-      "title": "Prozess wegen Mordes: 60-Jährige erstochen - Schwiegersohn wegen Mordes angeklagt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/60-jaehrige-erstochen-schwiegersohn-wegen-mordes-angeklagt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/60-jaehrige-erstochen-schwiegersohn-wegen-mordes-angeklagt",
-      "published": "Sun, 27 Dec 2026 15:30:00 -0000",
-      "published_display": "27.12.2026 · 15:30 Uhr"
+      "title": "Irankrieg: Iran will nukleare Aktivitäten »stärker als zuvor« fortsetzen",
+      "summary": "Der Chef ​von Irans Atomenergiebehörde, Eslami, lehnt Gespräche über das Atomprogramm ab. Einen Transfer von angereichertem Uran ins Ausland schließt er aus. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/iran-mohammed-eslami-atomenergie-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "published": "Sun, 27 Dec 2026 15:46:51 -0000",
+      "published_display": "27.12.2026 · 15:46 Uhr"
     },
     {
-      "title": "Verfolgungsjagd: Zwei Männer nach Einbruch in Apotheke in U-Haft",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/zwei-maenner-nach-einbruch-in-apotheke-in-u-haft-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/zwei-maenner-nach-einbruch-in-apotheke-in-u-haft",
-      "published": "Sun, 27 Dec 2026 15:27:23 -0000",
-      "published_display": "27.12.2026 · 15:27 Uhr"
-    },
-    {
-      "title": "Teilausfälle und Verspätungen: Erdrutsch: Bahnstrecke bei Gummersbach gesperrt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/erdrutsch-bahnstrecke-bei-gummersbach-gesperrt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/erdrutsch-bahnstrecke-bei-gummersbach-gesperrt",
-      "published": "Sun, 27 Dec 2026 15:21:02 -0000",
-      "published_display": "27.12.2026 · 15:21 Uhr"
-    },
-    {
-      "title": "Schlimmeres verhindert: Autofahrerin sieht Rauch und weckt Hausbewohner",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/autofahrerin-sieht-rauch-und-weckt-hausbewohner-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/autofahrerin-sieht-rauch-und-weckt-hausbewohner",
-      "published": "Sun, 27 Dec 2026 15:12:14 -0000",
-      "published_display": "27.12.2026 · 15:12 Uhr"
-    },
-    {
-      "title": "To-do-Liste: Raus aus dem Dauer-Erledigungs-Modus!",
-      "summary": "Die To-do-Liste treibt uns permanent vor sich her und wird doch nie fertig. Zum Jahresbeginn lohnt sich deswegen eine ganz andere Art von Vorsätzen.",
-      "image": "https://img.zeit.de/arbeit/2026-12/to-do-liste-checkliste-ki-agenten-alltag-bild/original__640x360",
-      "link": "https://www.zeit.de/arbeit/2026-12/to-do-liste-checkliste-ki-agenten-alltag",
-      "published": "Sun, 27 Dec 2026 15:11:38 -0000",
-      "published_display": "27.12.2026 · 15:11 Uhr"
-    },
-    {
-      "title": "Polizeieinsatz: Nach Clubbesuch: Junger Mann verirrt sich auf fremde Couch",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/nach-clubbesuch-junger-mann-verirrt-sich-auf-fremde-couch-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/nach-clubbesuch-junger-mann-verirrt-sich-auf-fremde-couch",
-      "published": "Sun, 27 Dec 2026 15:10:37 -0000",
-      "published_display": "27.12.2026 · 15:10 Uhr"
+      "title": "Vinted: Ihr zockt GTA, ich zocke Vinted",
+      "summary": "Nach Weihnachten herrscht auf Vinted Hochbetrieb. Unpassende Kinderpullis werden verscherbelt, oft für fast kein Geld. Wirtschaftlich Quatsch, aber auch eine Erfüllung.",
+      "image": "https://img.zeit.de/familie/2026-12/vinted-secondhand-familie-kinder-geschenke-bild-2/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/vinted-secondhand-familie-kinder-geschenke",
+      "published": "Sun, 27 Dec 2026 15:45:15 -0000",
+      "published_display": "27.12.2026 · 15:45 Uhr"
     },
     {
       "title": "Image der AfD: Alle so heiter hier",
@@ -81,14 +185,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/image-afd-ulrich-siegmund-alice-weidel-freundlichkeit",
       "published": "Sun, 27 Dec 2026 15:09:58 -0000",
       "published_display": "27.12.2026 · 15:09 Uhr"
-    },
-    {
-      "title": "Gesundheit: Deutlich mehr Keuchhusten-Fälle in diesem Jahr in Berlin",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/27/deutlich-mehr-keuchhusten-faelle-in-diesem-jahr-in-berlin-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/27/deutlich-mehr-keuchhusten-faelle-in-diesem-jahr-in-berlin",
-      "published": "Sun, 27 Dec 2026 15:08:09 -0000",
-      "published_display": "27.12.2026 · 15:08 Uhr"
     },
     {
       "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
@@ -163,28 +259,12 @@
       "published_display": "27.12.2026 · 12:38 Uhr"
     },
     {
-      "title": "SED-Opferbeauftragte: SED-Opferbeauftragte sieht Erinnerungskultur von AfD bedroht",
-      "summary": "Unter der AfD-Regierung in Sachsen-Anhalt werde es Angriffe auf die Erinnerungskultur geben, befürchtet SED-Opferbeauftragte Zupke. Sie will Schutzmaßnahmen treffen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/evelyn-zupke-sed-opferbeauftragte-erinnerungskultur-afd-sachsen-anhalt-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/evelyn-zupke-sed-opferbeauftragte-erinnerungskultur-afd-sachsen-anhalt-gxe",
-      "published": "Sun, 27 Dec 2026 12:29:14 -0000",
-      "published_display": "27.12.2026 · 12:29 Uhr"
-    },
-    {
       "title": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
       "summary": "In Teilen Österreichs besteht weiterhin die Gefahr von Lawinenabgängen. Viele Straßen, besonders in Tirol, sind nicht befahrbar. Auch einen Steinschlag hat es gegeben.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-tirol-strassensperren-schneefall-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-tirol-strassensperren-schneefall-gxe",
       "published": "Sun, 27 Dec 2026 12:21:44 -0000",
       "published_display": "27.12.2026 · 12:21 Uhr"
-    },
-    {
-      "title": "Industriebetriebe in Deutschland: Wirtschaftsverbände gehen von weiterem Abbau von Industriejobs aus",
-      "summary": "Hohe Energiekosten und ausbleibende Reformen werden laut einer Umfrage zu weiterem Stellenabbau in der Industrie führen. Jedes vierte Unternehmen erwägt Streichungen.",
-      "image": "https://img.zeit.de/arbeit/2026-12/industrie-arbeitsplaetze-abbau-verlagerung-produktion-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/arbeit/2026-12/industrie-arbeitsplaetze-abbau-verlagerung-produktion-gxe",
-      "published": "Sun, 27 Dec 2026 11:53:04 -0000",
-      "published_display": "27.12.2026 · 11:53 Uhr"
     },
     {
       "title": "Christentum in Deutschland: Mehr als 50 katholische Kirchen im Jahr 2025 entwidmet",
@@ -201,14 +281,6 @@
       "link": "https://www.zeit.de/2026/56/erkaeltungsforschung-ronald-eccles-common-cold-centre-cardiff",
       "published": "Sun, 27 Dec 2026 11:27:09 -0000",
       "published_display": "27.12.2026 · 11:27 Uhr"
-    },
-    {
-      "title": "Präsidentschaftswahl in Serbien: Das Ende der Autokraten-Ära?",
-      "summary": "Bei der Präsidentschaftswahl in Serbien gibt es einen klaren Favoriten. Außerdem im Mini-Update von »Was jetzt«: US-Kriegsgerät vor Kuba",
-      "image": "https://img.zeit.de/politik/2017-09/illu-podcast-news/original__8ed8a6__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/praesidentschaftswahl-serbien-studentenbewegung-aleksandar-vucic-nachrichtenpodcast",
-      "published": "Sun, 27 Dec 2026 11:09:57 -0000",
-      "published_display": "27.12.2026 · 11:09 Uhr"
     },
     {
       "title": "Ebolaepidemie im Kongo: Mehr als 14.000 Ebolafälle bisher in DR Kongo bestätigt",
@@ -387,14 +459,6 @@
       "published_display": "26.12.2026 · 11:53 Uhr"
     },
     {
-      "title": "Brandenburg: Mann in Therme angeschossen und schwer verletzt",
-      "summary": "In einer Therme in Brandenburg ist ein Mann durch mehrere Schüsse schwer verletzt worden. Mehrere Männer in Bademänteln seien geflüchtet. Laut Polizei läuft die Fahndung.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/schuesse-bad-saarow-therme-brandenburg-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/schuesse-bad-saarow-therme-brandenburg-gxe",
-      "published": "Sat, 26 Dec 2026 11:20:46 -0000",
-      "published_display": "26.12.2026 · 11:20 Uhr"
-    },
-    {
       "title": "Karsten Wildberger: Bundesdigitalminister rät jungen Menschen zu handwerklichen Berufen",
       "summary": "Jungen Menschen empfiehlt Karsten Wildberger angesichts Künstlicher Intelligenz, ein Handwerk zu lernen. Zugleich wünscht er sich mehr Experimentierfreude an Schulen.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/karsten-wildberger-digitalminister-cdu-ki-arbeitsmarkt-gxe-foto-1/original__640x360",
@@ -417,14 +481,6 @@
       "link": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao",
       "published": "Sat, 26 Dec 2026 09:34:26 -0000",
       "published_display": "26.12.2026 · 09:34 Uhr"
-    },
-    {
-      "title": "Silvesterfeuerwerk: Polizeigewerkschaft fordert bundesweites Böllerverbot",
-      "summary": "Die Innenminister haben auf ein Böllerverbot verzichtet. »Ein Menschenleben muss immer mehr wert sein, als das Privileg, ein Feuerwerk zu zünden«, warnt die GdP.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/silvesterfeuerwerk-verbot-gdp-boeller-einsatzkraefte-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/silvesterfeuerwerk-verbot-gdp-boeller-einsatzkraefte-gxe",
-      "published": "Sat, 26 Dec 2026 09:23:34 -0000",
-      "published_display": "26.12.2026 · 09:23 Uhr"
     },
     {
       "title": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
