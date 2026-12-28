@@ -1,102 +1,246 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-28T05:57:02.561077+00:00",
+  "updated": "2026-12-28T16:15:08.973074+00:00",
   "items": [
     {
-      "title": "Wetter: Sturm, Regen und milde Temperaturen zwischen den Jahren",
+      "title": "Proteste in Israel: Rund hundert Festnahmen bei Ausschreitungen in Israel",
+      "summary": "In Israel sind am Wochenende erneut Proteste gegen die neue Regierung von Gadi Eisenkot eskaliert. Rund hundert Menschen wurden festgenommen.",
+      "image": "https://img.zeit.de/video/2026-12/israel-ausschreitungen-tn-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/proteste-israel-gadi-eisenkot-benjamin-netanjahu-gewalt-polizei-arabische-bevoelkerung",
+      "published": "Mon, 28 Dec 2026 16:13:56 -0000",
+      "published_display": "28.12.2026 · 16:13 Uhr"
+    },
+    {
+      "title": "Streit um Steinkohlekraftwerk: Datteln 4: OVG verhandelt im November 2027 erneut",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/sturm-regen-und-milde-temperaturen-zwischen-den-jahren-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/sturm-regen-und-milde-temperaturen-zwischen-den-jahren",
-      "published": "Mon, 28 Dec 2026 05:51:41 -0000",
-      "published_display": "28.12.2026 · 05:51 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/28/datteln-4-ovg-verhandelt-im-november-2027-erneut-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/datteln-4-ovg-verhandelt-im-november-2027-erneut",
+      "published": "Mon, 28 Dec 2026 16:11:44 -0000",
+      "published_display": "28.12.2026 · 16:11 Uhr"
     },
     {
-      "title": "Deutsche Bahn: Bahn bezeichnet nächste Jahre wegen Sanierung als »Geduldsprobe«",
-      "summary": "Für Bahnfahrer werden die kommenden 48 Monate laut DB-Tochter InfraGo eine »Kraftanstrengung und Geduldsprobe«. Das Niveau der Streckensanierung müsse gehalten werden.",
-      "image": "https://img.zeit.de/mobilitaet/2026-12/bahn-baustellen-2027-db-infrago-korridorsanierung-infrastruktur-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2026-12/bahn-baustellen-2027-db-infrago-korridorsanierung-infrastruktur-gxe",
-      "published": "Mon, 28 Dec 2026 05:49:15 -0000",
-      "published_display": "28.12.2026 · 05:49 Uhr"
+      "title": "USA und Kuba: Trump kündigt Gespräche mit Kuba an und droht mit weiteren Schlägen",
+      "summary": "Nach Angaben des US-Präsidenten finden bereits Gespräche mit der kubanischen Führung statt. Sollten diese nicht zufriedenstellen, sei er »noch nicht fertig«. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-trump-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
+      "published": "Mon, 28 Dec 2026 16:09:06 -0000",
+      "published_display": "28.12.2026 · 16:09 Uhr"
     },
     {
-      "title": "Wetter: Wetter in Hessen bleibt wechselhaft und recht mild",
+      "title": "Reisen nach Kuba: Bundesregierung erlässt Reisewarnung für Kuba",
+      "summary": "Nach dem Angriff der USA auf Kuba warnt die Bundesregierung vor Reisen dorthin. »Weitere militärische Operationen« könnten dort derzeit nicht ausgeschlossen werden.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/usa-kuba-drohnenangriff-havanna-reisewarnung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/usa-kuba-drohnenangriff-havanna-reisewarnung-gxe",
+      "published": "Mon, 28 Dec 2026 16:07:33 -0000",
+      "published_display": "28.12.2026 · 16:07 Uhr"
+    },
+    {
+      "title": "Kriminalität: 25-Jähriger nach Geiselnahme in Hagen in der Schweiz gefasst",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/wetter-in-hessen-bleibt-wechselhaft-und-recht-mild-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/wetter-in-hessen-bleibt-wechselhaft-und-recht-mild",
-      "published": "Mon, 28 Dec 2026 05:49:12 -0000",
-      "published_display": "28.12.2026 · 05:49 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/28/25-jaehriger-nach-geiselnahme-in-hagen-in-der-schweiz-gefasst-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/25-jaehriger-nach-geiselnahme-in-hagen-in-der-schweiz-gefasst",
+      "published": "Mon, 28 Dec 2026 16:06:28 -0000",
+      "published_display": "28.12.2026 · 16:06 Uhr"
     },
     {
-      "title": "Sozialstaat: Weniger Geflüchtete beziehen Grundsicherung",
-      "summary": "Die Zahl der Geflüchteten, die Grundsicherung beziehen, ist unter eine Million gesunken. Dadurch sind die Ausgaben für die Leistung erstmals seit 2019 nicht gestiegen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/grundsicherung-gefluechtete-arbeitsagentur-andrea-nahles-jobturbo-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/grundsicherung-gefluechtete-arbeitsagentur-andrea-nahles-jobturbo-gxe",
-      "published": "Mon, 28 Dec 2026 05:38:25 -0000",
-      "published_display": "28.12.2026 · 05:38 Uhr"
+      "title": "US-Angriff auf Kuba: Trump sieht in Kuba »direkte Bedrohung« für die USA",
+      "summary": "Donald Trump behauptet, dass Drohnen aus Kuba binnen weniger Minuten die US-Küste hätten erreichen können. Kubas Staatschef weist dies zurück.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation-trump-pk-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/angriff-kuba-donald-trump-usa-gxe",
+      "published": "Mon, 28 Dec 2026 15:59:16 -0000",
+      "published_display": "28.12.2026 · 15:59 Uhr"
     },
     {
-      "title": "Unfall: Drei Menschen bei Unfall in Hamburg-Horn verletzt",
+      "title": "Notwehr: Patient in Klinik durch Polizeischüsse getötet",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/drei-menschen-bei-unfall-in-hamburg-horn-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/drei-menschen-bei-unfall-in-hamburg-horn-verletzt",
-      "published": "Mon, 28 Dec 2026 05:37:32 -0000",
-      "published_display": "28.12.2026 · 05:37 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/28/patient-in-klinik-durch-polizeischuesse-getoetet-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/patient-in-klinik-durch-polizeischuesse-getoetet",
+      "published": "Mon, 28 Dec 2026 15:58:59 -0000",
+      "published_display": "28.12.2026 · 15:58 Uhr"
     },
     {
-      "title": "Kriminalität: Messerangriff auf der Adenauerallee - Drei Täter flüchtig",
+      "title": "Notfälle: Radioaktiver Stoff löst Feuerwehreinsatz aus",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/messerangriff-auf-der-adenauerallee-drei-taeter-fluechtig-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/messerangriff-auf-der-adenauerallee-drei-taeter-fluechtig",
-      "published": "Mon, 28 Dec 2026 05:35:32 -0000",
-      "published_display": "28.12.2026 · 05:35 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/28/radioaktiver-stoff-loest-feuerwehreinsatz-aus-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/radioaktiver-stoff-loest-feuerwehreinsatz-aus",
+      "published": "Mon, 28 Dec 2026 15:57:12 -0000",
+      "published_display": "28.12.2026 · 15:57 Uhr"
     },
     {
-      "title": "Mehrfamilienhaus: Feuerwehr geht nach Hauseinsturz von elf Vermissten aus",
+      "title": "Kriminalität: Streitschlichter verprügelt - versuchtes Tötungsdelikt?",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen",
-      "published": "Mon, 28 Dec 2026 05:34:54 -0000",
-      "published_display": "28.12.2026 · 05:34 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/28/streitschlichter-verpruegelt-versuchtes-toetungsdelikt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/streitschlichter-verpruegelt-versuchtes-toetungsdelikt",
+      "published": "Mon, 28 Dec 2026 15:56:47 -0000",
+      "published_display": "28.12.2026 · 15:56 Uhr"
     },
     {
-      "title": "Wetterbericht: Regen, Schnee und Sturm: So startet die neue Ferienwoche",
+      "title": "Mehr Schnee im neuen Jahr: Spaziergänger und Skifahrer auf winterlichem Fichtelberg",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/regen-schnee-und-sturm-so-startet-die-neue-ferienwoche-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/regen-schnee-und-sturm-so-startet-die-neue-ferienwoche",
-      "published": "Mon, 28 Dec 2026 05:32:59 -0000",
-      "published_display": "28.12.2026 · 05:32 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/28/spaziergaenger-und-skifahrer-auf-winterlichem-fichtelberg-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/spaziergaenger-und-skifahrer-auf-winterlichem-fichtelberg",
+      "published": "Mon, 28 Dec 2026 15:54:31 -0000",
+      "published_display": "28.12.2026 · 15:54 Uhr"
     },
     {
-      "title": "Großbrand: Hallenkomplex brennt: Anwohner sollen Gebiet meiden",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/28/hallenkomplex-brennt-anwohner-sollen-gebiet-meiden-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/28/hallenkomplex-brennt-anwohner-sollen-gebiet-meiden",
-      "published": "Mon, 28 Dec 2026 05:28:23 -0000",
-      "published_display": "28.12.2026 · 05:28 Uhr"
-    },
-    {
-      "title": "Notfälle: Hauseinsturz: Feuerwehr geht von elf Vermissten aus",
+      "title": "Konflikte: Trump: Rubio wird noch heute mit Führung in Kuba sprechen",
       "summary": "",
       "image": "",
-      "link": "https://www.zeit.de/news/2026-12/28/hauseinsturz-feuerwehr-geht-von-elf-vermissten-aus",
-      "published": "Mon, 28 Dec 2026 05:22:51 -0000",
-      "published_display": "28.12.2026 · 05:22 Uhr"
+      "link": "https://www.zeit.de/news/2026-12/28/trump-rubio-wird-noch-heute-mit-fuehrung-in-kuba-sprechen",
+      "published": "Mon, 28 Dec 2026 15:51:48 -0000",
+      "published_display": "28.12.2026 · 15:51 Uhr"
     },
     {
-      "title": "Sahra Wagenknecht: Sahra Wagenknechts seltsame Verwandlung",
-      "summary": "Sie wollte den Aufstieg der AfD stoppen, jetzt paktiert sie mit den Rechtsradikalen. Sahra Wagenknechts Weg ist rätselhaft. Aber man kann ihn erklären.",
-      "image": "https://img.zeit.de/politik/2026-12/sahra-wagenknecht-afd-buendnis-rechtsradikale-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/2026-12/sahra-wagenknecht-afd-buendnis-rechtsradikale",
-      "published": "Mon, 28 Dec 2026 05:00:14 -0000",
-      "published_display": "28.12.2026 · 05:00 Uhr"
+      "title": "Körperlich angegriffen: 59-Jähriger schlägt im Streit mit Beil auf Auto ein",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/28/59-jaehriger-schlaegt-im-streit-mit-beil-auf-auto-ein-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/28/59-jaehriger-schlaegt-im-streit-mit-beil-auf-auto-ein",
+      "published": "Mon, 28 Dec 2026 15:48:28 -0000",
+      "published_display": "28.12.2026 · 15:48 Uhr"
     },
     {
-      "title": "Waffenlieferungen: Bundesregierung genehmigt Rüstungsexporte in Rekordhöhe",
-      "summary": "Deutschland hat 2026 die Ausfuhr von Waffen im Wert von über 20 Milliarden Euro erlaubt – auch an Israel. Außenminister Johann Wadephul spricht von einer Kooperation.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/ruestungsexporte-bundesregierung-20-milliarden-euro-rekord-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/ruestungsexporte-bundesregierung-20-milliarden-euro-rekord",
-      "published": "Mon, 28 Dec 2026 04:24:51 -0000",
-      "published_display": "28.12.2026 · 04:24 Uhr"
+      "title": "Opera Bert: Dieser Mann will die klassische Musik retten",
+      "summary": "Von der Mailänder Scala zum Gespräch mit Rolando Villazón: Niemand verkauft die Klassikwelt so glamourös wie Influencer Opera Bert. Doch sein Geschäftsmodell ist heikel.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/opera-bert-instagram-klassik-influencer-kunst-bild-03/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/opera-bert-instagram-klassik-influencer-kunst",
+      "published": "Mon, 28 Dec 2026 15:47:06 -0000",
+      "published_display": "28.12.2026 · 15:47 Uhr"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen: Rettungskräfte finden zweiten Toten nach Hauseinsturz in Leverkusen",
+      "summary": "Nach dem Hauseinsturz in Leverkusen ist eine weitere Leiche geborgen worden. Nordrhein-Westfalens Ministerpräsident Hendrik Wüst dankte den Einsatzkräften.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/hauseinsturz-leverkusen-mehrfamilienhaus-truemmer-feuerwehr-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/hauseinsturz-leverkusen-mehrfamilienhaus-truemmer-feuerwehr-gxe",
+      "published": "Mon, 28 Dec 2026 15:38:22 -0000",
+      "published_display": "28.12.2026 · 15:38 Uhr"
+    },
+    {
+      "title": "US-Präsident: Live: Donald Trump äußert sich zum Militärschlag gegen Kuba",
+      "summary": "Der US-Präsident spricht in Mar-a-Lago über die Gründe für den Angriff auf Kuba. Sehen Sie die Pressekonferenz von Donald Trump hier live.",
+      "image": "https://img.zeit.de/politik/2026-12/trump-kuba-pressekonferenz-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/angriff-kuba-usa-donald-trump-pressekonferenz-live",
+      "published": "Mon, 28 Dec 2026 14:49:42 -0000",
+      "published_display": "28.12.2026 · 14:49 Uhr"
+    },
+    {
+      "title": "Kuba und die USA: Kuba bricht diplomatische Beziehungen zu den USA ab",
+      "summary": "Kuba hat nach dem US-Angriff die diplomatischen Beziehungen zu den USA abgebrochen. Außenminister Rodríguez Parrilla rief alle US-Diplomaten auf, das Land zu verlassen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab",
+      "published": "Mon, 28 Dec 2026 14:49:09 -0000",
+      "published_display": "28.12.2026 · 14:49 Uhr"
+    },
+    {
+      "title": "Silvester: Polizei entdeckt 43 illegale Kugelbomben in Berliner Wohnung",
+      "summary": "In Berlin hat die Polizei bei einer Durchsuchung 132 Kilogramm Sprengstoff beschlagnahmt. In der Wohnung lebten auch die Freundin des Verdächtigen und ein Baby.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/kugelbomben-berlin-wedding-illegale-pyrotechnik-polizei-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/kugelbomben-berlin-wedding-illegale-pyrotechnik-polizei-gxe",
+      "published": "Mon, 28 Dec 2026 14:46:42 -0000",
+      "published_display": "28.12.2026 · 14:46 Uhr"
+    },
+    {
+      "title": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
+      "summary": "Dass sich der US-Angriff auf Kuba mit dem Völkerrecht vereinbaren lässt, bezweifelt die Bundesregierung. Eine militärische Eskalation müsse vermieden werden.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-militaerschlag-kuba-donald-trump-bundesregierung-lars-klingbeil-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-militaerschlag-kuba-donald-trump-bundesregierung-lars-klingbeil-gxe",
+      "published": "Mon, 28 Dec 2026 13:56:36 -0000",
+      "published_display": "28.12.2026 · 13:56 Uhr"
+    },
+    {
+      "title": "Tarifverhandlungen bei Lufthansa: Flugbegleiter lehnen Tarifeinigung mit der Lufthansa ab",
+      "summary": "Der Tarifkompromiss für das Kabinenpersonal der Lufthansa ist gescheitert. In der Urabstimmung der Gewerkschaft der Flugbegleiter gab es keine Mehrheit.",
+      "image": "https://img.zeit.de/arbeit/2026-12/lufthansa-flugbegleiter-ufo-tarifeinigung-abstimmung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/arbeit/2026-12/lufthansa-flugbegleiter-ufo-tarifeinigung-abstimmung-gxe",
+      "published": "Mon, 28 Dec 2026 13:42:51 -0000",
+      "published_display": "28.12.2026 · 13:42 Uhr"
+    },
+    {
+      "title": "Beruflicher Erfolg der Kinder: Welchen Anteil haben Sie am beruflichen Erfolg Ihres Kindes?",
+      "summary": "Wenn der Nachwuchs beruflich erfolgreich ist, sind Eltern stolz – oft auch auf sich. Wir wollen von Ihnen wissen: Was haben Sie dazu beigetragen? Erzählen Sie uns davon.",
+      "image": "https://img.zeit.de/arbeit/deutschland/2026-12/beruflicher-erfolg-kinder-eltern-erziehung-aufruf-bild/original__640x360",
+      "link": "https://www.zeit.de/arbeit/2026-12/beruflicher-erfolg-kinder-eltern-erziehung-aufruf",
+      "published": "Mon, 28 Dec 2026 13:39:05 -0000",
+      "published_display": "28.12.2026 · 13:39 Uhr"
+    },
+    {
+      "title": "AfD und Sexualität: »Ich beobachte so einen ›sexy Rassismus‹ schon seit Jahren«",
+      "summary": "Die New Yorker Historikerin Dagmar Herzog untersucht den Zusammenhang zwischen Sexualität und Rechtsextremismus. Nirgends könne man das so gut sehen wie bei der AfD.",
+      "image": "https://img.zeit.de/2026/56/afd-sexualitaet-rassismus-kommunikation-alice-weidel-bild/original__640x360",
+      "link": "https://www.zeit.de/2026/56/afd-sexualitaet-rassismus-kommunikation-alice-weidel",
+      "published": "Mon, 28 Dec 2026 13:13:59 -0000",
+      "published_display": "28.12.2026 · 13:13 Uhr"
+    },
+    {
+      "title": "Europäische Agentur für Flugsicherheit: Europäische Airlines sollen Kuba-Flüge bis zum 4. Januar aussetzen",
+      "summary": "Die EU-Agentur für Flugsicherheit rät europäischen Airlines, vorerst nicht nach Kuba zu fliegen. Weitere Angriffe sowie Flugabwehrsysteme stellten ein hohes Risiko dar.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/easa-kuba-fluege-airlines-usa-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/easa-kuba-fluege-airlines-usa-gxe",
+      "published": "Mon, 28 Dec 2026 12:56:13 -0000",
+      "published_display": "28.12.2026 · 12:56 Uhr"
+    },
+    {
+      "title": "US-Angriff auf Kuba: US-Angriff auf Kuba stößt international auf Kritik",
+      "summary": "China, Russland und der Iran verurteilen das US-Vorgehen gegen Kuba, Frankreich ruft zur Mäßigung auf. Kubas Staatschef pocht auf das Recht auf Selbstverteidigung.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/reactions-in-havana-after-us-president-trump-said-that-the-us-struck-military-facilities-and-destroyed-offensive-drones-in-cuba-s-capital-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-militaerschlag-havanna-reaktionen-gxe",
+      "published": "Mon, 28 Dec 2026 12:35:13 -0000",
+      "published_display": "28.12.2026 · 12:35 Uhr"
+    },
+    {
+      "title": "Miguel Díaz-Canel: Kubas Präsident will militärische Eskalation vermeiden",
+      "summary": "Nach dem US-Angriff auf Kuba bezeichnet Präsident Díaz-Canel sein Land als »friedliebend« und plädiert gegen eine Eskalation. Er betont aber das Recht auf Verteidigung.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/miguel-diaz-canel-kuba-us-angriff-reaktion-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/miguel-diaz-canel-kuba-us-angriff-reaktion-gxe",
+      "published": "Mon, 28 Dec 2026 12:31:22 -0000",
+      "published_display": "28.12.2026 · 12:31 Uhr"
+    },
+    {
+      "title": "Leverkusen: Wohnhaus in Leverkusen eingestürzt",
+      "summary": "Im Leverkusener Stadtteil Alkenrath ist ein vierstöckiges Mehrfamilienhaus eingestürzt. Die Ursache des Einsturzes ist unklar.",
+      "image": "https://img.zeit.de/video/2026-12/hauseinsturz-tn-riegel-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/leverkusen-einsturz-mehrfamilienhaus-herbert-reul",
+      "published": "Mon, 28 Dec 2026 12:28:31 -0000",
+      "published_display": "28.12.2026 · 12:28 Uhr"
+    },
+    {
+      "title": "US-Angriff auf Kuba: Was zum US-Angriff auf Kuba bekannt ist",
+      "summary": "Was sich in den vergangenen Tagen angedeutet hatte, ist jetzt passiert: Die USA haben Kuba attackiert. Das Wichtigste zum Angriff im Überblick",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-angriff-kuba-militaer-donald-trump-bild2/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-militaer-donald-trump",
+      "published": "Mon, 28 Dec 2026 11:41:56 -0000",
+      "published_display": "28.12.2026 · 11:41 Uhr"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen: Mindestens ein Toter nach Einsturz eines Wohnhauses in Leverkusen",
+      "summary": "Im Leverkusener Stadtteil Alkenrath ist ein Mehrfamilienhaus eingestürzt. Ein Mensch wurde tot in den Trümmern gefunden, mehrere weitere konnten gerettet werden.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/leverkusen-hauseinsturz-mehrfamilienhaus-explosion-alkenrath-gxe-bild2/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/leverkusen-hauseinsturz-mehrfamilienhaus-explosion-alkenrath-gxe",
+      "published": "Mon, 28 Dec 2026 11:36:27 -0000",
+      "published_display": "28.12.2026 · 11:36 Uhr"
+    },
+    {
+      "title": "Helfersyndrom: »Die Person, die immer alles regelt, ist oft selbst in Not«",
+      "summary": "In vielen Familien gibt es eine Person, die sich um die Konflikte aller kümmert und zu vermitteln versucht. Warum das problematisch ist – und wie man da rauskommt.",
+      "image": "https://img.zeit.de/familie/2026-12/selbstwert-familienkonflikte-familiendynamik-wolfgang-schmidbauer-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/selbstwert-familienkonflikte-familiendynamik-wolfgang-schmidbauer",
+      "published": "Mon, 28 Dec 2026 10:55:59 -0000",
+      "published_display": "28.12.2026 · 10:55 Uhr"
+    },
+    {
+      "title": "Gaukeltasche: Den Schlawinern gehört die Zukunft",
+      "summary": "Zum ersten Mal hat Kulturstaatsminister Wolfram Weimer ein literarisches Wort des Jahres küren lassen. Jetzt, wo es raus ist, sieht man plötzlich überall Gaukeltaschen.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/gaukeltasche-literatur-wort-des-jahres-metapher-wolfram-weimer-bild-2/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/gaukeltasche-literatur-wort-des-jahres-metapher-wolfram-weimer",
+      "published": "Mon, 28 Dec 2026 08:12:12 -0000",
+      "published_display": "28.12.2026 · 08:12 Uhr"
+    },
+    {
+      "title": "Studium im Ausland: Wenn das Erasmus-Jahr unerschwinglich wird",
+      "summary": "Der Studienplatz in Paris ist da! Dann beginnt die Zimmersuche. Die Träume vieler Studierende zerschellen gerade an den Wohnkosten.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/studium-ausland-kosten-finanzierung-eltern-tipps-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/studium-ausland-kosten-finanzierung-eltern-tipps",
+      "published": "Mon, 28 Dec 2026 06:20:32 -0000",
+      "published_display": "28.12.2026 · 06:20 Uhr"
     },
     {
       "title": "Axel Honneth: »Ich habe derzeit keine Angst, dass der Faschismus vor der Tür steht«",
@@ -107,60 +251,12 @@
       "published_display": "28.12.2026 · 04:20 Uhr"
     },
     {
-      "title": "Hygiene im Haushalt: »Am gefährlichsten ist der Spüllappen«",
-      "summary": "In Handtüchern, Kissen und Lappen vermehren sich Bakterien schnell – ohne dass man es sieht. Eine Hygieneinspektorin erzählt, worauf sie beim Hausputz besonders achtet.",
-      "image": "https://img.zeit.de/arbeit/2026-12/hygiene-haushalt-keime-putzen-lappen-kissen-foto-1/original__640x360",
-      "link": "https://www.zeit.de/arbeit/2026-12/hygiene-haushalt-keime-putzen-lappen-kissen",
-      "published": "Mon, 28 Dec 2026 04:09:18 -0000",
-      "published_display": "28.12.2026 · 04:09 Uhr"
-    },
-    {
       "title": "Kuba: Warum will Trump Kontrolle über ein Land, in dem fast alles fehlt?",
       "summary": "In Venezuela ging es auch ums Öl. Welche wirtschaftlichen Interessen könnten die USA in Kuba verfolgen? Antworten auf die wichtigsten Fragen",
       "image": "https://img.zeit.de/politik/2026-12/kuba-usa-konflikt-donald-trump-venezuela-bild/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/kuba-usa-konflikt-donald-trump-venezuela",
       "published": "Mon, 28 Dec 2026 04:07:31 -0000",
       "published_display": "28.12.2026 · 04:07 Uhr"
-    },
-    {
-      "title": "USA und Kuba: Donald Trump bezeichnet kubanische Drohnenvorräte als Bedrohung",
-      "summary": "»Wir haben eine Chance, Kuba zu befreien«, sagt US-Präsident Donald Trump mit Blick auf eine mögliche Militärintervention. Kanada ruft zur Wahrung des Völkerrechts auf.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-kuba-militaereinsatz-usa-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-kuba-militaereinsatz-usa",
-      "published": "Mon, 28 Dec 2026 03:13:29 -0000",
-      "published_display": "28.12.2026 · 03:13 Uhr"
-    },
-    {
-      "title": "Gesundheitssystem: Krankenkassen zweifeln an Wirksamkeit der Krankenhausreform",
-      "summary": "Nach Ansicht der Krankenkassen wird die Krankenhausreform ihre Ziele verfehlen. Wegen bestehender Ausnahmeregelungen werde sich »genau nichts« ändern.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/start-zur-umsetzung-der-krankenhausreform-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/krankenhausreform-gkv-spitzenverband-laender-ausnahmen",
-      "published": "Mon, 28 Dec 2026 00:59:00 -0000",
-      "published_display": "28.12.2026 · 00:59 Uhr"
-    },
-    {
-      "title": "Rentenreform: Chef der Rentenkommission warnt vor Scheitern der Reformpläne",
-      "summary": "Frank-Jürgen Weise hält die sich hinziehende Diskussion über die Rentenreform für kontraproduktiv. Es drohe ein historisches Versagen, sagt der Kommissionschef.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/rentenreform-schwarz-rote-koalition-frank-juergen-weise-alterssicherungskommission-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-schwarz-rote-koalition-frank-juergen-weise-alterssicherungskommission",
-      "published": "Mon, 28 Dec 2026 00:56:43 -0000",
-      "published_display": "28.12.2026 · 00:56 Uhr"
-    },
-    {
-      "title": "KI-Chips: Trump will Gesetz für Exportkontrollen von Chips nicht unterzeichnen",
-      "summary": "Donald Trump will das Gesetz für Exportkontrollen nach China in Kraft treten lassen – ohne Unterschrift. Es gebe genug Regeln zum Schutz von Chips, sagt der US-Präsident.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/file-photo-g20-leaders-summit-in-florida-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-usa-china-donald-trump-nvidia-jensen-huang",
-      "published": "Sun, 27 Dec 2026 23:41:34 -0000",
-      "published_display": "27.12.2026 · 23:41 Uhr"
-    },
-    {
-      "title": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet",
-      "summary": "Ein interner Bericht stellt Versäumnisse der US-Luftwaffe in den ersten Wochen des Irankriegs fest. Neben technischen Problemen soll es auch an Personal gemangelt haben.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/us-luftwaffe-iran-internen-bericht-krieg-vorbereitung-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/us-luftwaffe-iran-bericht-krieg-munition-personalmangel",
-      "published": "Sun, 27 Dec 2026 23:34:29 -0000",
-      "published_display": "27.12.2026 · 23:34 Uhr"
     },
     {
       "title": "Huthi-Miliz: Mindestens 18 Tote bei Luftangriff auf Markt im Jemen",
@@ -171,22 +267,6 @@
       "published_display": "27.12.2026 · 22:00 Uhr"
     },
     {
-      "title": "Serbien: Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
-      "summary": "Nach ihrem Wahlsieg kann die Studentenbewegung den nächsten Erfolg feiern. Ihr Kandidat, der Chemieprofessor Radomir Saičić, wird wohl neuer Staatspräsident von Serbien.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/radomir-saicic-serbien-wahl/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung",
-      "published": "Sun, 27 Dec 2026 21:42:32 -0000",
-      "published_display": "27.12.2026 · 21:42 Uhr"
-    },
-    {
-      "title": "Finnland: Über Finnland abgeschossener Marschflugkörper kam aus Russland",
-      "summary": "Ein über Finnland abgeschossenes Flugobjekt war ein russischer Marschflugkörper vom Typ Ch-101. Die Ermittler suchen nun nach Hinweisen auf das Ziel des Flugobjekts.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/finnische-luftwaffe-faengt-mutmassliche-drohne-ab-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/russland-finnland-marschflugkoerper-ch-101-ermittlungen",
-      "published": "Sun, 27 Dec 2026 21:15:36 -0000",
-      "published_display": "27.12.2026 · 21:15 Uhr"
-    },
-    {
       "title": "»Tatort« Wien: Das war’s eigentlich schon",
       "summary": "Der Eisner und die Bibi räumen das Feld. Nach 15 Jahren »Tatort« hätte man dem Wiener Duo etwas mehr Schmäh und etwas weniger Schwermut gegönnt.",
       "image": "https://img.zeit.de/feuilleton/2026-12/tatort-wien-ard-dann-sind-wir-helden-krassnitzer-neuhauser-abschied-bild-2/original__640x360",
@@ -195,44 +275,12 @@
       "published_display": "27.12.2026 · 20:46 Uhr"
     },
     {
-      "title": "Bangladesch: Ausschreitungen vor angekündigter Rückkehr von Hasina nach Bangladesch",
-      "summary": "Die zum Tode verurteilte Ex-Regierungschefin Scheich Hasina will aus dem Exil in ihr Heimatland zurückkehren. Bei Demonstrationen ihrer Anhänger gab es Verletzte.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-ausschreitungen-awami-liga-dhaka-jessore-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-ausschreitungen-awami-liga-dhaka-jessore-gxe",
-      "published": "Sun, 27 Dec 2026 20:19:15 -0000",
-      "published_display": "27.12.2026 · 20:19 Uhr"
-    },
-    {
-      "title": "US-Präsident: Donald Trump will Überweisungen nach Somalia per Dekret verbieten",
-      "summary": "Donald Trump beschuldigt Somalier, in den USA Sozialleistungen zu plündern und in ihre Heimat zu überweisen. Der US-Präsident will Geldtransfers nach Somalia unterbinden.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier",
-      "published": "Sun, 27 Dec 2026 19:59:37 -0000",
-      "published_display": "27.12.2026 · 19:59 Uhr"
-    },
-    {
       "title": "Kontaktabbruch zum Vater: Ich möchte meinen Namen mögen, statt ihn nur auszuhalten",
       "summary": "Unsere Autorin hat keinen Kontakt zu ihrem Vater. Nun soll sein Nachname endlich aus ihrem Leben verschwinden. Denn ein Name hält ein Leben wie eine Klammer zusammen.",
       "image": "https://img.zeit.de/familie/2026-12/kontaktabbruch-vater-namensaenderung-namensrecht-bild-2/original__640x360",
       "link": "https://www.zeit.de/familie/2026-12/kontaktabbruch-vater-namensaenderung-namensrecht",
       "published": "Sun, 27 Dec 2026 19:02:17 -0000",
       "published_display": "27.12.2026 · 19:02 Uhr"
-    },
-    {
-      "title": "Gaza: Israel fliegt neue Welle von Luftangriffen im Libanon",
-      "summary": "Unter dem neuen Ministerpräsidenten Eisenkot weitet Israel seine Angriffe auf den Libanon wieder aus. Der libanesische Zivilschutz meldet zwei Verletzte. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/krieg-gaza-israel-hamas-libanon/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2025-10/krieg-gaza-israel-hamas-liveblog",
-      "published": "Sun, 27 Dec 2026 19:02:09 -0000",
-      "published_display": "27.12.2026 · 19:02 Uhr"
-    },
-    {
-      "title": "Karibik-Staaten: Staatenbund Caricom will zwischen Kuba und den USA vermitteln",
-      "summary": "Der Karibik-Staatenbund Caricom bietet sich als Vermittler zwischen Kuba und den USA an. Er forderte »äußere Kräfte« auf, die Region nicht zu destabilisieren.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/caricom-kuba-usa-vermittlung-trump-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/caricom-kuba-usa-vermittlung-trump",
-      "published": "Sun, 27 Dec 2026 18:46:36 -0000",
-      "published_display": "27.12.2026 · 18:46 Uhr"
     },
     {
       "title": "Nigeria: Mindestens 51 Tote nach mehreren Massenpaniken in Nigeria",
@@ -323,14 +371,6 @@
       "published_display": "27.12.2026 · 12:21 Uhr"
     },
     {
-      "title": "Christentum in Deutschland: Mehr als 50 katholische Kirchen im Jahr 2025 entwidmet",
-      "summary": "In Deutschland haben vergangenes Jahr mindestens 52 katholische Kirchen offiziell ihre sakrale Funktion verloren. Für das laufende Jahr gibt es noch keine Angaben.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/profanierung-katholische-kirchen-bischofskonferenz-deutschland-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/profanierung-katholische-kirchen-bischofskonferenz-deutschland-gxe",
-      "published": "Sun, 27 Dec 2026 11:37:31 -0000",
-      "published_display": "27.12.2026 · 11:37 Uhr"
-    },
-    {
       "title": "Erkältungsforschung: »Ich wollte die wilden Viren, die richtig guten Erkältungen«",
       "summary": "Kaum jemand hat Arzneien gegen Schnupfen so intensiv erforscht wie Ronald Eccles. Jahrzehntelang testete er Sprays und Säfte, wog gar benutzte Taschentücher. Was hilft?",
       "image": "https://img.zeit.de/2026/56/ich-wollte-die-wilden-viren-die-richtig-guten-erkaeltungen-bild-1/original__640x360",
@@ -403,14 +443,6 @@
       "published_display": "27.12.2026 · 04:12 Uhr"
     },
     {
-      "title": "El Niño: Tausende müssen in Paraguay wegen El Niño ihr Zuhause verlassen",
-      "summary": "Hunderttausende sind in Paraguay infolge des Klimaphänomens El Niño von Überschwemmungen betroffen. Bolivien und Brasilien leiden derweil unter extremen Hitzewellen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/paraguay-urges-preventive-evacuation-in-flood-threatened-alberdi-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/alberdi-paraguay-evakuierung-fluss-el-nino",
-      "published": "Sat, 26 Dec 2026 23:17:05 -0000",
-      "published_display": "26.12.2026 · 23:17 Uhr"
-    },
-    {
       "title": "Gesundheitsreform: Krankenkassen kritisieren 7-Tage-Garantie für Facharzttermine",
       "summary": "Der Bundesgesundheitsminister strebt für dringende Facharzttermine eine Vergabezeit von sieben Tagen an. Die Krankenkassen fordern Fristen, die dem Bedarf gerecht werden.",
       "image": "https://img.zeit.de/gesundheit/2026-12/facharzttermine-carsten-linnemann-cdu-krankenkassen-7-tage-garantie-foto-1/original__640x360",
@@ -443,14 +475,6 @@
       "published_display": "26.12.2026 · 18:54 Uhr"
     },
     {
-      "title": "Internationale Raumstation ISS: ISS-Astronauten müssen weiteren Außeneinsatz durchführen",
-      "summary": "Auf der Internationalen Raumstation ISS muss das Kühlsystem repariert werden. Ein erster Einsatz an Heiligabend hat das Problem nach Angaben der Nasa nicht behoben.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/iss-kuehlsystem-anil-menon-joshua-kutryk-nasa-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/iss-kuehlsystem-anil-menon-joshua-kutryk-nasa",
-      "published": "Sat, 26 Dec 2026 17:14:08 -0000",
-      "published_display": "26.12.2026 · 17:14 Uhr"
-    },
-    {
       "title": "Akkus im Alltag: Wird geladen",
       "summary": "Pfeffermühlen, Brillen, sogar Jacken – wirklich alles hat heute einen Akku. Schleichend werden wir auch selbst zur Batterie.",
       "image": "https://img.zeit.de/feuilleton/2026-12/dinge-akkus-aufladen-ausgepowert-saft-batterien/original__640x360",
@@ -467,14 +491,6 @@
       "published_display": "26.12.2026 · 16:26 Uhr"
     },
     {
-      "title": "Angelusgebet: Papst Leo XIV. prangert Christenverfolgung an",
-      "summary": "Am zweiten Weihnachtsfeiertag hat Papst Leo XIV. über die »Heiligkeit der Märtyrer« gesprochen. Gläubige seien im Einsatz für Frieden »Hass und Verleumdung« ausgesetzt.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-xiv-ansprache-christen-verfolgung-heiliger-stephanus-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-xiv-ansprache-christen-verfolgung-heiliger-stephanus",
-      "published": "Sat, 26 Dec 2026 13:40:35 -0000",
-      "published_display": "26.12.2026 · 13:40 Uhr"
-    },
-    {
       "title": "Kinderwunsch: »Im ersten Lebensjahr haben wir 15.000 Euro Erspartes aufgebraucht«",
       "summary": "Sie wünschen sich ein zweites Kind – aber können es sich nicht leisten. Trotz gut bezahlter Jobs. Wie kann das sein?",
       "image": "https://img.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten-bild/original__640x360",
@@ -489,14 +505,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/abnehmspritzen-essstoerungen-anorexie-binge-eating-glp1-wirkstoff",
       "published": "Sat, 26 Dec 2026 13:30:17 -0000",
       "published_display": "26.12.2026 · 13:30 Uhr"
-    },
-    {
-      "title": "Islamismus : Islamistischer Gefährder in Berlin wieder frei",
-      "summary": "Ein in Präventivhaft genommener islamistischer Gefährder ist in Berlin wieder freigekommen. Er wird weiterhin überwacht. Trotz Verbots hatte er Weihnachtsmärkte betreten.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/islamistischer-gefaehrder-berlin-polizei-unterbindungsgewahrsam-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/islamistischer-gefaehrder-berlin-polizei-unterbindungsgewahrsam-gxe",
-      "published": "Sat, 26 Dec 2026 12:37:36 -0000",
-      "published_display": "26.12.2026 · 12:37 Uhr"
     },
     {
       "title": "Videospiele: Zusammen zocken! Aber was? Wir haben da einige Empfehlungen",
@@ -521,30 +529,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/ebola-ausbruch-kongo-demokratische-republik-nord-kivu-todesopfer-sterblichkeitsrate-gxe",
       "published": "Sat, 26 Dec 2026 10:13:13 -0000",
       "published_display": "26.12.2026 · 10:13 Uhr"
-    },
-    {
-      "title": "Schokolade: Und ab wann verzichten Sie auf Schokolade?",
-      "summary": "Lindt, Ritter Sport und Milka haben die Preise so stark erhöht, dass viele Kunden nicht mehr mitmachen. Nun sollen Sonderangebote helfen. Dabei steht mehr auf dem Spiel.",
-      "image": "https://img.zeit.de/2026/56/schokierend-teuer-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao",
-      "published": "Sat, 26 Dec 2026 09:34:26 -0000",
-      "published_display": "26.12.2026 · 09:34 Uhr"
-    },
-    {
-      "title": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
-      "summary": "»Einmal verlorene Produktion kommt nicht mehr zurück«: Der BDI sieht die deutsche Industrie in einer Existenzkrise. Die Produktion ging das fünfte Mal in Folge zurück.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
-      "published": "Sat, 26 Dec 2026 09:20:21 -0000",
-      "published_display": "26.12.2026 · 09:20 Uhr"
-    },
-    {
-      "title": "Energiepreise: »Leider wird auch 2027 ein teures Jahr für Verbraucher«",
-      "summary": "Mieter könnten ihr »blaues Wunder erleben«, wenn sie nächstes Jahr die Heizkostenabrechnung erhalten, warnt die Verbraucherzentrale. Sie fordert bessere Auskunftsrechte.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/energiepreise-heizkosten-gaspreise-strompreise-ramona-pop-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/energiepreise-heizkosten-gaspreise-strompreise-ramona-pop-gxe",
-      "published": "Sat, 26 Dec 2026 07:14:26 -0000",
-      "published_display": "26.12.2026 · 07:14 Uhr"
     },
     {
       "title": "Bücherpodcast: Feministische Tradwives, Fitnessmänner und Nazis in der Familie",
@@ -577,22 +561,6 @@
       "link": "https://www.zeit.de/digital/internet/2026-12/weihnachten-tiktok-christstollen-internetkolumne",
       "published": "Fri, 25 Dec 2026 18:44:12 -0000",
       "published_display": "25.12.2026 · 18:44 Uhr"
-    },
-    {
-      "title": "»Dune: Part Three«: Der falsche Messias",
-      "summary": "Der dritte Teil der »Dune«-Reihe sollte in Peking Premiere feiern, doch daraus wird vorerst nichts. Das hat auch etwas mit einem tibetanischen Mönch zu tun.",
-      "image": "https://img.zeit.de/2026/56/der-falsche-messias-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2026/56/dune-part-three-premiere-china-absage-dalai-lama-jacqueline-west",
-      "published": "Fri, 25 Dec 2026 18:43:23 -0000",
-      "published_display": "25.12.2026 · 18:43 Uhr"
-    },
-    {
-      "title": "Verschwörungstheorien: Mein Vater, der Superverschwörer",
-      "summary": "Er sagt, Hitler hat nichts Böses gewollt. Und dass Taylor Swift ein Reptiloid ist. Vater und Sohn verstehen sich null, aber wollen verbunden bleiben.",
-      "image": "https://img.zeit.de/feuilleton/2026-10/verschwoerungstheorien-vater-familie/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-10/verschwoerungstheorien-vater-familie-umgang",
-      "published": "Fri, 25 Dec 2026 14:31:53 -0000",
-      "published_display": "25.12.2026 · 14:31 Uhr"
     },
     {
       "title": "Krankengeld: Verbände kritisieren aufdringliche Anrufe bei Krankengeldbeziehern",
