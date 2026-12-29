@@ -1,22 +1,246 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-29T15:58:40.374699+00:00",
+  "updated": "2026-12-29T22:07:04.937618+00:00",
   "items": [
     {
-      "title": "Tödlicher Unfall: 74-Jähriger stirbt bei Zusammenstoß mit Lastwagen",
+      "title": "Kreis Reutlingen: Umfangreiche Suche im Neckar - Polizei findet keine Person",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/74-jaehriger-stirbt-bei-zusammenstoss-mit-lastwagen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/74-jaehriger-stirbt-bei-zusammenstoss-mit-lastwagen",
-      "published": "Tue, 29 Dec 2026 15:55:00 -0000",
-      "published_display": "29.12.2026 · 15:55 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/29/moeglicherweise-person-im-neckar-polizeieinsatz-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/moeglicherweise-person-im-neckar-polizeieinsatz",
+      "published": "Tue, 29 Dec 2026 21:50:59 -0000",
+      "published_display": "29.12.2026 · 21:50 Uhr"
     },
     {
-      "title": "Hubschrauber im Einsatz: Tödlicher Frontalzusammenstoß im Landkreis Bamberg",
+      "title": "Einsatz vor Haus: Mann stirbt nach Polizeischüssen in Lichtenrade",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/toedlicher-frontalzusammenstoss-im-landkreis-bamberg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/toedlicher-frontalzusammenstoss-im-landkreis-bamberg",
-      "published": "Tue, 29 Dec 2026 15:53:13 -0000",
-      "published_display": "29.12.2026 · 15:53 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/29/mann-wird-nach-polizei-schuessen-notoperiert-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/mann-wird-nach-polizei-schuessen-notoperiert",
+      "published": "Tue, 29 Dec 2026 21:47:11 -0000",
+      "published_display": "29.12.2026 · 21:47 Uhr"
+    },
+    {
+      "title": "Deutsch-niederländische Grenze: Verfolgungsjagd mit Polizei – Autofahrer bei Unfall verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/29/verfolgungsjagd-mit-polizei-autofahrer-bei-unfall-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/verfolgungsjagd-mit-polizei-autofahrer-bei-unfall-verletzt",
+      "published": "Tue, 29 Dec 2026 21:25:23 -0000",
+      "published_display": "29.12.2026 · 21:25 Uhr"
+    },
+    {
+      "title": "Glücksspiel: Jahresend-Glück: 1,1 Millionen Euro für Lotto-Spielerin",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/29/eurojackpot-noch-ein-lotto-millionaer-im-suedwesten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/eurojackpot-noch-ein-lotto-millionaer-im-suedwesten",
+      "published": "Tue, 29 Dec 2026 21:21:24 -0000",
+      "published_display": "29.12.2026 · 21:21 Uhr"
+    },
+    {
+      "title": "Volleyball-Bundesliga: Dresdner Volleyballerinnen vergeben acht Matchbälle",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/29/dresdner-volleyballerinnen-vergeben-acht-matchbaelle-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/dresdner-volleyballerinnen-vergeben-acht-matchbaelle",
+      "published": "Tue, 29 Dec 2026 21:17:04 -0000",
+      "published_display": "29.12.2026 · 21:17 Uhr"
+    },
+    {
+      "title": "Basketball-Eurocup: Niners Chemnitz brechen im Schlussviertel ein",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/29/niners-chemnitz-brechen-im-schlussviertel-ein-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/niners-chemnitz-brechen-im-schlussviertel-ein",
+      "published": "Tue, 29 Dec 2026 21:01:36 -0000",
+      "published_display": "29.12.2026 · 21:01 Uhr"
+    },
+    {
+      "title": "Neues Projekt: Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/29/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond",
+      "published": "Tue, 29 Dec 2026 21:00:40 -0000",
+      "published_display": "29.12.2026 · 21:00 Uhr"
+    },
+    {
+      "title": "Flughafen München: Verdächtiges Paket in Airport-Frachtzentrum - Entwarnung",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2026-12/29/verdaechtiges-paket-in-airport-frachtzentrum-entwarnung-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/29/verdaechtiges-paket-in-airport-frachtzentrum-entwarnung",
+      "published": "Tue, 29 Dec 2026 21:00:04 -0000",
+      "published_display": "29.12.2026 · 21:00 Uhr"
+    },
+    {
+      "title": "Liebesbriefe: »Ich werde immer meine Sonne über dich halten«",
+      "summary": "Nicht vergessen: Es ist die Liebe, die zu Großem inspiriert. Volker Weidermann sucht die Liebesbriefe der verliebtesten Schriftsteller – von Goethe bis Siri Hustvedt.",
+      "image": "https://img.zeit.de/2026/56/ich-werde-immer-meine-sonne-ueber-dich-halten-bild-6/original__640x360",
+      "link": "https://www.zeit.de/2026/56/liebesbriefe-literatur-autoren-ingeborg-bachmann-max-frisch-goethe",
+      "published": "Tue, 29 Dec 2026 19:58:22 -0000",
+      "published_display": "29.12.2026 · 19:58 Uhr"
+    },
+    {
+      "title": "Pflegekosten: Mussten Sie Ihr Eigenheim verkaufen, um die Pflege zu finanzieren?",
+      "summary": "Die Chefin der Wirtschaftsweisen befürwortet, dass Immobilien herangezogen werden können, um die Pflege zu finanzieren. Uns interessiert, wie Betroffene darauf blicken.",
+      "image": "https://img.zeit.de/geld/2026-12/pflegekosten-immobilien-verkauf-finanzierung-wirtschaftsweisen-aufruf-bild/original__640x360",
+      "link": "https://www.zeit.de/geld/2026-12/pflegekosten-immobilien-verkauf-finanzierung-wirtschaftsweisen-aufruf",
+      "published": "Tue, 29 Dec 2026 19:43:45 -0000",
+      "published_display": "29.12.2026 · 19:43 Uhr"
+    },
+    {
+      "title": "Raubopfer: Leichte Beute",
+      "summary": "Ein steinreicher, heruntergekommener Trinker lässt sich von blutjungen Mädchen ausnehmen. Ist ihm alles egal?",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/leichte-beute-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/raubopfer-bar-geld-maedchen-verbrechen-podcast",
+      "published": "Tue, 29 Dec 2026 19:42:11 -0000",
+      "published_display": "29.12.2026 · 19:42 Uhr"
+    },
+    {
+      "title": "Tourismus in Nordkorea: Was man sehen darf",
+      "summary": "Seit Februar 2024 dürfen nur Ausländer mit russischem Pass als Touristen in Nordkorea einreisen. Die Fotografin Mary Gelman hat eine Reisegruppe begleitet.",
+      "image": "https://img.zeit.de/zeit-magazin/2027/01/was-man-sehen-darf-bild-3/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2027/01/tourismus-nordkorea-russische-touristen-einreise",
+      "published": "Tue, 29 Dec 2026 19:40:35 -0000",
+      "published_display": "29.12.2026 · 19:40 Uhr"
+    },
+    {
+      "title": "Künstliche Intelligenz: Hacker stiehlt Code zweier KI-Modelle bei Google",
+      "summary": "Ein Unbekannter hat bei Google Code zweier Gemini-Modelle erbeutet. Es gebe Hinweise auf eine Schwachstelle mit Mitarbeiter-Zugangsdaten, aber nicht auf einen Insider.",
+      "image": "https://img.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
+      "published": "Tue, 29 Dec 2026 19:38:35 -0000",
+      "published_display": "29.12.2026 · 19:38 Uhr"
+    },
+    {
+      "title": "Internationale Raumstation ISS: Astronauten der ISS reparieren Kühlsystem in Außeneinsatz",
+      "summary": "Zwei Astronauten der Internationalen Raumstation kehren von einem erfolgreichen Außeneinsatz zurück. Sie sollten eine defekte Pumpe am Kühlsystem der ISS austauschen.",
+      "image": "https://img.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-astronauten-anil-menon-joshua-kutryk-reparatur-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-astronauten-anil-menon-joshua-kutryk-reparatur",
+      "published": "Tue, 29 Dec 2026 19:09:43 -0000",
+      "published_display": "29.12.2026 · 19:09 Uhr"
+    },
+    {
+      "title": "Hausverkauf zur Pflegefinanzierung: Das Haus wegzugeben, ist schlimm. Trotzdem kann es richtig sein.",
+      "summary": "Das Eigenheim verkaufen, um die Kosten fürs Pflegeheim zu bezahlen? Die Ökonomin Monika Schnitzer hat gute Argumente, trifft aber den falschen Ton.",
+      "image": "https://img.zeit.de/2027/01/die-pflege-ist-es-wert-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2027/01/hausverkauf-pflegefinanzierung-kosten-altersvorsorge-monika-schnitzer",
+      "published": "Tue, 29 Dec 2026 19:08:03 -0000",
+      "published_display": "29.12.2026 · 19:08 Uhr"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen: Zwei weitere Tote nach Hauseinsturz in Leverkusen geborgen",
+      "summary": "In den Trümmern des in Leverkusen eingestürzten Hauses sind weitere tote Personen gefunden worden. Die Zahl der Opfer ist damit auf vier gestiegen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/hauseinsturz-leverkusen-tote-feuerwehr-bergung-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/hauseinsturz-leverkusen-tote-feuerwehr-bergung",
+      "published": "Tue, 29 Dec 2026 18:50:33 -0000",
+      "published_display": "29.12.2026 · 18:50 Uhr"
+    },
+    {
+      "title": "CD-Player: So hört man am besten wieder CD",
+      "summary": "Viele wollen Musik besitzen und entdecken die CD wieder. Aber nicht jeder Player ist fürs Musikhören gut geeignet. Wir testen vier Geräte und drei Lautsprecher.",
+      "image": "https://img.zeit.de/digital/mobil/2026-12/cd-player-musik-streaming-generation-z-audio-qualitaet-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/mobil/2026-12/cd-player-musik-streaming-generation-z-audio-qualitaet",
+      "published": "Tue, 29 Dec 2026 18:35:13 -0000",
+      "published_display": "29.12.2026 · 18:35 Uhr"
+    },
+    {
+      "title": "Vierschanzentournee : Marius Lindvik gewinnt Auftaktspringen in Oberstdorf",
+      "summary": "Der Norweger Marius Lindvik gewinnt den Auftakt der Vierschanzentournee. Erstmals in der Tournee-Geschichte landet in Oberstdorf kein Deutscher unter den besten 15.",
+      "image": "https://img.zeit.de/sport/2026-12/skispringer-marius-lindvik-vierschanzentournee/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/vierschanzentournee-oberstdorf-ski-springen",
+      "published": "Tue, 29 Dec 2026 18:27:39 -0000",
+      "published_display": "29.12.2026 · 18:27 Uhr"
+    },
+    {
+      "title": "Kuba: Droht der Koalition ein neuer Streit ums Völkerrecht?",
+      "summary": "Union und SPD reagieren unterschiedlich auf den US-Angriff auf Kuba. Das birgt Potenzial für den nächsten Zoff. Aber dazu muss es nicht kommen.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/kuba-usa-donald-trump-voelkerrecht-bundesregierung-koalition-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/kuba-usa-donald-trump-voelkerrecht-bundesregierung-koalition",
+      "published": "Tue, 29 Dec 2026 18:22:48 -0000",
+      "published_display": "29.12.2026 · 18:22 Uhr"
+    },
+    {
+      "title": "Spanien: Spanischer Oppositionsführer Feijóo mit Regierungsbildung beauftragt",
+      "summary": "Alberto Nuñez Feijóo, Chef der konservativen PP, dürfte Spaniens Regierungschef werden. Vor seiner Nominierung erhielt er Unterstützung von der rechtsextremen Vox-Partei.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident",
+      "published": "Tue, 29 Dec 2026 18:16:41 -0000",
+      "published_display": "29.12.2026 · 18:16 Uhr"
+    },
+    {
+      "title": "Vereinte Nationen: USA verteidigen Angriff auf Kuba vor UN-Sicherheitsrat",
+      "summary": "Der UN-Botschafter der USA hat den Angriff auf Kuba mit einer angeblichen Bedrohung begründet. Man werde verhindern, dass Kubas Regime zu den »Huthis der Karibik« werde.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-luftangriffe-kuba-mike-waltz-drohnen-florida-iran-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-luftangriffe-kuba-mike-waltz-drohnen-florida-iran",
+      "published": "Tue, 29 Dec 2026 18:14:04 -0000",
+      "published_display": "29.12.2026 · 18:14 Uhr"
+    },
+    {
+      "title": "Rekonstruktive Chirurgie: Was tun gegen die Ohnmacht im Angesicht des Leids? Anderen helfen.",
+      "summary": "Ein Chirurg aus Bonn macht Facelifts und Brustverkleinerungen. Doch in Ägypten behandelt er Kinder aus Gaza, die im Krieg versehrt wurden. Eine Woche in der Klinik",
+      "image": "https://img.zeit.de/gesundheit/2026-12/chirurgie-kairo-patienten-gazastreifen-bild-01/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2026-12/chirurgie-kairo-patienten-gazastreifen-verletzungen-rekonstruktion",
+      "published": "Tue, 29 Dec 2026 18:13:34 -0000",
+      "published_display": "29.12.2026 · 18:13 Uhr"
+    },
+    {
+      "title": "USA und Kuba: Kubas Vertreter warnt USA: »Militär ist in voller Kampfbereitschaft«",
+      "summary": "Vor dem UN-Sicherheitsrat hat Kubas Vertreter die USA vor weiteren Attacken auf sein Land gewarnt. Der US-Botschafter bei den UN rechtfertigte die Angriffe. Das Liveblog.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/un-usa-kuba-botschafter-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
+      "published": "Tue, 29 Dec 2026 18:12:44 -0000",
+      "published_display": "29.12.2026 · 18:12 Uhr"
+    },
+    {
+      "title": "Landtagswahl in NRW: CDU-Vorsprung auf AfD in Nordrhein-Westfalen schrumpft",
+      "summary": "Die AfD nähert sich in einer Umfrage zur NRW-Wahl weiter der CDU an. Bei einer Bundestagswahl wäre die AfD die stärkste Partei im bevölkerungsreichsten Bundesland.",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/landtagswahl-nrw-umfrage-cdu-afd-forsa-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/landtagswahl-nrw-umfrage-cdu-afd-forsa",
+      "published": "Tue, 29 Dec 2026 17:14:42 -0000",
+      "published_display": "29.12.2026 · 17:14 Uhr"
+    },
+    {
+      "title": "Israel: Netanjahu will Staatsresidenz vorerst nicht für Eisenkot räumen",
+      "summary": "Israels Ex-Ministerpräsident Benjamin Netanjahu möchte die Staatsresidenz offenbar noch nicht verlassen. Er wolle bleiben, bis sein Privathaus fertig renoviert sei.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/benjamin-netanjahu-residenz-ministerpraesident-israel-gadi-eisenkot-jerusalem-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/benjamin-netanjahu-residenz-ministerpraesident-israel-gadi-eisenkot-jerusalem",
+      "published": "Tue, 29 Dec 2026 17:09:57 -0000",
+      "published_display": "29.12.2026 · 17:09 Uhr"
+    },
+    {
+      "title": "Kinderwunsch: Sie sind 35 – und immer noch unentschlossen, ob sie Kinder wollen",
+      "summary": "Kinder zu bekommen, ist eine weitreichende Entscheidung. Und immer mehr Menschen zweifeln bis in ihre späten Dreißiger. Vor allem Frauen – und das aus gutem Grund.",
+      "image": "https://img.zeit.de/familie/2026-12/kinderwunsch-unsicher-unentschlossenheit-kinderlos-entscheidung-bild-2/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/kinderwunsch-unsicher-unentschlossenheit-kinderlos-entscheidung",
+      "published": "Tue, 29 Dec 2026 16:32:02 -0000",
+      "published_display": "29.12.2026 · 16:32 Uhr"
+    },
+    {
+      "title": "Sachbuch-Bestenliste: Die Sachbuch-Bestenliste für Januar 2027",
+      "summary": "Was prägt Töchter wirklich, wie wird ein Weltreisender zum Revolutionär, was erzählt ein First Husband aus seinem Leben: Das sind die besten Sachbücher des Monats Januar.",
+      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/sachbuch-bestenliste-januar-2027/teaser-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/literatur/2026-12/sachbuch-bestenliste-januar-2027-wulf-maak-sauer",
+      "published": "Tue, 29 Dec 2026 16:31:41 -0000",
+      "published_display": "29.12.2026 · 16:31 Uhr"
+    },
+    {
+      "title": "Rainer Maria Rilke: »Nach dieser Katastrophe am See unten auf und ab gelaufen«",
+      "summary": "Eine Entdeckung: Lesen Sie hier erstmalig bislang unbekannte Tagebücher von Rainer Maria Rilke. Sie zeigen den Dichter, wie ihn noch niemand kennt.",
+      "image": "https://img.zeit.de/2026/56/ein-dichter-von-prachtvoller-armut-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2026/56/rainer-maria-rilke-notizbuecher-deutsches-literaturarchiv",
+      "published": "Tue, 29 Dec 2026 16:30:10 -0000",
+      "published_display": "29.12.2026 · 16:30 Uhr"
+    },
+    {
+      "title": "Rainer Maria Rilke: Ein Dichter von prachtvoller Armut",
+      "summary": "Immer die Schwächen des Menschen vor Augen: Vor 100 Jahren starb Rainer Maria Rilke. Der Dichter hat uns auch heute noch viel zu sagen.",
+      "image": "https://img.zeit.de/2026/56/rainer-maria-rilke-notizbuecher-deutsches-literaturarchiv-bild-3/original__640x360",
+      "link": "https://www.zeit.de/2026/56/rainer-maria-rilke-tod-leukaemie-duineser-elegien-lou-andreas-salome",
+      "published": "Tue, 29 Dec 2026 16:27:22 -0000",
+      "published_display": "29.12.2026 · 16:27 Uhr"
+    },
+    {
+      "title": "Karibik: Elfenbeinküste entsendet 750 Soldaten nach Haiti",
+      "summary": "Erstmals setzt die Elfenbeinküste Truppen außerhalb Afrikas ein. Die ivorischen Soldaten schließen sich multinationalen Kräften an, die in Haiti Bandengewalt bekämpfen.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/elfenbeinkueste-soldaten-haiti-un-mission-banden-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/elfenbeinkueste-soldaten-haiti-un-mission-banden",
+      "published": "Tue, 29 Dec 2026 16:00:21 -0000",
+      "published_display": "29.12.2026 · 16:00 Uhr"
     },
     {
       "title": "Clint Eastwood: Kann ich bitte in Ruhe spielen?",
@@ -27,84 +251,12 @@
       "published_display": "29.12.2026 · 15:51 Uhr"
     },
     {
-      "title": "Porridge mit Apfel und Zimt: Zwischen den Festen",
-      "summary": "Sind die kleinen Snacks zwischen den riesigen, festlichen Essen nicht das Schönste an den Feiertagen? Dieses Porridge zum Beispiel. Natürlich mit Butter und Zucker!",
-      "image": "https://img.zeit.de/zeit-magazin/2027/01/zwischen-den-festen-bild-1/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2027/01/porridge-apfel-zimt-rezept-fruehstueck",
-      "published": "Tue, 29 Dec 2026 15:51:54 -0000",
+      "title": "Schach: Schachbretträtsel",
+      "summary": "Bei diesem Problem »Matt in 2 Zügen« gilt es zuerst zu prüfen, ob wie gewohnt Weiß anzieht oder ausnahmsweise Schwarz?!",
+      "image": "https://img.zeit.de/spiele/spiele-schach-teaser-neu/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2027/01/schach",
+      "published": "Tue, 29 Dec 2026 15:51:58 -0000",
       "published_display": "29.12.2026 · 15:51 Uhr"
-    },
-    {
-      "title": "GKV-Spargesetz: Millionen Termine weniger für Kassenpatienten?",
-      "summary": "Das kann passieren, sagen Ärzte. Kassen sprechen von einer Angstkampagne. Hier erklärt ein Hals-Nasen-Ohren-Arzt, was anstehende Kürzungen für seine Praxis bedeuten.",
-      "image": "https://img.zeit.de/2027/01/noch-laenger-auf-einen-arzttermin-warten-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2027/01/gkv-spargesetz-aerzte-kassenpatienten-wartezeiten-praxen",
-      "published": "Tue, 29 Dec 2026 15:51:42 -0000",
-      "published_display": "29.12.2026 · 15:51 Uhr"
-    },
-    {
-      "title": "'Fjord' von Cristian Mungiu: Leibliche Elternschaft sei überschätzt, meint die Vollzugsbeamtin",
-      "summary": "In seinem preisgekrönten Film »Fjord« stellt Cristian Mungiu die Gewissheiten des Glaubens genauso radikal in Frage wie die Selbstgefälligkeit der säkularen Gesellschaft.",
-      "image": "https://img.zeit.de/2027/01/allmaechtiger-gott-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2027/01/fjord-cristian-mungiu-cannes-norwegen-religion",
-      "published": "Tue, 29 Dec 2026 15:51:26 -0000",
-      "published_display": "29.12.2026 · 15:51 Uhr"
-    },
-    {
-      "title": "Klaus Mertes: »Man fragt sich schon, ob Deutschland heute Jesus abschieben würde«",
-      "summary": "Wie christlich ist die CDU? In der Partei schätzen viele den Rat des Jesuiten Klaus Mertes. Hier sagt er, wo die wunden Punkte der CDU liegen.",
-      "image": "https://img.zeit.de/2027/01/wie-christlich-ist-die-cdu-heute-sind-viele-religioes-sprachlos-bild-1/original__640x360",
-      "link": "https://www.zeit.de/2027/01/klaus-mertes-cdu-religion-christentum-jesuitenorden",
-      "published": "Tue, 29 Dec 2026 15:50:58 -0000",
-      "published_display": "29.12.2026 · 15:50 Uhr"
-    },
-    {
-      "title": "Vierschanzentournee: Sturz bei Tournee: Langmo mit Schlitten abtransportiert",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/sturz-bei-tournee-langmo-mit-schlitten-abtransportiert-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/sturz-bei-tournee-langmo-mit-schlitten-abtransportiert",
-      "published": "Tue, 29 Dec 2026 15:48:53 -0000",
-      "published_display": "29.12.2026 · 15:48 Uhr"
-    },
-    {
-      "title": "Ermittlungen laufen: Synagogen-Tafel in Cottbus gestohlen - OB verurteilt Tat",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/synagogen-tafel-in-cottbus-gestohlen-ob-verurteilt-tat-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/synagogen-tafel-in-cottbus-gestohlen-ob-verurteilt-tat",
-      "published": "Tue, 29 Dec 2026 15:48:30 -0000",
-      "published_display": "29.12.2026 · 15:48 Uhr"
-    },
-    {
-      "title": "Club in der Krise: Oldenburger Basketballer holen neuen Manager",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/oldenburger-basketballer-holen-neuen-manager-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/oldenburger-basketballer-holen-neuen-manager",
-      "published": "Tue, 29 Dec 2026 15:48:04 -0000",
-      "published_display": "29.12.2026 · 15:48 Uhr"
-    },
-    {
-      "title": "Schlimmer Verdacht: Hauseinsturz in Leverkusen: Ermittlungen gegen Bewohner",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/leverkusen-suche-nach-vermissten-und-einsturzursache-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/leverkusen-suche-nach-vermissten-und-einsturzursache",
-      "published": "Tue, 29 Dec 2026 15:43:37 -0000",
-      "published_display": "29.12.2026 · 15:43 Uhr"
-    },
-    {
-      "title": "Turnier im Alexandra Palace: Hopp scheidet aus - Schindler letzte deutsche WM-Hoffnung",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/hopp-scheidet-aus-schindler-letzte-deutsche-wm-hoffnung-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/hopp-scheidet-aus-schindler-letzte-deutsche-wm-hoffnung",
-      "published": "Tue, 29 Dec 2026 15:42:15 -0000",
-      "published_display": "29.12.2026 · 15:42 Uhr"
-    },
-    {
-      "title": "Polizei sucht Zeugen: Tierquälerei: Stute auf Weide verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/29/tierquaelerei-stute-auf-weide-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/29/tierquaelerei-stute-auf-weide-verletzt",
-      "published": "Tue, 29 Dec 2026 15:42:15 -0000",
-      "published_display": "29.12.2026 · 15:42 Uhr"
     },
     {
       "title": "Deutsche Bahn: »Das ist kein Bahnhof, das ist nur ein Halt«",
@@ -123,52 +275,12 @@
       "published_display": "29.12.2026 · 15:27 Uhr"
     },
     {
-      "title": "USA und Kuba: UN-Sicherheitsrat berät über US-Angriff auf Kuba",
-      "summary": "Der UN-Sicherheitsrat befasst sich in einer Sondersitzung mit dem US-Angriff auf Kuba. Brasiliens Präsident appelliert in einem offenen Brief an den Rat. Das Liveblog.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation-un-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
-      "published": "Tue, 29 Dec 2026 15:14:33 -0000",
-      "published_display": "29.12.2026 · 15:14 Uhr"
-    },
-    {
-      "title": "Kuba: Trumps nächster neoimperialistischer Schlag",
-      "summary": "Das US-Militär hat Kuba angegriffen. Welche Ziele verfolgt Präsident Donald Trump? Und welche Rolle spielt Marco Rubio?",
-      "image": "https://img.zeit.de/video/2026-12/gettyimages-2311580215-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/kuba-us-angriff-donald-trump-marco-rubio-ok-america",
-      "published": "Tue, 29 Dec 2026 14:36:21 -0000",
-      "published_display": "29.12.2026 · 14:36 Uhr"
-    },
-    {
-      "title": "Raubopfer: Leichte Beute",
-      "summary": "Ein steinreicher, heruntergekommener Trinker lässt sich von blutjungen Mädchen ausnehmen. Ist ihm alles egal?",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/leichte-beute-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/raubopfer-bar-geld-maedchen-verbrechen-podcast",
-      "published": "Tue, 29 Dec 2026 14:30:06 -0000",
-      "published_display": "29.12.2026 · 14:30 Uhr"
-    },
-    {
-      "title": "Istanbul: Wohnhaus stürzt auf Autobahn",
-      "summary": "Bei Abrissarbeiten stürzten Teile eines elfstöckigen Hauses auf eine befahrene Autobahn.",
-      "image": "https://img.zeit.de/video/2026-12/istanbul-einsturz-00-00-30-20-standbild001-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/istanbul-einsturz-tt-riegel-1",
-      "published": "Tue, 29 Dec 2026 14:26:01 -0000",
-      "published_display": "29.12.2026 · 14:26 Uhr"
-    },
-    {
       "title": "Isabelle Vivianne: Diese Tischlerin renoviert ein 200 Jahre altes Haus",
       "summary": "Die Handwerk-Influencerin Isabelle Vivianne renoviert mit ihrem Mann ein altes Haus in Griechenland. Wie die Beziehung das übersteht, erzählt sie im Videopodcast.",
       "image": "https://img.zeit.de/gesellschaft/2026-05/wmddb-die-tischlerin-titelbild/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/2026-07/isabelle-vivianne-die-tischlerin-handwerk-hausbau-griechenland",
       "published": "Tue, 29 Dec 2026 14:24:01 -0000",
       "published_display": "29.12.2026 · 14:24 Uhr"
-    },
-    {
-      "title": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
-      "summary": "Die SPD-Fraktion schlägt bei künftigen Kanzlerwahlen namentliche Abstimmungen vor. CDU und Linke lehnen das ab: Nur durch eine geheime Wahl könne Vertrauen entstehen.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/kanzlerwahl-bundestag-abstimmung-geheim-dirk-wiese-spd-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/kanzlerwahl-bundestag-abstimmung-geheim-dirk-wiese-spd",
-      "published": "Tue, 29 Dec 2026 14:15:27 -0000",
-      "published_display": "29.12.2026 · 14:15 Uhr"
     },
     {
       "title": "Social-Media-Trends: Kennen Sie die viralen Momente des Jahres 2026?",
@@ -185,46 +297,6 @@
       "link": "https://www.zeit.de/feuilleton/2026-12/sanierungsstau-theater-opern-modernisierung-demokratie",
       "published": "Tue, 29 Dec 2026 14:12:12 -0000",
       "published_display": "29.12.2026 · 14:12 Uhr"
-    },
-    {
-      "title": "Regierungsbildung in Spanien: Vox-Abgeordnete wollen Alberto Núñez Feijóo zum Premier wählen",
-      "summary": "Ob in Spanien bald Rechtsextreme mitregieren, ist weiter offen. Auf den konservativen Ministerpräsidentenkandidaten jedenfalls legt sich die Partei Vox bereits fest.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident",
-      "published": "Tue, 29 Dec 2026 14:09:19 -0000",
-      "published_display": "29.12.2026 · 14:09 Uhr"
-    },
-    {
-      "title": "Internationale Raumstation ISS: Astronauten der ISS starten Außeneinsatz um Kühlsystem zu reparieren",
-      "summary": "Zwei Astronauten der Internationalen Raumstation sind erneut zu einem Außeneinsatz aufgebrochen. Sie sollten eine defekte Pumpe am Kühlsystem der ISS austauschen.",
-      "image": "https://img.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-astronauten-anil-menon-joshua-kutryk-reparatur-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-astronauten-anil-menon-joshua-kutryk-reparatur",
-      "published": "Tue, 29 Dec 2026 13:54:27 -0000",
-      "published_display": "29.12.2026 · 13:54 Uhr"
-    },
-    {
-      "title": "US-Angriffe auf Kuba: Tausende protestieren gegen US-Angriff auf Kuba",
-      "summary": "Nach dem Angriff der USA auf Kuba haben in mehreren europäischen Städten Menschen vor US-Botschaften protestiert.",
-      "image": "https://img.zeit.de/video/2026-12/2026-12-28t172117z-2081720353-rc25hpa51qtl-rtrmadp-3-cuba-crisis-germany-solidarity-protest-bild/original__640x360",
-      "link": "https://www.zeit.de/video/2026-12/kuba-reaktionen-riegel",
-      "published": "Tue, 29 Dec 2026 13:43:18 -0000",
-      "published_display": "29.12.2026 · 13:43 Uhr"
-    },
-    {
-      "title": "Nordkorea: Nordkorea erbeutet mit Cyberkriminalität 6,5 Milliarden Euro",
-      "summary": "Ein Angriff auf die Kryptobörse Binance im Oktober war für Nordkorea offenbar sehr lukrativ. Neben staatlich gelenkten Attacken geht Südkorea auch von Einzeltätern aus.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/nordkorea-cyberangriffe-hacker-cryptowaehrungen-binance-nis-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/nordkorea-cyberangriffe-hacker-cryptowaehrungen-binance-nis-gxe",
-      "published": "Tue, 29 Dec 2026 12:59:29 -0000",
-      "published_display": "29.12.2026 · 12:59 Uhr"
-    },
-    {
-      "title": "Anhebung des Mindestlohns: Gewerkschaften raten zu Kontrolle des Lohnzettels",
-      "summary": "Der Mindestlohn steigt im neuen Jahr von 13,90 auf 14,60 Euro pro Stunde. Gewerkschaften wollen Beschäftigte deshalb daran erinnern, ihre Lohnabrechnungen zu prüfen.",
-      "image": "https://img.zeit.de/arbeit/2026-12/mindestlohn-gesetz-arbeitszeit-lohnabrechnung-gewerkschaften-hde-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/arbeit/2026-12/mindestlohn-gesetz-arbeitszeit-lohnabrechnung-gewerkschaften-hde-gxe",
-      "published": "Tue, 29 Dec 2026 12:45:46 -0000",
-      "published_display": "29.12.2026 · 12:45 Uhr"
     },
     {
       "title": "Wirtschaft in Kuba: »Auf dem Immobilienmarkt in Havanna ist viel Geld zu verdienen«",
@@ -339,14 +411,6 @@
       "published_display": "29.12.2026 · 07:01 Uhr"
     },
     {
-      "title": "Unwetter in den USA: Drei Tote bei schweren Unwettern im Osten der USA",
-      "summary": "Heftiger Schneefall und extremer Niederschlag führen in den USA zu Staus und Stromausfällen. Mindestens drei Personen wurden von umfallenden Bäumen erschlagen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/cars-submerged-in-floodwaters-as-passaic-river-overflows-in-new-jersey-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-osten-virginia-new-york",
-      "published": "Tue, 29 Dec 2026 06:46:03 -0000",
-      "published_display": "29.12.2026 · 06:46 Uhr"
-    },
-    {
       "title": "Reportage über Charité: Was ist an der Charité los?",
       "summary": "RTL und »stern« stellten die Lage in der Klinik als dramatisch dar, auch mit heimlich aufgenommenen Videos. Nun hat ein Gericht entschieden, ob das gerechtfertigt war.",
       "image": "https://img.zeit.de/wissenschaft/2026-12/reportage-charite-rtl-stern-journalismus-justiz-bild/original__640x360",
@@ -387,14 +451,6 @@
       "published_display": "28.12.2026 · 15:47 Uhr"
     },
     {
-      "title": "Hauseinsturz in Leverkusen: Rettungskräfte finden zweiten Toten nach Hauseinsturz in Leverkusen",
-      "summary": "Nach dem Hauseinsturz in Leverkusen ist eine weitere Leiche geborgen worden. Nordrhein-Westfalens Ministerpräsident Hendrik Wüst dankte den Einsatzkräften.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/hauseinsturz-leverkusen-mehrfamilienhaus-truemmer-feuerwehr-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/hauseinsturz-leverkusen-mehrfamilienhaus-truemmer-feuerwehr-gxe",
-      "published": "Mon, 28 Dec 2026 15:38:22 -0000",
-      "published_display": "28.12.2026 · 15:38 Uhr"
-    },
-    {
       "title": "AfD und Sexualität: »Ich beobachte so einen ›sexy Rassismus‹ schon seit Jahren«",
       "summary": "Die New Yorker Historikerin Dagmar Herzog untersucht den Zusammenhang zwischen Sexualität und Rechtsextremismus. Nirgends könne man das so gut sehen wie bei der AfD.",
       "image": "https://img.zeit.de/2026/56/afd-sexualitaet-rassismus-kommunikation-alice-weidel-bild/original__640x360",
@@ -419,44 +475,12 @@
       "published_display": "28.12.2026 · 06:20 Uhr"
     },
     {
-      "title": "Axel Honneth: »Ich habe derzeit keine Angst, dass der Faschismus vor der Tür steht«",
-      "summary": "Der Philosoph Axel Honneth verlässt die USA. Zum Abschied blickt er auf eine Regierung im Rachewahn – und erstaunlich optimistisch in die Zukunft in Deutschland.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/axel-honneth-usa-donald-trump-rechtsruck-die-linke-bild-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/axel-honneth-usa-donald-trump-rechtsruck-die-linke",
-      "published": "Mon, 28 Dec 2026 04:20:39 -0000",
-      "published_display": "28.12.2026 · 04:20 Uhr"
-    },
-    {
       "title": "Kuba: Warum will Trump Kontrolle über ein Land, in dem fast alles fehlt?",
       "summary": "In Venezuela ging es auch ums Öl. Welche wirtschaftlichen Interessen könnten die USA in Kuba verfolgen? Antworten auf die wichtigsten Fragen",
       "image": "https://img.zeit.de/politik/2026-12/kuba-usa-konflikt-donald-trump-venezuela-bild/original__640x360",
       "link": "https://www.zeit.de/wirtschaft/2026-12/kuba-usa-konflikt-donald-trump-venezuela",
       "published": "Mon, 28 Dec 2026 04:07:31 -0000",
       "published_display": "28.12.2026 · 04:07 Uhr"
-    },
-    {
-      "title": "»Tatort« Wien: Das war’s eigentlich schon",
-      "summary": "Der Eisner und die Bibi räumen das Feld. Nach 15 Jahren »Tatort« hätte man dem Wiener Duo etwas mehr Schmäh und etwas weniger Schwermut gegönnt.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/tatort-wien-ard-dann-sind-wir-helden-krassnitzer-neuhauser-abschied-bild-2/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/film/2026-12/tatort-wien-ard-dann-sind-wir-helden-krassnitzer-neuhauser-abschied",
-      "published": "Sun, 27 Dec 2026 20:46:34 -0000",
-      "published_display": "27.12.2026 · 20:46 Uhr"
-    },
-    {
-      "title": "Stille: Und wenn der Lärm weg wäre, könnten wir die Stille überhaupt ertragen?",
-      "summary": "Die Welt ist laut und lauter geworden. Oder sind wir nur empfindlicher? Am leisesten Ort des Kontinents lernt man die Stille anders verstehen.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/stille-grossstadtlaerm-manchester-anechoic-chamber-salford-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/stille-grossstadtlaerm-manchester-anechoic-chamber-salford",
-      "published": "Sun, 27 Dec 2026 17:03:18 -0000",
-      "published_display": "27.12.2026 · 17:03 Uhr"
-    },
-    {
-      "title": "Image der AfD: Alle so heiter hier",
-      "summary": "Die AfD galt als Schlechte-Laune-Partei. Mit Ulrich Siegmund wandelt sich dieses Image. Seine Taktik erinnert an einen Mann, der ihm politisch nicht ferner stehen könnte.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/image-afd-ulrich-siegmund-alice-weidel-freundlichkeit-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/image-afd-ulrich-siegmund-alice-weidel-freundlichkeit",
-      "published": "Sun, 27 Dec 2026 15:09:58 -0000",
-      "published_display": "27.12.2026 · 15:09 Uhr"
     },
     {
       "title": "40C3: Der Kongress über die kaputten Dinge",
@@ -587,22 +611,6 @@
       "published_display": "24.12.2026 · 08:59 Uhr"
     },
     {
-      "title": "Frankreich: Verdächtiger nach Hackerangriff in Frankreich festgenommen",
-      "summary": "Bei einem Cyberangriff wurden persönliche Daten Tausender Journalisten in Frankreich abgegriffen. Die Behörden haben offenbar einen 19-jährigen Verdächtigen festgenommen.",
-      "image": "https://img.zeit.de/digital/2026-12/2026-12-14t093642z-25610377-mt1hnslcs000tz4joq-rtrmadp-3-hans-lucas-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/festnahme-hackerangriff-journalisten-datenbank-frankreich",
-      "published": "Wed, 23 Dec 2026 23:22:31 -0000",
-      "published_display": "23.12.2026 · 23:22 Uhr"
-    },
-    {
-      "title": "Cyberattacke: Finanzdienstleister Paycenter von Cyberangriff betroffen",
-      "summary": "Paycenter stellt in Bayern und Österreich Bezahlkarten für Geflüchtete aus. Der Dienstleister wurde von einer Cyberattacke getroffen. Daten sollen nicht abgeflossen sein.",
-      "image": "https://img.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern-foto-1/original__640x360",
-      "link": "https://www.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern",
-      "published": "Wed, 23 Dec 2026 19:14:38 -0000",
-      "published_display": "23.12.2026 · 19:14 Uhr"
-    },
-    {
       "title": "Erkältungswelle: Ist es mit den Viren gerade besonders schlimm?",
       "summary": "Daten des RKI zeigen: Überdurchschnittlich viele Menschen sind derzeit krank. Was kursiert da? Laut TikTok: ein Mystery-Virus.",
       "image": "https://img.zeit.de/gesundheit/2026-12/erkaeltungswelle-viren-symptome-zyklus-grippe-bild/original__640x360",
@@ -633,14 +641,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus",
       "published": "Tue, 22 Dec 2026 18:04:04 -0000",
       "published_display": "22.12.2026 · 18:04 Uhr"
-    },
-    {
-      "title": "Ernährung: »Es ist eine Verkaufsstrategie, den Leuten Angst zu machen«",
-      "summary": "Eine Studie zeigt: Das allermeiste, was Influencer über Ernährung erzählen, ist falsch. Die meisten wollen einfach Nahrungsergänzungsmittel verkaufen – mit Fearmongering.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst",
-      "published": "Mon, 21 Dec 2026 13:22:11 -0000",
-      "published_display": "21.12.2026 · 13:22 Uhr"
     }
   ]
 }
