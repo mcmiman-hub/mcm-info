@@ -1,94 +1,286 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2026-12-31T03:34:15.618352+00:00",
+  "updated": "2026-12-31T11:29:19.202168+00:00",
   "items": [
     {
-      "title": "Irankrieg: Donald Trump erwägt offenbar neue Angriffe gegen den Iran",
-      "summary": "Die USA ziehen laut US-Medien eine Wiederaufnahme der Militärschläge gegen den Iran in Betracht. Ziel sei es, neue Verhandlungen zu erzwingen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/donald-trump-iran-angriffe-usa-mar-a-lago-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-iran-angriffe-usa-mar-a-lago",
-      "published": "Thu, 31 Dec 2026 03:25:39 -0000",
-      "published_display": "31.12.2026 · 03:25 Uhr"
+      "title": "Lindsay Mattick: »Man drückt gemeinsam die Pausentaste, hält die Welt kurz an«",
+      "summary": "Ihr Urgroßvater inspirierte »Pu der Bär«. Die Autorin Lindsay Mattick erklärt, warum das Erzählen von Geschichten Eltern und Kinder miteinander verbindet",
+      "image": "https://img.zeit.de/familie/2026-12/lindsay-mattick-autorin-winnie-the-pooh-geschichte-familie-kinder-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2027-01/lindsay-mattick-autorin-winnie-the-pooh-geschichte-familie-kinder",
+      "published": "Thu, 31 Dec 2026 11:20:10 -0000",
+      "published_display": "31.12.2026 · 11:20 Uhr"
     },
     {
-      "title": "Silvester 2026: GdP warnt vor gezielten Angriffen auf Einsatzkräfte",
+      "title": "Wetter nach dem Jahreswechsel: Das neue Jahr beginnt mit Regen und Schnee",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/gdp-warnt-vor-gezielten-angriffen-auf-einsatzkraefte-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/gdp-warnt-vor-gezielten-angriffen-auf-einsatzkraefte",
-      "published": "Thu, 31 Dec 2026 03:15:04 -0000",
-      "published_display": "31.12.2026 · 03:15 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/das-neue-jahr-beginnt-mit-regen-und-schnee-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/das-neue-jahr-beginnt-mit-regen-und-schnee",
+      "published": "Thu, 31 Dec 2026 11:15:31 -0000",
+      "published_display": "31.12.2026 · 11:15 Uhr"
     },
     {
-      "title": "Nahverkehr: 3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+      "title": "USA und Iran: Trump erwägt neue Angriffe auf den Iran",
+      "summary": "US-Präsident Trump überlegt Medienberichten zufolge, den Iran erneut anzugreifen. Der Tankrabatt endet. Und: Mehr Menschen sind 2026 auf der Flucht nach Europa gestorben.",
+      "image": "https://img.zeit.de/politik/2017-09/illu-podcast-news/original__8ed8a6__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/usa-iran-donald-trump-nachrichtenpodcast",
+      "published": "Thu, 31 Dec 2026 11:15:11 -0000",
+      "published_display": "31.12.2026 · 11:15 Uhr"
+    },
+    {
+      "title": "Fahrgastinformationen: Deutsche Bahn will Durchsagen durch KI-Mitteilungen ersetzen",
+      "summary": "Bahnchefin Evelyn Palla will die »Dauerbeschallung« an Bahnhöfen beenden. Bei Verspätungen sollen Reisende künftig individuelle Informationen erhalten – mithilfe von KI.",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/evelyn-palla-deutsche-bahn-puenktlichkeit-service-fahrgastinformation-ki-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2026-12/evelyn-palla-deutsche-bahn-puenktlichkeit-service-fahrgastinformation-ki-gxe",
+      "published": "Thu, 31 Dec 2026 11:12:53 -0000",
+      "published_display": "31.12.2026 · 11:12 Uhr"
+    },
+    {
+      "title": "Wetter: Hessen erwartet steigende Pegel zum Jahreswechsel",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer",
-      "published": "Thu, 31 Dec 2026 03:10:04 -0000",
-      "published_display": "31.12.2026 · 03:10 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/hessen-erwartet-steigende-pegel-zum-jahreswechsel-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/hessen-erwartet-steigende-pegel-zum-jahreswechsel",
+      "published": "Thu, 31 Dec 2026 11:12:38 -0000",
+      "published_display": "31.12.2026 · 11:12 Uhr"
     },
     {
-      "title": "Die Lage im Überblick: Zweite Feuerpause im Ukraine-Krieg läuft",
+      "title": "Lawine in Jammu und Kaschmir: Mindestens 28 Tote nach Lawinenabgang in indischer Region Kaschmir",
+      "summary": "In Kaschmir sind nach starken Schneefällen zwei Dörfer von einer Lawine getroffen worden. Dabei starben mindestens 28 Menschen, etwa 30 werden vermisst.",
+      "image": "https://img.zeit.de/wissenschaft/umwelt/2026-12/lawine-jammu-kaschmir-indien-gund-gul-sheikh-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wissenschaft/umwelt/2026-12/lawine-jammu-kaschmir-indien-gund-gul-sheikh-gxe",
+      "published": "Thu, 31 Dec 2026 11:06:21 -0000",
+      "published_display": "31.12.2026 · 11:06 Uhr"
+    },
+    {
+      "title": "Neujahrsansprache: Özdemir rät Eltern, 2027 das Handy öfter mal wegzulegen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/zweite-feuerpause-im-ukraine-krieg-laeuft-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/zweite-feuerpause-im-ukraine-krieg-laeuft",
-      "published": "Thu, 31 Dec 2026 03:03:05 -0000",
-      "published_display": "31.12.2026 · 03:03 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/oezdemir-raet-eltern-2027-das-handy-oefter-mal-wegzulegen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/oezdemir-raet-eltern-2027-das-handy-oefter-mal-wegzulegen",
+      "published": "Thu, 31 Dec 2026 11:05:02 -0000",
+      "published_display": "31.12.2026 · 11:05 Uhr"
     },
     {
-      "title": "Automatensprengungen: Fahrkartenautomaten häufiger Ziel von Sprengungen",
+      "title": "Hermann Lübbe: Vernunft bleibt nun mal die beste Lösung",
+      "summary": "Der liberalkonservative Philosoph Hermann Lübbe feiert seinen 100. Geburtstag. Die Streitlust des Habermas-Gegners könnte heute im Kampf um die Demokratie helfen.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/hermann-luebbe-philosophie-juergen-habermas-100-jahre-geburtstag-portraet-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/hermann-luebbe-philosophie-juergen-habermas-100-jahre-geburtstag",
+      "published": "Thu, 31 Dec 2026 11:02:06 -0000",
+      "published_display": "31.12.2026 · 11:02 Uhr"
+    },
+    {
+      "title": "Sicherheitskabinett einberufen: Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/fahrkartenautomaten-haeufiger-ziel-von-sprengungen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/fahrkartenautomaten-haeufiger-ziel-von-sprengungen",
-      "published": "Thu, 31 Dec 2026 03:01:04 -0000",
-      "published_display": "31.12.2026 · 03:01 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen",
+      "published": "Thu, 31 Dec 2026 11:00:00 -0000",
+      "published_display": "31.12.2026 · 11:00 Uhr"
     },
     {
-      "title": "Krisenstimmung: Insolvenzverwalter: «Talsohle noch nicht erreicht»",
+      "title": "2. Fußball-Bundesliga: Dynamo-Profi nach Hirnblutung: Sohn im Arm der größte Sieg",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/insolvenzverwalter-talsohle-noch-nicht-erreicht-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/insolvenzverwalter-talsohle-noch-nicht-erreicht",
-      "published": "Thu, 31 Dec 2026 03:00:43 -0000",
-      "published_display": "31.12.2026 · 03:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/dynamo-profi-nach-hirnblutung-sohn-im-arm-der-groesste-sieg-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/dynamo-profi-nach-hirnblutung-sohn-im-arm-der-groesste-sieg",
+      "published": "Thu, 31 Dec 2026 10:59:15 -0000",
+      "published_display": "31.12.2026 · 10:59 Uhr"
     },
     {
-      "title": "Justiz: Keine Freilassung wegen überlanger Verfahrensdauer in NRW",
+      "title": "Tierseuche: Neuer Fall von Schweinepest in Brandenburg bestätigt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/keine-freilassung-wegen-ueberlanger-verfahrensdauer-in-nrw-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/keine-freilassung-wegen-ueberlanger-verfahrensdauer-in-nrw",
-      "published": "Thu, 31 Dec 2026 03:00:36 -0000",
-      "published_display": "31.12.2026 · 03:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/neuer-fall-von-schweinepest-in-brandenburg-bestaetigt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/neuer-fall-von-schweinepest-in-brandenburg-bestaetigt",
+      "published": "Thu, 31 Dec 2026 10:53:42 -0000",
+      "published_display": "31.12.2026 · 10:53 Uhr"
     },
     {
-      "title": "Jahreswechsel: Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+      "title": "Kindheitsirrtümer: Ist doch logisch! Oder?",
+      "summary": "Missverständnisse, Kinderlogik, irreführende Eltern: Fast jeder erinnert sich an solche Kindheitsirrtümer. Wir haben die schönsten Beispiele gesammelt.",
+      "image": "https://img.zeit.de/2027/01/kindheitsirrtuemer-metaphern-missverstaendnisse-kinder-bild/original__640x360",
+      "link": "https://www.zeit.de/2027/01/kindheitsirrtuemer-metaphern-missverstaendnisse-kinder",
+      "published": "Thu, 31 Dec 2026 10:52:19 -0000",
+      "published_display": "31.12.2026 · 10:52 Uhr"
+    },
+    {
+      "title": "Pergamonmuseum in Berlin: Pergamonmuseum verkauft halbes Jahr vor Wiedereröffnung 10.000 Tickets",
+      "summary": "Das wegen Sanierung geschlossene Pergamonmuseum hat Monate vor der Wiedereröffnung bereits Tausende Tickets verkauft. Wiedereröffnet wird es im Juni 2027.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/pergamonmuseum-berlin-wiedereroeffnung-tickets-marion-ackermann-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/pergamonmuseum-berlin-wiedereroeffnung-tickets-marion-ackermann-gxe",
+      "published": "Thu, 31 Dec 2026 10:51:59 -0000",
+      "published_display": "31.12.2026 · 10:51 Uhr"
+    },
+    {
+      "title": "Notfälle: Lawine verschüttet Dorf in Indien - Mindestens 28 Tote",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-aendert-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-aendert",
-      "published": "Thu, 31 Dec 2026 03:00:36 -0000",
-      "published_display": "31.12.2026 · 03:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/lawine-in-indien-verschuettet-dorf-etwa-60-tote-befuerchtet-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/lawine-in-indien-verschuettet-dorf-etwa-60-tote-befuerchtet",
+      "published": "Thu, 31 Dec 2026 10:48:09 -0000",
+      "published_display": "31.12.2026 · 10:48 Uhr"
     },
     {
-      "title": "Musik: Diese großen Festivals steigen 2027 in Baden-Württemberg",
+      "title": "Wetter-Vorhersage: Sturm, Regen und Schnee zum Start ins neue Jahr",
       "summary": "",
-      "image": "https://img.zeit.de/news/2026-12/31/diese-grossen-festivals-steigen-2027-in-baden-wuerttemberg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2026-12/31/diese-grossen-festivals-steigen-2027-in-baden-wuerttemberg",
-      "published": "Thu, 31 Dec 2026 03:00:35 -0000",
-      "published_display": "31.12.2026 · 03:00 Uhr"
+      "image": "https://img.zeit.de/news/2026-12/31/sturm-regen-und-schnee-zum-start-ins-neue-jahr-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2026-12/31/sturm-regen-und-schnee-zum-start-ins-neue-jahr",
+      "published": "Thu, 31 Dec 2026 10:43:26 -0000",
+      "published_display": "31.12.2026 · 10:43 Uhr"
     },
     {
-      "title": "Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21",
-      "summary": "Nach der Explosionskatastrophe in Serbien ist ein weiteres Opfer gestorben. Sachverständige zählen fast 200 vollständig zerstörte Häuser.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru",
-      "published": "Thu, 31 Dec 2026 01:30:12 -0000",
-      "published_display": "31.12.2026 · 01:30 Uhr"
+      "title": "Kuba: US-Botschaft legt amerikanischen Staatsbürgern Ausreise aus Kuba nahe",
+      "summary": "Die Botschaft in Kuba hat US-Bürgerinnen und Bürgern geraten, sich in Sicherheit zu bringen. Die Lage sei komplex und könne sich schnell ändern.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-botschaft-kuba-sicherheitswarnung-us-buerger-ausreise-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-botschaft-kuba-sicherheitswarnung-us-buerger-ausreise-gxe",
+      "published": "Thu, 31 Dec 2026 10:34:15 -0000",
+      "published_display": "31.12.2026 · 10:34 Uhr"
     },
     {
-      "title": "Heimkosten für Pflegebedürftige: NRW-Gesundheitsminister fordert Wohngeld für Pflegeheimbewohner",
-      "summary": "Der CDU-Politiker Karl-Josef Laumann will Bewohner von Pflegeheimen mit Steuergeldern entlasten. Einen SPD-Vorschlag hält er für unbezahlbar.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/heimkosten-pflegebeduerftige-pflegeversicherung-wohngeld-nrw-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/heimkosten-pflegebeduerftige-pflegeversicherung-wohngeld-nrw",
-      "published": "Wed, 30 Dec 2026 23:54:22 -0000",
-      "published_display": "30.12.2026 · 23:54 Uhr"
+      "title": "Jahresrückblick des Internets: Maxxen Sie noch, oder LARPen Sie schon? Eine 2026-Internetkultur-Revue",
+      "summary": "Auch dieses Jahr war das Internet voller verstörender und herzerwärmender Momente. Wir blicken zurück – und entschlüsseln die rätselhaftesten Onlinetrends.",
+      "image": "https://img.zeit.de/digital/2026-12/jahresrueckblick-internet-social-media-internetkolumne-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/jahresrueckblick-internet-social-media-internetkolumne",
+      "published": "Thu, 31 Dec 2026 10:23:53 -0000",
+      "published_display": "31.12.2026 · 10:23 Uhr"
+    },
+    {
+      "title": "Private Finanzen: Drei Dinge, die Sie 2027 für Ihr Geld tun sollten",
+      "summary": "Diese drei Dinge bringen Ihre Finanzen im nächsten Jahr voran, auch wenn Sie nicht gleich im Januar damit anfangen.",
+      "image": "https://img.zeit.de/geld/2026-12/finanzen-2027-altersvorsorgedepot-budget-sparrate-bild/original__640x360",
+      "link": "https://www.zeit.de/geld/2026-12/finanzen-2027-altersvorsorgedepot-budget-sparrate",
+      "published": "Thu, 31 Dec 2026 10:03:22 -0000",
+      "published_display": "31.12.2026 · 10:03 Uhr"
+    },
+    {
+      "title": "Überlegungen fürs neue Jahr: Wie wir auf das Jahr 2027 schauen? Ohne Hoffnung, ohne Verzweiflung",
+      "summary": "Datencenter verwildern, der SC Freiburg wird Deutscher Meister, Autos spucken wieder Flammen. Und überhaupt ist nichts normal. Ein Blick ins Jahr 2027 – in 27 Thesen.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/27-thesen-2027-ueberlegungen-ideen/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/27-thesen-2027-ueberlegungen-ideen-politisches-feuilleton",
+      "published": "Thu, 31 Dec 2026 10:03:02 -0000",
+      "published_display": "31.12.2026 · 10:03 Uhr"
+    },
+    {
+      "title": "Worst of 2026: Das sind die schlechtesten Serien, Alben und Filme des Jahres",
+      "summary": "Ryan Gosling irrte durchs Weltall, »Euphoria« endete eklig, und Miley Cyrus verlor mehr als nur ihren Nachnamen: Diese Kulturprodukte gingen 2026 gehörig schief.",
+      "image": "https://img.zeit.de/feuilleton/film/2026-12/die-besten-serien-filme-musik-schlechteste-2026-bilder/worst-querbeet-standbild-s-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/worst-of-2026-alben-filme-serien-kultur",
+      "published": "Thu, 31 Dec 2026 10:00:55 -0000",
+      "published_display": "31.12.2026 · 10:00 Uhr"
+    },
+    {
+      "title": "KI-Entwicklung: Sieben KI-Entwicklungen, mit denen wir nicht gerechnet haben",
+      "summary": "Die KI-Welt dreht sich so schnell, dass manchmal selbst unsere Techreporter nicht mithalten können. Hier berichten sie, was sie 2026 nicht erwartet hätten.",
+      "image": "https://img.zeit.de/digital/internet/2026-12/entwicklung-schlagzeilen-newsletter-kuenstliche-intelligenz-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/internet/2026-12/entwicklung-schlagzeilen-newsletter-kuenstliche-intelligenz",
+      "published": "Thu, 31 Dec 2026 10:00:22 -0000",
+      "published_display": "31.12.2026 · 10:00 Uhr"
+    },
+    {
+      "title": "Unser Personal Trainer: Die Standwaage mit Tennisball",
+      "summary": "Aufpassen, dass Ihnen der Ball nicht wegrollt! Das ist die wohl schwierigste Variante der Standwaage. Man muss sich reinfuchsen, aber die Fortschritte kommen schnell.",
+      "image": "https://img.zeit.de/sport/2026-12/standwaage-mit-ball-fitnessuebung-personal-trainer-teaserfoto/original__640x360",
+      "link": "https://www.zeit.de/sport/2026-12/standwaage-mit-ball-fitnessuebung-personal-trainer",
+      "published": "Thu, 31 Dec 2026 09:55:13 -0000",
+      "published_display": "31.12.2026 · 09:55 Uhr"
+    },
+    {
+      "title": "Aufhören: Schluss damit",
+      "summary": "Die Schriftstellerin Elfriede Jelinek hat angekündigt, ab sofort keine Werke mehr zu veröffentlichen. Warum die wahre Kunst im Aufhören besteht",
+      "image": "https://img.zeit.de/feuilleton/2026-12/aufhoeren-elfriede-jelinek-autorin-ende-schluss-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/aufhoeren-elfriede-jelinek-autorin-ende-schluss",
+      "published": "Thu, 31 Dec 2026 09:49:39 -0000",
+      "published_display": "31.12.2026 · 09:49 Uhr"
+    },
+    {
+      "title": "Migration nach Europa: Mehr Migranten starben 2026 auf der Flucht nach Europa",
+      "summary": "In diesem Jahr sind mit 3. 250 mehr Migranten auf dem Weg nach Europa gestorben oder verschwunden als im vorherigen Jahr. Die Mittelmeerroute bleibt besonders gefährlich.",
+      "image": "https://img.zeit.de/politik/2026-12/migration-europa-mittelmeer-iom-tote-migranten-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/2026-12/migration-europa-mittelmeer-iom-tote-migranten-gxe",
+      "published": "Thu, 31 Dec 2026 09:43:49 -0000",
+      "published_display": "31.12.2026 · 09:43 Uhr"
+    },
+    {
+      "title": "Sudan: Kameramann von Al-Dschasira bei Drohnenangriff im Sudan getötet",
+      "summary": "In der sudanesischen Stadt Gedaref, unweit der Grenze zu Äthiopien, ist ein Hotel mit Drohnen angegriffen worden. Es gab mehrere Verletzte, ein Kameramann wurde getötet.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/sudan-drohnenangriff-gedaref-al-dschasira-kameramann-rsf-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/sudan-drohnenangriff-gedaref-al-dschasira-kameramann-rsf-gxe",
+      "published": "Thu, 31 Dec 2026 09:33:05 -0000",
+      "published_display": "31.12.2026 · 09:33 Uhr"
+    },
+    {
+      "title": "Unheilbare Krebserkrankung: »Ich will, dass er weiß, wer seine Mama war«",
+      "summary": "Vanessa ist 31 und unheilbar an Krebs erkrankt. Ihr kleiner Sohn soll sie nicht vergessen. In drei Tagen nimmt sie ihr Leben auf – und entdeckt ihre Vergangenheit neu.",
+      "image": "https://img.zeit.de/familie/2026-12/unheilbare-krebserkrankung-mutter-abschied-kind-tod-bild/original__640x360",
+      "link": "https://www.zeit.de/familie/2026-12/unheilbare-krebserkrankung-mutter-abschied-kind-tod",
+      "published": "Thu, 31 Dec 2026 09:30:09 -0000",
+      "published_display": "31.12.2026 · 09:30 Uhr"
+    },
+    {
+      "title": "US-Gesetz zu chinesischen Autos: China kritisiert US-Importverbot für chinesische Autos",
+      "summary": "China hat verärgert auf das Auto-Importverbot der Vereinigten Staaten reagiert. Das Außenministerium kritisierte, die USA nutzten Wirtschaftsfragen als politische Waffe.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/us-gesetz-china-autos-donald-trump-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/us-gesetz-china-autos-donald-trump-gxe",
+      "published": "Thu, 31 Dec 2026 09:15:43 -0000",
+      "published_display": "31.12.2026 · 09:15 Uhr"
+    },
+    {
+      "title": "Silvester: So schmuggeln die Deutschen Böller nach Deutschland",
+      "summary": "Viele Deutsche fahren über die polnische Grenze, um Feuerwerk der Kategorien F3 und F4 zu kaufen, das man in Deutschland nur mit behördlicher Erlaubnis besitzen darf.",
+      "image": "https://img.zeit.de/video/2026-12/bildschirmfoto-2026-12-15-um-16-47-27-bild/original__640x360",
+      "link": "https://www.zeit.de/video/2026-12/unerlaubtes-feuerwerk-polen-schmuggel-pyro-boeller",
+      "published": "Thu, 31 Dec 2026 09:00:07 -0000",
+      "published_display": "31.12.2026 · 09:00 Uhr"
+    },
+    {
+      "title": "Kuba: Die neuen Götter heißen Sex, Macht und Kapital",
+      "summary": "Wie geht es jetzt weiter auf Kuba? Ein prophetischer Roman des Schriftstellers Michel Houellebecq schildert die Faszination der Insel – und kennt ihre Zukunft.",
+      "image": "https://img.zeit.de/feuilleton/literatur/2026-12/kuba-zukunft-trump-kolonialismus-roman-houellebecq-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/kuba-zukunft-trump-kolonialismus-roman-houellebecq",
+      "published": "Thu, 31 Dec 2026 08:36:32 -0000",
+      "published_display": "31.12.2026 · 08:36 Uhr"
+    },
+    {
+      "title": "Marc-Uwe Klings Känguru: »Mein Lösungsvorschlag: Lifestyle-Vollzeit für Friedrich Merz«",
+      "summary": "Früher besetzte das Känguru die Wohnung des Autors Marc-Uwe Kling, heute unterstützt es Vergesellschaftungspläne. Wir hüpfen mit ihm durch ein paar Debatten des Jahres.",
+      "image": "https://img.zeit.de/arbeit/2026-12/kaenguru-marc-uwe-kling-debatten-2026-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/2026-12/marc-uwe-kling-kaenguru-debatten-friedrich-merz-vergesellschaftung",
+      "published": "Thu, 31 Dec 2026 08:12:05 -0000",
+      "published_display": "31.12.2026 · 08:12 Uhr"
+    },
+    {
+      "title": "Jahresrückblick 2026: Das Jahr in 100 ZEIT-Eilmeldungen",
+      "summary": "»Das eilen wir«: Dieser Satz fiel in unserer Redaktion in diesem Jahr so oft wie noch nie. Blicken Sie mit uns zurück auf die 100 wichtigsten Ereignisse des Jahres 2026.",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-kriegsgefangene-usa-jared-kushner-steve-witkoff-belarus-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-11/jahresrueckblick-das-jahr-in-hundert-eilmeldungen-der-zeit",
+      "published": "Thu, 31 Dec 2026 08:10:41 -0000",
+      "published_display": "31.12.2026 · 08:10 Uhr"
+    },
+    {
+      "title": "Busunfall in der Türkei: Mindestens 23 Tote bei Unfall mit Reisebus in der Türkei",
+      "summary": "In der Türkei ist ein Reisebus auf vereister Straße von der Fahrbahn abgekommen und eine Böschung hinuntergestürzt. Mindestens 23 Menschen wurden getötet und 25 verletzt.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe",
+      "published": "Thu, 31 Dec 2026 07:44:28 -0000",
+      "published_display": "31.12.2026 · 07:44 Uhr"
+    },
+    {
+      "title": "Ukrainekarte aktuell: Ukrainische Soldaten vertreiben Angreifer nördlich von Charkiw",
+      "summary": "In unmittelbarer Nähe zur Grenze mit Russland sind ukrainische Kräfte kürzlich vorgerückt. Außerdem befreiten sie ein Gebiet nordöstlich von Slowjansk.",
+      "image": "https://img.zeit.de/politik/ausland/2023-09/karte-ukraine-krieg-russland-frontverlauf-truppenbewegungen-teaserbild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
+      "published": "Thu, 31 Dec 2026 07:22:12 -0000",
+      "published_display": "31.12.2026 · 07:22 Uhr"
+    },
+    {
+      "title": "Rendite von Geldanlagen: Was 2026 aus 10.000 Euro wurde – mit Nvidia-Aktien etwa",
+      "summary": "Einzelaktien, ETFs, Bitcoin oder Gold? Unsere Daten zeigen, wie viel Rendite verschiedene Anlagen gebracht hätten. Und: Wie das Ganze über zehn Jahre aussehen würde.",
+      "image": "https://img.zeit.de/wirtschaft/geldanlage/2026-12/rendite-geldanlagen-bitcoin-gold-aktien-dax-msci-world-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/geldanlage/2026-12/rendite-geldanlagen-bitcoin-gold-aktien-dax-msci-world",
+      "published": "Thu, 31 Dec 2026 06:18:33 -0000",
+      "published_display": "31.12.2026 · 06:18 Uhr"
+    },
+    {
+      "title": "Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle",
+      "summary": "Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/rain-storm-in-the-los-angeles-area-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen",
+      "published": "Thu, 31 Dec 2026 05:17:18 -0000",
+      "published_display": "31.12.2026 · 05:17 Uhr"
     },
     {
       "title": "Rente: Frührentner müssen mit höheren Abschlägen rechnen",
@@ -97,46 +289,6 @@
       "link": "https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform",
       "published": "Wed, 30 Dec 2026 23:10:00 -0000",
       "published_display": "30.12.2026 · 23:10 Uhr"
-    },
-    {
-      "title": "Neujahrsansprache von Friedrich Merz: Friedrich Merz ruft für 2027 zu Zuversicht und Geduld auf",
-      "summary": "Der Kanzler beschwört in seiner Neujahrsansprache einen Kurs der Mitte. Für die »vielen kleinen Schritte« bei den Reformen bittet er um Verständnis.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/bundeskanzle-merz-silvester-ansprache-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/neujahrsansprache-friedrich-merz-cdu-politik-der-mitte-reformen-gxe",
-      "published": "Wed, 30 Dec 2026 23:04:45 -0000",
-      "published_display": "30.12.2026 · 23:04 Uhr"
-    },
-    {
-      "title": "Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle",
-      "summary": "Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/rain-storm-in-the-los-angeles-area-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen",
-      "published": "Wed, 30 Dec 2026 22:40:49 -0000",
-      "published_display": "30.12.2026 · 22:40 Uhr"
-    },
-    {
-      "title": "US-Angriff auf Kuba: Kubas Präsident ruft sein Volk zur Einheit auf",
-      "summary": "»Kein Angriff wird uns auseinanderbringen«: Miguel Díaz-Canel ruft dazu auf, dem US-Druck standzuhalten. Laut Kubas Außenministerium gibt es derzeit keine Verhandlungen.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro",
-      "published": "Wed, 30 Dec 2026 21:36:48 -0000",
-      "published_display": "30.12.2026 · 21:36 Uhr"
-    },
-    {
-      "title": "Putschversuch nach Wahlniederlage: Gericht in Brasilien lehnt Haftverkürzung für Jair Bolsonaro ab",
-      "summary": "Der brasilianische Ex-Präsident muss seine Haftstrafe in ganzer Länge absitzen. Das oberste Gericht Brasiliens weist die von seinen Anwälten geforderte Verkürzung zurück.",
-      "image": "https://img.zeit.de/politik/2026-12/bolsonaro-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/jair-bolsonaro-haftstrafe-putschversuch-alexandre-de-moraes",
-      "published": "Wed, 30 Dec 2026 21:20:21 -0000",
-      "published_display": "30.12.2026 · 21:20 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Großteil Kyjiws nach Raketenangriffen ohne Strom",
-      "summary": "Wenige Stunden vor Beginn einer Waffenruhe sind weite Teile Kyjiws von der Stromversorgung abgeschnitten. Russland kündigt neue Verhandlungen im Januar an. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-russia-conflict-war-energy-blackout-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Wed, 30 Dec 2026 20:03:34 -0000",
-      "published_display": "30.12.2026 · 20:03 Uhr"
     },
     {
       "title": "Bali Time Chamber: Wehe, du kommst als Alphamann zurück!",
@@ -185,14 +337,6 @@
       "link": "https://www.zeit.de/feuilleton/musik/2026-12/neujahrskonzert-wiener-philharmoniker-tugan-sokhiev-baltikum-boykott",
       "published": "Wed, 30 Dec 2026 17:55:33 -0000",
       "published_display": "30.12.2026 · 17:55 Uhr"
-    },
-    {
-      "title": "Regierungsbildung in Berlin: Noch keine vollständige Einigung bei Koalitionsverhandlungen in Berlin",
-      "summary": "Am 4. Januar wollen Linke, Grüne und SPD ihren Koalitionsvertrag für Berlin vorstellen. Die Parteien haben sich bisher aber noch nicht komplett geeinigt.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/koalitionsverhandlungen-berlin-linke-gruene-spd-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/koalitionsverhandlungen-berlin-linke-gruene-spd",
-      "published": "Wed, 30 Dec 2026 17:45:24 -0000",
-      "published_display": "30.12.2026 · 17:45 Uhr"
     },
     {
       "title": "Energiewende: Solarausbau steigt auf neuen Höchststand",
@@ -249,14 +393,6 @@
       "link": "https://www.zeit.de/gesellschaft/2026-12/gewalt-polizisten-rettungskraefte-innenministerium-statistik-gxe",
       "published": "Wed, 30 Dec 2026 14:53:24 -0000",
       "published_display": "30.12.2026 · 14:53 Uhr"
-    },
-    {
-      "title": "Änderungen 2027: Altersvorsorgedepot kommt, Spritpreisdeckel löst Tankrabatt ab",
-      "summary": "Höhere Steuern auf Tabak und Alkohol, Altersvorsorge ab sechs Jahren und das Ende der 12-Uhr-Regel an Tankstellen: 2027 hält viele Neuerungen bereit. Eine Übersicht",
-      "image": "https://img.zeit.de/geld/2026-12/aenderungen-2027-bild/original__640x360",
-      "link": "https://www.zeit.de/geld/2026-12/aenderungen-2027-altersvorsorgedepot-spritpreisdeckel-tankrabatt",
-      "published": "Wed, 30 Dec 2026 14:32:44 -0000",
-      "published_display": "30.12.2026 · 14:32 Uhr"
     },
     {
       "title": "IT-Sicherheit: »Man muss davon ausgehen, dass alles kaputt ist«",
@@ -331,14 +467,6 @@
       "published_display": "30.12.2026 · 11:02 Uhr"
     },
     {
-      "title": "Baden-Württemberg: Bundesanwalt ermittelt zu möglichen Anschlagsplänen auf Rüstungsfirma",
-      "summary": "Zwei Letten sollen für russische Auftraggeber einen Anschlag auf eine Rüstungsfirma geplant haben. Dort werden Drohnenbauteile für die Nato und die Ukraine hergestellt.",
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/generalbundesanwalt-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/bundesanwalt-ermittelt-zu-moeglichen-anschlagsplaenen-auf-ruestungsfirma",
-      "published": "Wed, 30 Dec 2026 10:01:19 -0000",
-      "published_display": "30.12.2026 · 10:01 Uhr"
-    },
-    {
       "title": "Lunarlink: SpaceX plant Satelliteninternet für den Mond",
       "summary": "Der US-Konzern SpaceX will Satelliten ins All schicken, um den Mond mit Internet zu versorgen. Das Netzwerk namens Lunarlink soll ähnlich wie Starlink funktionieren.",
       "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/spacex-lunarlink-satelliten-internet-mond-gxe-foto-1/original__640x360",
@@ -353,14 +481,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/ola-kaellenius-mercedes-benz-ceo-autonomes-fahren-formel-1",
       "published": "Wed, 30 Dec 2026 09:12:33 -0000",
       "published_display": "30.12.2026 · 09:12 Uhr"
-    },
-    {
-      "title": "Berlin: Mann stirbt nach Polizeischüssen in Berlin",
-      "summary": "Bei einem Einsatz in Berlin schossen Polizisten auf einen Mann. Er soll zuvor mit einer mutmaßlichen Stichwaffe auf die Beamten zugegangen sein.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/polizeischuesse-berlin-polizeieinsatz-mordkommission-sozialpsychiatrischer-dienst-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/polizeischuesse-berlin-polizeieinsatz-mordkommission-sozialpsychiatrischer-dienst-gxe",
-      "published": "Wed, 30 Dec 2026 08:11:27 -0000",
-      "published_display": "30.12.2026 · 08:11 Uhr"
     },
     {
       "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen russischen Dirigenten gegen Kritik",
@@ -385,14 +505,6 @@
       "link": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
       "published": "Tue, 29 Dec 2026 19:38:35 -0000",
       "published_display": "29.12.2026 · 19:38 Uhr"
-    },
-    {
-      "title": "Hausverkauf zur Pflegefinanzierung: Das Haus wegzugeben, ist schlimm. Trotzdem kann es richtig sein.",
-      "summary": "Das Eigenheim verkaufen, um die Kosten fürs Pflegeheim zu bezahlen? Die Ökonomin Monika Schnitzer hat gute Argumente, trifft aber den falschen Ton.",
-      "image": "https://img.zeit.de/2027/01/die-pflege-ist-es-wert-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2027/01/hausverkauf-pflegefinanzierung-kosten-altersvorsorge-monika-schnitzer",
-      "published": "Tue, 29 Dec 2026 19:08:03 -0000",
-      "published_display": "29.12.2026 · 19:08 Uhr"
     },
     {
       "title": "CD-Player: So hört man am besten wieder CD",
@@ -427,30 +539,6 @@
       "published_display": "29.12.2026 · 16:30 Uhr"
     },
     {
-      "title": "Rainer Maria Rilke: Ein Dichter von prachtvoller Armut",
-      "summary": "Immer die Schwächen des Menschen vor Augen: Vor 100 Jahren starb Rainer Maria Rilke. Der Dichter hat uns auch heute noch viel zu sagen.",
-      "image": "https://img.zeit.de/2026/56/rainer-maria-rilke-notizbuecher-deutsches-literaturarchiv-bild-3/original__640x360",
-      "link": "https://www.zeit.de/2026/56/rainer-maria-rilke-tod-leukaemie-duineser-elegien-lou-andreas-salome",
-      "published": "Tue, 29 Dec 2026 16:27:22 -0000",
-      "published_display": "29.12.2026 · 16:27 Uhr"
-    },
-    {
-      "title": "Sanierungsstau an Theatern: Zeig mir deine Baustelle, und ich sage dir, wie es dem Staat geht",
-      "summary": "Keine Idee mehr von Größe? Warum die Krise der Demokratie sich an eingerüsteten Theatern und DIN-genormten Fahrradständern zeigt.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/sanierungsstau-theater-opern-modernisierung-demokratie-bild-03/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/sanierungsstau-theater-opern-modernisierung-demokratie",
-      "published": "Tue, 29 Dec 2026 14:12:12 -0000",
-      "published_display": "29.12.2026 · 14:12 Uhr"
-    },
-    {
-      "title": "Fabian Köster: »Nur nach Interviews mit der AfD bekomme ich Morddrohungen«",
-      "summary": "Der Comedian Fabian Köster geriet mit Ulrich Siegmund aneinander und steckte mit Markus Söder im Lift fest. Er erklärt, was passiert, wenn die Realität den Humor einholt.",
-      "image": "https://img.zeit.de/feuilleton/film/2026-12/fabian-koester-comedy-heute-show-afd-tour-markus-soeder/1-fabian-koester-hires-07-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/fabian-koester-comedy-heute-show-afd-tour-markus-soeder",
-      "published": "Tue, 29 Dec 2026 09:37:31 -0000",
-      "published_display": "29.12.2026 · 09:37 Uhr"
-    },
-    {
       "title": "Apps für Teenager: Ihr Kind will eine neue App installieren. Darf es?",
       "summary": "Roblox haben jetzt alle! Ich brauche einen Vinted-Account! Wir erklären, welche populären Apps für Jugendliche geeignet sind, und zeigen, wie Sie Gefahren minimieren.",
       "image": "https://img.zeit.de/digital/2026-12/kinderapps-ratings-sicherheit-bild/original__640x360",
@@ -465,22 +553,6 @@
       "link": "https://www.zeit.de/wissenschaft/2026-12/reportage-charite-rtl-stern-journalismus-justiz",
       "published": "Tue, 29 Dec 2026 06:32:29 -0000",
       "published_display": "29.12.2026 · 06:32 Uhr"
-    },
-    {
-      "title": "Kuba und die USA: Donald schießt gegen Che Guevara",
-      "summary": "Kuba ist ein Stachel im Selbstbewusstsein der USA. Gerade weil das Ringen um die Insel voller Symbole und Superlative steckt. Darin sieht der Showman Trump seine Chance.",
-      "image": "https://img.zeit.de/feuilleton/2026-12/kuba-usa-angriff-linke-symbol-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/kuba-usa-angriff-linke-symbol",
-      "published": "Mon, 28 Dec 2026 19:42:50 -0000",
-      "published_display": "28.12.2026 · 19:42 Uhr"
-    },
-    {
-      "title": "OG LU: »Deutschrap ist eine Werbeplattform für Drogen«",
-      "summary": "OG LU gehört zu einer neuen Rap-Generation, hat Millionen Streams – und war jahrelang kokainabhängig. Sie kritisiert, Rap verführe junge Menschen zum Drogenkonsum.",
-      "image": "https://img.zeit.de/feuilleton/musik/2026-12/og-lu-frankfurt-kokain-abhaengigkeit-drogenkonsum-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/musik/2026-12/og-lu-frankfurt-kokain-abhaengigkeit-drogenkonsum",
-      "published": "Mon, 28 Dec 2026 17:08:59 -0000",
-      "published_display": "28.12.2026 · 17:08 Uhr"
     },
     {
       "title": "40C3: Der Kongress über die kaputten Dinge",
@@ -505,14 +577,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/ebola-epidemie-kongo-demokratische-republik-virus-tote-gxe",
       "published": "Sun, 27 Dec 2026 10:59:36 -0000",
       "published_display": "27.12.2026 · 10:59 Uhr"
-    },
-    {
-      "title": "KI-Texte: Hat das ein Mensch geschrieben – oder eine KI? Machen Sie den Test",
-      "summary": "Worte und Gedanken eines Menschen sind unverwechselbar. Und KI kann nur remixen? Hier sind sieben kurze Texte.",
-      "image": "https://img.zeit.de/digital/2026-12/ki-texte-erkennen-literatur-sprache-test-bild/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/ki-texte-erkennen-literatur-sprache-test",
-      "published": "Sun, 27 Dec 2026 09:17:55 -0000",
-      "published_display": "27.12.2026 · 09:17 Uhr"
     },
     {
       "title": "Gesundheitsreform: Krankenkassen kritisieren 7-Tage-Garantie für Facharzttermine",
