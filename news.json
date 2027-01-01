@@ -1,102 +1,270 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2027-01-01T07:06:14.198095+00:00",
+  "updated": "2027-01-01T15:45:18.178414+00:00",
   "items": [
     {
-      "title": "Silvester in Deutschland: Ein Toter, Verletzte und zahlreiche Festnahmen an Silvester",
-      "summary": "In Niedersachsen ist ein Mann durch Feuerwerkskörper getötet worden. Die Berliner Polizei zählt 200 Festnahmen, Einsatzkräfte wurden angegriffen. Das war die Nacht.",
+      "title": "Preise: Schwesig fordert Übergewinnsteuer für günstigeren Sprit",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit",
+      "published": "Fri, 01 Jan 2027 15:40:44 -0000",
+      "published_display": "01.01.2027 · 15:40 Uhr"
+    },
+    {
+      "title": "Angriffe im Gazastreifen: Mindestens 18 Tote durch israelische Angriffe im Gazastreifen",
+      "summary": "Bei Angriffen in Gazastreifen sind palästinensischen Angaben zufolge mindestens 18 Menschen getötet worden. Israels Militär spricht von zwei Angriffen auf »Terroristen«.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe",
+      "published": "Fri, 01 Jan 2027 15:39:29 -0000",
+      "published_display": "01.01.2027 · 15:39 Uhr"
+    },
+    {
+      "title": "Ratschläge: Das war der beste Ratschlag meines Lebens",
+      "summary": "Dieser eine Satz, der mehr in einem Menschen bewirkt als andere: 13 Prominente erinnern sich an den wichtigsten Rat und warum er ihren Blick auf die Welt verändert hat.",
+      "image": "https://img.zeit.de/zeit-magazin/2026-12/ratschlaege-prominente-senta-berger-clueso-tim-raue-bild/original__640x360",
+      "link": "https://www.zeit.de/zeit-magazin/2026-12/ratschlaege-prominente-senta-berger-clueso-tim-raue",
+      "published": "Fri, 01 Jan 2027 15:39:22 -0000",
+      "published_display": "01.01.2027 · 15:39 Uhr"
+    },
+    {
+      "title": "Silvesternacht: Feuerwehr zieht verhalten positive Bilanz",
+      "summary": "HINWEIS: Diesen Beitrag erhalten Sie ohne zusätzliche Vertonung: O-TON VINZENZ KASCH, SPRECHER BERLINER FEUERWEHR: \"Aus Sicht der Berliner Feuerwehr ziehen wir eine ganz vorsichtig positive",
+      "image": "https://img.zeit.de/video/2027-01/6410381277112-still/original__640x360",
+      "link": "https://www.zeit.de/video/2027-01/silvesternacht-feuerwehr-zieht-verhalten-positive-bilanz",
+      "published": "Fri, 01 Jan 2027 15:31:03 -0000",
+      "published_display": "01.01.2027 · 15:31 Uhr"
+    },
+    {
+      "title": "Schwerer Verkehrsunfall: Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt",
+      "published": "Fri, 01 Jan 2027 15:22:54 -0000",
+      "published_display": "01.01.2027 · 15:22 Uhr"
+    },
+    {
+      "title": "Welthandel: EU und Indonesien bauen Zölle ab",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/eu-und-indonesien-bauen-zoelle-ab-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/eu-und-indonesien-bauen-zoelle-ab",
+      "published": "Fri, 01 Jan 2027 15:22:03 -0000",
+      "published_display": "01.01.2027 · 15:22 Uhr"
+    },
+    {
+      "title": "Nach US-Angriff: Jahrestag der Revolution: Kubas Führung zeigt Zuversicht",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/trump-haelt-sich-zu-kuba-alle-optionen-offen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/trump-haelt-sich-zu-kuba-alle-optionen-offen",
+      "published": "Fri, 01 Jan 2027 15:15:48 -0000",
+      "published_display": "01.01.2027 · 15:15 Uhr"
+    },
+    {
+      "title": "Einsatz: Silvester in Baden-Württemberg: Elf Polizisten verletzt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt",
+      "published": "Fri, 01 Jan 2027 15:13:15 -0000",
+      "published_display": "01.01.2027 · 15:13 Uhr"
+    },
+    {
+      "title": "Vorfall an Silvester: Feuerwerk in Unterkunft gezündet - Staatsschutz ermittelt",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt",
+      "published": "Fri, 01 Jan 2027 15:11:09 -0000",
+      "published_display": "01.01.2027 · 15:11 Uhr"
+    },
+    {
+      "title": "Überlebender von Crans-Montana: \"Ich denke jeden Tag an sie\"",
+      "summary": "Für Kean Tallingdan ist jeder Tag ein Kampf zurück ins Leben.",
+      "image": "https://img.zeit.de/video/2027-01/6410380785112-still/original__640x360",
+      "link": "https://www.zeit.de/video/2027-01/ueberlebender-von-crans-montana-ich-denke-jeden-tag-an-sie",
+      "published": "Fri, 01 Jan 2027 15:11:07 -0000",
+      "published_display": "01.01.2027 · 15:11 Uhr"
+    },
+    {
+      "title": "Kalte Progression: CSU fordert automatischen Ausgleich der kalten Progression",
+      "summary": "Inflationsbedingte Steuermehreinnahmen sollen künftig automatisch ausgeglichen werden, findet die CSU. Kalte Progression belaste die Leistungsgesellschaft.",
+      "image": "https://img.zeit.de/politik/deutschland/2027-01/kalte-progression-csu-steuern-inflation-ausgleich-alexander-hoffmann-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2027-01/kalte-progression-csu-steuern-inflation-ausgleich-alexander-hoffmann-gxe",
+      "published": "Fri, 01 Jan 2027 14:58:14 -0000",
+      "published_display": "01.01.2027 · 14:58 Uhr"
+    },
+    {
+      "title": "Angriffe auf Einsatzkräfte: Ver.di fordert mehr Böllerverbotszonen und Schutz für Einsatzkräfte",
+      "summary": "Die Gewerkschaft ver. di fordert örtliche Verbote von Privatfeuerwerk. Nordrhein-Westfalens Innenminister Reul verurteilte Angriffe von »Silvester-Heckenschützen«.",
+      "image": "https://img.zeit.de/politik/deutschland/2027-01/angriffe-einsatzkraefte-silvesternacht-nordrhein-westfalen-verdi-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/deutschland/2027-01/angriffe-einsatzkraefte-silvesternacht-nordrhein-westfalen-verdi-gxe",
+      "published": "Fri, 01 Jan 2027 14:56:16 -0000",
+      "published_display": "01.01.2027 · 14:56 Uhr"
+    },
+    {
+      "title": "Cybersicherheit: Mutmaßliche Cyberangriffe treffen Landtag und CDU-Parteiportal",
+      "summary": "Der Brandenburger Landtag hat seine Dienste wegen möglicher Cyberangriffe auf einen Dienstleister vom Netz genommen. Das Intranet der CDU wurde wohl gehackt.",
+      "image": "https://img.zeit.de/digital/2027-01/cyberangriff-glomas-it-dienstleister-landtag-brandenburg-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2027-01/cyberangriff-glomas-it-dienstleister-landtag-brandenburg-gxe",
+      "published": "Fri, 01 Jan 2027 14:16:07 -0000",
+      "published_display": "01.01.2027 · 14:16 Uhr"
+    },
+    {
+      "title": "Feuerpause in der Ukraine: Mindestens sechs Tote trotz Waffenruhe über Neujahr",
+      "summary": "Seit Mittwochabend galt eine Waffenruhe zwischen Russland und der Ukraine. Beide Seiten werfen sich Verstöße vor. Die Ukraine meldet mindestens sechs getötete Zivilisten.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/feuerpause-ukraine-russland-drohnenangriffe-charkiw-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/feuerpause-ukraine-russland-drohnenangriffe-charkiw-gxe",
+      "published": "Fri, 01 Jan 2027 14:13:40 -0000",
+      "published_display": "01.01.2027 · 14:13 Uhr"
+    },
+    {
+      "title": "Tankrabatt: Zwei Preissprünge an Tankstellen nach Ende des Tankrabatts",
+      "summary": "An den Tankstellen steigen die Preise nach dem Wegfall des Tankrabatts. Der erste Tag des neuen Jahres begann überraschenderweise gleich mit zwei Preissprüngen.",
+      "image": "https://img.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel",
+      "published": "Fri, 01 Jan 2027 13:44:23 -0000",
+      "published_display": "01.01.2027 · 13:44 Uhr"
+    },
+    {
+      "title": "Gen Z: Fünf Freiheiten, die wir der jungen Generation nehmen",
+      "summary": "Für den Silvesterabend ruft die Initiative Gen Z regelt wieder zu Protesten auf. Das ist richtig. Es braucht einen neuen Generationenvertrag.",
+      "image": "https://img.zeit.de/wirtschaft/2026-12/marcel-fratzscher-kolumne-gen-z-bild/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2026-12/genz-jugend-proteste-bildung-zukunft-generationen",
+      "published": "Fri, 01 Jan 2027 13:42:20 -0000",
+      "published_display": "01.01.2027 · 13:42 Uhr"
+    },
+    {
+      "title": "Alltagsdinge: Diese 35 Dinge erklären Deutschland besser als die Tagesschau",
+      "summary": "Ob Sauerteig, SB-Kasse, Dreifachverglasung oder Wunschkennzeichen: Diese Lieblingsdinge der Deutschen erzählen uns, wer wir wirklich sind – im Guten wie im Schlechten.",
+      "image": "https://img.zeit.de/feuilleton/2026-12/30-dinge-intro-video-bild/original__640x360",
+      "link": "https://www.zeit.de/2027/01/alltagsdinge-deutschland-gewohnheiten-identitaet",
+      "published": "Fri, 01 Jan 2027 13:27:47 -0000",
+      "published_display": "01.01.2027 · 13:27 Uhr"
+    },
+    {
+      "title": "Tabakverbot in Großbritannien: Gesetz für »rauchfreie Generation« in Großbritannien in Kraft getreten",
+      "summary": "In Großbritannien gilt jetzt ein Gesetz, das dem gesamten Jahrgang 2009 und Jüngeren den Tabakkauf lebenslang verbietet. Bei Verstößen drohen hohe Bußgelder.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/tabak-kaufverbot-grossbritannien-gesetz-rauchen-e-zigaretten-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/tabak-kaufverbot-grossbritannien-gesetz-rauchen-e-zigaretten-gxe",
+      "published": "Fri, 01 Jan 2027 13:03:26 -0000",
+      "published_display": "01.01.2027 · 13:03 Uhr"
+    },
+    {
+      "title": "US-Angriff auf Kuba: Iranische Führung bestreitet Waffenlieferungen an Kuba",
+      "summary": "Irans Regierung bestreitet, Waffen an Kuba geliefert zu haben. Die US-Regierung hatte sich zuvor auf Berichte über iranische Angriffsdrohnen und Militärberater berufen.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/us-angriff-kuba-iran-waffenlieferungen-donald-trump-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/us-angriff-kuba-iran-waffenlieferungen-donald-trump-gxe",
+      "published": "Fri, 01 Jan 2027 12:46:38 -0000",
+      "published_display": "01.01.2027 · 12:46 Uhr"
+    },
+    {
+      "title": "Kalifornien: Kaliforniens Justiz kippt Umwandlung von Todesurteilen in Haftstrafen",
+      "summary": "Der Oberste Gerichtshof Kaliforniens erfüllt Gouverneur Gavin Newsom seinen Wunsch nicht. Knapp gab es keine Mehrheit für die Umwandlung von Todes- zu Haftstrafen.",
+      "image": "https://img.zeit.de/gesellschaft/2027-01/kalifornien-gavin-newsom-todesstrafe-oberster-gerichtshof-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2027-01/kalifornien-gavin-newsom-todesstrafe-oberster-gerichtshof-gxe",
+      "published": "Fri, 01 Jan 2027 12:25:16 -0000",
+      "published_display": "01.01.2027 · 12:25 Uhr"
+    },
+    {
+      "title": "Musikausblick: Das ist unser Sound für 2027",
+      "summary": "Neues Jahr und jetzt schon kein Bock mehr? Wir haben Bands und Musiker, eine Dirigentin und ein Label gescoutet, die uns durch die nächsten zwölf Monate bringen werden.",
+      "image": "https://img.zeit.de/feuilleton/musik/2026-12/6410243672112-still/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/musik/2026-12/musik-ausblick-2027-baby-osamaa-blood-incantation",
+      "published": "Fri, 01 Jan 2027 12:23:39 -0000",
+      "published_display": "01.01.2027 · 12:23 Uhr"
+    },
+    {
+      "title": "»Coward« von Lukas Dhont: In der Mimik spielt hier der Krieg",
+      "summary": "Der belgische Regisseur Lukas Dhont erzählt in »Coward« von der zarten Liebe zweier Soldaten im Ersten Weltkrieg. Doch der eigentliche Konflikt liegt fernab der Front.",
+      "image": "https://img.zeit.de/feuilleton/film/2026-12/coward-film-lukas-dhont-erster-weltkrieg-soldaten-queere-liebe-bild/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/coward-film-lukas-dhont-erster-weltkrieg-soldaten-queere-liebe",
+      "published": "Fri, 01 Jan 2027 12:22:54 -0000",
+      "published_display": "01.01.2027 · 12:22 Uhr"
+    },
+    {
+      "title": "Katja Eichinger: »Meine Geburt war sehr schnell«",
+      "summary": "Im Wochenendpodcast erzählt Katja Eichinger, weshalb sie samstags immer Geige übt – obwohl sie besser Klavier spielt. Und warum sie für immer Punk bleibt.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/katja-eichinger-punk-wochenende-tipps-podcast-bild/original__640x360",
+      "link": "https://www.zeit.de/entdecken/2026-12/katja-eichinger-punk-wochenende-tipps-podcast",
+      "published": "Fri, 01 Jan 2027 12:22:29 -0000",
+      "published_display": "01.01.2027 · 12:22 Uhr"
+    },
+    {
+      "title": "Silvester in Deutschland: Zwei Tote, viele Verletzte und zahlreiche Festnahmen an Silvester",
+      "summary": "In Niedersachsen und Brandenburg wurden Menschen durch Feuerwerkskörper getötet. In Berlin gab es 400 Festnahmen, Einsatzkräfte wurden angegriffen. Das war die Nacht.",
       "image": "https://img.zeit.de/gesellschaft/2027-01/silvester-deutschland-feuerwerk-polizei-bild/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/2027-01/silvester-deutschland-feuerwerk-polizei",
-      "published": "Fri, 01 Jan 2027 07:01:04 -0000",
-      "published_display": "01.01.2027 · 07:01 Uhr"
+      "published": "Fri, 01 Jan 2027 11:58:03 -0000",
+      "published_display": "01.01.2027 · 11:58 Uhr"
     },
     {
-      "title": "Auszeit und Einkehr: Retreats für mehr Achtsamkeit: Klöster in Brandenburg",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/retreats-fuer-mehr-achtsamkeit-kloester-in-brandenburg-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/retreats-fuer-mehr-achtsamkeit-kloester-in-brandenburg",
-      "published": "Fri, 01 Jan 2027 07:00:07 -0000",
-      "published_display": "01.01.2027 · 07:00 Uhr"
+      "title": "Böllerverbot: Mehr als 1,5 Millionen Menschen unterzeichnen Aufruf zu Böllerverbot",
+      "summary": "Hunderttausende Menschen haben den Innenminister zur Einführung eines Verbots privaten Feuerwerks aufgerufen. Mehr als 1,5 Millionen Menschen unterzeichneten den Brief.",
+      "image": "https://img.zeit.de/gesellschaft/2027-01/boellerverbot-offener-brief-alexander-dobrindt-deutsche-umwelthilfe-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2027-01/boellerverbot-offener-brief-alexander-dobrindt-deutsche-umwelthilfe-gxe",
+      "published": "Fri, 01 Jan 2027 11:18:57 -0000",
+      "published_display": "01.01.2027 · 11:18 Uhr"
     },
     {
-      "title": "Jahreswechsel: Feuerwehr Gelsenkirchen bei Einsätzen mit Böllern beworfen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/feuerwehr-gelsenkirchen-bei-einsaetzen-mit-boellern-beworfen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/feuerwehr-gelsenkirchen-bei-einsaetzen-mit-boellern-beworfen",
-      "published": "Fri, 01 Jan 2027 06:59:13 -0000",
-      "published_display": "01.01.2027 · 06:59 Uhr"
+      "title": "Neujahrsansprache des Papstes: Papst Leo XIV. warnt vor einem »Kult der Macht«",
+      "summary": "In seiner ersten Neujahrsansprache hat der Papst dazu aufgerufen, Spaltungen zu überwinden und Arroganz abzulehnen. Auch den technologischen Fortschritt hinterfragte er.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2027-01/papst-leo-xiv-neujahrsansprache-kult-der-macht-frieden-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2027-01/papst-leo-xiv-neujahrsansprache-kult-der-macht-frieden-gxe",
+      "published": "Fri, 01 Jan 2027 11:15:06 -0000",
+      "published_display": "01.01.2027 · 11:15 Uhr"
     },
     {
-      "title": "Handelsstreit: China will «zu gegebener Zeit» auf US-Autoverbot reagieren",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren",
-      "published": "Fri, 01 Jan 2027 06:48:18 -0000",
-      "published_display": "01.01.2027 · 06:48 Uhr"
+      "title": "Social-Media-Verbot in Griechenland: Social-Media-Verbot für unter 15-Jährige in Griechenland",
+      "summary": "Seit dem Jahreswechsel ist die Nutzung von Social Media für Jugendliche unter 15 in Griechenland verboten. Es ist das erste Verbot dieser Art in der Europäischen Union.",
+      "image": "https://img.zeit.de/digital/2027-01/social-media-verbot-griechenland-kyriakos-mitsotakis-instagram-tiktok-meta-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/digital/2027-01/social-media-verbot-griechenland-kyriakos-mitsotakis-instagram-tiktok-meta-gxe",
+      "published": "Fri, 01 Jan 2027 10:33:13 -0000",
+      "published_display": "01.01.2027 · 10:33 Uhr"
     },
     {
-      "title": "Silvesternacht: Kinderfeuerwerk im Kühlergrill - Auto brennt völlig aus",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/kinderfeuerwerk-im-kuehlergrill-auto-brennt-voellig-aus-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/kinderfeuerwerk-im-kuehlergrill-auto-brennt-voellig-aus",
-      "published": "Fri, 01 Jan 2027 06:42:34 -0000",
-      "published_display": "01.01.2027 · 06:42 Uhr"
+      "title": "Wiener Neujahrskonzert: Schlampig taktvoll",
+      "summary": "Kein anderes Klassikevent ist so berühmt wie das Wiener Neujahrskonzert. Sein Geheimnis: absichtsvolle Schlamperei. Warum der Wiener Walzer nie ganz im Takt sein darf.",
+      "image": "https://img.zeit.de/gesellschaft/ausland/2026-12/wiener-walzer-philharmoniker-neujahrskonzert-johann-strauss-bild/original__640x360",
+      "link": "https://www.zeit.de/2027/01/wiener-walzer-philharmoniker-neujahrskonzert-johann-strauss",
+      "published": "Fri, 01 Jan 2027 10:09:43 -0000",
+      "published_display": "01.01.2027 · 10:09 Uhr"
     },
     {
-      "title": "Europäische Union: Litauen übernimmt EU-Ratspräsidentschaft",
-      "summary": "Litauen hat für ein halbes Jahr den Vorsitz im Rat der EU übernommen. Unter dem Motto »Einigkeit in Aktion« soll der Fokus auf Sicherheit und Verteidigung liegen.",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/litauen-eu-ratspraesidentschaft-russland-mehrjaehriger-haushalt-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/litauen-eu-ratspraesidentschaft-russland-mehrjaehriger-haushalt-gxe",
-      "published": "Fri, 01 Jan 2027 06:42:06 -0000",
-      "published_display": "01.01.2027 · 06:42 Uhr"
+      "title": "Gewerkschaft der Polizei: Polizeigewerkschaft fordert harte Strafen nach Silvesterangriffen",
+      "summary": "In vielen Städten sind in der Silvesternacht Einsatzkräfte attackiert worden. Die GdP fordert, diese Straftaten konsequent zu ahnden und das Polizeipersonal aufzustocken.",
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2027-01/gewerkschaft-der-polizei-forderungen-personal-einsatzhundertschaften-ki-gxe-bild-10/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2027-01/gewerkschaft-der-polizei-forderungen-personal-einsatzhundertschaften-ki-gxe",
+      "published": "Fri, 01 Jan 2027 09:51:35 -0000",
+      "published_display": "01.01.2027 · 09:51 Uhr"
     },
     {
-      "title": "Brände: 100.000 Euro Schaden bei Dachstuhlbrand in Roßwein",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/100-000-euro-schaden-bei-dachstuhlbrand-in-rosswein-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/100-000-euro-schaden-bei-dachstuhlbrand-in-rosswein",
-      "published": "Fri, 01 Jan 2027 06:40:06 -0000",
-      "published_display": "01.01.2027 · 06:40 Uhr"
+      "title": "Rückruf in China: BMW und Mercedes rufen in China mehr als 700.000 Autos zurück",
+      "summary": "Wegen möglicher Sicherheitsmängel rufen BMW und Mercedes in China rund 770. 000 Fahrzeuge zurück. Mercedes weitet dabei einen bereits im März angekündigten Rückruf aus.",
+      "image": "https://img.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe",
+      "published": "Fri, 01 Jan 2027 08:17:51 -0000",
+      "published_display": "01.01.2027 · 08:17 Uhr"
     },
     {
-      "title": "Vorhersage: Stürmisch, teils weiß und glatt - so startet das Wetterjahr",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/stuermisch-teils-weiss-und-glatt-so-startet-das-wetterjahr-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/stuermisch-teils-weiss-und-glatt-so-startet-das-wetterjahr",
-      "published": "Fri, 01 Jan 2027 06:33:38 -0000",
-      "published_display": "01.01.2027 · 06:33 Uhr"
+      "title": "Brandkatastrophe in Crans-Montana: Angehörige und Überlebende gedenken der Toten von Crans-Montana",
+      "summary": "In Crans-Montana haben Hinterbliebene der bei der Brandkatastrophe in der Bar Le Constellation Verstorbenen gedacht. Vor einem Jahr waren dort 41 Menschen gestorben.",
+      "image": "https://img.zeit.de/gesellschaft/2027-01/brand-crans-montana-bar-le-constellation-schweiz-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2027-01/brand-crans-montana-bar-le-constellation-schweiz-gxe",
+      "published": "Fri, 01 Jan 2027 08:12:31 -0000",
+      "published_display": "01.01.2027 · 08:12 Uhr"
     },
     {
-      "title": "Jahreswechsel: Berliner Feuerwehr zieht positive Silvesterbilanz",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/berliner-feuerwehr-zieht-positive-silvesterbilanz-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/berliner-feuerwehr-zieht-positive-silvesterbilanz",
-      "published": "Fri, 01 Jan 2027 06:30:26 -0000",
-      "published_display": "01.01.2027 · 06:30 Uhr"
+      "title": "Wirtschaftskrieg: China kündigt Gegenmaßnahmen zu US-Verbot chinesischer Autos an",
+      "summary": "Die US-Regierung hat chinesische Autohersteller per Gesetz vom US-Markt verbannt. Das Land will sich wehren, Details nannte es bisher jedoch nicht.",
+      "image": "https://img.zeit.de/wirtschaft/2027-01/us-importverbot-autos-china-donald-trump-gesetz-vergeltung-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/wirtschaft/2027-01/us-importverbot-autos-china-donald-trump-gesetz-vergeltung-gxe",
+      "published": "Fri, 01 Jan 2027 07:54:17 -0000",
+      "published_display": "01.01.2027 · 07:54 Uhr"
     },
     {
-      "title": "Brand: Hausfassade steht in der Silvesternacht in Flammen",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/hausfassade-steht-in-der-silvesternacht-in-flammen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/hausfassade-steht-in-der-silvesternacht-in-flammen",
-      "published": "Fri, 01 Jan 2027 06:29:07 -0000",
-      "published_display": "01.01.2027 · 06:29 Uhr"
-    },
-    {
-      "title": "USA und Kuba: Trump dringt auf Ermittlungen gegen mutmaßliche Unterstützer Kubas",
-      "summary": "Donald Trump will ein Gesetz aus der Zeit des Kalten Kriegs nutzen, um Kubas Sympathisanten in den USA zu verfolgen. Kritiker fürchten um die Meinungsfreiheit.",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/communist-control-act-usa-donald-trump-kuba-democratic-socialists-of-america-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/communist-control-act-usa-donald-trump-kuba-democratic-socialists-of-america",
-      "published": "Fri, 01 Jan 2027 05:13:05 -0000",
-      "published_display": "01.01.2027 · 05:13 Uhr"
-    },
-    {
-      "title": "Labnehbällchen: So beginnt das Jahr mit anständig Pfeffer",
-      "summary": "Es gibt so viele Pfeffersorten, da ist es manchmal schwer, den Überblick zu behalten. Gut, dass diese leichten Labnehbällchen mit nur drei Zutaten rundum gepfeffert sind.",
-      "image": "https://img.zeit.de/zeit-magazin/wochenmarkt/2026-12/pfeffrige-labnehbaellchen-rezept-wochenmarkt-bild-1/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/wochenmarkt/2026-12/pfeffrige-labnehbaellchen-rezept-wochenmarkt",
-      "published": "Fri, 01 Jan 2027 05:12:11 -0000",
-      "published_display": "01.01.2027 · 05:12 Uhr"
+      "title": "Silvesternacht in Frankfurt: Manche wollten »Abriss«. Doch es kam anders",
+      "summary": "Noah dreht TikToks. Hanna und Luis demonstrieren für die Zukunft. Mehmet, Alex und Jerome gehen feiern.",
+      "image": "https://img.zeit.de/gesellschaft/2027-01/silvesternacht-frankfurt-am-main-gen-z-regelt-demonstration-bild/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/silvesternacht-frankfurt-am-main-gen-z-regelt-demonstration",
+      "published": "Fri, 01 Jan 2027 07:16:42 -0000",
+      "published_display": "01.01.2027 · 07:16 Uhr"
     },
     {
       "title": "Astrid Lindgren: Kämpferin gegen Gewalt und Spießertum",
@@ -123,30 +291,6 @@
       "published_display": "01.01.2027 · 04:53 Uhr"
     },
     {
-      "title": "Tankrabatt: Spritpreise steigen nach Ende des Tankrabatts",
-      "summary": "An den Tankstellen steigen die Preise, denn der Tankrabatt ist weggefallen. Bisher liegen sie aber noch innerhalb der Preisspanne des Rabatts.",
-      "image": "https://img.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel",
-      "published": "Fri, 01 Jan 2027 03:19:33 -0000",
-      "published_display": "01.01.2027 · 03:19 Uhr"
-    },
-    {
-      "title": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
-      "summary": "Der US-Präsident erhebt im schwelenden Handelsstreit mit Kanada neue Zölle. Die Einfuhrabgaben für Autos fallen jedoch niedriger aus als zunächst angedroht.",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt",
-      "published": "Fri, 01 Jan 2027 00:59:00 -0000",
-      "published_display": "01.01.2027 · 00:59 Uhr"
-    },
-    {
-      "title": "Vereinte Nationen: Trump ernennt Lee Zeldin zum UN-Botschafter",
-      "summary": "Lee Zeldin wird die USA bei den Vereinten Nationen vertreten. Er kündigte an, die UN »für JEDEN letzten Cent an US-Steuergeldern zur Rechenschaft« zu ziehen.",
-      "image": "https://img.zeit.de/politik/2027-01/lee-zeldin-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/lee-zeldin-un-botschafter-usa-donald-trump-epa",
-      "published": "Fri, 01 Jan 2027 00:51:31 -0000",
-      "published_display": "01.01.2027 · 00:51 Uhr"
-    },
-    {
       "title": "Jahreswechsel: Menschen weltweit begrüßen das neue Jahr",
       "summary": "Kiribati feierte bereits um elf Uhr deutscher Zeit den Jahreswechsel. In Berlin haben mehr als 20. 000 Menschen am Brandenburger Tor das Jahr 2027 eingeläutet.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahreswechsel-suedsee-kiritimati-neuseeland-chatham-islands-gxe-bild/original__640x360",
@@ -155,52 +299,12 @@
       "published_display": "01.01.2027 · 00:16 Uhr"
     },
     {
-      "title": "Unheilbare Krebserkrankung: »Ich will, dass er weiß, wer seine Mama war«",
-      "summary": "Vanessa ist 31 und unheilbar an Krebs erkrankt. Ihr kleiner Sohn soll sie nicht vergessen. In drei Tagen nimmt sie ihr Leben auf – und entdeckt ihre Vergangenheit neu.",
-      "image": "https://img.zeit.de/familie/2026-12/unheilbare-krebserkrankung-mutter-abschied-kind-tod-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2026-12/unheilbare-krebserkrankung-mutter-abschied-kind-tod",
-      "published": "Thu, 31 Dec 2026 23:51:00 -0000",
-      "published_display": "31.12.2026 · 23:51 Uhr"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
-      "summary": "In der Waffenruhe um den Jahreswechsel meldet die Ukraine drei Tote. Neben harten Wintermonaten erwartet der ukrainische Militärchef für 2027 auch Erfolge. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-neujahr-verstoss/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "published": "Thu, 31 Dec 2026 23:32:02 -0000",
-      "published_display": "31.12.2026 · 23:32 Uhr"
-    },
-    {
-      "title": "Pakistan: Bewaffnete Kämpfer töten 18 Soldaten in Pakistan",
-      "summary": "Im Südwesten Pakistans ist ein Sicherheitsposten angegriffen worden. Bewaffnete Kämpfer töteten dabei 18 Soldaten.",
-      "image": "https://img.zeit.de/politik/2026-12/pakistan-army-soldiers-stand-at-a-tunnel-where-a-train-was-attacked-by-separatist-militants-in-bolan-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/baluchistan-angriff-pakistan-soldaten-nushki",
-      "published": "Thu, 31 Dec 2026 23:29:01 -0000",
-      "published_display": "31.12.2026 · 23:29 Uhr"
-    },
-    {
-      "title": "Katja Eichinger: »Meine Geburt war sehr schnell«",
-      "summary": "Im Wochenendpodcast erzählt Katja Eichinger, weshalb sie samstags immer Geige übt – obwohl sie besser Klavier spielt. Und warum sie für immer Punk bleibt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/katja-eichinger-punk-wochenende-tipps-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/entdecken/2026-12/katja-eichinger-punk-wochenende-tipps-podcast",
-      "published": "Thu, 31 Dec 2026 23:10:05 -0000",
-      "published_display": "31.12.2026 · 23:10 Uhr"
-    },
-    {
       "title": "Angriffe mit Feuerwerk: Polizei meldet zahlreiche Zwischenfälle mit Pyrotechnik an Silvester",
       "summary": "Schon vor der Silvesternacht kam es in Deutschland zu Zwischenfällen mit Feuerwerkskörpern. In Bremen griff eine Gruppe von Menschen Polizisten mit Pyrotechnik an.",
       "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/feuerwerk-angriffe-bremen-lingen-buxtehude-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/feuerwerk-angriffe-bremen-lingen-buxtehude-gxe",
       "published": "Thu, 31 Dec 2026 21:48:30 -0000",
       "published_display": "31.12.2026 · 21:48 Uhr"
-    },
-    {
-      "title": "Unifil-Mission im Libanon: UN-Mandat für Blauhelme im Südlibanon ist ausgelaufen",
-      "summary": "Das Mandat der UN-Friedenstruppe Unifil im Libanon endet nach 50 Jahren offiziell. Sie soll wegen der prekären Sicherheitslage weiterhin wichtige Ereignisse beobachten.",
-      "image": "https://img.zeit.de/politik/ausland/2026-12/unifil-mission-united-nations-libanon/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/unifil-libanon-mission-mandat-ende-uno",
-      "published": "Thu, 31 Dec 2026 21:25:59 -0000",
-      "published_display": "31.12.2026 · 21:25 Uhr"
     },
     {
       "title": "Künstliche Intelligenz: Wem gehört das Zeitalter der künstlichen Intelligenz?",
@@ -235,14 +339,6 @@
       "published_display": "31.12.2026 · 17:49 Uhr"
     },
     {
-      "title": "Hauseinsturz in Leverkusen: Hendrik Wüst soll zur Gedenkfeier in Leverkusen kommen",
-      "summary": "In Leverkusen wird am kommenden Montag der acht Menschen gedacht, die bei einem Hauseinsturz starben. Nordrhein-Westfalens Regierungschef Wüst will daran teilnehmen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/hauseinsturz-leverkusen-explosion-opfer-gottesdienst-hendrik-wuest-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/hauseinsturz-leverkusen-explosion-opfer-gottesdienst-hendrik-wuest-gxe",
-      "published": "Thu, 31 Dec 2026 17:14:37 -0000",
-      "published_display": "31.12.2026 · 17:14 Uhr"
-    },
-    {
       "title": "Digitalisierung: 68 Jahre analog. Und jetzt?",
       "summary": "Lange hat die Digitalisierung analoge Angebote ergänzt. Doch zunehmend ersetzt sie die. Was heißt das für Menschen, die keinen Zugang zum Netz haben?",
       "image": "https://img.zeit.de/wirtschaft/2026-12/https-vivi-zeit-de-repository-wirtschaft-2026-12-digitalisierung-tickets-kontoauszuege-digitale-kompetenz-ausschluss-bild/original__640x360",
@@ -251,28 +347,12 @@
       "published_display": "31.12.2026 · 16:57 Uhr"
     },
     {
-      "title": "Antiziganismus: Mutmaßlich rassistischer Mord an einer neunjährigen Roma in Ungarn",
-      "summary": "In einem Dorf in Westungarn ist ein neunjähriges Roma-Mädchen erschossen worden. Laut Medienberichten könnte das Motiv des mutmaßlichen Täters Rassismus gewesen sein.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/ungarn-zalaszentbalazs-roma-maedchen-schuss-rassismus-peter-magyar-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ungarn-zalaszentbalazs-roma-maedchen-schuss-rassismus-peter-magyar-gxe",
-      "published": "Thu, 31 Dec 2026 16:37:43 -0000",
-      "published_display": "31.12.2026 · 16:37 Uhr"
-    },
-    {
       "title": "Jahresrückblick des Internets: Maxxen Sie noch, oder LARPen Sie schon? Eine 2026-Internetkultur-Revue",
       "summary": "Auch dieses Jahr war das Internet voller verstörender und herzerwärmender Momente. Wir blicken zurück – und entschlüsseln die rätselhaftesten Onlinetrends.",
       "image": "https://img.zeit.de/digital/2026-12/jahresrueckblick-internet-social-media-internetkolumne-bild/original__640x360",
       "link": "https://www.zeit.de/digital/internet/2026-12/jahresrueckblick-internet-social-media-internetkolumne",
       "published": "Thu, 31 Dec 2026 16:10:39 -0000",
       "published_display": "31.12.2026 · 16:10 Uhr"
-    },
-    {
-      "title": "Patrick Radden Keefe: Wovor haben Sie Angst?",
-      "summary": "Einmal rief der kleine Sohn von Patrick Radden Keefe versehentlich beim Sinaloa-Kartell an. Nicht nur darum macht dem Journalisten und Autor seine Arbeit manchmal Angst.",
-      "image": "https://img.zeit.de/zeit-verbrechen/2026/41/wovor-haben-sie-angst-bild-1/original__640x360",
-      "link": "https://www.zeit.de/zeit-verbrechen/2026/41/patrick-radden-keefe-autor-investigativjournalist-risiken-gangster",
-      "published": "Thu, 31 Dec 2026 16:08:50 -0000",
-      "published_display": "31.12.2026 · 16:08 Uhr"
     },
     {
       "title": "Überlegungen fürs neue Jahr: Wie wir auf das Jahr 2027 schauen? Ohne Hoffnung, ohne Verzweiflung",
@@ -289,14 +369,6 @@
       "link": "https://www.zeit.de/digital/datenschutz/2026-12/digitale-wallet-d-you-identitaetsdiebstahl-it-sicherheit-martin-tschirsich",
       "published": "Thu, 31 Dec 2026 14:06:11 -0000",
       "published_display": "31.12.2026 · 14:06 Uhr"
-    },
-    {
-      "title": "Busunfall in der Türkei: Mindestens 23 Tote bei Unfall mit Reisebus in der Türkei",
-      "summary": "In der Türkei ist ein Reisebus auf vereister Straße von der Fahrbahn abgekommen und eine Böschung hinuntergestürzt. Mindestens 23 Menschen wurden getötet und 25 verletzt.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe",
-      "published": "Thu, 31 Dec 2026 12:10:42 -0000",
-      "published_display": "31.12.2026 · 12:10 Uhr"
     },
     {
       "title": "Blick aus New York: Deutschland, why so sad?",
@@ -321,14 +393,6 @@
       "link": "https://www.zeit.de/wirtschaft/2026-12/trend-arbeitsmarkt-handwerk-ruestungsindustrie-autoindustrie-teilzeit",
       "published": "Thu, 31 Dec 2026 11:48:39 -0000",
       "published_display": "31.12.2026 · 11:48 Uhr"
-    },
-    {
-      "title": "Lindsay Mattick: »Man drückt gemeinsam die Pausentaste, hält die Welt kurz an«",
-      "summary": "Ihr Urgroßvater inspirierte »Pu der Bär«. Die Autorin Lindsay Mattick erklärt, warum das Erzählen von Geschichten Eltern und Kinder miteinander verbindet",
-      "image": "https://img.zeit.de/familie/2026-12/lindsay-mattick-autorin-winnie-the-pooh-geschichte-familie-kinder-bild/original__640x360",
-      "link": "https://www.zeit.de/familie/2027-01/lindsay-mattick-autorin-winnie-the-pooh-geschichte-familie-kinder",
-      "published": "Thu, 31 Dec 2026 11:20:10 -0000",
-      "published_display": "31.12.2026 · 11:20 Uhr"
     },
     {
       "title": "Hermann Lübbe: Vernunft bleibt nun mal die beste Lösung",
@@ -395,14 +459,6 @@
       "published_display": "31.12.2026 · 08:12 Uhr"
     },
     {
-      "title": "Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle",
-      "summary": "Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/rain-storm-in-the-los-angeles-area-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen",
-      "published": "Thu, 31 Dec 2026 05:17:18 -0000",
-      "published_display": "31.12.2026 · 05:17 Uhr"
-    },
-    {
       "title": "Rente: Frührentner müssen mit höheren Abschlägen rechnen",
       "summary": "Wer früher aus der Lohnarbeit austritt, muss mit immer höheren Kürzungen leben. Die Linke sieht darin »massive Folgen« für Rentnerinnen und Rentner.",
       "image": "https://img.zeit.de/geld/2026-12/rente-bild/original__640x360",
@@ -425,14 +481,6 @@
       "link": "https://www.zeit.de/digital/2026-12/snap-us-generalstaatsanwaelte-vergleich-snapchat-jugendschutz",
       "published": "Wed, 30 Dec 2026 19:35:27 -0000",
       "published_display": "30.12.2026 · 19:35 Uhr"
-    },
-    {
-      "title": "Migration: Mehr als 80 Menschen von Sea-Watch aus dem Mittelmeer gerettet",
-      "summary": "Die Hilfsorganisation Sea-Watch hat mehr als 80 Menschen von einer unbemannten Ölplattform im Mittelmeer gerettet. Überlebende berichteten von mindestens 25 Vermissten.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/sea-watch-5-oelplattform-didon-mittelmeer-fluechtlinge-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sea-watch-5-oelplattform-didon-mittelmeer-fluechtlinge",
-      "published": "Wed, 30 Dec 2026 19:23:08 -0000",
-      "published_display": "30.12.2026 · 19:23 Uhr"
     },
     {
       "title": "Alexandr Wang: Metas KI-Chef entschuldigt sich für Aussagen über dumme Menschheit",
@@ -467,60 +515,12 @@
       "published_display": "30.12.2026 · 17:08 Uhr"
     },
     {
-      "title": "Luca de Meo: Chef von Gucci-Konzern bezeichnet Stammkunden als »verrückt«",
-      "summary": "Der Chef des Luxuskonzerns Kering muss sich für abschätzige Worte über Stammkunden entschuldigen. Er hatte sie mit Milchkühen verglichen, die »eine Art Krankheit« hätten.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/gucci-kering-francesca-bellettini-luca-de-meo-video-luxus-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/gucci-kering-francesca-bellettini-luca-de-meo-video-luxus",
-      "published": "Wed, 30 Dec 2026 16:14:00 -0000",
-      "published_display": "30.12.2026 · 16:14 Uhr"
-    },
-    {
-      "title": "Wiener Neujahrskonzert 2027: Beginnt man so ein friedliches neues Jahr?",
-      "summary": "Das Wiener Neujahrskonzert, das bekannteste Klassikkonzert der Welt, dirigiert diesmal Tugan Sokhiev – ein Russe. Ein Problem? Die Antwort ist bestürzend eindeutig.",
-      "image": "https://img.zeit.de/feuilleton/musik/2026-12/wiener-neujahrskonzert-2027-philharmoniker-russsischer-dirigent-tugan-sokhiev-probe-bild/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/2026-12/wiener-neujahrskonzert-2027-philharmoniker-russsischer-dirigent-tugan-sokhiev",
-      "published": "Wed, 30 Dec 2026 16:13:44 -0000",
-      "published_display": "30.12.2026 · 16:13 Uhr"
-    },
-    {
       "title": "IT-Sicherheit: »Man muss davon ausgehen, dass alles kaputt ist«",
       "summary": "KI findet überall Schwachstellen, manche sprechen von einer »Cyberapokalypse«. Sind wir verloren? Zwei IT-Experten glauben: Der Ausnahmezustand könnte bald vorbei sein.",
       "image": "https://img.zeit.de/digital/datenschutz/2026-12/it-sicherheitsluecken-ki-internet-bild/original__640x360",
       "link": "https://www.zeit.de/digital/datenschutz/2026-12/it-sicherheitsluecken-ki-internet",
       "published": "Wed, 30 Dec 2026 13:40:31 -0000",
       "published_display": "30.12.2026 · 13:40 Uhr"
-    },
-    {
-      "title": "Cyberangriffe auf Banken: Banken in Belgien und den Niederlanden sperren Onlinezugänge",
-      "summary": "Wegen der Gefahr von Cyberattacken sehen sich Banken in Belgien und den Niederlanden zu Sicherheitschecks gezwungen. Verbraucher haben keinen Onlinezugriff auf Konten.",
-      "image": "https://img.zeit.de/geld/2026-12/cyberangriffe-banken-belgien-niederlande-online-banking-degroof-petercam-nibc-ayvens-bng-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/geld/2026-12/cyberangriffe-banken-belgien-niederlande-online-banking-degroof-petercam-nibc-ayvens-bng-gxe",
-      "published": "Wed, 30 Dec 2026 13:32:24 -0000",
-      "published_display": "30.12.2026 · 13:32 Uhr"
-    },
-    {
-      "title": "Cybersicherheit: Französischer Premier sieht »beispiellose« Welle an Cyberangriffen",
-      "summary": "Medienberichten zufolge hat es einen Cyberangriff auf die Website der französischen Nationalversammlung gegeben. Premier Lecornu will Schutzmaßnahmen ausbauen.",
-      "image": "https://img.zeit.de/digital/2026-12/cyberangriffe-frankreich-sebastien-lecornu-kuenstliche-intelligenz-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/digital/2026-12/cyberangriffe-frankreich-sebastien-lecornu-kuenstliche-intelligenz-gxe",
-      "published": "Wed, 30 Dec 2026 12:33:59 -0000",
-      "published_display": "30.12.2026 · 12:33 Uhr"
-    },
-    {
-      "title": "Lunarlink: SpaceX plant Satelliteninternet für den Mond",
-      "summary": "Der US-Konzern SpaceX will Satelliten ins All schicken, um den Mond mit Internet zu versorgen. Das Netzwerk namens Lunarlink soll ähnlich wie Starlink funktionieren.",
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/spacex-lunarlink-satelliten-internet-mond-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/spacex-lunarlink-satelliten-internet-mond-gxe",
-      "published": "Wed, 30 Dec 2026 09:54:46 -0000",
-      "published_display": "30.12.2026 · 09:54 Uhr"
-    },
-    {
-      "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen russischen Dirigenten gegen Kritik",
-      "summary": "Die Ukraine will das weltberühmte Neujahrskonzert der Wiener Philharmoniker aus Protest gegen Dirigent Tugan Sokhiev nicht übertragen. Das Orchester wehrt sich.",
-      "image": "https://img.zeit.de/feuilleton/musik/2026-12/tugan-sokhiev-wiener-philharmoniker-neujahrskonzert-ukraine-foto-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/musik/2026-12/tugan-sokhiev-wiener-philharmoniker-neujahrskonzert-kritik-ukraine",
-      "published": "Tue, 29 Dec 2026 23:57:59 -0000",
-      "published_display": "29.12.2026 · 23:57 Uhr"
     },
     {
       "title": "Rekonstruktive Chirurgie: Was tun gegen die Ohnmacht im Angesicht des Leids? Anderen helfen.",
