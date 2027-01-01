@@ -1,86 +1,150 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2027-01-01T15:45:18.178414+00:00",
+  "updated": "2027-01-01T21:50:48.325766+00:00",
   "items": [
     {
-      "title": "Preise: Schwesig fordert Übergewinnsteuer für günstigeren Sprit",
+      "title": "Notfälle: Sturm in Freiburg - Frau unter Baum eingeklemmt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit",
-      "published": "Fri, 01 Jan 2027 15:40:44 -0000",
-      "published_display": "01.01.2027 · 15:40 Uhr"
+      "image": "https://img.zeit.de/news/2027-01/01/sturm-in-freiburg-frau-unter-baum-eingeklemmt-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/sturm-in-freiburg-frau-unter-baum-eingeklemmt",
+      "published": "Fri, 01 Jan 2027 21:37:10 -0000",
+      "published_display": "01.01.2027 · 21:37 Uhr"
     },
     {
-      "title": "Angriffe im Gazastreifen: Mindestens 18 Tote durch israelische Angriffe im Gazastreifen",
-      "summary": "Bei Angriffen in Gazastreifen sind palästinensischen Angaben zufolge mindestens 18 Menschen getötet worden. Israels Militär spricht von zwei Angriffen auf »Terroristen«.",
+      "title": "Rutschgefahr: Unfälle, umgestürzte Bäume, stockender Verkehr nach Schnee",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/unfaelle-umgestuerzte-baeume-stockender-verkehr-nach-schnee-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/unfaelle-umgestuerzte-baeume-stockender-verkehr-nach-schnee",
+      "published": "Fri, 01 Jan 2027 21:21:33 -0000",
+      "published_display": "01.01.2027 · 21:21 Uhr"
+    },
+    {
+      "title": "Iran-Konflikt: Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten",
+      "published": "Fri, 01 Jan 2027 21:07:18 -0000",
+      "published_display": "01.01.2027 · 21:07 Uhr"
+    },
+    {
+      "title": "Hunderte Wohnungen ohne Wasser: Krater vor Hochhaus - Bewohner kommen nicht mehr ins Freie",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/krater-vor-hochhaus-bewohner-kommen-nicht-mehr-ins-freie-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/krater-vor-hochhaus-bewohner-kommen-nicht-mehr-ins-freie",
+      "published": "Fri, 01 Jan 2027 20:57:59 -0000",
+      "published_display": "01.01.2027 · 20:57 Uhr"
+    },
+    {
+      "title": "»Tatort« Hannover: Ungeklärte Umstände, was heißt das denn?",
+      "summary": "Das Krimijahr startet mit Volker Bruch und Maria Furtwängler auf dem wahrscheinlich größten Schützenfest der Welt. Doch treffsicher ist dieser »Tatort« noch lange nicht.",
+      "image": "https://img.zeit.de/feuilleton/film/2026-12/tatort-schuetzenfest-hannover-bilder/tatort-schuetzenfest-bild-04/original__640x360",
+      "link": "https://www.zeit.de/feuilleton/film/2026-12/tatort-hannover-ard-schuetzenfest-maria-furtwaengler-volker-bruch",
+      "published": "Fri, 01 Jan 2027 20:44:39 -0000",
+      "published_display": "01.01.2027 · 20:44 Uhr"
+    },
+    {
+      "title": "Cyberangriffe: Verfassungsschutz warnt vor Cyberangriffen »in ungekanntem Ausmaß«",
+      "summary": "Das Bundesamt für Verfassungsschutz schätzt die Bedrohungslage im Cybersicherheitsbereich als verschärft ein. Grund dafür ist KI, die bessere Angriffe ermögliche.",
+      "image": "https://img.zeit.de/digital/2027-01/ki-gefahren-verfassungsschutz-cyberangriffe-bild/original__640x360",
+      "link": "https://www.zeit.de/digital/2027-01/bfv-ki-cyber-bedrohung-lage-angriffe-infrastruktur-unternehmen",
+      "published": "Fri, 01 Jan 2027 20:28:23 -0000",
+      "published_display": "01.01.2027 · 20:28 Uhr"
+    },
+    {
+      "title": "Wetter: Sturm in Frankreich: 550.000 Haushalte ohne Strom",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom",
+      "published": "Fri, 01 Jan 2027 19:40:34 -0000",
+      "published_display": "01.01.2027 · 19:40 Uhr"
+    },
+    {
+      "title": "Gewohnheiten: Gewohnheitstiere leben länger",
+      "summary": "Sagt die Wissenschaft. Viel wichtiger für Gesundheit und Psyche: kleine Routinen. Wir haben Experten gefragt, welche sie empfehlen – und wie man sie im Kopf verfestigt.",
+      "image": "https://img.zeit.de/2027/01/gewohnheitstiere-leben-laenger-bild-2/original__640x360",
+      "link": "https://www.zeit.de/2027/01/gewohnheiten-alltag-routine-gesundheit",
+      "published": "Fri, 01 Jan 2027 19:31:08 -0000",
+      "published_display": "01.01.2027 · 19:31 Uhr"
+    },
+    {
+      "title": "Irankrieg: Großbritannien zieht Botschaftspersonal vorübergehend aus dem Iran ab",
+      "summary": "Angesichts der Sicherheitslage verlässt britisches Botschaftspersonal vorerst den Iran. Die iranische Regierung lädt Außenminister der Region zu Gesprächen. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/briten-ziehen-botschaftspersonal-aus-dem-iran-ab-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "published": "Fri, 01 Jan 2027 19:22:39 -0000",
+      "published_display": "01.01.2027 · 19:22 Uhr"
+    },
+    {
+      "title": "Fußball-Bundesliga: Ex-Herthaner Davie Selke soll Unions Offensive ankurbeln",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/ex-herthaner-davie-selke-soll-unions-offensive-ankurbeln-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/ex-herthaner-davie-selke-soll-unions-offensive-ankurbeln",
+      "published": "Fri, 01 Jan 2027 19:21:06 -0000",
+      "published_display": "01.01.2027 · 19:21 Uhr"
+    },
+    {
+      "title": "Science-Fiction: Wie sieht die Welt von morgen aus?",
+      "summary": "Das Jahr 2027 hat gerade erst begonnen. Aber was, wenn schon 2072 wäre? Wir haben drei Science-Fiction-Schriftsteller gebeten, uns jeweils eine Geschichte zu schreiben.",
+      "image": "https://img.zeit.de/gesellschaft/ausland/2026-12/science-fiction-kurzgeschichte-bild-01/original__640x360",
+      "link": "https://www.zeit.de/2027/01/science-fiction-geschichte-zukunft-leben-2072-andreas-eschbach",
+      "published": "Fri, 01 Jan 2027 19:14:38 -0000",
+      "published_display": "01.01.2027 · 19:14 Uhr"
+    },
+    {
+      "title": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+      "summary": "US-Geheimdiensten zufolge haben Russland und China Kuba beim Ausbau seiner Drohnenkapazitäten unterstützt. Eine unmittelbare Bedrohung für die USA wird nicht erwähnt.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste",
+      "published": "Fri, 01 Jan 2027 19:14:06 -0000",
+      "published_display": "01.01.2027 · 19:14 Uhr"
+    },
+    {
+      "title": "Sehr frischer Jahresstart: «So» kalt - Stimmungsvolles Neujahrsschwimmen in Hürth",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/01/so-kalt-stimmungsvolles-neujahrsschwimmen-in-huerth-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/01/so-kalt-stimmungsvolles-neujahrsschwimmen-in-huerth",
+      "published": "Fri, 01 Jan 2027 19:02:57 -0000",
+      "published_display": "01.01.2027 · 19:02 Uhr"
+    },
+    {
+      "title": "Astrid Lindgren: Kämpferin gegen Gewalt und Spießertum",
+      "summary": "Sie wollte die Menschen befreien. Und fing bei den Kindern an. Die Schriftstellerin Astrid Lindgren schuf Figuren aus Chaos und Originalität, aus Trauer und Humor.",
+      "image": "https://img.zeit.de/gesellschaft/2026-12/astrid-lindgren-verrueckte-heilige/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/2026-12/astrid-lindgren-verrueckte-heilige-autorin-bibelpodcast",
+      "published": "Fri, 01 Jan 2027 18:29:30 -0000",
+      "published_display": "01.01.2027 · 18:29 Uhr"
+    },
+    {
+      "title": "Angriffe im Gazastreifen: Mindestens 20 Tote durch israelische Angriffe im Gazastreifen",
+      "summary": "Bei Angriffen in Gazastreifen sind palästinensischen Angaben zufolge mindestens 20 Menschen getötet worden. Israels Militär spricht von zwei Angriffen auf »Terroristen«.",
       "image": "https://img.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe-foto-1/original__640x360",
       "link": "https://www.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe",
-      "published": "Fri, 01 Jan 2027 15:39:29 -0000",
-      "published_display": "01.01.2027 · 15:39 Uhr"
+      "published": "Fri, 01 Jan 2027 18:14:41 -0000",
+      "published_display": "01.01.2027 · 18:14 Uhr"
     },
     {
-      "title": "Ratschläge: Das war der beste Ratschlag meines Lebens",
-      "summary": "Dieser eine Satz, der mehr in einem Menschen bewirkt als andere: 13 Prominente erinnern sich an den wichtigsten Rat und warum er ihren Blick auf die Welt verändert hat.",
-      "image": "https://img.zeit.de/zeit-magazin/2026-12/ratschlaege-prominente-senta-berger-clueso-tim-raue-bild/original__640x360",
-      "link": "https://www.zeit.de/zeit-magazin/2026-12/ratschlaege-prominente-senta-berger-clueso-tim-raue",
-      "published": "Fri, 01 Jan 2027 15:39:22 -0000",
-      "published_display": "01.01.2027 · 15:39 Uhr"
+      "title": "Vierschanzentournee: Gregor Deschwanden aus der Schweiz gewinnt Neujahrsspringen",
+      "summary": "Aufgrund schwieriger Wetterverhältnisse muss das Neujahrsspringen nach einem Durchgang beendet werden. Der Schweizer Skispringer Gregor Deschwanden gewinnt überraschend.",
+      "image": "https://img.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger-foto-1/original__640x360",
+      "link": "https://www.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger",
+      "published": "Fri, 01 Jan 2027 16:34:47 -0000",
+      "published_display": "01.01.2027 · 16:34 Uhr"
     },
     {
-      "title": "Silvesternacht: Feuerwehr zieht verhalten positive Bilanz",
-      "summary": "HINWEIS: Diesen Beitrag erhalten Sie ohne zusätzliche Vertonung: O-TON VINZENZ KASCH, SPRECHER BERLINER FEUERWEHR: \"Aus Sicht der Berliner Feuerwehr ziehen wir eine ganz vorsichtig positive",
-      "image": "https://img.zeit.de/video/2027-01/6410381277112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2027-01/silvesternacht-feuerwehr-zieht-verhalten-positive-bilanz",
-      "published": "Fri, 01 Jan 2027 15:31:03 -0000",
-      "published_display": "01.01.2027 · 15:31 Uhr"
+      "title": "Unifil-Mission im Libanon: Blauhelm-Mission beginnt »geordneten Rückzug« aus dem Libanon",
+      "summary": "Die 1978 gestartete Unifil-Mission im Libanon ist zum Jahreswechsel ausgelaufen. Während des Rückzugs sollen die Blauhelme weiter bei der Minenräumung helfen.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/unifil-mission-libanon-abzug-mandat-uno-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/unifil-mission-libanon-abzug-mandat-uno",
+      "published": "Fri, 01 Jan 2027 16:25:10 -0000",
+      "published_display": "01.01.2027 · 16:25 Uhr"
     },
     {
-      "title": "Schwerer Verkehrsunfall: Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt",
-      "published": "Fri, 01 Jan 2027 15:22:54 -0000",
-      "published_display": "01.01.2027 · 15:22 Uhr"
-    },
-    {
-      "title": "Welthandel: EU und Indonesien bauen Zölle ab",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/eu-und-indonesien-bauen-zoelle-ab-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/eu-und-indonesien-bauen-zoelle-ab",
-      "published": "Fri, 01 Jan 2027 15:22:03 -0000",
-      "published_display": "01.01.2027 · 15:22 Uhr"
-    },
-    {
-      "title": "Nach US-Angriff: Jahrestag der Revolution: Kubas Führung zeigt Zuversicht",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/trump-haelt-sich-zu-kuba-alle-optionen-offen-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/trump-haelt-sich-zu-kuba-alle-optionen-offen",
-      "published": "Fri, 01 Jan 2027 15:15:48 -0000",
-      "published_display": "01.01.2027 · 15:15 Uhr"
-    },
-    {
-      "title": "Einsatz: Silvester in Baden-Württemberg: Elf Polizisten verletzt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt",
-      "published": "Fri, 01 Jan 2027 15:13:15 -0000",
-      "published_display": "01.01.2027 · 15:13 Uhr"
-    },
-    {
-      "title": "Vorfall an Silvester: Feuerwerk in Unterkunft gezündet - Staatsschutz ermittelt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt",
-      "published": "Fri, 01 Jan 2027 15:11:09 -0000",
-      "published_display": "01.01.2027 · 15:11 Uhr"
-    },
-    {
-      "title": "Überlebender von Crans-Montana: \"Ich denke jeden Tag an sie\"",
-      "summary": "Für Kean Tallingdan ist jeder Tag ein Kampf zurück ins Leben.",
-      "image": "https://img.zeit.de/video/2027-01/6410380785112-still/original__640x360",
-      "link": "https://www.zeit.de/video/2027-01/ueberlebender-von-crans-montana-ich-denke-jeden-tag-an-sie",
-      "published": "Fri, 01 Jan 2027 15:11:07 -0000",
-      "published_display": "01.01.2027 · 15:11 Uhr"
+      "title": "Unwetter in Frankreich: 550.000 Haushalte in Frankreich durch Orkan ohne Strom",
+      "summary": "Infolge eines Orkantiefs ist es in Frankreich zu schweren Unwettern sowie Zug- und Stromausfällen gekommen. Auch im Süden Deutschlands drohen schwere Sturmböen.",
+      "image": "https://img.zeit.de/mobilitaet/2027-01/sturmtief-eric-frankreich-wetter-bretagne-meteo-france-gxe-foto-1/original__640x360",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2027-01/sturmtief-eric-frankreich-wetter-bretagne-meteo-france-gxe",
+      "published": "Fri, 01 Jan 2027 16:05:26 -0000",
+      "published_display": "01.01.2027 · 16:05 Uhr"
     },
     {
       "title": "Kalte Progression: CSU fordert automatischen Ausgleich der kalten Progression",
@@ -147,14 +211,6 @@
       "published_display": "01.01.2027 · 13:03 Uhr"
     },
     {
-      "title": "US-Angriff auf Kuba: Iranische Führung bestreitet Waffenlieferungen an Kuba",
-      "summary": "Irans Regierung bestreitet, Waffen an Kuba geliefert zu haben. Die US-Regierung hatte sich zuvor auf Berichte über iranische Angriffsdrohnen und Militärberater berufen.",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/us-angriff-kuba-iran-waffenlieferungen-donald-trump-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/us-angriff-kuba-iran-waffenlieferungen-donald-trump-gxe",
-      "published": "Fri, 01 Jan 2027 12:46:38 -0000",
-      "published_display": "01.01.2027 · 12:46 Uhr"
-    },
-    {
       "title": "Kalifornien: Kaliforniens Justiz kippt Umwandlung von Todesurteilen in Haftstrafen",
       "summary": "Der Oberste Gerichtshof Kaliforniens erfüllt Gouverneur Gavin Newsom seinen Wunsch nicht. Knapp gab es keine Mehrheit für die Umwandlung von Todes- zu Haftstrafen.",
       "image": "https://img.zeit.de/gesellschaft/2027-01/kalifornien-gavin-newsom-todesstrafe-oberster-gerichtshof-gxe-foto-1/original__640x360",
@@ -176,14 +232,6 @@
       "image": "https://img.zeit.de/feuilleton/film/2026-12/coward-film-lukas-dhont-erster-weltkrieg-soldaten-queere-liebe-bild/original__640x360",
       "link": "https://www.zeit.de/feuilleton/film/2026-12/coward-film-lukas-dhont-erster-weltkrieg-soldaten-queere-liebe",
       "published": "Fri, 01 Jan 2027 12:22:54 -0000",
-      "published_display": "01.01.2027 · 12:22 Uhr"
-    },
-    {
-      "title": "Katja Eichinger: »Meine Geburt war sehr schnell«",
-      "summary": "Im Wochenendpodcast erzählt Katja Eichinger, weshalb sie samstags immer Geige übt – obwohl sie besser Klavier spielt. Und warum sie für immer Punk bleibt.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/katja-eichinger-punk-wochenende-tipps-podcast-bild/original__640x360",
-      "link": "https://www.zeit.de/entdecken/2026-12/katja-eichinger-punk-wochenende-tipps-podcast",
-      "published": "Fri, 01 Jan 2027 12:22:29 -0000",
       "published_display": "01.01.2027 · 12:22 Uhr"
     },
     {
@@ -267,14 +315,6 @@
       "published_display": "01.01.2027 · 07:16 Uhr"
     },
     {
-      "title": "Astrid Lindgren: Kämpferin gegen Gewalt und Spießertum",
-      "summary": "Sie wollte die Menschen befreien. Und fing bei den Kindern an. Die Schriftstellerin Astrid Lindgren schuf Figuren aus Chaos und Originalität, aus Trauer und Humor.",
-      "image": "https://img.zeit.de/gesellschaft/2026-12/astrid-lindgren-verrueckte-heilige/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/2026-12/astrid-lindgren-verrueckte-heilige-autorin-bibelpodcast",
-      "published": "Fri, 01 Jan 2027 05:05:05 -0000",
-      "published_display": "01.01.2027 · 05:05 Uhr"
-    },
-    {
       "title": "Altersvorsorgedepot: Altersvorsorgedepot? In welcher Lebensphase Sie was beachten müssen",
       "summary": "Ab heute fördert der Staat das Sparen an der Börse. Der Nutzen ist nicht für alle gleich, je nach Alter, Zahl der Kinder und dem Einkommen. Worauf es für wen ankommt.",
       "image": "https://img.zeit.de/geld/2026-12/altersvorsorgedepot-boerse-foerderung-2027-bild/original__640x360",
@@ -297,14 +337,6 @@
       "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahreswechsel-suedsee-kiritimati-neuseeland-chatham-islands-gxe",
       "published": "Fri, 01 Jan 2027 00:16:04 -0000",
       "published_display": "01.01.2027 · 00:16 Uhr"
-    },
-    {
-      "title": "Angriffe mit Feuerwerk: Polizei meldet zahlreiche Zwischenfälle mit Pyrotechnik an Silvester",
-      "summary": "Schon vor der Silvesternacht kam es in Deutschland zu Zwischenfällen mit Feuerwerkskörpern. In Bremen griff eine Gruppe von Menschen Polizisten mit Pyrotechnik an.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/feuerwerk-angriffe-bremen-lingen-buxtehude-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/feuerwerk-angriffe-bremen-lingen-buxtehude-gxe",
-      "published": "Thu, 31 Dec 2026 21:48:30 -0000",
-      "published_display": "31.12.2026 · 21:48 Uhr"
     },
     {
       "title": "Künstliche Intelligenz: Wem gehört das Zeitalter der künstlichen Intelligenz?",
@@ -499,22 +531,6 @@
       "published_display": "30.12.2026 · 17:58 Uhr"
     },
     {
-      "title": "Solidarität mit der Ukraine: Baltische Sender boykottieren Wiener Neujahrskonzert",
-      "summary": "In Lettland, Estland und Litauen wird das Neujahreskonzert der Wiener Philharmoniker nicht übertragen. Grund ist der aus Russland stammende Dirigent Tugan Sokhiev.",
-      "image": "https://img.zeit.de/feuilleton/musik/2026-12/neujahrskonzert-wiener-philharmoniker-tugan-sokhiev-baltikum-boykott-foto-1/original__640x360",
-      "link": "https://www.zeit.de/feuilleton/musik/2026-12/neujahrskonzert-wiener-philharmoniker-tugan-sokhiev-baltikum-boykott",
-      "published": "Wed, 30 Dec 2026 17:55:33 -0000",
-      "published_display": "30.12.2026 · 17:55 Uhr"
-    },
-    {
-      "title": "Energiewende: Solarausbau steigt auf neuen Höchststand",
-      "summary": "In diesem Jahr hat die Erzeugung von Solarstrom erstmals die Marke von 100 Terawattstunden überschritten. Die installierte Leistung ist um 15 Prozent gestiegen.",
-      "image": "https://img.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026-foto-1/original__640x360",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026",
-      "published": "Wed, 30 Dec 2026 17:08:54 -0000",
-      "published_display": "30.12.2026 · 17:08 Uhr"
-    },
-    {
       "title": "IT-Sicherheit: »Man muss davon ausgehen, dass alles kaputt ist«",
       "summary": "KI findet überall Schwachstellen, manche sprechen von einer »Cyberapokalypse«. Sind wir verloren? Zwei IT-Experten glauben: Der Ausnahmezustand könnte bald vorbei sein.",
       "image": "https://img.zeit.de/digital/datenschutz/2026-12/it-sicherheitsluecken-ki-internet-bild/original__640x360",
@@ -625,14 +641,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst",
       "published": "Mon, 21 Dec 2026 13:22:11 -0000",
       "published_display": "21.12.2026 · 13:22 Uhr"
-    },
-    {
-      "title": "Mikrobiom im Darm: Sie suchen das Mikrobiom, das uns gesünder macht",
-      "summary": "Unser Darm schützt schlechter vor Krankheiten, sagt ein Forscherpaar aus Kiel. Das liegt am Lebensstil. Also reisen sie zu indigenen Völkern, um zu verstehen, was fehlt.",
-      "image": "https://img.zeit.de/2026/55/die-vielfalt-der-mikroben-verkuemmert-bild-4/original__640x360",
-      "link": "https://www.zeit.de/2026/55/mikrobiom-darm-bakterien-industrialisierung-mathilde-poyet-mathieu-groussin",
-      "published": "Sun, 20 Dec 2026 19:51:40 -0000",
-      "published_display": "20.12.2026 · 19:51 Uhr"
     }
   ]
 }
