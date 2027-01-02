@@ -1,38 +1,118 @@
 {
   "source": "ZEIT ONLINE",
-  "updated": "2027-01-01T21:50:48.325766+00:00",
+  "updated": "2027-01-02T02:16:21.500881+00:00",
   "items": [
     {
-      "title": "Notfälle: Sturm in Freiburg - Frau unter Baum eingeklemmt",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/sturm-in-freiburg-frau-unter-baum-eingeklemmt-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/sturm-in-freiburg-frau-unter-baum-eingeklemmt",
-      "published": "Fri, 01 Jan 2027 21:37:10 -0000",
-      "published_display": "01.01.2027 · 21:37 Uhr"
+      "title": "Luftangriffe auf den Iran: Eisenkot warnt vor schwierigen Tagen für Israel",
+      "summary": "Laut Israels Premierminister könnten die Angriffe auf den Iran über einen längeren Zeitraum anhalten. Die kommenden Tage würden eine Herausforderung werden.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/iran-krieg-israel-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/luftangriffe-israel-iran-gadi-eisenkot-atomprogramm",
+      "published": "Sat, 02 Jan 2027 02:07:15 -0000",
+      "published_display": "02.01.2027 · 02:07 Uhr"
     },
     {
-      "title": "Rutschgefahr: Unfälle, umgestürzte Bäume, stockender Verkehr nach Schnee",
+      "title": "Iran-Krieg: Medien: USA haben «Superbombe» MOAB im Iran eingesetzt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/unfaelle-umgestuerzte-baeume-stockender-verkehr-nach-schnee-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/unfaelle-umgestuerzte-baeume-stockender-verkehr-nach-schnee",
-      "published": "Fri, 01 Jan 2027 21:21:33 -0000",
-      "published_display": "01.01.2027 · 21:21 Uhr"
+      "image": "https://img.zeit.de/news/2027-01/02/eisenkot-duerfen-bedrohungen-durch-den-iran-nicht-hinnehmen-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/02/eisenkot-duerfen-bedrohungen-durch-den-iran-nicht-hinnehmen",
+      "published": "Sat, 02 Jan 2027 02:00:39 -0000",
+      "published_display": "02.01.2027 · 02:00 Uhr"
     },
     {
-      "title": "Iran-Konflikt: Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+      "title": "Konflikte: Medien: USA haben im Iran «Superbombe» MOAB eingesetzt",
       "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten",
-      "published": "Fri, 01 Jan 2027 21:07:18 -0000",
-      "published_display": "01.01.2027 · 21:07 Uhr"
+      "image": "",
+      "link": "https://www.zeit.de/news/2027-01/02/medien-usa-haben-im-iran-superbombe-moab-eingesetzt",
+      "published": "Sat, 02 Jan 2027 01:47:52 -0000",
+      "published_display": "02.01.2027 · 01:47 Uhr"
     },
     {
-      "title": "Hunderte Wohnungen ohne Wasser: Krater vor Hochhaus - Bewohner kommen nicht mehr ins Freie",
+      "title": "US-Luftangriffe auf den Iran: US-Demokraten wollen Irankrieg beenden",
+      "summary": "Nach den neuen Angriffen auf den Iran wollen US-Demokraten den Krieg per Gesetz beenden. Zwei Abgeordnete planen ein Amtsenthebungsverfahren gegen Donald Trump.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/us-luftangriffe-iran-hakeem-jeffries-demokraten-kongress-foto-1/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/us-luftangriffe-iran-hakeem-jeffries-demokraten-kongress",
+      "published": "Sat, 02 Jan 2027 01:44:28 -0000",
+      "published_display": "02.01.2027 · 01:44 Uhr"
+    },
+    {
+      "title": "Fotografie: Bilder des Tages",
       "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/krater-vor-hochhaus-bewohner-kommen-nicht-mehr-ins-freie-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/krater-vor-hochhaus-bewohner-kommen-nicht-mehr-ins-freie",
-      "published": "Fri, 01 Jan 2027 20:57:59 -0000",
-      "published_display": "01.01.2027 · 20:57 Uhr"
+      "image": "https://img.zeit.de/news/2027-01/02/bilder-des-tages-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/02/bilder-des-tages",
+      "published": "Sat, 02 Jan 2027 00:52:02 -0000",
+      "published_display": "02.01.2027 · 00:52 Uhr"
+    },
+    {
+      "title": "Irankrieg: Israel meldet Raketenangriff aus dem Iran",
+      "summary": "Nach israelischen Armeeangaben sind Abwehrsysteme im Einsatz. In Tel Aviv und Jerusalem sind Explosionen zu hören. Das Liveblog",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/israel-tel-aviv-luftangriffe-iran/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "published": "Sat, 02 Jan 2027 00:38:37 -0000",
+      "published_display": "02.01.2027 · 00:38 Uhr"
+    },
+    {
+      "title": "Iran-Krieg: USA und Israel greifen Iran an",
+      "summary": "",
+      "image": "https://img.zeit.de/news/2027-01/02/berichte-explosionen-in-maschhad-und-teheran-image-group/original__640x360",
+      "link": "https://www.zeit.de/news/2027-01/02/berichte-explosionen-in-maschhad-und-teheran",
+      "published": "Sat, 02 Jan 2027 00:18:56 -0000",
+      "published_display": "02.01.2027 · 00:18 Uhr"
+    },
+    {
+      "title": "Konflikte: US-Medien: Israelischer Angriff galt Irans oberstem Führer",
+      "summary": "",
+      "image": "",
+      "link": "https://www.zeit.de/news/2027-01/02/us-medien-israelischer-angriff-galt-irans-oberstem-fuehrer",
+      "published": "Sat, 02 Jan 2027 00:02:08 -0000",
+      "published_display": "02.01.2027 · 00:02 Uhr"
+    },
+    {
+      "title": "Konflikte: Israel und USA bestätigen Angriffe auf Ziele im Iran",
+      "summary": "",
+      "image": "",
+      "link": "https://www.zeit.de/news/2027-01/02/israel-und-usa-bestaetigen-angriffe-auf-ziele-im-iran",
+      "published": "Fri, 01 Jan 2027 23:32:41 -0000",
+      "published_display": "01.01.2027 · 23:32 Uhr"
+    },
+    {
+      "title": "Iran-Krieg: Iran: Vergeltungsangriffe mit Raketen begonnen",
+      "summary": "",
+      "image": "",
+      "link": "https://www.zeit.de/news/2027-01/02/iran-vergeltungsangriffe-mit-raketen-begonnen",
+      "published": "Fri, 01 Jan 2027 23:28:07 -0000",
+      "published_display": "01.01.2027 · 23:28 Uhr"
+    },
+    {
+      "title": "Individuelle Gesundheitsleistungen: Ärztepräsident räumt Fehlverhalten von Ärzten bei Igel-Leistungen ein",
+      "summary": "Ärztepräsident Reinhardt fordert Patienten auf, Drängen zu den umstrittenen Selbstzahlerleistungen an die Ärztekammern zu melden. Mangelnde Aufklärung sei »unzulässig«.",
+      "image": "https://img.zeit.de/2027-01/aerztepraesident-klaus-reinhardt-bild/original__640x360",
+      "link": "https://www.zeit.de/gesundheit/2027-01/igel-selbstzahlerleistungen-aerzte-patienten-bundesaerztekammer-klaus-reinhardt",
+      "published": "Fri, 01 Jan 2027 23:12:03 -0000",
+      "published_display": "01.01.2027 · 23:12 Uhr"
+    },
+    {
+      "title": "Spritpreisdeckel: Koalitionspolitiker räumen geringe Wirkung von Spritpreisdeckel ein",
+      "summary": "Der Spritpreisdeckel wird an der Zapfsäule nur bedingt spürbar sein, sagt SPD-Fraktionsvize Zorn. Auch laut CDU wird der Deckel Folgen internationaler Krisen nur dämmen.",
+      "image": "https://img.zeit.de/mobilitaet/2027-01/spritpreisdeckel-benzin-diesel-tankstellen-cdu-spd-foto-1/original__640x360",
+      "link": "https://www.zeit.de/mobilitaet/2027-01/spritpreisdeckel-benzin-diesel-tankstellen-cdu-spd",
+      "published": "Fri, 01 Jan 2027 23:11:38 -0000",
+      "published_display": "01.01.2027 · 23:11 Uhr"
+    },
+    {
+      "title": "Krieg: Medien: USA und Israel greifen Iran an",
+      "summary": "",
+      "image": "",
+      "link": "https://www.zeit.de/news/2027-01/02/medien-usa-und-israel-greifen-iran-an",
+      "published": "Fri, 01 Jan 2027 23:08:34 -0000",
+      "published_display": "01.01.2027 · 23:08 Uhr"
+    },
+    {
+      "title": "Irankrieg: USA und Israel greifen den Iran erneut an",
+      "summary": "Die USA haben den Iran laut Donald Trump erneut angegriffen. Israel beteiligte sich an den Militärschlägen. Der Iran startete nach eigenen Angaben Vergeltungsangriffe.",
+      "image": "https://img.zeit.de/politik/ausland/2027-01/us-and-israel-launched-fresh-strikes-in-tehran-bild/original__640x360",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/iran-meldet-explosionen-in-mehreren-staedten",
+      "published": "Fri, 01 Jan 2027 23:06:34 -0000",
+      "published_display": "01.01.2027 · 23:06 Uhr"
     },
     {
       "title": "»Tatort« Hannover: Ungeklärte Umstände, was heißt das denn?",
@@ -51,36 +131,12 @@
       "published_display": "01.01.2027 · 20:28 Uhr"
     },
     {
-      "title": "Wetter: Sturm in Frankreich: 550.000 Haushalte ohne Strom",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom",
-      "published": "Fri, 01 Jan 2027 19:40:34 -0000",
-      "published_display": "01.01.2027 · 19:40 Uhr"
-    },
-    {
       "title": "Gewohnheiten: Gewohnheitstiere leben länger",
       "summary": "Sagt die Wissenschaft. Viel wichtiger für Gesundheit und Psyche: kleine Routinen. Wir haben Experten gefragt, welche sie empfehlen – und wie man sie im Kopf verfestigt.",
       "image": "https://img.zeit.de/2027/01/gewohnheitstiere-leben-laenger-bild-2/original__640x360",
       "link": "https://www.zeit.de/2027/01/gewohnheiten-alltag-routine-gesundheit",
       "published": "Fri, 01 Jan 2027 19:31:08 -0000",
       "published_display": "01.01.2027 · 19:31 Uhr"
-    },
-    {
-      "title": "Irankrieg: Großbritannien zieht Botschaftspersonal vorübergehend aus dem Iran ab",
-      "summary": "Angesichts der Sicherheitslage verlässt britisches Botschaftspersonal vorerst den Iran. Die iranische Regierung lädt Außenminister der Region zu Gesprächen. Das Liveblog",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/briten-ziehen-botschaftspersonal-aus-dem-iran-ab-bild/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-      "published": "Fri, 01 Jan 2027 19:22:39 -0000",
-      "published_display": "01.01.2027 · 19:22 Uhr"
-    },
-    {
-      "title": "Fußball-Bundesliga: Ex-Herthaner Davie Selke soll Unions Offensive ankurbeln",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/ex-herthaner-davie-selke-soll-unions-offensive-ankurbeln-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/ex-herthaner-davie-selke-soll-unions-offensive-ankurbeln",
-      "published": "Fri, 01 Jan 2027 19:21:06 -0000",
-      "published_display": "01.01.2027 · 19:21 Uhr"
     },
     {
       "title": "Science-Fiction: Wie sieht die Welt von morgen aus?",
@@ -97,14 +153,6 @@
       "link": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste",
       "published": "Fri, 01 Jan 2027 19:14:06 -0000",
       "published_display": "01.01.2027 · 19:14 Uhr"
-    },
-    {
-      "title": "Sehr frischer Jahresstart: «So» kalt - Stimmungsvolles Neujahrsschwimmen in Hürth",
-      "summary": "",
-      "image": "https://img.zeit.de/news/2027-01/01/so-kalt-stimmungsvolles-neujahrsschwimmen-in-huerth-image-group/original__640x360",
-      "link": "https://www.zeit.de/news/2027-01/01/so-kalt-stimmungsvolles-neujahrsschwimmen-in-huerth",
-      "published": "Fri, 01 Jan 2027 19:02:57 -0000",
-      "published_display": "01.01.2027 · 19:02 Uhr"
     },
     {
       "title": "Astrid Lindgren: Kämpferin gegen Gewalt und Spießertum",
@@ -171,22 +219,6 @@
       "published_display": "01.01.2027 · 14:16 Uhr"
     },
     {
-      "title": "Feuerpause in der Ukraine: Mindestens sechs Tote trotz Waffenruhe über Neujahr",
-      "summary": "Seit Mittwochabend galt eine Waffenruhe zwischen Russland und der Ukraine. Beide Seiten werfen sich Verstöße vor. Die Ukraine meldet mindestens sechs getötete Zivilisten.",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/feuerpause-ukraine-russland-drohnenangriffe-charkiw-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/feuerpause-ukraine-russland-drohnenangriffe-charkiw-gxe",
-      "published": "Fri, 01 Jan 2027 14:13:40 -0000",
-      "published_display": "01.01.2027 · 14:13 Uhr"
-    },
-    {
-      "title": "Tankrabatt: Zwei Preissprünge an Tankstellen nach Ende des Tankrabatts",
-      "summary": "An den Tankstellen steigen die Preise nach dem Wegfall des Tankrabatts. Der erste Tag des neuen Jahres begann überraschenderweise gleich mit zwei Preissprüngen.",
-      "image": "https://img.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel-foto-1/original__640x360",
-      "link": "https://www.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel",
-      "published": "Fri, 01 Jan 2027 13:44:23 -0000",
-      "published_display": "01.01.2027 · 13:44 Uhr"
-    },
-    {
       "title": "Gen Z: Fünf Freiheiten, die wir der jungen Generation nehmen",
       "summary": "Für den Silvesterabend ruft die Initiative Gen Z regelt wieder zu Protesten auf. Das ist richtig. Es braucht einen neuen Generationenvertrag.",
       "image": "https://img.zeit.de/wirtschaft/2026-12/marcel-fratzscher-kolumne-gen-z-bild/original__640x360",
@@ -201,14 +233,6 @@
       "link": "https://www.zeit.de/2027/01/alltagsdinge-deutschland-gewohnheiten-identitaet",
       "published": "Fri, 01 Jan 2027 13:27:47 -0000",
       "published_display": "01.01.2027 · 13:27 Uhr"
-    },
-    {
-      "title": "Tabakverbot in Großbritannien: Gesetz für »rauchfreie Generation« in Großbritannien in Kraft getreten",
-      "summary": "In Großbritannien gilt jetzt ein Gesetz, das dem gesamten Jahrgang 2009 und Jüngeren den Tabakkauf lebenslang verbietet. Bei Verstößen drohen hohe Bußgelder.",
-      "image": "https://img.zeit.de/politik/ausland/2027-01/tabak-kaufverbot-grossbritannien-gesetz-rauchen-e-zigaretten-gxe-foto-1/original__640x360",
-      "link": "https://www.zeit.de/politik/ausland/2027-01/tabak-kaufverbot-grossbritannien-gesetz-rauchen-e-zigaretten-gxe",
-      "published": "Fri, 01 Jan 2027 13:03:26 -0000",
-      "published_display": "01.01.2027 · 13:03 Uhr"
     },
     {
       "title": "Kalifornien: Kaliforniens Justiz kippt Umwandlung von Todesurteilen in Haftstrafen",
@@ -329,14 +353,6 @@
       "link": "https://www.zeit.de/gesellschaft/2027-01/feuerwerksverbot-niederlande-silvester-boeller-polizei-grenzkontrollen",
       "published": "Fri, 01 Jan 2027 04:53:35 -0000",
       "published_display": "01.01.2027 · 04:53 Uhr"
-    },
-    {
-      "title": "Jahreswechsel: Menschen weltweit begrüßen das neue Jahr",
-      "summary": "Kiribati feierte bereits um elf Uhr deutscher Zeit den Jahreswechsel. In Berlin haben mehr als 20. 000 Menschen am Brandenburger Tor das Jahr 2027 eingeläutet.",
-      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahreswechsel-suedsee-kiritimati-neuseeland-chatham-islands-gxe-bild/original__640x360",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jahreswechsel-suedsee-kiritimati-neuseeland-chatham-islands-gxe",
-      "published": "Fri, 01 Jan 2027 00:16:04 -0000",
-      "published_display": "01.01.2027 · 00:16 Uhr"
     },
     {
       "title": "Künstliche Intelligenz: Wem gehört das Zeitalter der künstlichen Intelligenz?",
@@ -491,22 +507,6 @@
       "published_display": "31.12.2026 · 08:12 Uhr"
     },
     {
-      "title": "Rente: Frührentner müssen mit höheren Abschlägen rechnen",
-      "summary": "Wer früher aus der Lohnarbeit austritt, muss mit immer höheren Kürzungen leben. Die Linke sieht darin »massive Folgen« für Rentnerinnen und Rentner.",
-      "image": "https://img.zeit.de/geld/2026-12/rente-bild/original__640x360",
-      "link": "https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform",
-      "published": "Wed, 30 Dec 2026 23:10:00 -0000",
-      "published_display": "30.12.2026 · 23:10 Uhr"
-    },
-    {
-      "title": "Bali Time Chamber: Wehe, du kommst als Alphamann zurück!",
-      "summary": "Keine Frauen, aber ein Kilogramm Fleisch am Tag: Die Bali Time Chamber verspricht reinste Männlichkeit. Wer sucht die? Neben unserem Autor (letztes Steak vor 15 Jahren)?",
-      "image": "https://img.zeit.de/2027/01/muskeln-steaks-und-traenen-bild-2/original__640x360",
-      "link": "https://www.zeit.de/2027/01/bali-time-chamber-maennlichkeit-retreat-manosphere-frauen",
-      "published": "Wed, 30 Dec 2026 19:39:41 -0000",
-      "published_display": "30.12.2026 · 19:39 Uhr"
-    },
-    {
       "title": "Online-Jugendschutz : Snapchat muss mindestens 350 Millionen Dollar Strafe zahlen",
       "summary": "Im Streit um mangelnden Kinderschutz hat sich Snapchat mit 34 US-Bundesstaaten auf einen Vergleich geeinigt. Der Jugendschutz des Messengers soll zudem verstärkt werden.",
       "image": "https://img.zeit.de/digital/2026-12/snap-us-generalstaatsanwaelte-vergleich-snapchat-jugendschutz-foto-1/original__640x360",
@@ -633,14 +633,6 @@
       "link": "https://www.zeit.de/gesundheit/2026-12/mers-virus-faelle-china-coronavirus",
       "published": "Tue, 22 Dec 2026 18:04:04 -0000",
       "published_display": "22.12.2026 · 18:04 Uhr"
-    },
-    {
-      "title": "Ernährung: »Es ist eine Verkaufsstrategie, den Leuten Angst zu machen«",
-      "summary": "Eine Studie zeigt: Das allermeiste, was Influencer über Ernährung erzählen, ist falsch. Die meisten wollen einfach Nahrungsergänzungsmittel verkaufen – mit Fearmongering.",
-      "image": "https://img.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst-bild/original__640x360",
-      "link": "https://www.zeit.de/gesundheit/2026-12/ernaehrung-tipps-soziale-medien-werbung-nahrungsergaenzungsmittel-angst",
-      "published": "Mon, 21 Dec 2026 13:22:11 -0000",
-      "published_display": "21.12.2026 · 13:22 Uhr"
     }
   ]
 }
